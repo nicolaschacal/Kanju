@@ -45,7 +45,7 @@ const ST={
   {ask:'El gato vuelve con sed. Dile cómo es Mizu ahora.',ok:'おおきい',no:['ちいさい','のむ']}],
 
  木:[{w:['木','が','ある'],es:'Hay un árbol.',do:['grr'],get:'ある',di:'¿«Hay»? ¿Como «hay una silla»? ¡No soy un mueble!'},
-  {w:['木','が','いる'],es:'Hay un árbol. Uno vivo.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas. «いる», para los que estamos vivos.'},
+  {w:['木','が','いる'],es:'Hay un árbol. Uno vivo.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas. «いる», para los que somos alguien.'},
   {ask:'Fude escribe «hay un árbol». ¿Cuál usa, si Ki está vivo?',ok:'いる',no:['ある']},
   {w:['木','が','くる'],es:'El árbol viene.',do:['cerca'],get:'くる',di:'¿Muy cerca? Yo te veo perfecto.'},
   {w:['木','が','ねる'],es:'El árbol duerme.',do:['ねる'],get:'ねる'},

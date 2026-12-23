@@ -1,4 +1,4 @@
-# Kanjuu
+# Kanju
 
 Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en pantalla, y al final de cada historia se lee el cuento entero en japonés.
 
