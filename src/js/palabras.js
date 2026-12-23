@@ -1,0 +1,17 @@
+// ================= Palabras que entran por tabla (src/js/historias/0-palabras.js) =================
+// Una palabra nueva se agrega ahí: aquí aprende a conjugarse, a traducirse y a moverse en el muro.
+// c: n sustantivo · v verbo · a adjetivo · d adverbio o tiempo · l solo para leer. Sin dibujo aprobado, sale como sticker de texto.
+const TAB={},TIPO={火:'ser',木:'ser',ほのお:'ser',ねこ:'ser',さかな:'comida',ごはん:'comida',みず:'bebida',あめ:'cielo',ゆき:'cielo',ひ:'cielo',つき:'cielo',あかり:'cosa',いえ:'lugar',にわ:'lugar',でんしゃ:'lugar',はやし:'lugar',もり:'lugar',やま:'lugar'};
+const COL=['#A3487A','#2F7D6B','#8A5A2B','#4A62A8','#B4531F','#5E7F2B','#7A4FA0','#2C7A96','#A63C3C','#6B6A2A'],PAPEL=['#FFD9A0','#C6E79C','#BFE3F5','#F6C9E8','#D8BBFF','#FFC9B0','#A6E3C6'];
+const FILA={う:'わいおっ',く:'かきこい',ぐ:'がぎごい',す:'さしそし',つ:'たちとっ',ぬ:'なにのん',ぶ:'ばびぼん',む:'まみもん',る:'らりろっ'};
+// las trece terminaciones: 0-9 en pares sí/no, 10 ている, 11 ていない, 12 ています
+const colas=(w,g)=>{if(g===2)return[...RU,'ている','ていない','ています'];const z=w.slice(-1),[a,i,,t]=[...FILA[z]],d='ぐぬぶむ'.includes(z),q=w==='いく'?'っ':t,ta=q+(d?'だ':'た'),te=q+(d?'で':'て');return[z,a+'ない',ta,a+'なかった',i+'たい',i+'たくない',i+'ます',i+'ません',i+'ました',i+'ませんでした',te+'いる',te+'いない',te+'います']};
+const GOD=['いく','のむ','つくる','ふる','のぼる'];
+['たべる','ねる','みる','とける','くる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
+VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る',,'った',,,,'ります','りません','りました','りませんでした']};
+const AJ={};
+Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if(TAB[w]||WD[w])return;TAB[w]=q;if(q.c==='l')return;const col=COL[i%COL.length];WD[w]=[q.es,col];
+  if(q.c==='n'){TIPO[w]=q.tipo;NN.push(w);if(q.tipo==='lugar')PL.push(w);const a=q.art||(q.g==='f'?'la':'el');ES[w]=()=>[`${a} ${q.es}`,q.g]}
+  if(q.c==='v'){VV.push(w);VERB.push(w);const s=q.grupo===3&&w.endsWith('する')?2:1;VS[w]={st:w.slice(0,-s),ka:(q.kj||w).slice(0,-s),tail:'',c:col,e:q.grupo===3?['する','しない','した','しなかった','したい','したくない','します','しません','しました','しませんでした','している','していない','しています']:colas(w,q.grupo)};CJ[w]=[q.pres,q.pas,q.es,q.ger]}
+  if(q.c==='a'){AA.push(w);PA[w]=['',PAPEL[i%PAPEL.length]];AJ[w]=[q.es_m,q.es_f||q.es_m];WD[w][0]=q.es_m;if(q.ser==='está')EST.push(w);if(q.na)NA.push(w);VS[w]=q.na?{st:w,ka:q.kj||w,tail:'',c:col,e:VS.しずか.e}:{st:w.slice(0,-1),ka:(q.kj||w).slice(0,-1),tail:'',c:col,e:VS.あつい.e}}
+  if(q.c==='d'){ADV[w]=q.es;PA[w]=['',PAPEL[i%PAPEL.length]]}});

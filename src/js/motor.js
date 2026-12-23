@@ -146,7 +146,7 @@ async function fin(){S.done=1;ST[S.k].forEach(b=>b.get&&!S.w.includes(b.get)&&S.
 const RU=['る','ない','た','なかった','たい','たくない','ます','ません','ました','ませんでした'];
 const VS={たべる:{st:'たべ',ka:'食べ',tail:'べ',k:'食',e:RU,c:'#97261C'},ねる:{st:'ね',ka:'寝',tail:'',k:'寝',e:RU,c:'#4F479F'},のむ:{st:'の',ka:'飲',tail:'',k:'飲',c:'#1C5E66',e:['む','まない','んだ','まなかった','みたい','みたくない','みます','みません','みました','みませんでした']}};
 Object.assign(VS,{いく:{st:'い',ka:'行',tail:'',k:'行',c:'#8A5520',e:['く','かない','った','かなかった','きたい','きたくない','きます','きません','きました','きませんでした']},つくる:{st:'つく',ka:'作',tail:'',k:'作',c:'#8F4E10',e:['る','らない','った','らなかった','りたい','りたくない','ります','りません','りました','りませんでした']},いる:{st:'い',ka:'い',tail:'',c:'#54458E',e:RU}});
-const ROWS=['Ahora','Pasado','Deseo','Cortés','Cortés, pasado'];
+const ROWS=['Ahora','Pasado','Deseo','Cortés','Cortés, pasado','En este momento'],filaOn=i=>i===5?!!S.te:i<S.fr;
 Object.assign(VS,{おおきい:{st:'おおき',ka:'大き',tail:'き',k:'大',c:'#7A2F90'},あかい:{st:'あか',ka:'赤',tail:'',k:'赤',c:'#A81E16'},ちいさい:{st:'ちいさ',ka:'小さ',tail:'さ',k:'小',c:'#3F6E24'},あつい:{st:'あつ',ka:'熱',tail:'',k:'熱',c:'#A83514'},おいしい:{st:'おいし',ka:'おいし',tail:'',c:'#8E2A60'}});
 ['おおきい','ちいさい','あかい','あつい','おいしい'].forEach(a=>VS[a].e=['い','くない','かった','くなかった',,,'いです','くないです','かったです','くなかったです']);
 VS.さむい={st:'さむ',ka:'寒',tail:'',k:'寒',c:'#2F6384',e:VS.あつい.e};VS.みる={st:'み',ka:'見',tail:'',k:'見',c:'#2F4A86',e:RU};VS.とける={st:'とけ',ka:'とけ',tail:'',c:'#2C6480',e:RU};
@@ -155,21 +155,21 @@ VS.くる={st:'く',ka:'く',tail:'',c:'#2C5E56',e:RU};VS.ふる={st:'ふ',ka:'�
 const sF=(w,f=0)=>w==='くる'?f?f===1||f===3?'こ':'き':'く':VS[w].st,kF=(w,f=0)=>w==='くる'?sF(w,f):VS[w].ka;const negOK=()=>S.h!=='arbol'||S.mx>=2;
 const VERB=['たべる','のむ','ねる','いく','つくる','いる','くる','ふる','みる','とける','のぼる'],VERBK=VERB.filter(v=>VS[v].k);
 // Adverbios: papelitos sin pegamento. とても se pega a una cualidad; los otros, a la acción. No cambian de forma.
-// «subir» cambia de terminación recién en la historia de la nieve
-const nieva=()=>S.h==='nieve'||!!S.hs.nieve?.mx;
+// «subir» cambia de terminación desde la historia del agua; ゆれる y おちる, nunca
+const nieva=()=>S.h==='agua'||S.h==='nieve'||!!S.hs.agua?.mx;
 const ADV={とても:'muy',ゆっくり:'despacio',はやく:'rápido'};
 let VF=0; // forma elegida para el verbo de la frase
-const flex=w=>!!VS[w]&&negOK()&&(wk(w)||!VS[w].k&&(VERB.includes(w)||(S.u[w]||0)>=2)||w==='ちいさい'&&(S.h!=='arbol'||S.mx>=5)||w==='あつい'&&S.h==='fuego'&&S.mx>=7||S.h==='nieve'&&(w==='さむい'&&S.mx>=1||w==='みる'&&S.mx>=3))&&(w!=='のぼる'||nieva()),kana2=(w,f=VF)=>f===-1||f===0&&FR.indexOf(w)<FR.length-1&&FR.includes(w)?(isNa(w)?w+'な':w):flex(w)?sF(w,f)+VS[w].e[f]:w;
+const flex=w=>!!VS[w]&&negOK()&&(S.h!=='arbol'?AA.includes(w)||VERB.includes(w)||w==='ある':wk(w)||!VS[w].k&&(VERB.includes(w)||(S.u[w]||0)>=2)||w==='ちいさい'&&S.mx>=5)&&(w!=='のぼる'||nieva()),kana2=(w,f=VF)=>f===-1||f===0&&FR.indexOf(w)<FR.length-1&&FR.includes(w)?(isNa(w)?w+'な':w):flex(w)?sF(w,f)+VS[w].e[f]:w;
 // Lo único que cambia de terminación es lo que cierra la frase
 const pred=()=>{const w=FR[FR.length-1];return flex(w)?w:FR.find(x=>VERB.includes(x)&&flex(x))};
 const nForm=()=>Object.keys(S.ph).filter(k=>k.split('|')[4]).length;
-const rowReady=()=>S.mx>=NP&&VERBK.some(wk)&&S.fr<ROWS.length&&nForm()>=S.fr*3;
+const rowReady=()=>S.mx>=NP&&VERBK.some(wk)&&S.fr<5&&nForm()>=S.fr*3;
 
 // El yokai del verbo flota en la escena y muestra el gesto de la forma elegida
-function vb(){const e=$('vb');if(!e)return;const v=FR.find(w=>VERBK.includes(w)&&wk(w)&&flex(w)),a=FR.find(w=>w==='ゆっくり'||w==='はやく'),q=v?VS[v].k+VF+(a||''):'';if(e.dataset.q===q)return;e.dataset.q=q;stage.classList.toggle('hasv',!!v);e.className=a?ADV[a]:'';if(v){mount(e,'V'+VS[v].k+VF,17,a&&slip(a));again(e,'pop',500)}else e.innerHTML=''}
+function vb(){const e=$('vb');if(!e)return;const v=FR.find(w=>VERBK.includes(w)&&wk(w)&&flex(w)),a=FR.find(w=>w==='ゆっくり'||w==='はやく'),q=v?VS[v].k+VF+(a||''):'';if(e.dataset.q===q)return;e.dataset.q=q;stage.classList.toggle('hasv',!!v);e.className=a?ADV[a]:'';if(v){mount(e,'V'+VS[v].k+(VF>9?[0,1,6][VF-10]:VF),17,a&&slip(a));again(e,'pop',500)}else e.innerHTML=''}
 function sheet(v){document.querySelector('.sheet')?.remove();const s=document.createElement('div');s.className='sheet';s.setAttribute('role','dialog');s.setAttribute('aria-label','Formas');s.style.setProperty('--v',VS[v].c);
-  const cell=f=>`<button data-f="${f}" lang="ja" aria-pressed="${f===VF}">${kF(v,f)}<b>${VS[v].e[f]}</b></button>`;
-  s.innerHTML=`<div class="gr${v==='おいしい'?' lg':''}"><i></i><strong>Sí</strong><strong>No</strong>${ROWS.map((r,i)=>VS[v].e[i*2]===undefined?'':i<S.fr?`<span>${r}</span>${cell(i*2)}${cell(i*2+1)}`:i===S.fr?`<span>?</span><em>Se gana usando formas</em>`:'').join('')}</div><p role="status"></p>`;
+  const cell=f=>VS[v].e[f]===undefined?'<span></span>':`<button data-f="${f}" lang="ja" aria-pressed="${f===VF}">${kF(v,f)}<b>${VS[v].e[f]}</b></button>`;
+  s.innerHTML=`<div class="gr${v==='おいしい'?' lg':''}"><i></i><strong>Sí</strong><strong>No</strong>${ROWS.map((r,i)=>VS[v].e[i*2]===undefined?'':filaOn(i)?`<span>${r}</span>${cell(i*2)}${i===5&&S.fr>3?cell(12):''}${cell(i*2+1)}`:i===S.fr&&i<5?`<span>?</span><em>Se gana usando formas</em>`:'').join('')}</div><p role="status"></p>`;
   const tell=()=>s.querySelector('p').textContent=es({v,s:S.k,f:VF,solo:1});tell();
   s.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{VF=+b.dataset.f;s.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));tell();line();speak(kana2(v));boing()});
   btn(s,'Listo',()=>s.remove());$('app').append(s)}
@@ -189,7 +189,7 @@ const ael=w=>CA[w]?.e,ain=w=>CA[w]?.e.firstChild;
 const dib=w=>wk(w);const ratio=w=>{const v=(VB[dib(w)?face(w).a:'']||(dib(w)?VB.FU:'0 0 100 62')).split(' ');return v[2]/v[3]};
 const mz=m=>!m||m.no?1:m.a==='おおきい'?(m.m?1.75:1.42):m.a==='ちいさい'?(m.m?.34:.54):1;
 // Dónde va cada quien: x (centro, % del ancho), b (piso, % del alto), h (alto, %)
-function plan(c){const o={},v=c.v,sk=w=>sky(w,c.act),kk=c.act==='ふる'&&sk(c.s)&&!c.d&&c.s!==S.k,tr=c.p==='でんしゃ'&&['いく','くる'].includes(c.act),pl=tr?c.d:(isPl(c.d)?c.d:c.p),x=[c.s,c.o,isPl(c.d)?'':c.d,kk?S.k:''].filter(Boolean),gr=x.filter(w=>!sk(w)&&!isPl(w));
+function plan(c0){const c={...c0};if(!c.p&&!isPl(c.d)){const w=c.a_||c.de;if(w)c.d?c.p=w:c.d=w}if(c.q&&!c.o)c.o=c.q;else if(c.q&&!c.d)c.d=c.q;if(cosa(c.p)){if(!c.o)c.o=c.p;c.p=''}const o={},v=c.v,sk=w=>sky(w,c.act),kk=c.act==='ふる'&&sk(c.s)&&!c.d&&c.s!==S.k,tr=c.p==='でんしゃ'&&['いく','くる'].includes(c.act),pl=tr?c.d:(isPl(c.d)?c.d:c.p),x=[c.s,c.o,isPl(c.d)?'':c.d,kk?S.k:''].filter(Boolean),gr=x.filter(w=>!sk(w)&&!isPl(w));
   x.filter(sk).forEach((w,i)=>o[w]={x:x.length>1||v?(v?34:50):50,b:v&&!gr.length?22:w===S.k?40:58,h:gr.length?38:56,z:4});
   if(isPl(c.s))o[c.s]={x:v?42:50,b:2,h:v?66:84,z:1};
   if(tr){o['でんしゃ']={x:pl?34:46,b:0,h:44,z:1,mw:pl?62:84};if(pl)o[pl]={x:80,b:12,h:60,z:0,mw:44};gr.forEach((w,i)=>o[w]={x:(pl?22:33)+i*22,b:26,h:38,z:2})}
@@ -218,7 +218,7 @@ const walk=(w,t)=>{const h=ain(w);if(!h)return;pasos(Math.round(t/190),.19);h.cl
 let RO;const relay=()=>{if($('sc'))Object.keys(CA).forEach(w=>{const a=CA[w];put1(w,{x:a.x,b:a.b,h:a.h,z:a.z,mw:a.mw},a.m)})};
 function mundo(){CA={};C0={};$('sc').innerHTML='';if(!RO&&window.ResizeObserver){RO=new ResizeObserver(relay);RO.observe(stage)}$('rain').innerHTML=Array.from({length:26},(_,i)=>`<i style="left:${i*4}%;animation-delay:${-Math.random()}s"></i>`).join('');cast({s:front()})}
 // Mientras armas la frase, entran a escena los que vas pegando
-function preview(){const c={},md={},xs=[];FR.forEach((w,i)=>{if(AA.includes(w)&&isN(FR[i+1]))md[FR[i+1]]={a:w,...(FR[i-1]==='とても'?{m:1}:{})};if(!isN(w))return;const p=FR[i+1],r={が:'s',は:'s',を:'o',に:'d',へ:'d',で:'p'}[p];if(r&&!c[r])c[r]=w;else xs.push(w)});
+function preview(){const c={},md={},xs=[];FR.forEach((w,i)=>{if(AA.includes(w)&&isN(FR[i+1]))md[FR[i+1]]={a:w,...(FR[i-1]==='とても'?{m:1}:{})};if(!isN(w)||FR[i+1]==='の')return;const p=FR[i+1],r={が:'s',は:'s',も:'s',を:'o',に:'d',へ:'d',で:'p',と:'q',から:'de',まで:'a_'}[p];if(r&&!c[r])c[r]=w;else xs.push(w)});
   if(!Object.keys(c).length&&!xs.length&&!FR.length)return;
   xs.forEach(w=>{for(const r of isPl(w)?['d','p','s']:['s','o','d'])if(!c[r]){c[r]=w;break}});c.act=FR.find(w=>VV.includes(w));c.v=!!FR.find(w=>VERB.includes(w)&&wk(w)&&flex(w)&&VS[w].k);
   if((VF===4||VF===5)&&c.s&&!c.o&&FR.includes('は')&&FR.includes('が')){c.o=FR[FR.indexOf('が')-1];c.s=FR[FR.indexOf('は')-1]}
@@ -231,19 +231,22 @@ const stars=w=>{const a=CA[w];if(!a)return;const H=stage.clientHeight;for(let i=
 const FXA={おおきい:w=>{son('golpe');fxa(w,'wow',1200)},ちいさい:w=>{son('chico');fxa(w,'wow',1000)},あかい:w=>{jin(392,494,587);fxa(w,'pop',500)},あつい:w=>{son('vapor');fxa(w,'buz',1300);say2(w,'じゅう')},おいしい:w=>{jin(659,784,988);fxa(w,'hop',1100);say2(w,'じゅる')},
  げんき:w=>{jin(523,659,784,1047);say2(w,'わーい');fxa(w,'hap',1500)},しずか:w=>{say2(w,'しーん')},さむい:w=>{son('tiembla');fxa(w,'shk',1100);say2(w,'ぶるぶる')},きれい:w=>{jin(784,988,1319);stars(w);fxa(w,'hap',1500)}};
 let PT=0;
-function perform({v,s,o,d,p,f=0,a,md={}}){const tk=++PT,c={s,o,d,p,act:v,llueve:v==='ふる'&&!(f%2)&&f!==4&&sky(s,v),v:VERB.includes(v)&&wk(v)&&flex(v)&&!!VS[v].k},lt=(g,t)=>setTimeout(()=>{if(tk===PT&&$('sc'))g()},t);cast(c,md);
+const ALI={mueve:'いく',vuelve:'くる',come:'たべる'};
+function perform({v,s,o,d,p,q:co,de,a_,f=0,a,md={}}){const vv=v,af=TAB[v]?.efecto;if(f>9)f=f===11?1:0;v=ALI[af]||v;if(!d&&a_)d=a_;if(isPl(o)&&af==='mueve'){p=o;o=''}const tk=++PT,c={s,o,d,p,q:co,de,a_:d===a_?'':a_,act:v,llueve:v==='ふる'&&!(f%2)&&f!==4&&sky(s,v),v:VERB.includes(v)&&wk(v)&&flex(v)&&!!VS[v].k},lt=(g,t)=>setTimeout(()=>{if(tk===PT&&$('sc'))g()},t);cast(c,md);
   const slow=a==='ゆっくり',quick=a==='はやく',no=f%2,past=[2,3,8,9].includes(f),K=slow?1.8:quick?.5:1;stage.classList.toggle('slow',slow);stage.classList.toggle('quick',quick);if(slow||quick){lt(()=>stage.classList.remove('slow','quick'),3400);if(!flex(v))say2(s,a)}else stage.classList.remove('slow','quick');
   if(AA.includes(v)){const op={m:a==='とても'?1:0,no,pol:f>5};fly(s,v,op);son('vuela');
-    lt(()=>{cast(c,{...md,[s]:{a:v,...op}});pegar();if(no){fxa(s,'shk',1100);son('mal',.1,.7)}else FXA[v](s);if(f>5)jin(523,659)},520);
+    lt(()=>{cast(c,{...md,[s]:{a:v,...op}});pegar();if(no){fxa(s,'shk',1100);son('mal',.1,.7)}else(FXA[v]||(w=>{jin(523,659);fxa(w,'hop',1100)}))(s);if(f>5)jin(523,659)},520);
     if(past)lt(()=>{peel(s,v,op);cast(c,(({[s]:_,...r})=>r)(md));son('despega')},1750);return}
   const pl=isPl(d)?d:p,D=CA[d],eat=v==='のむ'||v==='たべる';
-  if(f===4||f===5||no){const des=f===4;lt(()=>{fxa(s,des?'hop':'shk',1100);fxa(s,des?'wow':'talk',1400);if(o)fxa(o,des?'wow':'hop',1100);if(des&&pl)fxa(pl,'hop',1100);say2(s,des?'…':v==='くる'||v==='ふる'?kana2(v,f):VS[v].e[f]);des?jin(440,554):son('mal',0,.7)},300);return}
+  if(f===4||f===5||no){const des=f===4;lt(()=>{fxa(s,des?'hop':'shk',1100);fxa(s,des?'wow':'talk',1400);if(o)fxa(o,des?'wow':'hop',1100);if(des&&pl)fxa(pl,'hop',1100);say2(s,des?'…':TAB[vv]?kana2(vv,f):v==='くる'||v==='ふる'?kana2(v,f):VS[v].e[f]);des?jin(440,554):son('mal',0,.7)},300);return}
   if(f>5)lt(()=>jin(523,659),1300);
   lt(()=>{const A=CA[s];if(!A)return;
    if(v==='くる'||v==='いく'){const tr=p==='でんしゃ',T=Math.round(1000*K),end=D&&isPl(d)?{x:tr?64:54}:{};if(tr){son('campana');for(let i=0;i<6;i++)son('tren',.1+i*.16,i%2?.6:.9)}
      if(v==='くる'){[s,...(tr?[p]:[])].forEach(w=>{const q=CA[w];if(!q)return;const x=q.x,b=q.b;jump0(w,{x:-60,out:1});if(!tr)walk(w,T);go2(w,{x:D&&isPl(d)?Math.max(x,tr?x:44):x,b,out:0},T)});lt(()=>{s==='ねこ'?meow():boing();fxa(s,'hop',1100)},T)}
      else if(D&&isPl(d)){if(tr){go2(p,{x:44},T);go2(s,{x:33},T);lt(()=>{go2(s,{x:64,b:1,h:30,z:3},500);boing()},T)}else{walk(s,T);go2(s,{x:47,b:1,h:A.h*.62,z:3},T)}lt(()=>{fxa(d,'hop',600);fxa(s,'hap',900);boing()},T+(tr?450:0))}
      else{const g=[s,...(tr?[p]:[])];if(!tr)walk(s,T);g.forEach(w=>go2(w,{x:160,out:1},T));lt(()=>g.forEach(w=>jump0(w,{x:-60,out:1})),T+500);lt(()=>{const q=plan(c);g.forEach(w=>q[w]&&go2(w,{...q[w],out:0},700))},T+650)}}
+   if(co&&CA[co])lt(()=>fxa(co,'hap',1500),500);
+   if(TAB[vv])efecto(vv,af,s,o||co||(d&&!isPl(d)?d:''),D&&isPl(d)?d:p);if(TAB[vv]&&!ALI[af])return;
    if(v==='ある'){fxa(s,'pop',500);if(s===S.k&&!md[s]){say2(s,'！');fxa(s,'buz',1300);son('golpe')}else{ain(s).classList.add('zz');son('toca');say2(s,'…');lt(()=>ain(s)?.classList.remove('zz'),3400)}if(D)lt(()=>fxa(d,'hop',600),300)}
    if(v==='とける'){son('vapor',0,.5);[0,.4,.8].forEach(t=>son('plop',.3+t,.5));say2(s,'とろ…');fxa(s,'wow',1500);go2(s,{h:A.h*.58},1100)}
    if(v==='みる'){fxa(s,'hop',900);say2(s,'じー');if(CA[o])lt(()=>{fxa(o,'pop',500);stars(o);fxa(s,'hap',1300);jin(659,880)},700)}
@@ -256,11 +259,14 @@ function perform({v,s,o,d,p,f=0,a,md={}}){const tk=++PT,c={s,o,d,p,act:v,llueve:
    if(v==='のぼる'){boing();if(CIEL.includes(s)&&!D){const b=A.b;jump0(s,{b:-24,h:A.h*.5});const h1=A.h*2;son('sube');go2(s,{b:Math.max(b,22),h:h1},1300);lt(()=>{stars(s);fxa(s,'hap',1500);jin(523,659,784)},1300)}else if(D&&!sky(s,v)){const H=stage.clientHeight;go2(s,{x:D.x,b:Math.min(66,D.b+D.ph/H*(wk(d)&&!VB[face(d).a]?60:82)),h:Math.min(A.h*.6,38),z:5},650);lt(()=>{fxa(d,'wow',1500);fxa(s,'hap',1200)},650)}else{fxa(s,'jump',1700);son('sube')}}
    if(eat){v==='のむ'?[0,.18,.36].forEach(q=>son('traga',q)):chomp();fxa(s,'hop',1100);fxa(s,'talk',1200);const q=CA[o];if(q&&!sky(o)){if(q.x>A.x+16)go2(s,{x:A.x+7},400);lt(()=>{if(o==='さかな'||o==='ごはん'||(v==='のむ'&&o==='みず')||(o===S.k&&o==='水')){fxa(o,'gulp',5000);jin(659,784)}else{fxa(o,'eaten',2000);lt(()=>{o==='ねこ'?meow():boing();fxa(s,'wow',900)},1200)}if((s==='火')&&(o==='みず')){say2(s,'じゅう');fxa(s,'wow',1500)}else fxa(s,'hap',1700)},650*Math.min(K,1.2))}else lt(()=>{if(q){$('rain').hidden=true}fxa(s,'hap',1500)},700)}
   },300)}
+// Lo que hace cada verbo de la tabla: un gesto, un sonido y quién lo recibe
+function efecto(v,ef,s,o,l){const lt=(g,t)=>setTimeout(()=>{if($('sc'))g()},t),B={abre:['ガチャ',()=>jin(523,784)],cierra:['ぱたん',()=>son('golpe',0,.6)],habla:['ぺらぺら',()=>jin(587,659,587)],oye:['ん？',()=>jin(784,698)],escribe:['かきかき',()=>son('rasga',0,.5)],lee:['ふむふむ',()=>jin(494,587)],compra:['ちゃりん',()=>jin(1175,1568)],da:['どうぞ',()=>jin(659,880)],recibe:['やった',()=>jin(784,1047)],pone:['とん',()=>son('toca')],toma:['ぱっ',()=>son('vuela')],lava:['ごしごし',()=>son('plop',0,.6)],espera:['…',()=>son('toca',0,.4)],ríe:['あはは',()=>jin(784,988,784)],llora:['えーん',()=>son('baja',0,.5)],canta:['らら',()=>jin(523,659,784,1047)],juega:['わーい',()=>jin(659,784,988)],prende:['ぱっ',()=>{jin(784,1175);again(stage,'claro',900)}],apaga:['ふっ',()=>{son('baja',0,.4);again(stage,'osc',1300)}],trabaja:['よいしょ',()=>son('martillo')]}[ef];
+  if(ALI[ef])return;fxa(s,ef==='llora'?'shk':'hop',1100);say2(s,B?B[0]:kana2(v,0));B?B[1]():jin(523,659);lt(()=>{fxa(s,ef==='llora'?'wow':'hap',1300);if(o&&CA[o]){fxa(o,'pop',500);if(['da','recibe','compra','abre','hace','escribe'].includes(ef))stars(o)}if(l&&CA[l])fxa(l,'hop',600)},650)}
 // ================= ¿Notaste algo? Reglas que salen de tus propias frases =================
 const NA=['げんき','しずか','きれい'],isNa=w=>NA.includes(w);
 // una frase como se escribe: el final lleva su terminación; un adjetivo な delante de alguien lleva な
 const jpw=(w,i,T,f=0)=>{const la=i===T.length-1,y=PA[w]&&S.aw.includes(w);if(w===S.k)return[me().k,''];if(VS[w]){const kj=S.aw.includes(w)||!VS[w].k&&!isNa(w),q=kj?kF(w,la&&flex(w)?f:0):sF(w,la&&flex(w)?f:0);return la?[q,flex(w)?VS[w].e[f]||'':w.slice(VS[w].st.length)]:[q,isNa(w)?'な':VS[w].e[0]]}return[S.aw.includes(w)?(y?KIN[w][3]:KIN[w][0]):w,'']};
-const phs=()=>Object.entries(S.ph).filter(([,t])=>Array.isArray(t)).map(([k,t])=>{const [v,s,o,d,f,a,m,p,h]=k.split('|');return{k,t,v,s,o,d,f:+f||0,a,md:unmd(m)||{},p,he:!!h}}).reverse();
+const phs=()=>Object.entries(S.ph).filter(([,t])=>Array.isArray(t)).map(([k,t])=>{const [v,s,o,d,f,a,m,p,h,x]=k.split('|'),E={};(x||'').split(',').filter(Boolean).forEach(z=>{const [i,b,c]=z.split('=');i==='n'?(E.po??={})[b]=c:E[{q:'q',k:'de',z:'a_',t:'tb'}[i]]=b});return{...E,k,t,v,s,o,d,f:+f||0,a,md:unmd(m)||{},p,he:!!h}}).reverse();
 const elige=(L,k,n=3)=>{const u=new Set;return L.filter(m=>{const q=k(m);if(u.has(q))return 0;u.add(q);return 1}).slice(0,n)},Ls=(L,n)=>L.length>=n?L:null,both=(...g)=>g.every(x=>x.length)?g.flat():null;
 const end=(m,x)=>({m,hl:(i,T)=>i===T.length-1?x||'e':0}),glu=(m,...g)=>({m,hl:(i,T)=>g.includes(T[i])?'w':0});
 const LES=[
@@ -282,8 +288,11 @@ const frase=(m,hl)=>m.t.map((w,i,T)=>{const [a,b]=jpw(w,i,T,m.f),h=hl?.(i,T);if(
 function leccion(l,again0){const ex=l.get(phs())||[];if(!again0){S.les.push(l.id);S.lt=nPhr();if(l.id==='nai')S.ins=1;save()}const y=layer(`<div class="les"><h2>¿Notaste algo?</h2><p class="sub">${again0?l.n:'Estas frases las hiciste tú.'}</p><div class="exs"></div>${l.t.map(t=>`<p>${t}</p>`).join('')}</div>`),b=y.firstChild.firstChild,E=b.querySelector('.exs');
   ex.slice(0,3).forEach(({m,hl})=>{const d=document.createElement('button');d.innerHTML=`<b class="po" lang="ja">${frase(m,hl)}</b><span></span>`;d.lastChild.textContent=es(m);d.onclick=()=>speak(m.t.map((w,i,T)=>kana2(w,i===T.length-1?m.f:-1)).join(''));E.append(d)});if(!again0)jin(659,784,988,1319);btn(b,again0?'Cerrar':'No me había dado cuenta',()=>{y.remove();if(!again0)ui()})}
 // ================= Frases: el motor que las entiende =================
-const NN=['木','火','ほのお','ねこ','さかな','あめ','みず','ゆき','いえ','にわ','でんしゃ','ごはん','はやし','もり','やま','つき','ひ','あかり'],VV=['ある','ふる','くる','いく','いる','のむ','たべる','つくる','のぼる','ねる','ゆれる','おちる','みる','とける'],AA=['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい'],PP=['が','は','を','に','へ','で'];
-const gl=()=>PP.filter(p=>p==='を'?S.w.some(w=>['たべる','のむ','つくる','みる'].includes(w)):p==='に'?S.w.some(w=>PL.includes(w)&&w!=='でんしゃ'):p==='は'?S.w.includes('おおきい'):p==='へ'&&S.h==='agua'&&S.mx<NP?S.w.includes('でんしゃ')&&S.mx>0:p==='へ'&&S.mx<NP?0:p==='へ'?S.w.includes('いく'):p==='で'?S.w.includes('つくる')||S.w.includes('でんしゃ'):1);
+const NN=['木','火','ほのお','ねこ','さかな','あめ','みず','ゆき','いえ','にわ','でんしゃ','ごはん','はやし','もり','やま','つき','ひ','あかり'],VV=['ある','ふる','くる','いく','いる','のむ','たべる','つくる','のぼる','ねる','ゆれる','おちる','みる','とける'],AA=['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい'],PP=['が','は','を','に','へ','で','の','と','も','から','まで'];
+// las que llegan con el cuento: se quedan desde la primera frase que las usa
+const usaP=b=>[b,...(b.op||[])].flatMap(m=>[m.con,m.q&&'と',m.de&&'から',m.a_&&'まで',m.po&&'の',m.he&&'へ']),dado=p=>S.gp?.includes(p)||ORDEN.some(h=>CUENTOS[h].pts.some((q,i)=>(i<prog(h)||h===S.h&&i===S.p)&&q.b?.some((b,j)=>(i<prog(h)||j<=S.b)&&usaP(b).includes(p))));
+const pidePeg=()=>MI?[MI,...(MI.op||[])].flatMap(m=>[...usaP(m),!m.op&&'が',m.o&&'を',m.d&&(m.he?'へ':'に'),m.p&&'で']):[],glv=mix=>{const G=gl();if(G.length<7)return G;const n=G.filter(p=>pidePeg().includes(p)),r=G.filter(p=>!n.includes(p)),b=mix?rnd(r):r;return G.filter(p=>[...n,...b].slice(0,6).includes(p))};
+const gl=()=>PP.filter(p=>p==='を'?S.w.some(w=>['たべる','のむ','つくる','みる'].includes(w)):p==='に'?S.w.some(w=>PL.includes(w)&&w!=='でんしゃ'):p==='は'?S.w.includes('おおきい'):['へ','の','と','も','から','まで'].includes(p)?dado(p):p==='で'?S.w.includes('つくる')||S.w.includes('でんしゃ'):1);
 const isN=w=>w===S.k||NN.includes(w),isP=w=>PP.includes(w);
 // sobres: dos palabras nuevas cada dos frases nuevas
 const PACK={火:[['たべる','ちいさい'],['みず','のむ'],['ねる','おおきい'],['あめ','のぼる'],['ゆれる','おちる']],水:[['さかな','たべる'],['のぼる','おちる'],['ねる','あつい'],['おいしい','だめ'],['ゆれる']],木:[['おおきい','ちいさい'],['みず','のむ'],['さかな','たべる'],['あめ','おいしい'],['あつい','だめ']]};
@@ -293,21 +302,34 @@ const NEED=6;
 function initW(){if(!S.w.length)S.w=[S.k];if(0)S.w=[S.k,'ねこ',...ST[S.k].filter(b=>b.get&&b.get!==S.k&&b.get!=='ねこ').map(b=>b.get),'くる']}
 const ES={木:()=>['el árbol','m'],火:()=>['el fuego','m'],ほのお:()=>['la llama','f'],ねこ:()=>['el gato','m'],さかな:()=>['el pescado','m'],あめ:()=>['la lluvia','f'],みず:()=>['el agua','f'],ゆき:()=>['la nieve','f'],いえ:()=>['la casa','f'],にわ:()=>['el jardín','m'],でんしゃ:()=>['el tren','m'],はやし:()=>['la arboleda','f'],もり:()=>['el bosque','m'],ごはん:()=>['la comida','f'],やま:()=>['la montaña','f'],つき:()=>['la luna','f'],ひ:()=>['el sol','m'],あかり:()=>['la luz','f']};
 // El adjetivo va dentro del nombre: «el Neko muy grande»
-let MD={};const aj=(a,g)=>({あつい:'caliente',ちいさい:g==='f'?'pequeña':'pequeño',おおきい:'grande',おいしい:g==='f'?'rica':'rico',あかい:g==='f'?'roja':'rojo',げんき:g==='f'?'enérgica':'enérgico',しずか:g==='f'?'tranquila':'tranquilo',きれい:g==='f'?'bonita':'bonito',さむい:g==='f'?'fría':'frío'}[a]);
+let MD={},PO={};const aj=(a,g)=>({あつい:'caliente',ちいさい:g==='f'?'pequeña':'pequeño',おおきい:'grande',おいしい:g==='f'?'rica':'rico',あかい:g==='f'?'roja':'rojo',げんき:g==='f'?'enérgica':'enérgico',しずか:g==='f'?'tranquila':'tranquilo',きれい:g==='f'?'bonita':'bonito',さむい:g==='f'?'fría':'frío'}[a]||AJ[a]?.[g==='f'?1:0]);
 // De un lugar se dice que es frío; alguien, en cambio, tiene frío
 const tieneFrio=(a,s)=>a==='さむい'&&!isPl(s),ajN=(m,w,g)=>tieneFrio(m.a,w)?`con ${m.m?'mucho ':''}frío`:`${m.m?'muy ':''}${aj(m.a,g)}`;
-const nom0=w=>w===S.k&&!KJ[w].kk?['el '+KJ[S.k].m,'m']:ES[w](),nom=w=>{const [n,g]=nom0(w),m=MD[w];if(!m)return[n,g];const c=n.replace(/^(el|la) /,'');return[`${g==='f'&&c!=='agua'?'la':'el'} ${c} ${ajN(m,w,g)}`,g]},ob=w=>w==='ねこ'?aa(w):nom(w)[0],aa=w=>`a ${nom(w)[0]}`.replace('a el ','al ');
+const art1=t=>t.replace(/\bde el /g,'del ').replace(/\ba el /g,'al ');
+const nom0=w=>w===S.k&&!KJ[w].kk?['el '+KJ[S.k].m,'m']:ES[w](),nomA=w=>{const [n,g]=nom0(w),m=MD[w];if(!m)return[n,g];const c=n.replace(/^(el|la|los|las) /,'');return[`${g==='f'&&c!=='agua'?'la':'el'} ${c} ${ajN(m,w,g)}`,g]},nom=w=>{const q=nomA(w);return PO[w]?[art1(`${q[0]} de ${nomA(PO[w])[0]}`),q[1]]:q},ob=w=>TIPO[w]==='ser'&&w!=='火'&&w!=='木'?aa(w):nom(w)[0],aa=w=>`a ${nom(w)[0]}`.replace('a el ','al ');
 const seva=(f,no)=>[4,5].includes(f)?no+'quiere irse':no+'se '+([2,3,8,9].includes(f)?'fue':'va');const CJ={くる:['viene','vino','venir'],のむ:['bebe','bebió','beber'],たべる:['come','comió','comer'],ねる:['duerme','durmió','dormir'],いく:['va','fue','ir'],つくる:['prepara','preparó','preparar'],いる:['está','estaba','estar'],みる:['mira','miró','ver'],とける:['se derrite','se derritió','derretirse'],のぼる:['sube','subió','subir']};
-const EST=['あつい','おいしい','げんき','しずか'],lug=(w,p)=>w==='いえ'&&!MD[w]?p+' casa':`${p} ${nom(w)[0]}`.replace(/^a el /,'al '),enp=(p,v)=>p==='でんしゃ'&&!MD[p]&&['いく','くる'].includes(v)?'en tren':lug(p,'en'),dest=(w,he)=>he?lug(w,'hacia'):lug(w,'a');
-const es=m=>{MD=m.md||{};const t=es0(m),a=m.a;MD={};if(!a)return t;if(tieneFrio(m.v,m.s))return t.replace(' frío',' mucho frío');if(AA.includes(m.v)){const i=Math.max(...[' es ',' está ',' era ',' estaba '].map(q=>t.lastIndexOf(q)>=0?t.lastIndexOf(q)+q.length:-1));return t.slice(0,i)+'muy '+t.slice(i)}const w=a==='はやく'&&m.v==='ねる'?'temprano':ADV[a];return /, con cort/.test(t)?t.replace(', con cort',` ${w}, con cort`):`${t} ${w}`};
-function es0({v,s,o,d,p,he,f=0,solo}){const cor=f>5?', con cortesía':'',dn=d?' en '+nom(d)[0]:'';if(v==='ある'){const m=MD[s];return`Hay ${(indef[s]||'algo')+(m?` ${ajN(m,s,nom0(s)[1])}`:'')}${dn}`}if(v==='ふる'){const n=f%2?'No ':'',ve=[2,3,8,9].includes(f)?'llovió':[4,5].includes(f)?'quiere llover':'llueve',t=n+(solo||s==='あめ'?ve:s==='ゆき'?ve.replace('llovió','nevó').replace('llueve','nieva').replace('llover','nevar'):ve.replace('llovió',s==='みず'||s==='ごはん'?'llovió':'llovieron').replace('llueve',s==='みず'||s==='ごはん'?'llueve':'llueven')+' '+(lluvia[s]||'cosas'))+dn;return t[0].toUpperCase()+t.slice(1)+cor}if(v==='いる'&&!solo&&!f&&(!(['ねこ','火'].includes(s)||(s==='みず'||s==='ゆき')&&S.k===s)||!d)){const m=MD[s];return`Hay ${indef[s]||'algo'}${m?` ${ajN(m,s,nom0(s)[1])}`:''}${dn}`}if(tieneFrio(v,solo?'':s)){const t=`${solo?'':nom(s)[0]+' '}${f%2?'no ':''}${[2,3,8,9].includes(f)?'tenía':'tiene'} frío${cor}`;return t[0].toUpperCase()+t.slice(1)}if((f||solo)&&AA.includes(v)){const [n,g]=solo?['','m']:nom(s),est=EST.includes(v),A=aj(v,g),ve=[2,3,8,9].includes(f)?(est?'estaba':'era'):(est?'está':'es'),t=`${n} ${f%2?'no ':''}${ve} ${A}${f>5?', con cortesía':''}`.trim();return t[0].toUpperCase()+t.slice(1)}
+const EST=['あつい','おいしい','げんき','しずか'],lug=(w,p)=>w==='いえ'&&!MD[w]?p+' casa':`${p} ${nom(w)[0]}`.replace(/^a el /,'al '),enp=(p,v)=>p==='でんしゃ'&&!MD[p]&&(['いく','くる'].includes(v)||TAB[v]?.efecto==='mueve')?'en tren':lug(p,'en'),dest=(w,he)=>he?lug(w,'hacia'):lug(w,'a');
+const ESK={};
+const es=m=>{const fija=!m.solo&&ESK[key(m)];if(fija)return fija;MD=m.md||{};PO=m.po||{};let t=es0(m);const a=m.a;MD={};PO={};if(a&&TAB[a])return tiempoEs(t,a);if(!a)return t;if(tieneFrio(m.v,m.s))return t.replace(' frío',' mucho frío');if(AA.includes(m.v)){const i=Math.max(...[' es ',' está ',' era ',' estaba '].map(q=>t.lastIndexOf(q)>=0?t.lastIndexOf(q)+q.length:-1));return t.slice(0,i)+'muy '+t.slice(i)}const w=a==='はやく'&&m.v==='ねる'?'temprano':ADV[a];return /, con cort/.test(t)?t.replace(', con cort',` ${w}, con cort`):`${t} ${w}`};
+const tiempoEs=(t,a)=>TAB[a].ini===0?(/, con cort/.test(t)?t.replace(', con cort',` ${ADV[a]}, con cort`):`${t} ${ADV[a]}`):ADV[a][0].toUpperCase()+ADV[a].slice(1)+', '+t[0].toLowerCase()+t.slice(1);
+// Todo lo que entra por tabla, y las piezas nuevas (と も の から まで ている), se traduce aquí
+function esX({v,s,o,d,p,q,de,a_,tb,he,f=0,solo}){const T=TAB[v]||{},cor=f===12||f>5&&f<10?', con cortesía':'',no=f<10&&f%2||f===11?'no ':'',tb1=tb?' también':'',C=CJ[v]||v==='ある'&&['hay','había','haber'],pas=[2,3,8,9].includes(f),su=solo?'':nom(s)[0]+tb1+' ';let t;
+  if(!C){const [n,g]=nom(s),est=EST.includes(v),ve=pas?(est?'estaba':'era'):est?'está':'es';t=tieneFrio(v,s)?`${n}${tb1} ${no}${pas?'tenía':'tiene'} frío`:`${n}${tb1} ${no}${ve} ${T.pred||aj(v,g)}`;t+=cor;return t[0].toUpperCase()+t.slice(1)}
+  const se=/^se /.test(C[0]),inf=C[2],ge=C[3]||GE[v]||inf.replace(/ar(se)?$/,'ando$1').replace(/[ei]r(se)?$/,'iendo$1');
+  const vb=v==='いる'&&!solo&&!d&&!no&&!f?'':f>9?(T.est?no+T.est:`${no}está ${ge}`):f===4||f===5?`${no}quiere ${inf}`:no+(pas?(v==='いる'?'estaba':C[1]):C[0]);
+  if(!vb||v==='ある'){const g0=nom0(s)[1],m=MD[s];t=`${no?pas?'No había':'No hay':pas?'Había':'Hay'} ${no&&v==='ある'?(indef[s]||'algo').replace(/^una? /,''):indef[s]||'algo'}${m?' '+ajN(m,s,g0):''}${PO[s]?art1(' de '+nomA(PO[s])[0]):''}${tb1}`+(d?' '+lug(d,'en'):'');return t+cor}
+  const at=v==='のむ'&&o==='みず'&&!MD[o]&&!PO[o]?' agua':v==='けす'&&o?' '+nom(o)[0]:TIPO[o]==='ser'||T.ob==='a'?' '+aa(o):T.ob&&o?art1(` ${T.ob} ${nom(o)[0]}`):o?' '+(v==='つくる'&&o==='ごはん'&&!MD[o]&&!PO[o]?'comida':nom(o)[0]):'',dd=d?' '+(T.pd&&!isPl(d)?art1(`${T.pd} ${nom(d)[0]}`):v==='いる'||T.d==='en'?lug(d,'en'):isPl(d)?dest(d,he):art1('a '+nom(d)[0])):'';
+  t=su+vb+at+dd+(q?art1(` con ${nom(q)[0]}`):'')+(de?art1(` desde ${nom(de)[0]}`):'')+(a_?` hasta ${nom(a_)[0]}`:'')+(p?' '+enp(p,v):'');return(t[0].toUpperCase()+t.slice(1)).trim()+cor}
+const GE={たべる:'comiendo',のむ:'bebiendo',ねる:'durmiendo',いく:'yendo',くる:'viniendo',つくる:'preparando',みる:'mirando',とける:'derritiéndose',のぼる:'subiendo'};
+function es0(M){const {v,s,o,d,p,he,f=0,solo}=M;if(TAB[v]||TAB[s]||TAB[o]||TAB[d]||TAB[p]||M.q||M.de||M.a_||M.tb||f>9||Object.keys(PO).length)if(CJ[v]||v==='ある'||AA.includes(v))return esX(M);
+const cor=f>5?', con cortesía':'',dn=d?' en '+nom(d)[0]:'';if(v==='ある'){const m=MD[s];return`Hay ${(indef[s]||'algo')+(m?` ${ajN(m,s,nom0(s)[1])}`:'')}${dn}`}if(v==='ふる'){const n=f%2?'No ':'',ve=[2,3,8,9].includes(f)?'llovió':[4,5].includes(f)?'quiere llover':'llueve',t=n+(solo||s==='あめ'?ve:s==='ゆき'?ve.replace('llovió','nevó').replace('llueve','nieva').replace('llover','nevar'):ve.replace('llovió',s==='みず'||s==='ごはん'?'llovió':'llovieron').replace('llueve',s==='みず'||s==='ごはん'?'llueve':'llueven')+' '+(lluvia[s]||'cosas'))+dn;return t[0].toUpperCase()+t.slice(1)+cor}if(v==='いる'&&!solo&&!f&&(!(['ねこ','火'].includes(s)||(s==='みず'||s==='ゆき')&&S.k===s)||!d)){const m=MD[s];return`Hay ${indef[s]||'algo'}${m?` ${ajN(m,s,nom0(s)[1])}`:''}${dn}`}if(tieneFrio(v,solo?'':s)){const t=`${solo?'':nom(s)[0]+' '}${f%2?'no ':''}${[2,3,8,9].includes(f)?'tenía':'tiene'} frío${cor}`;return t[0].toUpperCase()+t.slice(1)}if((f||solo)&&AA.includes(v)){const [n,g]=solo?['','m']:nom(s),est=EST.includes(v),A=aj(v,g),ve=[2,3,8,9].includes(f)?(est?'estaba':'era'):(est?'está':'es'),t=`${n} ${f%2?'no ':''}${ve} ${A}${f>5?', con cortesía':''}`.trim();return t[0].toUpperCase()+t.slice(1)}
 if(CJ[v]&&(v!=='のぼる'||f||solo||d==='やま')){let t;const [pr,q,inf]=CJ[v],no=f%2?'no ':'',mk=v==='つくる',se=o&&!mk&&v!=='みる'?'se ':'',x=(o?' '+(mk&&o==='ごはん'&&!MD[o]?'comida':ob(o)):'')+(d?' '+(v==='いる'?lug(d,'en'):dest(d,he)):'')+(p?' '+enp(p,v):'');t=(solo?'':nom(s)[0]+' ')+([4,5].includes(f)?`${no}quiere ${inf}${se?'se':''}`:`${no}${se}${[2,3,8,9].includes(f)?(v==='いる'?'estaba':q):pr}`)+x+(f>5?', con cortesía':'');if(v==='いく'&&!d&&!p&&!solo)t=nom(s)[0]+' '+seva(f,no)+(f>5?', con cortesía':'');if(v==='のむ'&&o==='みず'&&!MD[o])t=t.replace(/se (bebe|bebió) el agua/,'$1 agua').replace('beberse el agua','beber agua');return t[0].toUpperCase()+t.slice(1)}const [n,g]=nom(s),A=x=>g==='f'?x.replace(/o$/,'a'):x;let t;
   if(v==='くる')t=`${n} viene${d?' '+(isPl(d)?dest(d,he):'hacia '+nom(d)[0]):''}${p?' '+enp(p,v):''}`;else if(v==='ねる')t=`${n} duerme`;else if(v==='ゆれる')t=`${n} se sacude${p?' '+lug(p,'en'):''}`;else if(v==='おちる')t=`${n} se cae${d?' sobre '+nom(d)[0]:''}`;
   else if(v==='のぼる')t=d?`${n} se sube ${aa(d)}`:`${n} sube`;
   else if(v==='のむ')t=o?`${n} se bebe ${ob(o)}`:`${n} bebe`;else if(v==='たべる')t=o?`${n} se come ${ob(o)}`:`${n} come`;
   else t=`${n} ${EST.includes(v)?'está':'es'} ${aj(v,g)}`;
   return t[0].toUpperCase()+t.slice(1)}
-function parse(T0){const e=m=>({err:m}),T=[],md={},L=T0.length-1,no=(q,x)=>q==='さむい'&&['ひ','あかり','ごはん','あめ'].includes(x)||q==='あつい'&&['ゆき','つき'].includes(x)||q==='おいしい'&&CIEL.concat('あかり').includes(x)||sky(x)&&['おおきい','ちいさい','げんき'].includes(q)||isPl(x)&&['あつい','おいしい','げんき'].includes(q)||x==='ごはん'&&isNa(q)&&q!=='きれい';let a='',ex=0;
+function parse(T0){const e=m=>({err:m}),T=[],md={},po={},L=T0.length-1,no=(q,x)=>q==='さむい'&&['ひ','あかり','ごはん','あめ'].includes(x)||q==='あつい'&&['ゆき','つき'].includes(x)||q==='おいしい'&&CIEL.concat('あかり').includes(x)||sky(x)&&['おおきい','ちいさい','げんき'].includes(q)||isPl(x)&&['あつい','おいしい','げんき'].includes(q)||x==='ごはん'&&isNa(q)&&q!=='きれい';let a='',ex=0;
   for(let i=0;i<=L;i++){const w=T0[i],x=T0[i+1];
     if(w==='とても'){if(!AA.includes(x))return e('«とても» es «muy». Pégalo justo antes de una cualidad.');ex=1;continue}
     if(ADV[w]){if(i===L)return e(`«${w}» no puede cerrar la frase. Va antes de lo que pasa.`);if(a)return e('Con un adverbio alcanza. Despega el otro.');if(isP(x))return e(`«${w}» no lleva pegamento. Sácalo de entre la palabra y «${x}».`);a=w;continue}
@@ -317,8 +339,9 @@ function parse(T0){const e=m=>({err:m}),T=[],md={},L=T0.length-1,no=(q,x)=>q==='
       if(!isN(x))return e(`«${w}» describe a alguien. Pégalo justo antes de su nombre.`);
       if(no(w,x))return e(`De «${x}» no se dice «${w}». Pégaselo a otro.`);
       md[x]={a:w,...(ex?{m:1}:{})};ex=0;continue}
+    if(w==='の'){const y=T.pop();if(!isN(y))return e('«の» une dos nombres: el dueño va antes.');let j=i+1;if(AA.includes(T0[j]))j++;if(!isN(T0[j]))return e(`Falta de quién o de qué hablas, después de «${y}の».`);po[T0[j]]=y;continue}
     T.push(w)}
-  const m=parse1(T);if(m.err)return m;const s0=sem(m,T);if(s0)return e(s0);if(a&&m.v==='いる')return e('Estar no se hace rápido ni despacio. Se está.');const M=Object.keys(md).length?{md}:{};if(m.call)return a?e(`«${a}» dice cómo se hace algo. Falta la acción.`):{...m,...M};
+  const m=parse1(T);if(m.err)return m;const s0=sem(m,T);if(s0)return e(s0);if(a&&!TAB[a]&&m.v==='いる')return e('Estar no se hace rápido ni despacio. Se está.');const M={...(Object.keys(md).length?{md}:{}),...(Object.keys(po).length?{po}:{})};if(a&&AA.includes(m.v)&&TAB[a]&&TAB[a].ini!==0)return{...m,a,...M};if(m.call)return a?e(`«${a}» dice cómo se hace algo. Falta la acción.`):{...m,...M};
   if(AA.includes(m.v)){const neg=flex(m.v)&&VF%2;
     if(a)return e(`«${a}» dice cómo se hace algo. Va con una acción.`);
     if(ex&&neg)return e('«とても» no va con un «no». Despégalo o cambia la terminación.');
@@ -326,7 +349,13 @@ function parse(T0){const e=m=>({err:m}),T=[],md={},L=T0.length-1,no=(q,x)=>q==='
     if(md[m.s]?.a===m.v)return e('Eso ya lo dijiste al principio. Cambia una de las dos cualidades.')}
   return{...m,a:ex?'とても':a,...M}}
 // Lo que la gramática deja pasar pero el japonés no
-function sem({v,s,o,d,p,he},T){if(!v||AA.includes(v))return'';const q=w=>`«${w}»`,th=isPl(s)||s==='ごはん'||s==='あかり',come=v==='のむ'||v==='たべる';
+const cosa=w=>!!TAB[w]&&['cosa','comida','bebida'].includes(TIPO[w]);
+function sem(M,T){const {v,s,o,d,p,he}=M;if(!v||AA.includes(v))return'';const q=w=>`«${w}»`;
+  if(M.q&&(isPl(M.q)||cosa(M.q)))return`«と» aquí es «con alguien». ${q(M.q)} no acompaña mucho.`;if(M.q&&M.q===s)return'¿Consigo mismo? Cambia uno de los dos.';for(const w of [M.de,M.a_])if(w&&!isPl(w))return`Delante de «${w===M.de?'から':'まで'}» va un lugar.`;
+  if(M.de&&M.de===M.a_)return'¿Salir y llegar al mismo lugar? Cambia uno.';
+  if(TAB[v]){const t=TAB[v];if((isPl(s)||cosa(s)||s==='ごはん'||s==='あかり')&&!t.sujetos?.includes(s))return`${q(s)} no hace eso. Pon a alguien.`;if(o&&t.objetos?.length&&!t.objetos.includes(o)&&(isPl(o)||TIPO[o]!=='ser'))return`${q(o)} no combina con ${q(v)}. Prueba con ${q(t.objetos.find(w=>S.w.includes(w))||t.objetos[0])}.`;if(p&&!isPl(p)&&!cosa(p))return`Delante de «で» va un lugar, o con qué lo haces.`;return''}
+  if((v==='たべる'&&o&&TAB[o]&&!['comida','ser'].includes(TIPO[o]))||(v==='のむ'&&o&&TAB[o]&&TIPO[o]!=='bebida'))return`${q(o)} no va con ${q(v)}.`;if(v==='つくる'&&TAB[o]&&!isPl(o)&&TIPO[o]!=='ser')return'';if(v==='ある'&&TIPO[s]==='ser'&&TAB[s])return`${q(s)} es alguien. Para alguien se usa «いる».`;
+  const th=isPl(s)||cosa(s)||s==='ごはん'||s==='あかり',come=v==='のむ'||v==='たべる';
   if(v==='とける'&&!['ゆき','みず'].includes(s))return`${q(s)} no se derrite. Por suerte.`;if(v==='ある'&&(CIEL.includes(s)||s==='ゆき'&&S.k===s))return`${q(s)} es alguien. Para alguien se usa «いる».`;if(v==='ふる'&&(CIEL.includes(s)||s==='あかり'))return`${q(s)} ya está en el cielo. No hace falta que llueva.`;if(CIEL.includes(s)&&!['のぼる','くる','いく','いる','みる','ねる','おちる'].includes(v))return`${q(s)} no hace eso. Tiene mucho cielo que atender.`;if(come&&o&&(CIEL.includes(o)||o==='あかり'||o==='ゆき'&&S.k===o))return`${q(o)} no entra en ninguna boca.`;
   if(v==='いる'&&th)return'«いる» es para alguien. Las cosas usan «ある».';if(v==='ある'&&(s==='ねこ'||s==='さかな'&&wk(s)&&!sobreCena()))return`${q(s)} es alguien. Para alguien se usa «いる».`;if(v==='ある'&&sky(s))return'Para decir que llueve o nieva, usa «ふる».';if(v==='ふる'&&isPl(s))return`¿Que llueva eso? No entra en el cielo.`;if((v==='ある'||v==='ふる')&&d&&!isPl(d))return'Delante de «に» va un lugar.';
   if(th&&!(v==='みる'&&s==='やま'||v==='ある'||v==='ふる'||v==='ゆれる'||s==='でんしゃ'&&(v==='くる'||v==='いく')||s==='ごはん'&&(v==='おちる'||v==='くる')))return`${q(s)} no hace eso. Todavía. Pon a alguien vivo.`;
@@ -345,37 +374,40 @@ function parse1(T){const e=m=>({err:m}),last=T[T.length-1],lab=w=>`«${w===S.k?m
   for(let i=0;i<T.length-1;i++)if(VV.includes(T[i])||AA.includes(T[i]))return e(`En japonés, lo que pasa va siempre al final. Mueve ${lab(T[i])} a la última posición.`);
   if(isN(last))return e(`Falta qué pasa. Pega una acción o una cualidad después de ${lab(last)}.`);
   const R={};for(let i=0;i<T.length-1;i+=2){const n=T[i],p=T[i+1];if(isP(n))return e('Hay dos pegamentos juntos. Despega uno.');if(!isP(p)||i+1>=T.length-1)return e(`Falta pegamento entre ${lab(n)} y ${lab(T[i+1])}.`);if(R[p])return e(`Hay dos «${p}». Con uno alcanza.`);R[p]=n}
-  const v=last,tr=['のむ','たべる','つくる','みる'].includes(v),he=!!R['へ'],p=R['で']||'';let s=R['が'],o=R['を'],d=R['に']||R['へ'];if(he&&R['に'])return e('«へ» y «に» dicen a dónde. Con una alcanza.');if(he&&v!=='いく'&&v!=='くる')return e('«へ» es para moverse hacia un lugar. Va con «いく» o «くる».');
-  if(R['に']&&isPl(d)&&!['いく','くる','いる','ある','ふる','のぼる','おちる'].includes(v)&&VV.includes(v))return e('El lugar donde se hace algo va con «で», no con «に».');if(p&&AA.includes(v))return e('Una cualidad no necesita «で». Despégalo.');
+  const v=last,tr=['のむ','たべる','つくる','みる'].includes(v)||/を/.test(TAB[v]?.rige||''),he=!!R['へ'],p=R['で']||'';let s=R['が'],o=R['を'],d=R['に']||R['へ'];if(he&&R['に'])return e('«へ» y «に» dicen a dónde. Con una alcanza.');if(he&&v!=='いく'&&v!=='くる'&&TAB[v]?.efecto!=='mueve')return e('«へ» es para moverse hacia un lugar. Va con «いく» o «くる».');
+  if(R['に']&&!TAB[v]&&isPl(d)&&!['いく','くる','いる','ある','ふる','のぼる','おちる'].includes(v)&&VV.includes(v))return e('El lugar donde se hace algo va con «で», no con «に».');if(p&&AA.includes(v))return e('Una cualidad no necesita «で». Despégalo.');
   if(flex(v)&&(VF===4||VF===5)&&s){if(o||!tr)return e(!tr?`Quien desea va con «は». Cambia el «が» de ${lab(s)}.`:`Quien desea va con «は», no con «が». Cambia el de ${lab(s)}.`);o=s;s=R['は']||front();if(s===o)return e('¿A sí mismo? Qué fuerte. Cambia uno de los dos.');return{v,s,o,d,p,ga:1}}
+  const X={...(R['と']?{q:R['と']}:{}),...(R['から']?{de:R['から']}:{}),...(R['まで']?{a_:R['まで']}:{}),...(R['も']?{tb:1}:{})};if(R['も']&&R['は'])return e('«も» ocupa el lugar de «は» o de «が». Deja uno.');if(R['も']){if(!s)s=R['も'];else if(tr&&!o)o=R['も'];else return e('«も» ocupa el lugar de «が» o de «は». Despega uno.')}
   if(R['は']){if(!s)s=R['は'];else if(tr&&!o)o=R['は'];else return e('Hay dos protagonistas: «が» y «は». Deja uno.')}
   if(o&&!tr)return e(`«を» marca lo que alguien come, bebe, prepara o mira. Con ${lab(v)} no va.`);
-  if(d&&!['のぼる','くる','おちる','いく','いる','ある','ふる'].includes(v))return e(`«に» marca a dónde. Con ${lab(v)} nadie va a ningún lado.`);
+  if(d&&!TAB[v]&&!['のぼる','くる','おちる','いく','いる','ある','ふる'].includes(v))return e(`«に» marca a dónde. Con ${lab(v)} nadie va a ningún lado.`);
   s=s||front();if(s===o||s===d)return e('¿A sí mismo? Qué fuerte. Cambia uno de los dos.');
-  return{v,s,o,d,p,...(he?{he:1}:{})}}
-const key=m=>{const q=[m.v,m.s,m.o||'',m.d||'',m.f||'',m.a||'',m.md?Object.keys(m.md).sort().map(w=>w+':'+m.md[w].a+(m.md[w].m?'+':'')).join(','):'',m.p||'',m.he?'e':''];while(q.length>4&&!q[q.length-1])q.pop();return q.join('|')};
+  return{v,s,o,d,p,...(he?{he:1}:{}),...X}}
+const key=m=>{const q=[m.v,m.s,m.o||'',m.d||'',m.f||'',m.a||'',m.md?Object.keys(m.md).sort().map(w=>w+':'+m.md[w].a+(m.md[w].m?'+':'')).join(','):'',m.p||'',m.he?'e':'',[m.q&&'q='+m.q,m.de&&'k='+m.de,m.a_&&'z='+m.a_,m.tb&&'t=1',...Object.entries(m.po||{}).map(([a,b])=>'n='+a+'='+b)].filter(Boolean).join(',')];while(q.length>4&&!q[q.length-1])q.pop();return q.join('|')};
 const unmd=t=>t?Object.fromEntries(t.split(',').map(x=>{const [w,a]=x.split(':');return[w,{a:a.replace('+',''),...(a.endsWith('+')?{m:1}:{})}]})):undefined;
 // ================= 7. El muro =================
 let FR=[],MI=null,HAND=[];
 // La mano: solo seis stickers a la vez. Siempre entra lo que hace falta para el pedido de Fude.
 const HN=7;
-function deal(mix,first=[]){const need=MI?[MI.s,MI.o,MI.d,MI.p,MI.a,MI.v,...Object.values(MI.md||{}).flatMap(q=>[q.a,q.m&&'とても']),...(MI.op||[]).flatMap(q=>[q.s,q.o,q.d,q.p,q.v,q.a])].filter(Boolean):[S.k,'ねこ'],old=HAND.filter(w=>S.w.includes(w)),rest=rnd(S.w.filter(w=>!old.includes(w))).sort((a,b)=>(S.u[a]||0)-(S.u[b]||0));
+function deal(mix,first=[]){const need=MI?[MI.s,MI.o,MI.d,MI.p,MI.a,MI.q,MI.de,MI.a_,...Object.values(MI.po||{}),MI.v,...Object.values(MI.md||{}).flatMap(q=>[q.a,q.m&&'とても']),...(MI.op||[]).flatMap(q=>[q.s,q.o,q.d,q.p,q.v,q.a,q.q,q.de,q.a_,...Object.values(q.po||{}),...Object.values(q.md||{}).map(z=>z.a)])].filter(Boolean):[S.k,'ねこ'],old=HAND.filter(w=>S.w.includes(w)),rest=rnd(S.w.filter(w=>!old.includes(w))).sort((a,b)=>(S.u[a]||0)-(S.u[b]||0));
   HAND=[...new Set([...need,...first,...(mix?[...rest,...rnd(old)]:[...old,...rest])])].filter(w=>S.w.includes(w)).slice(0,HNN())}
 function missions(){const have=S.w,ns=have.filter(isN),out=[],guarda=enHilo()?parte().b.slice(S.b).flatMap(b=>b.op||(b.v?[b]:[])).map(key):[];
-  const G=gl(),pl=have.filter(isPl),liv=ns.filter(w=>!isPl(w)&&w!=='ごはん'&&w!=='あかり'&&!CIEL.includes(w)&&(w!=='みず'||S.k===w)&&(w!=='さかな'||wk(w))),old=[],NOA=(a,w)=>a==='さむい'&&(!(liv.includes(w)||w==='やま')||sky(w))||a==='あつい'&&['ゆき','つき'].includes(w)||a==='きれい'&&w==='さかな'||a==='げんき'&&w==='つき'||w==='みず'&&S.k!==w&&['おおきい','ちいさい','げんき'].includes(a)||sky(w)&&['おおきい','ちいさい','げんき'].includes(a)||isPl(w)&&['あつい','おいしい','げんき'].includes(a)||w==='ごはん'&&isNa(a)||a==='おいしい'&&!['さかな','ごはん'].includes(w);
+  const G=gl(),pl=have.filter(isPl),liv=ns.filter(w=>!isPl(w)&&!cosa(w)&&w!=='ごはん'&&w!=='あかり'&&!CIEL.includes(w)&&(w!=='みず'||S.k===w)&&(w!=='さかな'||wk(w))),old=[],NOA=(a,w)=>TAB[a]?!TAB[a].de?.includes(w):TAB[w]?!(TIPO[w]==='ser'&&['おおきい','ちいさい','げんき'].includes(a)||TIPO[w]==='comida'&&a==='おいしい'||['cosa','lugar'].includes(TIPO[w])&&['おおきい','ちいさい'].includes(a)):a==='さむい'&&(!(liv.includes(w)||w==='やま')||sky(w))||a==='あつい'&&['ゆき','つき'].includes(w)||a==='きれい'&&w==='さかな'||a==='げんき'&&w==='つき'||w==='みず'&&S.k!==w&&['おおきい','ちいさい','げんき'].includes(a)||sky(w)&&['おおきい','ちいさい','げんき'].includes(a)||isPl(w)&&['あつい','おいしい','げんき'].includes(a)||w==='ごはん'&&isNa(a)||a==='おいしい'&&!['さかな','ごはん'].includes(w);
   have.forEach(v=>{if(VV.includes(v)||AA.includes(v))ns.forEach(s=>{const T=[],lv=liv.includes(s)&&!sky(s,v),at=G.includes('で')?pl:[],tn=at.includes('でんしゃ')?'でんしゃ':'';
     if(AA.includes(v)){if(!NOA(v,s))T.push({v,s})}
-    else if(v==='ある'){if(['さかな','みず','ごはん','木','火'].includes(s)||isPl(s))T.push({v,s});if(['さかな','みず','ごはん'].includes(s))pl.filter(d=>d!=='でんしゃ').forEach(d=>T.push({v,s,d}))}else if(v==='とける'){if(s==='ゆき'&&S.k===s)T.push({v,s})}
+    else if(TAB[v]){const t=TAB[v],R=t.rige||'';if(t.sujetos?.includes(s)&&(!sky(s)||S.k===s)){const O=(t.objetos||[]).filter(w=>ns.includes(w)&&w!==s);if(R.includes('を'))O.forEach(o=>T.push({v,s,o}));else if(R.includes('に')&&!R.includes('が')){const D=O.length?O:pl.filter(w=>w!=='でんしゃ');D.forEach(d=>T.push({v,s,d}))}else T.push({v,s})}}
+    else if(TAB[s]&&(isPl(s)||cosa(s))&&v!=='ある'){}
+    else if(v==='ある'){if(['さかな','みず','ごはん','木','火'].includes(s)||isPl(s)||cosa(s))T.push({v,s});if(['さかな','みず','ごはん'].includes(s))pl.filter(d=>d!=='でんしゃ').forEach(d=>T.push({v,s,d}))}else if(v==='とける'){if(s==='ゆき'&&S.k===s)T.push({v,s})}
     else if(v==='みる'){if(lv||CIEL.includes(s)||s==='やま')ns.filter(o=>['ゆき','つき','ひ','やま','あかり','ねこ','火','木','みず'].includes(o)&&!(sky(o))).forEach(o=>{T.push({v,s,o});if(lv&&isPl(o)===false)at.filter(p=>p==='いえ'||p==='やま').forEach(p=>T.push({v,s,o,p}))})}
     else if(v==='ふる'){if(sky(s,v)){T.push({v,s});pl.filter(d=>d!=='でんしゃ').forEach(d=>T.push({v,s,d}))}else if(s==='ねこ'||s==='さかな')T.push({v,s})}
-    else if(v==='のむ'){if(lv&&s!=='みず')ns.filter(o=>o==='みず'||o==='水').forEach(o=>T.push({v,s,o}))}
-    else if(v==='たべる'){if(lv&&s!=='みず')ns.filter(o=>o==='さかな'||o==='ねこ'||o==='ごはん').forEach(o=>{T.push({v,s,o});if(o==='ごはん')at.forEach(p=>T.push({v,s,o,p}))})}
+    else if(v==='のむ'){if(lv&&s!=='みず')ns.filter(o=>o==='みず'||o==='水'||TAB[o]&&TIPO[o]==='bebida').forEach(o=>T.push({v,s,o}))}
+    else if(v==='たべる'){if(lv&&s!=='みず')ns.filter(o=>o==='さかな'||o==='ねこ'||o==='ごはん'||TAB[o]&&TIPO[o]==='comida').forEach(o=>{T.push({v,s,o});if(o==='ごはん')at.forEach(p=>T.push({v,s,o,p}))})}
     else if(v==='つくる'){if(lv&&have.includes('ごはん')){T.push({v,s,o:'ごはん'});at.filter(p=>p!=='でんしゃ').forEach(p=>T.push({v,s,o:'ごはん',p}))}}
     else if(v==='のぼる'){if(CIEL.includes(s))T.push({v,s});if(lv)[S.k==='みず'||S.k==='ゆき'?'木':S.k,'ねこ',...pl.filter(p=>p==='いえ'||p==='やま')].forEach(d=>T.push({v,s,d}))}
     else if(v==='いく'||v==='くる'){if(lv){if(v==='くる')T.push({v,s});pl.filter(d=>d!=='でんしゃ').forEach(d=>{T.push({v,s,d});if(G.includes('へ'))T.push({v,s,d,he:1});if(tn)T.push({v,s,d,p:tn})})}else if(s==='でんしゃ')v==='くる'&&T.push({v,s})}
     else if(v==='いる'){if(lv){T.push({v,s});pl.forEach(d=>T.push({v,s,d}))}}
     else if(v==='ねる'){if(lv){T.push({v,s});at.forEach(p=>T.push({v,s,p}))}}
-    else if(v==='ゆれる'&&!CIEL.includes(s)&&s!=='あかり'&&s!=='やま'||lv||sky(s,v))T.push({v,s});if(flex(v))[...T].forEach(m=>{for(let f=1;f<S.fr*2;f++)if((!sky(m.s,v)||v==='ふる'&&f<4)&&!(m.p&&f>2)&&!((v==='くる'||v==='とける'||v==='ふる'||v==='いる'&&!m.d)&&f>3&&f<6)&&VS[v].e[f])T.push({...m,f})});const h=w=>have.includes(w),b0=T.filter(m=>!m.f);T.slice().forEach(m=>{if(sky(m.s,v))return;if(AA.includes(v)){if(h('とても')&&!m.f)T.push({...m,a:'とても'})}else if(!m.f&&!m.p&&v!=='ゆれる'&&v!=='いる'&&v!=='ある'&&v!=='ふる'&&v!=='とける'&&v!=='みる')['ゆっくり','はやく'].forEach(a=>h(a)&&!(a==='はやく'&&v==='ねる')&&T.push({...m,a}))});
+    else if(!TAB[v]&&v==='ゆれる'&&!CIEL.includes(s)&&s!=='あかり'&&s!=='やま'||lv||sky(s,v))T.push({v,s});if(flex(v))[...T].forEach(m=>{for(let f=1;f<S.fr*2;f++)if(!(TAB[v]&&f>3&&f<6&&m.o)&&(!sky(m.s,v)||v==='ふる'&&f<4)&&!(m.p&&f>2)&&!((v==='くる'||v==='とける'||v==='ふる'||v==='いる'&&!m.d)&&f>3&&f<6)&&VS[v].e[f])T.push({...m,f})});const h=w=>have.includes(w),b0=T.filter(m=>!m.f);T.slice().forEach(m=>{if(sky(m.s,v))return;if(AA.includes(v)){if(h('とても')&&!m.f)T.push({...m,a:'とても'})}else if(!m.f&&!m.p&&v!=='ゆれる'&&v!=='いる'&&v!=='ある'&&v!=='ふる'&&v!=='とける'&&v!=='みる')['ゆっくり','はやく'].forEach(a=>h(a)&&!(a==='はやく'&&v==='ねる')&&T.push({...m,a}))});
     if(VV.includes(v)&&v!=='ふる')b0.forEach(m=>AA.filter(a=>h(a)&&(S.u[a]||0)>0).forEach(a=>[m.s,m.o].filter(w=>w&&!NOA(a,w)&&!m.p).forEach(w=>{T.push({...m,md:{[w]:{a}}});if(h('とても'))T.push({...m,md:{[w]:{a,m:1}}});if(m.o&&w===m.s)AA.filter(b=>b!==a&&h(b)&&(S.u[b]||0)>0&&!NOA(b,m.o)).forEach(b=>T.push({...m,md:{[w]:{a},[m.o]:{a:b}}}))})));
     T.forEach(m=>{if(m.s!==m.o&&m.s!==m.d&&m.s!==m.p&&!guarda.includes(key(m)))(S.ph[key(m)]?old:out).push(S.ph[key(m)]?{...m,re:1}:m)})})});
   // Fude varía: evita lo que acabas de decir y empuja lo que menos usaste
@@ -386,17 +418,17 @@ function missions(){const have=S.w,ns=have.filter(isN),out=[],guarda=enHilo()?pa
 const nPh=()=>Object.keys(S.ph).length,nK=()=>Object.keys(S.ph).filter(k=>k.split('|').slice(1).includes(S.k)).length;
 // Un sobre cada cinco frases nuevas; el primero, a las tres
 const pkN=()=>5,packReady=()=>enHilo()?!!sobre():!!nextPack()&&nPh()>=S.lp+pkN();
-const HNN=()=>enHilo()?5:HN;
-const sleepy=()=>enHilo()&&(S.tot||0)<(S.ul||0)+2&&S.ul?undefined:[...Object.keys(VS).filter(w=>VS[w].k),'はやく',...NN].find(n=>S.w.includes(n)&&!wk(n)&&(S.u[n]||0)>=(VS[n]||ADV[n]?2:3));
+const HNN=()=>enHilo()?6:HN;
+const sleepy=()=>enHilo()&&(S.tot||0)<(S.ul||0)+2&&S.ul?undefined:[...Object.keys(VS).filter(w=>VS[w].k),'はやく',...NN].find(n=>S.w.includes(n)&&KIN[n]&&!wk(n)&&(S.u[n]||0)>=(VS[n]||ADV[n]?2:3));
 async function home(first,llevar){TALE=0;busy=0;const k=S.k,d=KJ[k];initW();save();const id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',wallScene(),'');color(d.bg,d.fg);top_.firstChild.onclick=inicio;puntos();mundo();
   if(first&&!S.w.includes('ねこ')){await talk('Fude',['Este es tu muro. Aquí se pegan palabras, y lo que pegas pasa de verdad.','¿Ves ese sobre? Te lo manda alguien. Córtalo.'],null);if(id!==run)return}
-  const B=enHilo()&&parte().b[S.b];if(B?.fr)S.fr=Math.max(S.fr,B.fr);if(B?.ini&&S.fb>=(B.n??2)&&!S.vi.includes(visto())){await dice('Fude',B.ini);if(id!==run)return;S.vi.push(visto());save()}
+  const B=enHilo()&&parte().b[S.b];if(B?.fr)S.fr=Math.max(S.fr,B.fr);if(B?.te&&!S.te){S.te=1;save()}if(B?.ini&&S.fb>=(B.n??2)&&!S.vi.includes(visto())){await dice('Fude',B.ini);if(id!==run)return;S.vi.push(visto());save()}
   foot.innerHTML='<div class="arr"><p id="say" role="status"></p><div id="mis"></div></div><div id="ln" aria-label="Tu frase"></div><div id="tray" aria-label="Tus stickers"></div><div id="bot"></div>';foot.className='muro';avisa($('say'));
   btn($('bot'),'Decir',sayIt);FR=[];MI=null;FOCO=llevar||FOCO;ui(0,llevar?[llevar]:[])}
 // Lo que pasó se lee en el lugar del pedido y se va solo
 function avisa(e){let t;new MutationObserver(()=>{clearTimeout(t);if(e.textContent)t=setTimeout(()=>e.textContent='',1100+e.textContent.length*34)}).observe(e,{childList:true,characterData:true,subtree:true})}
 function piece(w){let b;if(isP(w)){b=document.createElement('button');b.className='glue po';b.lang='ja';b.dataset.w=w;b.textContent=w;const s=document.createElement('span');s.lang='es';s.innerHTML=(S.nv===0?`<small>${rop(w)}</small>`:'')+G[w];S.nv!==2&&b.append(s)}else b=chip(w,1);grab(b,w);return b}
-function ui(mix,first){if(FOCO&&wk(FOCO))FOCO='';const tq=FOCO?null:toca();if(tq){if(tq.ini&&!S.vi.includes(visto())){if(!FR.length&&!busy)return home()}MI=tq}else if(!MI||MI.hilo||S.ph[key(MI)]&&!MI.re){const M=missions();MI=FOCO&&M.find(m=>usa(m,FOCO))||M[0]||null}puntos();deal(mix,first);if(!FR.length)VF=0;const G=gl(),B=$('bot');if(B.querySelectorAll('.glue').length!==G.length){B.querySelectorAll('.glue').forEach(e=>e.remove());G.slice().reverse().forEach(p=>B.prepend(piece(p)));B.classList.toggle('six',G.length>4)}
+function ui(mix,first){if(FOCO&&wk(FOCO))FOCO='';const tq=FOCO?null:toca();if(tq){if(tq.ini&&!S.vi.includes(visto())){if(!FR.length&&!busy)return home()}MI=tq}else if(!MI||MI.hilo||S.ph[key(MI)]&&!MI.re){const M=missions();MI=FOCO&&M.find(m=>usa(m,FOCO))||M[0]||null}puntos();deal(mix,first);if(!FR.length)VF=0;const G=glv(mix),B=$('bot');if([...B.querySelectorAll('.glue')].map(e=>e.dataset.w).join()!==G.join()){B.querySelectorAll('.glue').forEach(e=>e.remove());G.slice().reverse().forEach(p=>B.prepend(piece(p)));B.classList.toggle('six',G.length>4)}
   const t=$('tray');t.innerHTML='';[...HAND].sort((a,b)=>(isN(b)-isN(a))).forEach(w=>t.append(piece(w)));if(S.w.length>HNN()){const b=btn(t,'',()=>{son('mezcla');ui(1)},'mix');b.setAttribute('aria-label','Cambiar stickers');b.innerHTML='<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9a8 8 0 0114-3l2 2M20 3v5h-5M20 15a8 8 0 01-14 3l-2-2M4 21v-5h5"/></svg><span>Otros</span>'}line();banner()}
 function line(){const l=$('ln');l.innerHTML='';l.classList.toggle('many',FR.length>3);l.classList.toggle('full',FR.length>5);l.classList.toggle('xf',FR.length>6);const pv=pred();if(!pv)VF=0;FR.forEach((w,i)=>{const b=piece(w),A=FR[i-1],nx=FR[i+1];b.dataset.i=i;l.append(b);
   if(PA[w]){b.classList.add('on');if(w==='とても'||(AA.includes(w)&&nx&&!isP(nx)))b.classList.add('stick');if(A==='とても')b.classList.add('muy')}
@@ -421,12 +453,12 @@ function grab(b,w){let sx,sy,g=null,ok=0;const inL=()=>b.dataset.i!==undefined;
     if(g){g.style.left=e.clientX-g.ox+'px';g.style.top=e.clientY-g.oy+'px';$('ln').classList.toggle('hot',over(e))}};
   const over=e=>{const r=$('ln').getBoundingClientRect();return e.clientY>r.top-34&&e.clientY<r.bottom+16};
   const end=e=>{if(!g){ok=0;return}g.remove();g=null;ok=0;b.dgd=1;setTimeout(()=>b.dgd=0,60);b.classList.remove('gone');$('ln').classList.remove('hot');const was=inL()?+b.dataset.i:-1;
-    if(e.type==='pointerup'&&over(e)){let at=[...$('ln').querySelectorAll('[data-i]')].filter(x=>{const r=x.getBoundingClientRect();return r.x+r.width/2<e.clientX}).length;if(was>=0){FR.splice(was,1);if(at>was)at--}if(FR.length<8)FR.splice(at,0,w);stuck(w)}else if(was>=0&&e.type==='pointerup'){FR.splice(was,1);son('despega');line()}};
+    if(e.type==='pointerup'&&over(e)){let at=[...$('ln').querySelectorAll('[data-i]')].filter(x=>{const r=x.getBoundingClientRect();return r.x+r.width/2<e.clientX}).length;if(was>=0){FR.splice(was,1);if(at>was)at--}if(FR.length<9)FR.splice(at,0,w);stuck(w)}else if(was>=0&&e.type==='pointerup'){FR.splice(was,1);son('despega');line()}};
   b.onpointerup=end;b.onpointercancel=end;
-  b.onclick=()=>{if(b.dgd)return;if(inL()){FR.splice(+b.dataset.i,1);son('despega');line()}else if(FR.length<8){FR.push(w);stuck(w)}else $('say').textContent='Ya no cabe nada más. Despega algo.'}}
+  b.onclick=()=>{if(b.dgd)return;if(inL()){FR.splice(+b.dataset.i,1);son('despega');line()}else if(FR.length<9){FR.push(w);stuck(w)}else $('say').textContent='Ya no cabe nada más. Despega algo.'}}
 const stuck=w=>{speak(w==='は'?'わ':w==='へ'?'え':kana2(w,w===pred()?VF:-1));if(flex(w)&&VERB.includes(w)&&S.fr===1&&!nForm())$('say').textContent='Toca su terminación para cambiarla.';pegar();line();const x=$('ln').lastElementChild;x&&again(x,'pop',500)};
 let busy=0;
-function sayIt(){if(busy)return;const m=parse(FR);if(m.v&&flex(m.v))m.f=VF;if(!m.err&&MI?.con&&!FR.includes(MI.con)&&m.v===MI.v&&m.s===MI.s)m.err='«が» trae a alguien nuevo. Para hablar de alguien que ya conocemos, usa «は».';if(m.err){$('say').textContent=m.err;again($('ln'),'bad',400);son('mal');return}
+function sayIt(){if(busy)return;const m=parse(FR);if(m.v&&flex(m.v))m.f=VF;if(!m.err&&MI?.con&&!FR.includes(MI.con)&&m.v===MI.v&&m.s===MI.s)m.err=MI.con==='も'?'Aquí es «también»: cambia el pegamento por «も».':'«が» trae a alguien nuevo. Para hablar de alguien que ya conocemos, usa «は».';if(m.err){$('say').textContent=m.err;again($('ln'),'bad',400);son('mal');return}
   document.querySelector('.sheet')?.remove();speak(FR.map((w,i)=>kana2(w,i===FR.length-1?VF:-1)).join(''));again($('ln'),'go1',500);
   if(m.call){++PT;if(m.call!=='だめ'){cast({s:m.call},m.md||{});MD=m.md||{};fxa(m.call,'hop',1150);m.call==='ねこ'?meow():boing();say2(m.call,face0(m.call))}else{Object.keys(CA).forEach(w=>{fxa(w,'buz',1300);fxa(w,'wow',1300)});son('golpe')}if(m.call!=='だめ')$('say').textContent=`Llamaste ${aa(m.call)}. ¿Y qué hace? Agrega pegamento y una acción.`,MD={};else $('say').textContent='¡No! Todos quietos.';return}
   busy=1;const t=es(m);perform(m);if(PRU){const ok=key(MI)===key(m)||es(MI)===es(m);$('say').textContent='…';const id=run;return setTimeout(()=>{if(id!==run)return;busy=0;$('say').textContent=ok?'¡Eso!':`Eso es «${t}».`;ok?jin(784,988,1175):son('mal');FR=[];line();sigueP(ok)},1500)}$('say').textContent='…';const id=run,k=key(m),nw=!S.ph[k];
