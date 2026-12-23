@@ -8,7 +8,7 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 - `src/js/cuenta.js` y `api/`: guardar el avance con Google o Apple (opcional para quien juega).
 - `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
 - `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
-- `docs/historia-4/`: guion y criaturas de «Alguien con frío», todavía fuera del juego.
+- `src/js/arte-cielo.js`: montaña, sol, luna y luz. `docs/historia-4/` guarda el guion original y la hoja de criaturas.
 
 ## Variables en Vercel
 | Variable | Qué es |
