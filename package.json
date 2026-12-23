@@ -1,0 +1,8 @@
+{
+  "name": "kanjuuapp",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node tools/build.mjs", "test": "node --test pruebas/api.test.mjs" },
+  "dependencies": { "@neondatabase/serverless": "^1.0.2", "jose": "^6.3.0" },
+  "devDependencies": { "@electric-sql/pglite": "^0.3.0" }
+}

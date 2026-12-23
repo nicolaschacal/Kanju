@@ -1,0 +1,32 @@
+# Kanjuu
+
+Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en pantalla, y al final de cada historia se lee el cuento entero en japonés.
+
+## Cómo está armado
+- `src/js/historias/`: un archivo por historia (textos, palabras, frases y párrafos). Para sumar una, crea el archivo y agrégala a `ORDEN` en `src/js/cuento.js`.
+- `src/js/motor.js`: el muro, la gramática y la escena. `src/js/cuento.js`: el hilo de las historias, el diario y las pantallas. `src/js/arte.js`: los yokai y los trazos de los kanji.
+- `src/js/cuenta.js` y `api/`: guardar el avance con Google o Apple (opcional para quien juega).
+- `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
+- `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
+- `docs/historia-4/`: guion y criaturas de «Alguien con frío», todavía fuera del juego.
+
+## Variables en Vercel
+| Variable | Qué es |
+|---|---|
+| `DATABASE_URL` | Conexión a Neon (proyecto `kanjuuapp`). El esquema está en `api/_lib/esquema.sql`. |
+| `GOOGLE_CLIENT_ID` | Id de cliente OAuth de tipo web. Después, separados por comas, los de las apps. |
+| `APPLE_CLIENT_ID` | Services ID de la web. Después, separado por coma, el bundle id de la app de iOS. |
+
+Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igual.
+
+### Google
+1. Google Cloud → Google Auth Platform → Clients → Create client → Web application.
+2. En «Authorized JavaScript origins» va la dirección del juego, sin barra final.
+3. En Audience, publicar la app para que entre cualquiera.
+
+### Apple
+1. Apple Developer → Identifiers: un App ID con «Sign in with Apple» y un Services ID asociado a ese App ID.
+2. En el Services ID, configurar «Sign in with Apple»: el dominio del juego y, como Return URL, la dirección completa con barra final.
+
+## Créditos
+Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, OFL.

@@ -1,0 +1,15 @@
+// Une src/ en un solo archivo: public/index.html (y copia las páginas sueltas de src/paginas).
+import { readFileSync as lee, writeFileSync, mkdirSync, readdirSync, cpSync, rmSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+const raiz = fileURLToPath(new URL('..', import.meta.url)), src = raiz + 'src/', sal = raiz + 'public/';
+const css = ['base', 'muro', 'cuento'].map(n => lee(`${src}css/${n}.css`, 'utf8')).join('');
+// El orden importa: todo comparte un mismo ámbito. Las historias van en orden de nombre de archivo.
+const historias = readdirSync(src + 'js/historias').filter(f => f.endsWith('.js')).sort().map(f => 'historias/' + f.slice(0, -3));
+const js = ['arte', 'nucleo', 'sonido-datos', 'sonido', 'motor', ...historias, 'cuento', 'cuenta'].map(n => lee(`${src}js/${n}.js`, 'utf8')).join('\n');
+rmSync(sal, { recursive: true, force: true }); mkdirSync(sal, { recursive: true });
+const temp = sal + '_rev.js'; writeFileSync(temp, `{\n${js}\n}`); execFileSync(process.execPath, ['--check', temp]); rmSync(temp);
+const html = lee(src + 'index.html', 'utf8').replace('/*CSS*/', () => css).replace('/*JS*/', () => js);
+writeFileSync(sal + 'index.html', html);
+cpSync(src + 'paginas', sal, { recursive: true });
+console.log('public/index.html', Math.round(html.length / 1024) + ' KB');

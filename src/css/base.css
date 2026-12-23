@@ -1,0 +1,6 @@
+:root{--bg:#17130F;--fg:#FFF8E6;--ink:#17130F;--red:#D43C2A}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:700 17px/1.4 "Zen Maru Gothic","Hiragino Maru Gothic ProN",system-ui,sans-serif;overflow:hidden;transition:background .5s,color .5s;-webkit-tap-highlight-color:transparent;-webkit-user-select:none;user-select:none}
+button,input{font:inherit;color:inherit}button{border:0;background:none;cursor:pointer;touch-action:manipulation;padding:0}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}[hidden]{display:none!important}
+.po{font-family:"Potta One","Hiragino Maru Gothic ProN","Zen Maru Gothic",sans-serif;font-weight:400}

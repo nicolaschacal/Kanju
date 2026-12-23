@@ -1,0 +1,60 @@
+// ================= Montaje con borde de sticker vivo =================
+// Se dibuja dos veces: abajo una copia blanca y engordada que se mueve igual, así cada pieza lleva su borde.
+const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});for(const k of '食飲寝行作')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';VB.Y3='-190 -304 380 338';
+const NS='http://www.w3.org/2000/svg';
+const cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
+function mount(host,key,border=17,m){const q=key+border;if(!cache[q]){build(lab,key,border);cache[q]=lab.innerHTML;lab.innerHTML=''}const x='_'+(++nu);host.innerHTML=cache[q].replace(/id="(\w+)"/g,(_,a)=>`id="${a+x}"`).replace(/url\((?:&quot;)?#(\w+)(?:&quot;)?\)/g,(_,a)=>`url(#${a+x})`);if(m)vestir(host.firstChild,key,m);return host.firstChild}
+function build(host,key,border){
+  const html=art[key]();host.innerHTML=`<svg class="cr" viewBox="${VB[key]||VB.FU}" aria-hidden="true"><g class="idle"><g class="bd">${html}</g><g class="main">${html}</g></g></svg>`;
+  const s=host.firstChild,bd=s.querySelector('.bd');bd.querySelectorAll('defs,g[clip-path],text').forEach(e=>e.remove());
+  const m0=s.querySelector('.idle').getCTM(),k0=m0?Math.hypot(m0.a,m0.b):1;
+  bd.querySelectorAll('path,circle,rect,ellipse').forEach(e=>{const m=e.getCTM(),k=m?Math.hypot(m.a,m.b)/k0:1,w=+(e.getAttribute('stroke-width')||0);e.setAttribute('stroke','#fff');if(e.getAttribute('fill')!=='none')e.setAttribute('fill','#fff');e.setAttribute('stroke-width',(w+border/(k||1)).toFixed(1));e.setAttribute('stroke-linejoin','round')});
+  return s}
+
+// ================= Datos =================
+const $=i=>document.getElementById(i),wait=t=>new Promise(r=>setTimeout(r,t)),rnd=a=>a.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(v=>v[1]);
+const KJ={
+ 木:{a:'Y1',r:'き',n:'Ki',m:'árbol',bg:'#F6C445',fg:'#17130F',q:'Travieso. Sonríe demasiado.',hi:'¡Ja! Pensé que no llegabas. Mentira, te estaba esperando.',tt:'Alguien despierta',v:300,
+  end:'Ki dice que odia al gato. Ayer le guardó el lugar.',nx:'Alguien quiere hacer una silla con él.',f2:['Y2','林','はやし','arboleda','Ahora somos dos. Yo estoy de acuerdo. El otro no.']},
+ 火:{a:'F1',r:'ひ',n:'Hi',m:'fuego',bg:'#F28C6A',fg:'#17130F',q:'Se enoja por todo. Mide un metro.',hi:'¡¿QUÉ MIRAS?! ...Gracias. Por salvarme. ¡PERO QUÉ MIRAS!',tt:'No soy una parrilla',v:190,
+  end:'Mañana el gato va a traer diez pescados. Hi ya compró limón.',nx:'Alguien sopla. Hi se lo toma personal.',f2:['F2','炎','ほのお','llama','¡AHORA GRITO CON DOS BOCAS!']},
+ 水:{a:'A1',r:'みず',n:'Mizu',m:'agua',bg:'#1F5A5E',fg:'#FFF8E6',q:'Ya va. En un rato. Quizás mañana.',hi:'Ah... ¿ya desperté? Qué lástima. Estaba soñando que dormía.',tt:'El que se achicaba',v:240,
+  end:'Ahora el gato le tiene respeto. Un poco. Hasta que le dé sed.',nx:'Hace mucho frío y Mizu no se puede mover.',f2:['A2','池','いけ','estanque','Evolucioné acostado. Es un talento.']}};
+const WD={木:['árbol','#4E8A2C'],火:['fuego','#E0531F'],水:['agua','#2A78B8'],ねこ:['gato','#5B5066'],さかな:['pescado','#4C7297'],だめ:['¡no!','#D43C2A'],あつい:['caliente','#D9660F'],おいしい:['rico','#B5367A'],のむ:['beber','#2F7DB8'],ちいさい:['pequeño','#5E8C31'],おおきい:['grande','#8A3FA0'],あめ:['lluvia','#356FA8'],のぼる:['subir','#8C5A2B'],ねる:['dormir','#4A4FA3'],ゆれる:['sacudirse','#B4611B'],おちる:['caer','#A3343F'],ある:['hay','#8A6A3A'],ふる:['llover','#2F7DB8'],はやし:['arboleda','#2C6F4B'],もり:['bosque','#1E5350'],ほのお:['llama','#B5361A'],くる:['venir','#3E7C74'],たべる:['comer','#C2571A'],みず:['agua','#2A78B8'],ゆき:['nieve','#6F93B8'],あかい:['rojo','#C8281E'],いえ:['casa','#3E6E8E'],にわ:['jardín','#4E8A2C'],でんしゃ:['tren','#3F7F3A'],ごはん:['comida','#3F6FB5'],いく:['ir','#A8722F'],つくる:['preparar','#A9651A'],いる:['estar','#6B5AA8'],げんき:['enérgico','#C98A16'],しずか:['tranquilo','#6F83B3'],とても:['muy','#A3271A'],ゆっくり:['despacio','#3F7D6B'],はやく:['rápido','#C0392B']};
+const KIN={木:['木','Y1','き','Ki'],火:['火','F1','ひ','Hi'],ほのお:['炎','F2','ほのお','Honoo'],はやし:['林','Y2','はやし','Hayashi'],もり:['森','Y3','もり','Mori'],ねこ:['猫','CAT','ねこ','Neko'],さかな:['魚','FISHK','さかな','Sakana'],あめ:['雨','AME','あめ','Ame'],みず:['水','A1','みず','Mizu'],ゆき:['雪','YUKI','ゆき','Yuki'],たべる:['食','V食0','たべる','食べる'],のむ:['飲','V飲0','のむ','飲む'],ねる:['寝','V寝0','ねる','寝る'],おおきい:['大','','おおきい','大きい'],ちいさい:['小','','ちいさい','小さい'],あかい:['赤','','あかい','赤い'],あつい:['熱','','あつい','熱い'],はやく:['速','','はやく','速く'],げんき:['元気','','げんき','元気'],しずか:['静','','しずか','静か'],いえ:['家','IE','いえ','Ie'],にわ:['庭','NIWA','にわ','Niwa'],でんしゃ:['電車','DEN','でんしゃ','Densha'],ごはん:['ご飯','GOHAN','ごはん','Gohan'],いく:['行','V行0','いく','行く'],つくる:['作','V作0','つくる','作る']};
+Object.defineProperty(KJ,'みず',{value:{...KJ.水,kk:'水',bg:'#9AD0DC',fg:'#17130F'}});
+const G={が:'quién',は:'tema',を:'a qué',に:'a/en',へ:'hacia',で:'en/con',ある:'hay'};
+// w: palabras · es: traducción · do: efectos · get: sticker nuevo · ask/ok/no: momento de usar un sticker
+const ST={
+ 火:[{w:['火','が','ある'],es:'Hay un fuego.',get:'火'},
+  {w:['ねこ','が','くる'],es:'Viene un gato.',do:['ねこ'],get:'ねこ'},
+  {w:['さかな','が','ある'],es:'Hay un pescado. Esto no pinta bien.',do:['さかな'],get:'さかな'},
+  {w:['だめ'],es:'¡No! ¡No soy una parrilla!',do:['grr'],get:'だめ',me:1},
+  {ask:'El gato no escucha. Es un gato. Dile que no otra vez.',ok:'だめ',no:['さかな','ねこ']},
+  {w:['さかな','は','あつい'],es:'El pescado está caliente. Demasiado tarde.',do:['あつい'],get:'あつい'},
+  {w:['おいしい'],es:'¡Qué rico! Primera vez que Hi no grita.',do:['おいしい'],get:'おいしい',me:1},
+  {ask:'El gato pregunta qué tal. ¿Qué le responde Hi?',ok:'おいしい',no:['だめ','あつい'],pre:['さかな']}],
+ 水:[{w:['水','が','ある'],es:'Hay agua.',get:'水'},
+  {w:['ねこ','が','くる'],es:'Viene un gato.',do:['ねこ'],get:'ねこ'},
+  {w:['ねこ','が','水','を','のむ'],es:'El gato bebe agua. Esa agua.',do:['のむ'],get:'のむ'},
+  {w:['水','は','ちいさい'],es:'Mizu es pequeño. Cada vez más.',do:['のむ','ちいさい'],get:'ちいさい'},
+  {w:['あめ','が','くる'],es:'Viene la lluvia. ¡Por fin!',do:['あめ'],get:'あめ'},
+  {ask:'Todavía le falta. ¿Qué tiene que caer del cielo?',ok:'あめ',no:['ねこ','ちいさい']},
+  {w:['水','は','おおきい'],es:'¡Mizu es grande!',do:['おおきい'],get:'おおきい'},
+  {ask:'El gato vuelve con sed. Dile cómo es Mizu ahora.',ok:'おおきい',no:['ちいさい','のむ']}],
+
+ 木:[{w:['木','が','ある'],es:'Hay un árbol.',do:['grr'],get:'ある',di:'¿«Hay»? ¿Como «hay una silla»? ¡No soy un mueble!'},
+  {w:['木','が','いる'],es:'Hay un árbol. Uno vivo.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas. «いる», para los que estamos vivos.'},
+  {ask:'Fude escribe «hay un árbol». ¿Cuál usa, si Ki está vivo?',ok:'いる',no:['ある']},
+  {w:['木','が','くる'],es:'El árbol viene.',do:['cerca'],get:'くる',di:'¿Muy cerca? Yo te veo perfecto.'},
+  {w:['木','が','ねる'],es:'El árbol duerme.',do:['ねる'],get:'ねる'},
+  {ask:'Ki está agotado de estar solo. ¿Qué hace?',ok:'ねる',no:['くる','いる']}]};
+
+// ================= Guardado y sonido =================
+let PRU=null;const LLAVE='kanjuu-cuento';
+let S={h:'arbol',hs:{},el:{},kana:'',nom:'',k:'',p:0,b:0,fb:0,mx:0,vi:[],off:{},done:0,w:[],u:{},ph:{},aw:[],form:1,pk:0,fr:1,ins:0,ld:'',sf:0,les:[],lt:0,lp:0};try{const v=JSON.parse(localStorage.getItem(LLAVE));if(v)S={...S,kana:String(v.kana||''),k:KJ[v.k]?v.k:'',done:v.done?1:0,w:Array.isArray(v.w)?v.w:[],u:v.u||{},ph:v.ph||{},aw:Array.isArray(v.aw)?v.aw:[],form:1,pk:v.pk|0,fr:Math.min(5,v.fr||1),ins:v.ins?1:0,ld:String(v.ld||''),sf:0,les:Array.isArray(v.les)?v.les:v.ins?['nai']:[],lt:v.lt|0,lp:v.lp|0,nom:String(v.nom||''),p:v.p|0,b:v.b|0,fb:v.fb|0,mx:v.mx|0,vi:Array.isArray(v.vi)?v.vi:[],off:v.off||{},h:String(v.h||'arbol'),hs:v.hs||{},el:v.el||{},...(v.nv===undefined?{}:{nv:v.nv|0}),tot:v.tot|0,ul:v.ul|0,bk:Array.isArray(v.bk)?v.bk:null}}catch(e){}
+let alGuardar=null;const save=()=>{if(PRU)return;try{localStorage.setItem(LLAVE,JSON.stringify(S))}catch(e){}alGuardar?.()};
+let voice=null;const hasS='speechSynthesis'in window,pick=()=>voice=speechSynthesis.getVoices().find(x=>/^ja/i.test(x.lang))||null;if(hasS){pick();speechSynthesis.onvoiceschanged=pick}
+const RD={木:'き',火:'ひ',水:'みず',林:'はやし',森:'もり',炎:'ほのお',池:'いけ',猫:'ねこ',魚:'さかな',雨:'あめ',雪:'ゆき',食:'たべる',飲:'のむ',寝:'ねる',大:'おおきい',小:'ちいさい',赤:'あかい',熱:'あつい',速:'はやい',家:'いえ',庭:'にわ',飯:'はん',行:'いく',作:'つくる',静:'しずか'};
+let TALE=0;/* en las historias el starter siempre va en su primera forma */const me=()=>{const d=KJ[S.k];return !TALE&&S.form===2&&S.sf!==1?{a:d.f2[0],k:d.f2[1],r:d.f2[2],m:d.f2[3]}:{a:d.a,k:d.kk||S.k,r:d.r,m:d.m}};
+const speak=t=>{if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
