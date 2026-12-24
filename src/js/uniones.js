@@ -70,12 +70,27 @@ const UNIR=`
 `.trim().split('\n').map(l=>{const [a,b,q,e]=l.split('|'),mt=t=>{const T=t.split(' '),m={v:T.pop()};for(let i=0;i<T.length;i+=2)m[T[i+1]==='を'?'o':T[i+1]==='で'?'p':esHora(T[i])||TAB[T[i]]?.dia?'h':'d']=T[i];return m};return{a:mt(a),b:mt(b),q:q.split(' '),e:e?.split('/')}});
 // Lo que estas frases combinan, el muro lo acepta aunque no lo pida suelto. Y cada una con su traducción
 const VALE={},UNES={};UNIR.forEach(({a,b,q,e})=>{[a,b].forEach(m=>m.o&&(VALE[m.v]??=[]).push(m.o));if(e)q.forEach(s=>[0,2,6,8].forEach(f=>{const n=nom0(s)[0];UNES[key({une:[{...a,s,f:TE},{...b,s,f}]})]=n[0].toUpperCase()+n.slice(1)+' '+e[f===2||f===8?1:0]+(f>5?', con cortesía':'')}))});
-// Empiezan cuando ya se terminó un cuento que las enseña. Una cada tres; con seis armadas aquí, una cada dos, nunca dos seguidas
-const sabeUnir=()=>!PRU&&S.p>=NP&&!!S.te&&ORDEN.some(h=>lista(h)&&CUENTOS[h].pts.some(p=>p.b?.some(b=>b.une)));
+// ---------- Lo que ya enseñó la historia ----------
+// Cada tema se practica libre recién cuando se armó en un cuento. La lista está en nuevas.js
+const TEMA={te:b=>b.une?.[0].f===TE&&VERB.includes(b.une[0].v),kute:b=>b.une?.[0].f===TE&&AA.includes(b.une[0].v),ga:b=>b.une&&b.une[0].f!==TE,ka:b=>b.ka&&!b.sin,masenka:b=>b.sin&&b.f===7&&b.ka,mashou:b=>b.f===24,kara:b=>b.kara,naide:b=>b.f===22,moiika:b=>b.f===23&&b.ka,itsu:b=>b.a==='いつ',cu:b=>b.cu,mada:b=>b.a==='まだ',mou:b=>b.a==='もう',da:b=>b.v==='だ',dakara:b=>b.ab==='だから',demo:b=>b.ab==='でも',daremo:b=>b.s==='だれも',nanimo:b=>b.o==='なにも'};
+// Con ?todo, un cuento jugado desde el principio solo cuenta lo de los anteriores
+const vistos=()=>TODO&&S.p<NP?ORDEN.slice(0,ORDEN.indexOf(S.h)+1):ORDEN,armo=(t,h)=>CUENTOS[h].pts.some((q,i)=>q.b?.some((b,j)=>(i<prog(h)||h===S.h&&i===S.p&&j<S.b)&&TEMA[t](b))),sabe=t=>vistos().some(h=>armo(t,h));
+// Palabras que un cuento ya terminado reparte y a esta persona todavía no le llegaron
+const deben=()=>{if(PRU)return null;const L=[...new Set(vistos().flatMap(h=>CUENTOS[h].pts.slice(0,prog(h)).flatMap(p=>(p.s||[]).flat())))].filter(w=>APARTE.includes(w)&&!S.w.includes(w));return L.length?L.slice(0,4):null};
+// Una cada tres; con seis armadas aquí, una cada dos, nunca dos seguidas. Si ya hay más cosas para repasar, una cada dos
+const sabeUnir=()=>!PRU&&!!S.te&&sabe('te');
 const nUn=()=>Object.keys(S.ph).filter(k=>k.includes(COMA)&&!ESK[k]).length;
-let ritmo=-1,saltos=0;const espera1=()=>nUn()>5&&saltos<2?1:2;
-const tocaUnir=()=>{if(!sabeUnir())return null;if(ritmo<0)ritmo=espera1()-1;return ritmo<espera1()?null:unida()};
-const cuentaUn=m=>{if(m.une)ritmo=saltos=0;else if(ritmo>=0)ritmo++};
+let ritmo=-1,saltos=0;const espera1=()=>saltos<2&&(nUn()>5||otros().length)?1:2,otros=()=>Object.keys(TEMA).filter(t=>t!=='te'&&NUEVAS.some(m=>m.t===t)&&sabe(t));
+let PEND=null;
+const tocaUnir=()=>{if(PRU)return null;if(PEND){const m=PEND;PEND=null;return m}const o=otros(),u=sabeUnir();if(!o.length&&!u)return null;if(ritmo<0)ritmo=espera1()-1;if(ritmo<espera1())return null;
+  // Una de cada dos de estas es una unión. En el cuento que las estrena mandan sus pedidos: ahí solo si no queda otra cosa
+  const est=enHilo()&&!vistos().some(h=>h!==S.h&&armo('te',h)),un=u&&!est&&(!o.length||Math.random()<.5);return(un?unida()||nueva(o):nueva(o)||u&&!est&&unida())||null};
+// La frase escrita que toca: el tema menos practicado, con palabras que ya tiene
+const palN=m=>(m.une||[m]).flatMap(usaPal);
+function nueva(T){const hechas=T.reduce((q,t)=>(q[t]=NUEVAS.filter(m=>m.t===t&&S.ph[key(m)]).length,q),{}),orden=vistos().filter(h=>prog(h)||h===S.h),cerca=t=>orden.slice(-3).some(h=>armo(t,h));
+  const L=NUEVAS.filter(m=>T.includes(m.t)&&(m.fr||1)<=S.fr&&(!m.te||S.te)&&palN(m).every(w=>S.w.includes(w))).map(m=>[Math.random()*3+hechas[m.t]*1.1-(cerca(m.t)?1.5:0)+(S.ph[key(m)]?9:0)+(ULT===m.t?3:0),m]).sort((a,b)=>a[0]-b[0])[0];if(!L)return null;ULT=L[1].t;return{...L[1],...(S.ph[key(L[1])]?{re:1}:{})}}
+let ULT='';
+const cuentaUn=m=>{if(m.une||m.t)ritmo=saltos=0;else if(ritmo>=0)ritmo++};
 // Quien nunca unió nada empieza con una mitad puesta. Quien saltó una, también
 const AYUDA=[0,['Esta frase une dos acciones. La primera ya está pegada y termina en «て» o «で». Arma la que viene después.','Las dos las hace el mismo personaje. Nómbralo una sola vez, al principio.'],['Ahora ya está pegado el final. Arma la primera acción y termínala en «て» o «で».']];
 function unida(){const n=nUn(),t=unidas().length,hay=w=>S.w.includes(w),dic=Object.keys(S.ph).filter(k=>k.includes(COMA)).slice(-4).map(k=>k.split(COMA).map(q=>q.split('|'))),P=palabrasCU(),x=Math.random(),f=n<4||x<.5?6:x<.75?8:x<.9?0:2,pg=saltos?1:t===0?1:t===1?2:0,L=[];

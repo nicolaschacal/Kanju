@@ -35,6 +35,7 @@ fuego:[
  {w:'そば',c:'l',es:'al lado',parte:5},
  {w:'みんな',c:'l',es:'todos',parte:8}],
 agua:[
+
  {w:'つめたい',kj:'冷たい',c:'a',na:0,es_m:'frío',es_f:'fría',ser:'está',de:['みず','あめ','ごはん','かわ','うみ','さら'],parte:1},
  {w:'なにも',kj:'何も',c:'l',es:'nada',parte:1},
  {w:'どこ',c:'l',es:'dónde',parte:1},
@@ -87,6 +88,7 @@ nieve:[
  {w:'かす',kj:'貸す',c:'v',grupo:1,es:'prestar',pres:'presta',pas:'prestó',ger:'prestando',rige:'を',sujetos:['あめ','ひ','ゆき','ねこ'],objetos:['くも','コップ','なまえ'],efecto:'da',parte:7,le:1},
  {w:'まだ',c:'l',es:'todavía',parte:7}],
 perro:[
+
  {w:'いぬ',kj:'犬',c:'n',es:'perro',g:'m',ind:'un perro',tipo:'ser',parte:1},
  {w:'ろくじ',kj:'六時',c:'n',es:'seis',g:'f',ind:'las seis',tipo:'hora',parte:1,art:'las'},
  {w:'しっぽ',c:'n',es:'cola',g:'f',ind:'una cola',tipo:'ser',parte:1},
@@ -155,6 +157,7 @@ foto:[
  {w:'おとうさん',kj:'お父さん',c:'l',es:'papá (al llamarlo, o el de otro)',parte:5},
  {w:'すき',kj:'好き',c:'a',na:1,es_m:'querido',es_f:'querida',ser:'es',de:[],parte:6,sube:1,nm:'gustar'}],
 tienda:[
+
  {w:'みせ',kj:'店',c:'n',es:'tienda',g:'f',ind:'una tienda',tipo:'lugar',parte:1},
  {w:'りんご',c:'n',es:'manzana',g:'f',ind:'una manzana',tipo:'comida',parte:1},
  {w:'うる',kj:'売る',c:'v',grupo:1,es:'vender',pres:'vende',pas:'vendió',ger:'vendiendo',rige:'を',sujetos:['みせ'],objetos:['りんご','あれ','かばん','たまご','さいふ'],efecto:'da',parte:1},
@@ -228,13 +231,13 @@ plato:[
  {w:'けす',kj:'消す',c:'v',grupo:1,es:'apagar',pres:'apaga',pas:'apagó',ger:'apagando',rige:'を',sujetos:['いぬ','ねこ','ちち'],objetos:['でんき'],efecto:'apaga',parte:7}],
 ropa:[
  {w:'\u2060ふく',kj:'服',c:'n',es:'ropa',g:'f',ind:'ropa',tipo:'cosa',parte:1,num:'s'},
- {w:'くろい',kj:'黒い',c:'a',na:0,es_m:'negro',es_f:'negra',ser:'es',de:['\u2060ふく','ねこ'],parte:1},
+ {w:'くろい',kj:'黒い',c:'a',na:0,es_m:'negro',es_f:'negra',ser:'es',de:['\u2060ふく','ねこ','セーター'],parte:1},
  {w:'すずしい',kj:'涼しい',c:'a',na:0,es_m:'fresco',es_f:'fresca',ser:'está',de:['にわ'],parte:1,nm:'fresco (clima)'},
  {w:'あき',kj:'秋',c:'l',es:'otoño',parte:1},
  {w:'くもり',kj:'曇り',c:'l',es:'nublado',parte:1},
  {w:'ね',c:'l',es:'¿no?, ¿verdad? (al final de la frase)',parte:1},
  {w:'よ',c:'l',es:'te aviso, te cuento (al final de la frase; se traduce con ¡…!)',parte:1},
- {w:'きる',kj:'着る',c:'v',grupo:2,es:'ponerse (ropa)',pres:'se pone',pas:'se puso',ger:'poniéndose',rige:'を',sujetos:['木','\u2060ふく','ねこ'],objetos:['\u2060ふく','木','セーター'],efecto:'otro',parte:2,est:'lleva puesto',nm:'ponerse (en el cuerpo)'},
+ {w:'きる',kj:'着る',c:'v',grupo:2,es:'ponerse (ropa)',pres:'se pone',pas:'se puso',ger:'poniéndose',rige:'を',sujetos:['木','\u2060ふく','ねこ'],objetos:['\u2060ふく','木','セーター','シャツ'],efecto:'otro',parte:2,est:'lleva puesto',nm:'ponerse (en el cuerpo)'},
  {w:'ボタン',c:'n',es:'botón',g:'m',ind:'botones',tipo:'cosa',parte:2},
  {w:'ぼうし',kj:'帽子',c:'n',es:'sombrero',g:'m',ind:'un sombrero',tipo:'cosa',parte:3,num:'s'},
  {w:'かぶる',kj:'被る',c:'v',grupo:1,es:'ponerse (en la cabeza)',pres:'se pone',pas:'se puso',ger:'poniéndose',rige:'を',sujetos:['木','ひと'],objetos:['ぼうし'],efecto:'otro',parte:3,est:'lleva puesto',txt:'かぶる',nm:'ponerse (en la cabeza)'},
@@ -261,6 +264,7 @@ ropa:[
  {w:'はれる',kj:'晴れる',c:'l',es:'despejarse',parte:4},
  {w:'くろ',kj:'黒',c:'l',es:'negro (el color)',parte:2}],
 mapa:[
+
  {w:'ちず',kj:'地図',c:'n',es:'mapa',g:'m',ind:'un mapa',tipo:'cosa',parte:1},
  {w:'かいもの',kj:'買い物',c:'n',es:'compras',g:'f',ind:'compras',tipo:'lugar',parte:1,art:'las'},
  {w:'でかける',kj:'出かける',c:'v',grupo:2,es:'salir de casa',pres:'sale de casa',pas:'salió de casa',ger:'saliendo de casa',sujetos:['あに','はは'],objetos:[],efecto:'mueve',parte:1,est:'está afuera',nm:'salir (de casa)'},
@@ -336,6 +340,7 @@ libro:[
  {w:'みぎ',kj:'右',c:'n',es:'derecha',g:'f',ind:'derecha',tipo:'lugar',parte:7,sube:1},
  {w:'もんだい',kj:'問題',c:'l',es:'problema, ejercicio',parte:7}],
 voz:[
+
  {w:'こえ',kj:'声',c:'n',es:'voz',g:'f',ind:'una voz',tipo:'ser',parte:1},
  {w:'がいこく',kj:'外国',c:'n',es:'país extranjero',g:'m',ind:'un país extranjero',tipo:'lugar',parte:1,nm:'el extranjero'},
  {w:'りゅうがくせい',kj:'留学生',c:'n',es:'estudiante extranjero',g:'m',ind:'un estudiante extranjero',tipo:'ser',parte:1,nm:'estudiante extranjero'},
@@ -391,7 +396,19 @@ semana:[
  {w:'まいしゅう',kj:'毎週',c:'l',es:'todas las semanas',parte:4},
  {w:'ひる',kj:'昼',c:'l',es:'mediodía',parte:6},
  {w:'いちにち',kj:'一日',c:'l',es:'un día, un día entero',parte:7},
- {w:'らいしゅう',kj:'来週',c:'l',es:'la semana que viene',parte:7}]};
+ {w:'らいしゅう',kj:'来週',c:'l',es:'la semana que viene',parte:7}],
+// Se leían desde antes; estas entradas las llevan al muro. Van al final para no cambiar el color de las demás
+muro:[
+ {w:'なる',c:'v',grupo:1,es:'volverse',pres:'se vuelve',pas:'se volvió',ger:'volviéndose',sujetos:['みず','火','木','ねこ','さかな','ほのお','くも','うみ','かわ','いえ','にわ','もり','やま','だいどころ','はな','でんき','みち','いぬ','しっぽ','だれか','ちち','はは','あに','いもうと','こ','ひと','しゃしん','みせ','さら','て','おちゃ','しょくどう','\u2060ふく','くつ','まち','ちず','ほん','ゆき','がっこう','きょうしつ','こえ','としょかん','かお','ごはん','ばんごはん','あかり','つき','ひ'],objetos:[],efecto:'otro',parte:3,sube:1},
+ {w:'まだ',c:'d',es:'todavía',parte:4,sube:1},
+ {w:'もう',c:'d',es:'ya',parte:8,sube:1},
+ {w:'だれも',kj:'誰も',c:'n',es:'nadie',g:'m',ind:'nadie',tipo:'nada',parte:7,sube:1,art:''},
+ {w:'なにも',kj:'何も',c:'n',es:'nada',g:'m',ind:'nada',tipo:'nada',parte:8,sube:1,art:''},
+ {w:'ましょう',c:'x',es:'hagámoslo',nm:'hagámoslo',parte:2},
+ {w:'いつ',c:'d',es:'cuándo',parte:5,sube:1},
+ {w:'どこ',c:'n',es:'dónde',g:'m',ind:'dónde',tipo:'lugar',parte:5,sube:1,art:''},
+ {w:'なに',kj:'何',c:'n',es:'qué',g:'m',ind:'qué',tipo:'nada',parte:5,sube:1,art:''},
+ {w:'だれ',kj:'誰',c:'n',es:'quién',g:'m',ind:'quién',tipo:'ser',parte:5,sube:1,art:''}]};
 // Formas que solo salen al leer: [kanji, qué dice]
 const FOR={'こない':{kj:'来ない',es:'no viene'},
  'ねない':{kj:'寝ない',es:'no duerme'},

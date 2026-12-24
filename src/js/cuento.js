@@ -7,13 +7,13 @@ const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat());
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
 const parte=()=>CU.pts[S.p],enHilo=()=>S.p<NP&&(S.p>0||!!CU.muro);
 const EXT={ひとり:'solo',だ:'es, está',でも:'pero',もう:'ya',じゃない:'no es, no está',こない:'no viene',ちいさくない:'no es pequeño',そして:'y entonces',きのう:'ayer',みんな:'todos',また:'otra vez',よる:'de noche',あさ:'a la mañana',いつも:'siempre',そこ:'ahí',まだ:'todavía',おひさま:'el sol, con cariño',あります:'hay, con cortesía',じゃないです:'no es, no está, con cortesía'};
-Object.values(TAB).forEach(q=>{if(q.c==='l')EXT[q.w]=q.es});Object.entries(FOR).forEach(([w,q])=>{if(!EXT[w]&&(!TAB[w]||TAB[w].c==='l'))EXT[w]=q.es});
+Object.values(PAL).flat().forEach(q=>{if(q.c==='l')EXT[q.w]=q.es});Object.entries(FOR).forEach(([w,q])=>{if(!EXT[w]&&(!TAB[w]||TAB[w].c==='l'))EXT[w]=q.es});
 const indef={火:'un fuego',ほのお:'una llama',木:'un árbol',ねこ:'un gato',さかな:'un pescado',みず:'agua',あめ:'lluvia',ゆき:'nieve',ごはん:'comida',いえ:'una casa',にわ:'un jardín',でんしゃ:'un tren',はやし:'una arboleda',もり:'un bosque',やま:'una montaña',つき:'una luna',ひ:'un sol',あかり:'una luz'};
 Object.values(TAB).forEach(q=>{if(q.c==='n')indef[q.w]=q.ind});
 const lluvia={木:'árboles',ねこ:'gatos',さかな:'pescados',みず:'agua',ごはん:'comida'};
 // Qué toca ahora: el momento del cuento, si ya practicaste, o una frase libre
 const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
-const sobre=()=>{if(!enHilo())return null;const s=parte().s||[];for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return null};
+const sobre=()=>{if(!enHilo())return null;const s=parte().s||[];for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return deben()};
 const visto=()=>S.p+'.'+S.b;
 async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Fude'?150:q==='Hi'||q==='Honoo'?190:260)}
 async function avanza(b){const id=run;busy=1;S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
@@ -100,10 +100,9 @@ function estante(){const e=pan('#FFF1CF','#17130F');e.innerHTML=`<header><h1 cla
 // ---------- Diario ----------
 const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)).map(q=>q.w);
 const ZK=[['Yokai',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n').filter(w=>KIN[w]),'すき']],['Verbos',['たべる','のむ','ねる','いく','つくる','みる',...deT('v').filter(w=>KIN[w])]]];
-const KT=[['Nombres',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n')]],['Verbos',['ある','いる','くる','いく','たべる','のむ','ねる','ふる','つくる','のぼる','ゆれる','おちる','みる','とける',...deT('v','x')]],['Adjetivos',['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい',...deT('a')]],['Adverbios',['もう','とても','ゆっくり','はやく',...deT('d')]],['Para leer',['でも','ひとり','そして','きのう','みんな','いつも','また','そこ','よる','おひさま','あさ','まだ',...deT('l')]]];
+const KT=[['Nombres',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n')]],['Verbos',['ある','いる','くる','いく','たべる','のむ','ねる','ふる','つくる','のぼる','ゆれる','おちる','みる','とける',...deT('v','x')]],['Adjetivos',['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい',...deT('a')]],['Adverbios',['とても','ゆっくり','はやく',...deT('d')]],['Para leer',['でも','ひとり','そして','きのう','みんな','いつも','また','そこ','よる','おひさま','あさ',...deT('l')]]];
 // El mismo sticker y el mismo papelito del muro; al pintarla, el sticker pasa a su kanji
-function ficha1(w){if(PA[w])return chip(w,1);const b=document.createElement('button'),n=S.u[w]||0;b.lang='ja';if(w==='もう'){b.className='pap po adv';b.style.setProperty('--p','#FFD9A0');b.innerHTML='<b>もう</b><span lang="es">ya</span>';return b}
-  if(!wk(w)&&WD[w])return chip(w,1);b.className='stk po'+(n>=6?' holo':'');b.style.setProperty('--c',WD[w]?.[1]||'#7A6A55');b.append(wk(w)?escr(w,1):w);const s=document.createElement('span');s.textContent=wk(w)?leeK(w):EXT[w];b.append(s);return b}
+function ficha1(w){if(PA[w])return chip(w,1);const b=document.createElement('button'),n=S.u[w]||0;b.lang='ja';  if(!wk(w)&&WD[w])return chip(w,1);b.className='stk po'+(n>=6?' holo':'');b.style.setProperty('--c',WD[w]?.[1]||'#7A6A55');b.append(wk(w)?escr(w,1):w);const s=document.createElement('span');s.textContent=wk(w)?leeK(w):EXT[w];b.append(s);return b}
 // Cuánto falta para pintar una palabra (0: ya se puede; null: no tiene kanji que pintar o ya despertó)
 const falta=w=>wk(w)||!KIN[w]||PA[w]&&!PA[w][0]?null:Math.max(0,(VS[w]||ADV[w]?2:3)-(S.u[w]||0));
 // Quién era cada uno antes de que lo escribieras
@@ -128,7 +127,7 @@ function diario(tab=0){document.querySelector('.dia')?.remove();const e=pan('#2C
     if(S.les.length){h2('Lo que notaste',S.les.length);const R=box('regs');LES.filter(x=>S.les.includes(x.id)).forEach(x=>btn(R,x.n,()=>leccion(x,1),''))}
     const us=new Set([...Object.keys(S.u).filter(w=>S.u[w]>0),...(S.mx?['き']:[]),...leidas(),...g].join('').normalize('NFD').replace(/[\u3099\u309a]/g,''));if(S.mx)['が','は'].forEach(()=>0);const cs=[...HIR];h2('Hiragana',`${cs.filter(c=>us.has(c)).length} de 46`);const H=box('hi');cs.forEach(c=>{if(c===' ')return H.append(document.createElement('s'));const b=document.createElement('button');b.className='po'+(us.has(c)?' y':'');b.lang='ja';b.textContent=c;b.onclick=()=>{speak(c);di(c,roma(c))};H.append(b)});
     const to=[...unidas(),...fr];h2('Tus frases',to.length);const U=box('frs');to.slice(0,40).forEach(m=>U.append(fila(m)));if(!to.length)U.innerHTML='<p>Todavía ninguna. La primera te espera en el muro.</p>'}
-  const fila=(m,hl)=>{const b=document.createElement('button');b.className='fr';b.innerHTML=`<b class="po" lang="ja">${frase(m,hl&&((i,T)=>hl(m,i,T)))}</b><em></em>`;b.lastChild.textContent=es(m);b.onclick=()=>speak((m.une||[m]).map(q=>q.t.map((w,i,T)=>w==='は'?'わ':kana2(w,i===T.length-1?q.f:-1)).join('')).join('、'));return b};
+  const fila=(m,hl)=>{const b=document.createElement('button');b.className='fr';b.innerHTML=`<b class="po" lang="ja">${frase(m,hl&&((i,T)=>hl(m,i,T)))}</b><em></em>`;b.lastChild.textContent=es(m);b.onclick=()=>speak((m.une||[m]).map(q=>decir(q.t,q.f,!!q.nb)).join((m.une&&juntaDe(m)===PERO?'が':'')+'、'));return b};
   // La ficha de una palabra: quién es, qué era y lo que dijeron juntos. Si no despertó, cómo despertarla
   function quien(w){const f=falta(w),ya=wk(w),c=WD[w]?.[1]||'#7A6A55',l=pan(c,'#FFF8E6'),si=WD[w]?.[0]||EXT[w],yo=ya&&!PA[w];l.classList.add('qn');son('toca');
     l.innerHTML=`<header><button class="xx" aria-label="Volver">${EQ}</button></header><main><button class="cr1" aria-label="Escuchar"></button><h1 class="po" lang="ja"></h1><p class="si"></p><p class="vi"></p><div class="fs"></div></main>`;cierra(l);const q=s=>l.querySelector(s),C=q('.cr1'),leer=()=>{speak(leeK(w));if(yo){again(C,'hop',1150);again(C,'talk',900)}};
@@ -166,4 +165,6 @@ function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORD
 if(TODO)abreTodo();carga();
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática
-Object.values(CUENTOS).forEach(c=>[...c.pts,{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));
+Object.values(CUENTOS).forEach(c=>[...c.pts,{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
+// Pedidos que ya no están en los cuentos, pero siguen en el diario de quien los armó
+Object.entries({'いる|こ||しゃしん|6||こ:ちいさい':'En la foto hay un niño pequeño, con cortesía','くる|ひと|||3':'La gente no vino','あらう|ねこ|て|':'El gato se lava las manos','かぞえる|さら|コップ||10':'El plato está contando los vasos','でる|いぬ||||||||k=しょくどう':'El perro sale del comedor','あたたかい|セーター||':'El suéter es abrigado',['でる|'+MARCA+'ふく||||||||k=にわ']:'La ropa sale del jardín','かく|はな|さくぶん||10':'La flor está escribiendo una redacción','つくる|はな|しつもん|':'La flor prepara una pregunta'}).forEach(([k,t])=>{ESK[k]??=t});

@@ -691,16 +691,26 @@
        ]
       },
       {
-       "v": "まつ",
-       "s": "こえ",
-       "con": "は",
-       "o": "しつもん",
-       "f": 1,
+       "une": [
+        {
+         "v": "こたえる",
+         "s": "こえ",
+         "con": "は"
+        },
+        {
+         "v": "まつ",
+         "s": "こえ",
+         "o": "しつもん",
+         "f": 1
+        }
+       ],
+       "pegada": 1,
        "ini": [
         "Este «が» no es el pegamento. Va al final de una frase entera y quiere decir «pero».",
+        "Lo que va delante no cambia a «て»: queda en su forma de siempre. Hoy ya está puesto: arma lo que sigue.",
         "しつれいですが es «disculpe, pero…». Abre una pregunta delicada."
        ],
-       "es": "La voz no espera la pregunta",
+       "es": "La voz responde, pero no espera la pregunta",
        "dice": [
         "La voz",
         "Es que ya la oí. La oí mañana."
@@ -762,12 +772,22 @@
      },
      "b": [
       {
-       "v": "かく",
-       "s": "はな",
-       "con": "は",
-       "o": "さくぶん",
-       "f": 10,
-       "es": "La flor está escribiendo una redacción",
+       "une": [
+        {
+         "v": "よむ",
+         "s": "はな",
+         "con": "は",
+         "o": "ほん",
+         "f": 20
+        },
+        {
+         "v": "かく",
+         "s": "はな",
+         "o": "さくぶん",
+         "f": 10
+        }
+       ],
+       "es": "La flor lee un libro y está escribiendo una redacción",
        "dice": [
         "La flor",
         "Tema: «Mi nueva casa». Puse que es tranquila. Lo voy a tachar."
@@ -833,31 +853,52 @@
     {
      "t": "Las preguntas",
      "sobres": {
+      "0": [
+       "いつ",
+       "どこ",
+       "なに",
+       "だれ"
+      ],
       "2": [
        "いみ"
       ]
      },
      "b": [
       {
-       "v": "つかう",
-       "s": "はな",
-       "con": "は",
-       "o": "じしょ",
-       "es": "La flor usa el diccionario",
+       "v": "くる",
+       "a": "いつ",
+       "sin": 1,
+       "f": 6,
+       "ka": 1,
+       "ini": [
+        "Cuatro palabras para preguntar: いつ, cuándo; どこ, dónde; なに, qué; だれ, quién. Con cualquiera de ellas, aquí cierras con «か».",
+        "Aquí «いつ» va sola, sin pegamento. Las otras llevan el que les toca por su lugar en la frase."
+       ],
+       "es": "¿Cuándo viene?",
        "dice": [
         "La flor",
-        "Busco «cuándo». Me manda a ver «quién». Prefiero no ver «quién»."
+        "Busco «cuándo» en el diccionario. Me manda a ver «quién». Prefiero no ver «quién»."
        ]
       },
       {
-       "v": "つくる",
-       "s": "はな",
-       "con": "は",
-       "o": "しつもん",
+       "une": [
+        {
+         "v": "つかう",
+         "s": "はな",
+         "con": "は",
+         "o": "じしょ",
+         "f": 20
+        },
+        {
+         "v": "つくる",
+         "s": "はな",
+         "o": "しつもん"
+        }
+       ],
        "ini": [
         "«なぜ» y «どうして» preguntan lo mismo: por qué. «なぜ» suena más a libro."
        ],
-       "es": "La flor prepara una pregunta",
+       "es": "La flor usa el diccionario y prepara una pregunta",
        "dice": [
         "La flor",
         "Es como un rompecabezas. Encaja. …Qué mal, encaja."
@@ -916,14 +957,24 @@
      },
      "b": [
       {
-       "v": "しめる",
-       "s": "はな",
-       "con": "は",
-       "o": "まど",
-       "es": "La flor cierra la ventana",
+       "une": [
+        {
+         "v": "しめる",
+         "s": "はな",
+         "con": "は",
+         "o": "まど",
+         "f": 20
+        },
+        {
+         "v": "みる",
+         "s": "はな",
+         "o": "ノート"
+        }
+       ],
+       "es": "La flor cierra la ventana y mira el cuaderno",
        "dice": [
         "La flor",
-        "Tengo dos hojas. Con una cierro y con la otra me tapo."
+        "Tengo dos hojas. Con una cierro. Con la otra paso las del cuaderno."
        ]
       },
       {

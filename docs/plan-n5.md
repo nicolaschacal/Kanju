@@ -90,12 +90,12 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 
 | Cuento | Tema | Gramática nueva (máx. 3) | Campo léxico | Palabras |
 |---|---|---|---|---|
-| 8 | La montaña donde faltaba un plato | てください; て y くて para encadenar; contar hasta diez (y か, en una línea) | comida, mesa, fórmulas del comedor | 35 |
+| 8 | La montaña donde faltaba un plato | てください; て y くて para encadenar; contar hasta diez (y か, en una línea y un pedido del muro) | comida, mesa, fórmulas del comedor | 35 |
 | 9 | La ropa que buscaba a quién ponerse | ている para la ropa puesta; まい, contar cosas planas; ね y よ | clima, ropa, colores | 29 |
-| 10 | El mapa que invitaba | ませんか y ましょう (solo lectura); の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 32 |
-| 11 | El libro que siempre decía por qué | てもいい; ないで ください (solo lectura); から, porque (solo lectura) | clase, útiles, números | 39 |
-| 12 | La voz que contestaba primero | los interrogativos; と いいます y という; が, pero (todo en la lectura) | idiomas, países, preguntas | 41 |
-| 13 | La semana sin domingo | 〜て、… : dos acciones de la misma persona en una frase, también en el muro; に con el día de la semana | los siete días, la semana, el trabajo | 20 |
+| 10 | El mapa que invitaba | ませんか y ましょう, también en el muro; の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 32 |
+| 11 | El libro que siempre decía por qué | てもいい; ないで ください y から, porque, también en el muro | clase, útiles, números | 39 |
+| 12 | La voz que contestaba primero | los interrogativos y が, pero, también en el muro; と いいます y という (solo lectura) | idiomas, países, preguntas | 41 |
+| 13 | La semana sin domingo | に con el día de la semana; repaso de 〜て、… (dos acciones de la misma persona en una frase), que el muro arma desde el 8 | los siete días, la semana, el trabajo | 20 |
 | 14 | El cuerpo | が いたい; てはいけない; ほうが いい | cuerpo, salud, baño | 40 |
 | 15 | La habitación de más | あく y あける (solo / alguien lo hace); まだ 〜ていない; や, など | casa, objetos de la casa | 40 |
 | 16 | La canción | verbo delante del nombre (うたう ひと); の が すき, じょうず; できる | ocio, gustos | 40 |
@@ -107,7 +107,7 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 
 El título y la premisa del 14 al 21 son provisorios: cada encargo los decide.
 
-El 13 bajó a 20 palabras nuevas para dar lugar a la primera frase unida y al repaso. Quedaron 23 palabras de su lista sin cuento (las fechas, los meses, じかん, あと, おととい, あさって, しゅうかん y ねん): en el CSV tienen la columna `cuento` vacía. まえに y てから también esperan uno.
+El 13 bajó a 20 palabras nuevas para dar lugar a las frases unidas y al repaso. Quedaron 23 palabras de su lista sin cuento (las fechas, los meses, じかん, あと, おととい, あさって, しゅうかん y ねん): en el CSV tienen la columna `cuento` vacía. まえに y てから también esperan uno.
 
 ### Para tener en cuenta
 1. **El 9 repite palabras del 8:** al menos いいえ, おねがいします, パン y ならべる. Además retoma los platos con まい (さらを いちまい), que es como se cuentan de verdad. Los números que haga falta van con su traducción; se enseñan en el 11.

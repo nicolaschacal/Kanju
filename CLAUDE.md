@@ -18,7 +18,12 @@
 - Dos palabras que suenan igual (ふく soplar, ふく ropa) son dos claves. En los datos la segunda lleva un número (`ふく2`); en el código, una marca invisible delante (`MARCA`, en `nucleo.js`). El jugador ve solo el sonido.
 - Una prenda plural (`num:'p'`) concuerda sola: «los zapatos son amarillos». El estado de un verbo de ropa va en `est` («lleva puesto»).
 - Un lugar se dibuja como lugar (banco, comisaría: edificios) y un verbo con algo que lo diga solo (buscar: una lupa). Si hay que explicarlo, no sirve.
-- Frases unidas en el muro (desde el cuento 13): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
+- Frases unidas en el muro (desde el cuento 8): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
 - Práctica libre: quien terminó un cuento con frases unidas también las recibe ahí. Salen de `src/js/uniones.js`, una lista escrita y revisada (primera mitad, segunda, quién): dos acciones al azar no siempre tienen sentido juntas. Una de cada tres pedidos; con seis armadas, una de cada dos, nunca dos seguidas.
+- Lo que un cuento enseña al leer se arma en su muro (regla del dueño). Lo nuevo sale en los pedidos del cuento, en las frases libres del camino y en «Jugar libre», nunca antes del cuento que lo estrena: `TEMA` y `sabe()` en `uniones.js`; las frases, en `nuevas.js`.
+- Piezas que solo aparecen si Fude las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
+- Las uniones con «が» llevan la primera mitad en su forma de siempre; con «て» o «くて», `f:20`.
+- Un pedido reemplazado ocupa el mismo lugar del que sale: el avance guardado apunta a posiciones.
+- Solo para leer, a propósito: ね, よ, そして, それから, という delante de un nombre, かな, どう y どんな.
 - Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.

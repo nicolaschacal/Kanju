@@ -635,12 +635,21 @@
        ]
       },
       {
-       "v": "すわる",
-       "s": "ゆき",
-       "con": "は",
-       "d": "いす",
-       "nuevo": "ゆきは いすに すわって もいい = La nieve puede sentarse en la silla",
-       "es": "La nieve se sienta en la silla",
+       "une": [
+        {
+         "v": "はいる",
+         "s": "ゆき",
+         "con": "は",
+         "d": "きょうしつ",
+         "f": 20
+        },
+        {
+         "v": "すわる",
+         "s": "ゆき",
+         "d": "いす"
+        }
+       ],
+       "es": "La nieve entra al aula y se sienta en la silla",
        "dice": [
         "Yuki",
         "Primera fila. La silla estaba tibia. A mí no me gusta lo tibio."
@@ -654,7 +663,7 @@
        "f": 1,
        "ini": [
         "Para pedir que algo no se haga: la acción con ない, después で, y al final «ください».",
-        "つけないで ください: no la prenda, por favor. En el muro no va."
+        "つけないで ください: no la prenda, por favor. Hoy solo lo lees."
        ],
        "es": "La nieve no prende la luz",
        "dice": [
@@ -665,13 +674,15 @@
       {
        "v": "ねる",
        "s": "がくせい",
-       "f": 10,
+       "f": 12,
+       "kara": 1,
+       "antes": "どうして ですか|¿Por qué?",
        "ini": [
-        "Detrás de una razón, «から» es «porque»: ねて いますから, porque están durmiendo. En español va delante.",
-        "Suena igual que «desde». Detrás de un lugar o una hora suele ser «desde»; detrás de una frase entera, «porque».",
-        "Si va todo en una frase, la razón va primero: さむいですから、かえります. Tengo frío, por eso me voy."
+        "Detrás de una razón, «から» es «porque»: くらいですから, porque está oscuro. En español va delante.",
+        "Suena igual que «desde», pero en el muro es otra ficha. «Desde» suele ir detrás de un lugar o una hora; «porque», detrás de una frase entera.",
+        "Hoy armas solo la razón: la acción en «ます» y, detrás, «から». La pregunta ya está puesta arriba."
        ],
-       "es": "El estudiante está durmiendo",
+       "es": "Porque los estudiantes están durmiendo, con cortesía",
        "dice": [
         "El libro",
         "No haga ruido. Anoche estudiaron mucho. Anoche, y las otras noches."
@@ -791,8 +802,11 @@
        "s": "ゆき",
        "con": "は",
        "o": "えんぴつ",
-       "f": 1,
-       "es": "La nieve no usa el lápiz",
+       "f": 22,
+       "ini": [
+        "Hoy lo pides tú. Toca la terminación y elige «ないで»: fila «Y sigue…», columna No. Detrás va «ください»."
+       ],
+       "es": "Nieve, no uses el lápiz, por favor",
        "dice": [
         "Yuki",
         "Lo dejé donde estaba. Estaba escribiendo solo. No quise interrumpir."
@@ -1060,14 +1074,24 @@
        ]
       },
       {
-       "v": "かりる",
-       "s": "がくせい",
-       "o": "なまえ",
+       "une": [
+        {
+         "v": "たつ",
+         "s": "がくせい",
+         "con": "は",
+         "f": 20
+        },
+        {
+         "v": "かりる",
+         "s": "がくせい",
+         "o": "なまえ"
+        }
+       ],
        "ini": [
         "かりる es tomar algo prestado. かす, del otro lado, es prestar.",
         "De quién lo tomas va con «に»: ゆきに かりる, tomarlo prestado de la nieve."
        ],
-       "es": "El estudiante toma prestado el nombre",
+       "es": "El estudiante se pone de pie y toma prestado el nombre",
        "dice": [
         "El estudiante",
         "Es solo por una noche. Lo cuido. No lo doblo."
@@ -1181,14 +1205,18 @@
        ]
       },
       {
-       "v": "でる",
-       "s": "ゆき",
-       "de": "がっこう",
-       "nuevo": "ゆきは いえに かえって もいい = La nieve puede volver a casa",
-       "es": "La nieve sale de la escuela",
+       "v": "かえる",
+       "d": "いえ",
+       "sin": 1,
+       "f": 23,
+       "ka": 1,
+       "ini": [
+        "Ahora el permiso lo pides tú. Pega «もいい», toca su ＋ para que diga «です» y cierra con «か». Quién lo pide no se dice."
+       ],
+       "es": "¿Puedo volver a casa?",
        "dice": [
         "Fude",
-        "Una nieve sale de la escuela. Es todo lo que puedo decir sin mentir."
+        "Una de las dos puede volver. El libro no dijo cuál."
        ]
       }
      ],
@@ -1216,10 +1244,21 @@
      "sobres": {},
      "b": [
       {
-       "v": "かえる",
-       "s": "ゆき",
-       "d": "いえ",
-       "es": "La nieve vuelve a casa",
+       "une": [
+        {
+         "v": "でる",
+         "s": "ゆき",
+         "con": "は",
+         "de": "がっこう",
+         "f": 20
+        },
+        {
+         "v": "かえる",
+         "s": "ゆき",
+         "d": "いえ"
+        }
+       ],
+       "es": "La nieve sale de la escuela y vuelve a casa",
        "dice": [
         "Hi",
         "¡POR FIN! ¡¿QUÉ HORAS SON ESTAS?! …¿Tienes frío? Bien. Eso está bien."
