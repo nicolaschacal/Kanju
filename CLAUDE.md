@@ -10,3 +10,4 @@
 - Antes de subir: `npm run build && npm test`.
 - Palabras nuevas: se agregan en `src/js/historias/0-palabras.js` (tabla); `src/js/palabras.js` las conjuga y las traduce. Sin dibujo aprobado salen como sticker de texto y no se pintan.
 - El rumbo es el N5: `docs/plan-n5.md` y `docs/n5-palabras.csv` dicen qué trae cada cuento. Meta por cuento: 32 a 40 palabras, 16 a 22 en el muro.
+- Los dibujos parten de yokai del folclore (kappa, umibōzu, tsukumogami…): un ojo, colmillos, lengua, fuegos fatuos. Nada de mascotas tiernas. Los verbos son objetos que cobraron vida y se registran con `verbo(kanji, dibujo)`, que arma solo sus diez gestos.

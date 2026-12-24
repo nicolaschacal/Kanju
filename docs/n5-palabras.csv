@@ -110,7 +110,6 @@ kana,kanji,español,cuento
 かす,貸す,prestar,4
 まだ,,todavía,4
 いぬ,犬,perro,5
-めがね,眼鏡,anteojos,5
 とけい,時計,reloj,5
 いま,今,ahora,5
 じ,時,hora (en punto),5
@@ -118,11 +117,9 @@ kana,kanji,español,cuento
 はん,半,y media,5
 ごぜん,午前,de la mañana,5
 ごご,午後,de la tarde,5
-ひる,昼,mediodía,5
 ひるごはん,昼ご飯,almuerzo,5
 あさごはん,朝ご飯,desayuno,5
 ばんごはん,晩ご飯,cena,5
-ばん,晩,noche,5
 ゆうがた,夕方,atardecer,5
 いち,一,uno,5
 に,二,dos,5
@@ -137,59 +134,64 @@ kana,kanji,español,cuento
 きゅう,九,nueve,5
 く,九,nueve (otra lectura),5
 じゅう,十,diez,5
-れい,零,cero,5
-ゼロ,,cero,5
-あびる,浴びる,darse (una ducha),5
-シャワー,,ducha,5
 はじまる,始まる,empezar,5
 おわる,終わる,terminar,5
 じかん,時間,"hora, tiempo",5
 まいあさ,毎朝,todas las mañanas,5
 まいにち,毎日,todos los días,5
 ごろ,,a eso de,5
-はやい,早い,temprano,5
 おそい,遅い,"tarde, lento",5
-もういちど,もう一度,una vez más,5
+おなか,お腹,barriga,5
+みち,道,camino,5
+まえ,前,"adelante, antes",5
+あるく,歩く,caminar,5
+とまる,止まる,detenerse,5
+やすむ,休む,"descansar, faltar",5
+どうして,,por qué,5
+ちょっと,,"un poco, un momento",5
+いちにち,一日,un día,5
+だいじょうぶ,大丈夫,está bien,5
+いそがしい,忙しい,ocupado,5
+なく,鳴く,"cantar, maullar",5
+つく,着く,llegar,5
+いそぐ,急ぐ,apurarse,5
+あと,後,después,5
+もういちど,もう一度,una vez más,6
 ひと,人,persona,6
-おとこ,男,hombre,6
 おんな,女,mujer,6
 おとこのこ,男の子,niño,6
-おんなのこ,女の子,niña,6
 こども,子供,"niño, hijo",6
-おとな,大人,adulto,6
 ちち,父,mi padre,6
 はは,母,mi madre,6
 おとうさん,お父さん,padre,6
 おかあさん,お母さん,madre,6
 あに,兄,mi hermano mayor,6
-あね,姉,mi hermana mayor,6
-おにいさん,お兄さん,hermano mayor,6
-おねえさん,お姉さん,hermana mayor,6
-おとうと,弟,hermano menor,6
 いもうと,妹,hermana menor,6
-きょうだい,兄弟,hermanos,6
-りょうしん,両親,padres,6
 おじいさん,お祖父さん,abuelo,6
-おばあさん,お祖母さん,abuela,6
-おじさん,伯父さん,"tío, señor",6
-おばさん,伯母さん,"tía, señora",6
-おくさん,奥さん,esposa (de otro),6
 わたし,私,yo,6
-ぼく,僕,yo (masculino),6
-あなた,,tú,6
 しゃしん,写真,foto,6
 カメラ,,cámara,6
 とる,撮る,sacar (una foto),6
 わかい,若い,joven,6
 かわいい,,"tierno, lindo",6
-けっこん,結婚,matrimonio,6
-すむ,住む,vivir (en un lugar),6
-さい,歳,años (edad),6
-はたち,二十歳,veinte años,6
 ふたり,二人,dos personas,6
-みなさん,皆さん,todos ustedes,6
 じぶん,自分,uno mismo,6
 なまえ,名前,nombre,6
+みぎ,右,derecha,6
+ひだり,左,izquierda,6
+うしろ,後ろ,atrás,6
+となり,隣,"al lado, vecino",6
+いす,椅子,silla,6
+すわる,座る,sentarse,6
+たつ,立つ,ponerse de pie,6
+だれか,誰か,alguien,6
+よぶ,呼ぶ,llamar,6
+かお,顔,cara,6
+もつ,持つ,"sostener, tener",6
+みせる,見せる,mostrar,6
+ならぶ,並ぶ,hacer fila,6
+れい,零,cero,7
+ゼロ,,cero,7
 みせ,店,tienda,7
 かう,買う,comprar,7
 うる,売る,vender,7
@@ -268,7 +270,6 @@ kana,kanji,español,cuento
 しょくどう,食堂,comedor,8
 きっさてん,喫茶店,cafetería,8
 りょうり,料理,"cocina, plato",8
-おなか,お腹,barriga,8
 いただきます,,(antes de comer),8
 ごちそうさまでした,,(después de comer),8
 かさ,傘,paraguas,9
@@ -314,7 +315,7 @@ kana,kanji,español,cuento
 せんたく,洗濯,lavado de ropa,9
 きいろい,黄色い,amarillo,9
 きいろ,黄色,amarillo (el color),9
-みち,道,camino,10
+はやい,早い,temprano,10
 まち,町,"ciudad, pueblo",10
 むら,村,pueblo pequeño,10
 ところ,所,lugar,10
@@ -328,12 +329,7 @@ kana,kanji,español,cuento
 そっち,,por ahí (informal),10
 あっち,,por allá (informal),10
 どっち,,cuál de dos (informal),10
-みぎ,右,derecha,10
-ひだり,左,izquierda,10
-まえ,前,"adelante, antes",10
-うしろ,後ろ,atrás,10
 よこ,横,costado,10
-となり,隣,"al lado, vecino",10
 むこう,向こう,del otro lado,10
 ひがし,東,este,10
 にし,西,oeste,10
@@ -346,8 +342,6 @@ kana,kanji,español,cuento
 はし,橋,puente,10
 こうさてん,交差点,cruce,10
 ちず,地図,mapa,10
-あるく,歩く,caminar,10
-とまる,止まる,detenerse,10
 こうえん,公園,parque,10
 たてもの,建物,edificio,10
 ぎんこう,銀行,banco,10
@@ -395,12 +389,8 @@ kana,kanji,español,cuento
 こたえる,答える,responder,11
 しつもん,質問,pregunta,11
 つくえ,机,escritorio,11
-いす,椅子,silla,11
-すわる,座る,sentarse,11
-たつ,立つ,ponerse de pie,11
 かえす,返す,devolver,11
 かりる,借りる,pedir prestado,11
-やすむ,休む,"descansar, faltar",11
 なつやすみ,夏休み,vacaciones de verano,11
 ろうか,廊下,pasillo,11
 てつだう,手伝う,ayudar,11
@@ -408,10 +398,8 @@ kana,kanji,español,cuento
 なん,何,qué (otra lectura),12
 だれ,誰,quién,12
 どなた,,quién (cortés),12
-だれか,誰か,alguien,12
 いつ,,cuándo,12
 なぜ,,por qué,12
-どうして,,por qué,12
 どう,,cómo,12
 どんな,,qué clase de,12
 いかが,,qué tal (cortés),12
@@ -444,14 +432,14 @@ kana,kanji,español,cuento
 もしもし,,hola (teléfono),12
 あのう,,"este…, disculpe",12
 さあ,,"bueno, a ver",12
-ちょっと,,"un poco, un momento",12
 たいへん,大変,"muy, terrible",12
 ほんとう,本当,verdad,12
 おなじ,同じ,igual,12
 ちがう,違う,ser distinto,12
 ほか,外,otro,12
-よぶ,呼ぶ,llamar,12
 しつれい,失礼,descortesía,12
+ひる,昼,mediodía,13
+ばん,晩,noche,13
 なんようび,何曜日,qué día de la semana,13
 にちようび,日曜日,domingo,13
 げつようび,月曜日,lunes,13
@@ -471,7 +459,6 @@ kana,kanji,español,cuento
 ここのか,九日,día nueve,13
 とおか,十日,día diez,13
 はつか,二十日,día veinte,13
-いちにち,一日,un día,13
 しゅうかん,週間,semana (duración),13
 こんしゅう,今週,esta semana,13
 せんしゅう,先週,la semana pasada,13
@@ -500,9 +487,10 @@ kana,kanji,español,cuento
 カレンダー,,calendario,13
 たんじょうび,誕生日,cumpleaños,13
 やすみ,休み,"descanso, vacación",13
+あびる,浴びる,darse (una ducha),14
+シャワー,,ducha,14
 からだ,体,cuerpo,14
 あたま,頭,cabeza,14
-かお,顔,cara,14
 め,目,ojo,14
 みみ,耳,oreja,14
 はな,鼻,nariz,14
@@ -518,7 +506,6 @@ kana,kanji,español,cuento
 いしゃ,医者,médico,14
 いたい,痛い,doloroso,14
 ひく,引く,"tirar, pescar (un resfriado)",14
-だいじょうぶ,大丈夫,está bien,14
 じょうぶ,丈夫,"fuerte, resistente",14
 つよい,強い,fuerte,14
 よわい,弱い,débil,14
@@ -536,7 +523,6 @@ kana,kanji,español,cuento
 はいざら,灰皿,cenicero,14
 みがく,磨く,"cepillar, pulir",14
 ひま,暇,tiempo libre,14
-いそがしい,忙しい,ocupado,14
 いや,嫌,desagradable,14
 へや,部屋,cuarto,15
 うち,家,mi casa,15
@@ -580,6 +566,7 @@ kana,kanji,español,cuento
 まい,枚,(cosas planas),15
 いけ,池,estanque,15
 プール,,piscina,15
+めがね,眼鏡,anteojos,16
 うた,歌,canción,16
 うたう,歌う,cantar,16
 おんがく,音楽,música,16
@@ -606,7 +593,6 @@ kana,kanji,español,cuento
 およぐ,泳ぐ,nadar,16
 とぶ,飛ぶ,volar,16
 とり,鳥,pájaro,16
-なく,鳴く,"cantar, maullar",16
 あそぶ,遊ぶ,"jugar, divertirse",16
 ボール,,pelota,16
 なげる,投げる,lanzar,16
@@ -631,16 +617,13 @@ kana,kanji,español,cuento
 りょこうする,旅行する,viajar,17
 ホテル,,hotel,17
 にもつ,荷物,equipaje,17
-もつ,持つ,"sostener, tener",17
 はがき,葉書,postal,17
 きって,切手,estampilla,17
 ふうとう,封筒,sobre,17
 ポスト,,buzón,17
 はる,貼る,pegar,17
 おくる,送る,enviar,17
-つく,着く,llegar,17
 でかける,出掛ける,salir (de casa),17
-いそぐ,急ぐ,apurarse,17
 かかる,掛かる,"tardar, costar",17
 どのくらい,,cuánto (tiempo),17
 どれくらい,,cuánto,17
@@ -688,6 +671,20 @@ kana,kanji,español,cuento
 たて,縦,"vertical, largo",18
 とき,時,"cuando, momento",18
 ころ,頃,"época, más o menos cuándo",18
+おとな,大人,adulto,19
+おにいさん,お兄さん,hermano mayor,19
+おねえさん,お姉さん,hermana mayor,19
+おばあさん,お祖母さん,abuela,19
+おじさん,伯父さん,"tío, señor",19
+おばさん,伯母さん,"tía, señora",19
+おくさん,奥さん,esposa (de otro),19
+ぼく,僕,yo (masculino),19
+あなた,,tú,19
+けっこん,結婚,matrimonio,19
+すむ,住む,vivir (en un lugar),19
+さい,歳,años (edad),19
+はたち,二十歳,veinte años,19
+みなさん,皆さん,todos ustedes,19
 しごと,仕事,trabajo,19
 かいしゃ,会社,empresa,19
 はたらく,働く,trabajar,19
@@ -701,7 +698,6 @@ kana,kanji,español,cuento
 やる,,hacer (informal),19
 する,,hacer,19
 わたす,渡す,entregar,19
-みせる,見せる,mostrar,19
 もらう,,recibir,19
 あげる,,dar,19
 くれる,,dar (a mí),19
@@ -710,7 +706,6 @@ kana,kanji,español,cuento
 ざっし,雑誌,revista,19
 ニュース,,noticia,19
 けいかん,警官,policía,19
-ならぶ,並ぶ,hacer fila,19
 おす,押す,"empujar, apretar",19
 とる,取る,"tomar, agarrar",19
 なくす,無くす,perder,19
@@ -718,10 +713,15 @@ kana,kanji,español,cuento
 たのむ,頼む,pedir,19
 いる,要る,hacer falta,19
 さき,先,"antes, primero",19
-あと,後,después,19
 つぎ,次,siguiente,19
 マッチ,,fósforo,19
 かた,方,persona (cortés),19
+おとこ,男,hombre,20
+おんなのこ,女の子,niña,20
+あね,姉,mi hermana mayor,20
+おとうと,弟,hermano menor,20
+きょうだい,兄弟,hermanos,20
+りょうしん,両親,padres,20
 パーティー,,fiesta,20
 おはようございます,,buenos días,20
 こんにちは,,buenas tardes,20

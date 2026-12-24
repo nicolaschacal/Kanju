@@ -248,7 +248,8 @@ V.見=()=>{limb('#B5713A','#70411C','#E8AE74');const P=['#EDBB55','#A9751F','#FC
   // la mano de visera
   hose('M-92,-108C-136,-112 -142,-158 -112,-192',13)+at(-70,-200,1.16,form('M-44,4C-46,-8 -34,-15 -18,-15L36,-13C50,-12 52,3 40,7C12,15 -24,16 -44,4Z',BR,BD,BL,{dx:-4,dy:-4,sw:6})+T(6,-3,24,-5,42,-3,3)+T(-24,12,-20,22,-10,23,9)+T(4,6,22,4,38,4,2.6),10)+`</g>`;return r};
 
-for(const k of '食飲寝行作見')for(let f=0;f<10;f++)art['V'+k+f]=()=>f?forma(V[k](),f):V[k]().accion();}
+// verbo(kanji, dibujo): registra las diez poses
+var verbo=(k,fn)=>{for(let f=0;f<10;f++)art['V'+k+f]=()=>f?forma(fn(kj),f):fn(kj).accion()};for(const k of '食飲寝行作見')verbo(k,V[k]);}
 art.YUKI=()=>{const c=sc([[-46,18],[-64,2],[-58,-20],[-36,-30],[-18,-46],[10,-48],[32,-34],[54,-24],[64,-2],[48,18],[16,24],[-16,24]]);const cp=(x,y,z)=>at(x,y,z,L('M0,-9V9M-8,-4.5L8,4.5M8,-4.5L-8,4.5',7)+L('M0,-9V9M-8,-4.5L8,4.5M8,-4.5L-8,4.5',2.6,'#fff'));
  return form(c,'#F4FAFF','#A9C6E2','#FFFFFF',{dx:-8,dy:-7})+eye(-19,-12,15,16,2,3,{lid:.45,tilt:7,c:'#F4FAFF',cut:-140})+eye(16,-13,17,18,-1,3,{lid:.45,tilt:-7,c:'#F4FAFF',cut:-140})+T(-10,11,0,17,11,10,5)+[-40,-28].map(x=>`<circle cx="${x}" cy="3" r="5" fill="#FF9DB0" opacity=".7"/>`)[0]+cp(-46,-40,1)+cp(56,-40,.8)+ofuda('雪',38,14,25,30,8)};
 // ================= Lugares y cosas =================

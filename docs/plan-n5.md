@@ -21,7 +21,7 @@ Solo cito lo que abrí. En los PDF leí un resumen automático del documento, no
 
 **Extrapolación mía.** Los estudios son de inglés; no abrí ninguno que mida lo mismo en principiantes de japonés. De ellos deduzco:
 - *Muro y lectura.* Lo que se arma en el muro se practica produciendo; lo que solo se lee se practica reconociendo. Por eso cada cuento separa las dos listas.
-- *Palabras por cuento.* Entre 33 y 48, es decir, de 4 a 6 por parte. No encontré una cifra probada; es un ritmo prudente.
+- *Palabras por cuento.* Unas 35 a 45, es decir, de 4 a 6 por parte. No encontré una cifra probada; es un ritmo prudente.
 - *Tres encuentros son el mínimo, no la meta.* En los cuentos nuevos cada palabra sale 3 veces o más, pero solo 12 de 35, 3 de 34 y 8 de 33 llegan a 8 sumando los tres. El resto depende de las frases libres del muro y de que los cuentos siguientes las repitan.
 - *Orden.* Genki y Marugoto empiezan por ます. Kanju empieza por la forma corta, porque es la de los cuentos y la del diccionario. Es defendible, pero quien use a la vez un manual verá el orden inverso. で de medio y たい aparecen aquí antes que en Genki porque la historia los pide.
 
@@ -37,7 +37,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - La lista es de criterio propio, a partir de las listas N5 habituales. El JLPT no publica una oficial, hasta donde sé.
 - Palabras envejecidas de esas listas (disco, cinta, cenicero) quedan asignadas, pero se pueden dejar solo para leer.
 - Saludos, números, fechas y contadores rinden poco en el muro. Van en los párrafos y en réplicas.
-- Desde el 5, entre 16 y 20 palabras van al muro y el resto se lee.
+- Desde el 5, entre 16 y 22 palabras van al muro y el resto se lee.
 - Cada cuento debería reutilizar al menos 20 palabras del anterior. Hoy: el del agua, 28 de 35; el de la nieve, 20 de 34.
 
 **1. El árbol que no quería estar solo (木, existe)** (21 palabras). Un árbol espera sin admitirlo a un gato.
@@ -64,29 +64,29 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 山月白高見聞話書読
 - Palabras: 雪 · 白い · 寒い · 冬 · 夜 · 近く · 冷蔵庫 · 暖かい · それから · 山 · 高い · 見る · 一番 · 春 · 初めて · 月 · きれい · 話す · 聞く · 日 · 手紙 · 書く · 家族 · 起きる · 読む · 朝 · 貸す · まだ
 
-**5. El perro que llegaba tarde (犬)** (41 palabras). Un perro corre todo el día detrás de un reloj que atrasa.
+**5. El perro que llegaba tarde (犬)** (47 palabras). Un perro corre todo el día detrás de un reloj que atrasa.
 - Campos: horas, comidas del día, números 1 a 10
-- Gramática: から/まで con horas, números, ている (acción en curso)
+- Gramática: に con hora, ている (acción en curso), から/まで con horas y lugares, números hasta 十
 - Kanji N5: 一二三四五六七八九十時分半午
-- Palabras: 犬 · 眼鏡 · 時計 · 今 · 時 · 分 · 半 · 午前 · 午後 · 昼 · 昼ご飯 · 朝ご飯 · 晩ご飯 · 晩 · 夕方 · 一 · 二 · 三 · 四 · 四 · 五 · 六 · 七 · 七 · 八 · 九 · 九 · 十 · 零 · ゼロ · 浴びる · シャワー · 始まる · 終わる · 時間 · 毎朝 · 毎日 · ごろ · 早い · 遅い · もう一度
+- Palabras: 犬 · 時計 · 今 · 時 · 分 · 半 · 午前 · 午後 · 昼ご飯 · 朝ご飯 · 晩ご飯 · 夕方 · 一 · 二 · 三 · 四 · 四 · 五 · 六 · 七 · 七 · 八 · 九 · 九 · 十 · 始まる · 終わる · 時間 · 毎朝 · 毎日 · ごろ · 遅い · お腹 · 道 · 前 · 歩く · 止まる · 休む · どうして · ちょっと · 一日 · 大丈夫 · 忙しい · 鳴く · 着く · 急ぐ · 後
 
-**6. La foto donde faltaba uno (女+子=好)** (40 palabras). Una familia se saca la foto y siempre falta alguien distinto.
+**6. La foto donde faltaba uno (女+子=好)** (34 palabras). Una familia se saca la foto y siempre falta alguien distinto: quien la saca.
 - Campos: familia, personas, edad
-- Gramática: AのB en cadena, です de identidad, contar personas
+- Gramática: 父/お父さん, ませんでした, が好き, contar personas
 - Kanji N5: 人男女子父母名
-- Palabras: 人 · 男 · 女 · 男の子 · 女の子 · 子供 · 大人 · 父 · 母 · お父さん · お母さん · 兄 · 姉 · お兄さん · お姉さん · 弟 · 妹 · 兄弟 · 両親 · お祖父さん · お祖母さん · 伯父さん · 伯母さん · 奥さん · 私 · 僕 · あなた · 写真 · カメラ · 撮る · 若い · かわいい · 結婚 · 住む · 歳 · 二十歳 · 二人 · 皆さん · 自分 · 名前
+- Palabras: もう一度 · 人 · 女 · 男の子 · 子供 · 父 · 母 · お父さん · お母さん · 兄 · 妹 · お祖父さん · 私 · 写真 · カメラ · 撮る · 若い · かわいい · 二人 · 自分 · 名前 · 右 · 左 · 後ろ · 隣 · 椅子 · 座る · 立つ · 誰か · 呼ぶ · 顔 · 持つ · 見せる · 並ぶ
 
-**7. La tienda que vendía de a uno (貝)** (39 palabras). El tendero solo vende una cosa por día, y no dice cuál.
+**7. La tienda que vendía de a uno (貝)** (41 palabras). El tendero solo vende una cosa por día, y no dice cuál.
 - Campos: compras, precios, contadores, これ/それ/あれ
 - Gramática: これ/この, ください, いくら, がほしい
 - Kanji N5: 百千万円買安店
-- Palabras: 店 · 買う · 売る · 買い物 · お金 · 円 · 財布 · いくら · いくつ · これ · それ · あれ · どれ · この · その · あの · どの · 百 · 千 · 万 · 一つ · 二つ · 三つ · 四つ · 五つ · 六つ · 七つ · 八つ · 九つ · 十 · 安い · デパート · 鞄 · 欲しい · ください · りんご · 果物 · 八百屋 · 全部
+- Palabras: 零 · ゼロ · 店 · 買う · 売る · 買い物 · お金 · 円 · 財布 · いくら · いくつ · これ · それ · あれ · どれ · この · その · あの · どの · 百 · 千 · 万 · 一つ · 二つ · 三つ · 四つ · 五つ · 六つ · 七つ · 八つ · 九つ · 十 · 安い · デパート · 鞄 · 欲しい · ください · りんご · 果物 · 八百屋 · 全部
 
-**8. La mesa demasiado larga (口)** (42 palabras). Para pasar la sal hay que viajar.
+**8. La mesa demasiado larga (口)** (41 palabras). Para pasar la sal hay que viajar.
 - Campos: comida, bebida, sabores, cubiertos
 - Gramática: Nをください, や/など, ませんか
 - Kanji N5: 少多魚
-- Palabras: 食べ物 · 飲み物 · パン · 肉 · 牛肉 · 豚肉 · 鶏肉 · 野菜 · 牛乳 · お茶 · 紅茶 · コーヒー · お酒 · ビール · 塩 · 砂糖 · 醤油 · バター · カレー · お菓子 · 飴 · 箸 · スプーン · フォーク · ナイフ · 皿 · 茶碗 · カップ · テーブル · 甘い · 辛い · まずい · 丸い · 切る · 並べる · レストラン · 食堂 · 喫茶店 · 料理 · お腹 · いただきます · ごちそうさまでした
+- Palabras: 食べ物 · 飲み物 · パン · 肉 · 牛肉 · 豚肉 · 鶏肉 · 野菜 · 牛乳 · お茶 · 紅茶 · コーヒー · お酒 · ビール · 塩 · 砂糖 · 醤油 · バター · カレー · お菓子 · 飴 · 箸 · スプーン · フォーク · ナイフ · 皿 · 茶碗 · カップ · テーブル · 甘い · 辛い · まずい · 丸い · 切る · 並べる · レストラン · 食堂 · 喫茶店 · 料理 · いただきます · ごちそうさまでした
 
 **9. El paraguas que odiaba mojarse (傘)** (43 palabras). Un paraguas yokai solo sale cuando hay sol.
 - Campos: clima, ropa, colores
@@ -94,35 +94,35 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 天気
 - Palabras: 傘 · 天気 · 晴れ · 晴れる · 曇り · 曇る · 暑い · 涼しい · 夏 · 秋 · 服 · 洋服 · 背広 · 上着 · コート · シャツ · ワイシャツ · セーター · スカート · ズボン · 靴 · 靴下 · スリッパ · 帽子 · ネクタイ · ハンカチ · ポケット · ボタン · 着る · 履く · 被る · 脱ぐ · 差す · 掛ける · 黒い · 黒 · 白 · 赤 · 青い · 青 · 洗濯 · 黄色い · 黄色
 
-**10. El camino que se perdió (道)** (45 palabras). Un camino olvidó adónde iba y pregunta a la gente.
+**10. El camino que se perdió (道)** (38 palabras). Un camino olvidó adónde iba y pregunta a la gente.
 - Campos: lugares, direcciones, ciudad
 - Gramática: ubicaciones (の前に), どこ, て para encadenar
 - Kanji N5: 道左右前後東西南北駅外
-- Palabras: 道 · 町 · 村 · 所 · ここ · あそこ · こちら · そちら · あちら · どちら · こっち · そっち · あっち · どっち · 右 · 左 · 前 · 後ろ · 横 · 隣 · 向こう · 東 · 西 · 南 · 北 · 角 · 曲がる · まっすぐ · 渡る · 橋 · 交差点 · 地図 · 歩く · 止まる · 公園 · 建物 · 銀行 · 郵便局 · 図書館 · 映画館 · 病院 · 近い · 辺 · 交番 · おまわりさん
+- Palabras: 早い · 町 · 村 · 所 · ここ · あそこ · こちら · そちら · あちら · どちら · こっち · そっち · あっち · どっち · 横 · 向こう · 東 · 西 · 南 · 北 · 角 · 曲がる · まっすぐ · 渡る · 橋 · 交差点 · 地図 · 公園 · 建物 · 銀行 · 郵便局 · 図書館 · 映画館 · 病院 · 近い · 辺 · 交番 · おまわりさん
 
-**11. La escuela de noche (木+一=本)** (45 palabras). De noche, los libros se dan clase entre ellos.
+**11. La escuela de noche (木+一=本)** (41 palabras). De noche, los libros se dan clase entre ellos.
 - Campos: clase, útiles, estudio
 - Gramática: てください, てもいいです, てはいけません
 - Kanji N5: 本学校先生休立
-- Palabras: 学校 · 大学 · 教室 · 先生 · 学生 · 生徒 · 留学生 · クラス · 授業 · 本 · 本棚 · 本屋 · 辞書 · ノート · ペン · 鉛筆 · ボールペン · 万年筆 · 紙 · ページ · 作文 · 文章 · 宿題 · 勉強 · 勉強する · 習う · 教える · 覚える · 忘れる · 練習 · 練習する · テスト · 問題 · 答える · 質問 · 机 · 椅子 · 座る · 立つ · 返す · 借りる · 休む · 夏休み · 廊下 · 手伝う
+- Palabras: 学校 · 大学 · 教室 · 先生 · 学生 · 生徒 · 留学生 · クラス · 授業 · 本 · 本棚 · 本屋 · 辞書 · ノート · ペン · 鉛筆 · ボールペン · 万年筆 · 紙 · ページ · 作文 · 文章 · 宿題 · 勉強 · 勉強する · 習う · 教える · 覚える · 忘れる · 練習 · 練習する · テスト · 問題 · 答える · 質問 · 机 · 返す · 借りる · 夏休み · 廊下 · 手伝う
 
-**12. El eco que respondía otra cosa (言)** (48 palabras). Un eco contesta con preguntas.
+**12. El eco que respondía otra cosa (言)** (44 palabras). Un eco contesta con preguntas.
 - Campos: interrogativos, idiomas, países, respuestas
 - Gramática: か y todos los interrogativos, と言う, ね/よ
 - Kanji N5: 語国言何
-- Palabras: 何 · 何 · 誰 · どなた · 誰か · いつ · なぜ · どうして · どう · どんな · いかが · こんな · 言う · 言葉 · 話 · 声 · 日本 · 日本語 · 英語 · 国 · 外国 · 外国人 · 人 · 語 · 漢字 · 平仮名 · 片仮名 · 意味 · 分かる · 知る · はい · ええ · いいえ · そう · じゃあ · どうぞ · どうも · もしもし · あのう · さあ · ちょっと · 大変 · 本当 · 同じ · 違う · 外 · 呼ぶ · 失礼
+- Palabras: 何 · 何 · 誰 · どなた · いつ · なぜ · どう · どんな · いかが · こんな · 言う · 言葉 · 話 · 声 · 日本 · 日本語 · 英語 · 国 · 外国 · 外国人 · 人 · 語 · 漢字 · 平仮名 · 片仮名 · 意味 · 分かる · 知る · はい · ええ · いいえ · そう · じゃあ · どうぞ · どうも · もしもし · あのう · さあ · 大変 · 本当 · 同じ · 違う · 外 · 失礼
 
-**13. La semana sin domingo (曜)** (48 palabras). Alguien se llevó el domingo y los otros días lo buscan.
+**13. La semana sin domingo (曜)** (49 palabras). Alguien se llevó el domingo y los otros días lo buscan.
 - Campos: días, fechas, meses, años
 - Gramática: fechas, に con tiempo, まえに/あとで
 - Kanji N5: 週年間金土
-- Palabras: 何曜日 · 日曜日 · 月曜日 · 火曜日 · 水曜日 · 木曜日 · 金曜日 · 土曜日 · 一日 · 二日 · 三日 · 四日 · 五日 · 六日 · 七日 · 八日 · 九日 · 十日 · 二十日 · 一日 · 週間 · 今週 · 先週 · 来週 · 毎週 · 月 · か月 · 今月 · 先月 · 来月 · 毎月 · 一月 · 年 · 年 · 今年 · 去年 · 来年 · 一昨年 · 再来年 · 毎年 · 一昨日 · 明後日 · 今朝 · 今晩 · 昨夜 · カレンダー · 誕生日 · 休み
+- Palabras: 昼 · 晩 · 何曜日 · 日曜日 · 月曜日 · 火曜日 · 水曜日 · 木曜日 · 金曜日 · 土曜日 · 一日 · 二日 · 三日 · 四日 · 五日 · 六日 · 七日 · 八日 · 九日 · 十日 · 二十日 · 週間 · 今週 · 先週 · 来週 · 毎週 · 月 · か月 · 今月 · 先月 · 来月 · 毎月 · 一月 · 年 · 年 · 今年 · 去年 · 来年 · 一昨年 · 再来年 · 毎年 · 一昨日 · 明後日 · 今朝 · 今晩 · 昨夜 · カレンダー · 誕生日 · 休み
 
-**14. El cuerpo que se quejaba (人+木=休)** (38 palabras). Cada parte del cuerpo pide el día libre.
+**14. El cuerpo que se quejaba (人+木=休)** (37 palabras). Cada parte del cuerpo pide el día libre.
 - Campos: cuerpo, salud, aseo
 - Gramática: N がいたい, ないでください, たほうがいい (solo leer)
 - Kanji N5: 目耳口手足
-- Palabras: 体 · 頭 · 顔 · 目 · 耳 · 鼻 · 口 · 歯 · 手 · 足 · 背 · 背 · 病気 · 風邪 · 薬 · 医者 · 痛い · 引く · 大丈夫 · 丈夫 · 強い · 弱い · 太い · 細い · 疲れる · 死ぬ · 生まれる · 吸う · 煙草 · 洗う · 風呂 · お風呂 · 石鹸 · 灰皿 · 磨く · 暇 · 忙しい · 嫌
+- Palabras: 浴びる · シャワー · 体 · 頭 · 目 · 耳 · 鼻 · 口 · 歯 · 手 · 足 · 背 · 背 · 病気 · 風邪 · 薬 · 医者 · 痛い · 引く · 丈夫 · 強い · 弱い · 太い · 細い · 疲れる · 死ぬ · 生まれる · 吸う · 煙草 · 洗う · 風呂 · お風呂 · 石鹸 · 灰皿 · 磨く · 暇 · 嫌
 
 **15. La casa que se mudó sola (家)** (42 palabras). La casa del cuento 2 busca un cuarto que no tiene.
 - Campos: habitaciones, objetos, abrir y cerrar
@@ -134,13 +134,13 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Campos: música, gustos, animales, tiempo libre
 - Gramática: が好き/上手, こと, たり (solo leer)
 - Kanji N5: 鳥
-- Palabras: 歌 · 歌う · 音楽 · ギター · ピアノ · 弾く · レコード · テープ · テープレコーダー · ラジカセ · 映画 · 絵 · 面白い · つまらない · 楽しい · 嬉しい · 大好き · 嫌い · 上手 · 下手 · 煩い · 賑やか · スポーツ · 泳ぐ · 飛ぶ · 鳥 · 鳴く · 遊ぶ · ボール · 投げる · グループ · 出来る · よく · あまり · 動物 · 散歩 · 散歩する · 咲く
+- Palabras: 眼鏡 · 歌 · 歌う · 音楽 · ギター · ピアノ · 弾く · レコード · テープ · テープレコーダー · ラジカセ · 映画 · 絵 · 面白い · つまらない · 楽しい · 嬉しい · 大好き · 嫌い · 上手 · 下手 · 煩い · 賑やか · スポーツ · 泳ぐ · 飛ぶ · 鳥 · 遊ぶ · ボール · 投げる · グループ · 出来る · よく · あまり · 動物 · 散歩 · 散歩する · 咲く
 
-**17. La valija que viajó sin nadie (車)** (33 palabras). Una valija llega antes que su dueño a todas partes.
+**17. La valija que viajó sin nadie (車)** (30 palabras). Una valija llega antes que su dueño a todas partes.
 - Campos: viajes, transporte, correo
 - Gramática: に行く (ir a hacer), どのくらい, つもり
 - Kanji N5: 着
-- Palabras: 車 · 自動車 · 自転車 · バス · タクシー · 地下鉄 · 飛行機 · 船 · 切符 · 旅行 · 旅行する · ホテル · 荷物 · 持つ · 葉書 · 切手 · 封筒 · ポスト · 貼る · 送る · 着く · 出掛ける · 急ぐ · 掛かる · どのくらい · どれくらい · ずつ · 過ぎ · キロ · メートル · 大使館 · 案内 · 半分
+- Palabras: 車 · 自動車 · 自転車 · バス · タクシー · 地下鉄 · 飛行機 · 船 · 切符 · 旅行 · 旅行する · ホテル · 荷物 · 葉書 · 切手 · 封筒 · ポスト · 貼る · 送る · 出掛ける · 掛かる · どのくらい · どれくらい · ずつ · 過ぎ · キロ · メートル · 大使館 · 案内 · 半分
 
 **18. Los gemelos distintos (大/小)** (37 palabras). Dos piedras iguales discuten cuál es más grande.
 - Campos: adjetivos opuestos, cantidad, forma
@@ -148,17 +148,17 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: repaso
 - Palabras: 多い · 少ない · 長い · 短い · 重い · 軽い · 厚い · 薄い · 低い · 難しい · 易しい · いい · 良い · 悪い · 立派 · 有名 · 便利 · 危ない · 温い · 大勢 · もっと · 方 · より · 丁度 · 多分 · 色々 · 色 · 茶色 · 緑 · ぐらい · だけ · など · 大きな · 小さな · 縦 · 時 · 頃
 
-**19. La oficina de las cosas perdidas (手)** (34 palabras). Un funcionario devuelve cosas que nadie perdió.
+**19. La oficina de las cosas perdidas (手)** (45 palabras). Un funcionario devuelve cosas que nadie perdió.
 - Campos: trabajo, teléfono, dar y recibir
 - Gramática: あげる/もらう/くれる, 前に
 - Kanji N5: 社
-- Palabras: 仕事 · 会社 · 働く · 勤める · 電話 · 電話する · 番号 · コピー · コピーする · 使う · やる · する · 渡す · 見せる · もらう · あげる · くれる · 客 · 新聞 · 雑誌 · ニュース · 警官 · 並ぶ · 押す · 取る · 無くす · 困る · 頼む · 要る · 先 · 後 · 次 · マッチ · 方
+- Palabras: 大人 · お兄さん · お姉さん · お祖母さん · 伯父さん · 伯母さん · 奥さん · 僕 · あなた · 結婚 · 住む · 歳 · 二十歳 · 皆さん · 仕事 · 会社 · 働く · 勤める · 電話 · 電話する · 番号 · コピー · コピーする · 使う · やる · する · 渡す · もらう · あげる · くれる · 客 · 新聞 · 雑誌 · ニュース · 警官 · 押す · 取る · 無くす · 困る · 頼む · 要る · 先 · 次 · マッチ · 方
 
-**20. La fiesta del bosque (森)** (33 palabras). Vuelven todos: hay que saludarlos y despedirlos.
+**20. La fiesta del bosque (森)** (39 palabras). Vuelven todos: hay que saludarlos y despedirlos.
 - Campos: saludos, conectores, repaso general
 - Gramática: から/ので, ましょう, repaso y examen de práctica
 - Kanji N5: repaso
-- Palabras: パーティー · おはようございます · こんにちは · こんばんは · お休みなさい · さようなら · ありがとうございます · どういたしまして · すみません · ごめんなさい · ご免ください · 初めまして · どうぞよろしく · いらっしゃいませ · 行ってきます · 行ってらっしゃい · ただいま · お帰りなさい · おめでとうございます · お願いします · 結構 · しかし · では · それでは · それじゃ · が · から · ので · ながら · 本当に · 家庭 · たち · そうして
+- Palabras: 男 · 女の子 · 姉 · 弟 · 兄弟 · 両親 · パーティー · おはようございます · こんにちは · こんばんは · お休みなさい · さようなら · ありがとうございます · どういたしまして · すみません · ごめんなさい · ご免ください · 初めまして · どうぞよろしく · いらっしゃいませ · 行ってきます · 行ってらっしゃい · ただいま · お帰りなさい · おめでとうございます · お願いします · 結構 · しかし · では · それでは · それじゃ · が · から · ので · ながら · 本当に · 家庭 · たち · そうして
 
 Suman 105 kanji de los que suelen pedirse en N5 (alrededor de cien). Los temas y premisas del 5 al 20 son propuestas.
 
