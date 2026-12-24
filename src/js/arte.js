@@ -96,7 +96,8 @@ const cara=(r,q)=>{const J=r.uno?[[0,-4,37,1]]:[[-r.sp,0,24,1],[r.sp,-2,28,-1]],
 const col=(x,h)=>`<path d="M${x-6},0L${x},${h}L${x+6},0Z" fill="${W}" stroke="${O}" stroke-width="3.6" stroke-linejoin="round"/>`;
 const labios={deseo:()=>mouth('M-36,-10Q0,2 36,-12Q34,24 0,26Q-32,24 -36,-10Z',`<ellipse cx="2" cy="27" rx="19" ry="9" fill="#F27A78"/>`+at(0,-9,1,[-24,-10,5,20].map(x=>col(x,15)).join('')))+form('M18,14C17,26 12,34 18,42C23,48 31,44 30,36C29,28 27,24 28,12Z','#A9E1F7','#4FA6DB','',{dx:-3,dy:-3,sw:5}),
  cortes:()=>at(-13,3,1,col(0,13))+at(14,3,1,col(0,13))+T(-26,-4,0,11,26,-4,7)};
-const forma=(r,g)=>{const no=g==='no',cor=g==='cortes',[x,y]=r.h;let s=(no?cadera(r):'')+r.cuerpo(0)+cara(r,g)+(no?lazo(r):at(r.m[0],r.m[1],1,labios[g]())+cadera(r));
+// Una pieza sin ojos, de perfil o con ocho ojos trae su propia r.cara, r.boca o r.soga
+const forma=(r,g)=>{const no=g==='no',cor=g==='cortes',[x,y]=r.h;let s=(no?cadera(r):'')+r.cuerpo(0)+(r.cara?r.cara(g):cara(r,g))+(no?(r.soga||lazo)(r):(r.boca?r.boca(g):at(r.m[0],r.m[1],r.m[2]||1,labios[g]()))+cadera(r));
  if(cor)return `<g transform="rotate(7)">${s+sombrero(r)}</g>`;
  if(!r.sin)s+=no?hose(`M${x},${y}C${x+40},${y+10} ${x+56},${y-10} ${x+52},${y-40}`,13)+piv(x+52,y-40,'arm',hand(x+52,y-56,4,1.15,[[-13,-19],[-3,-23],[8,-20]],[-18,-2])):`<g transform="scale(-1 1)">${cadera(r)}</g>`;
  return s};

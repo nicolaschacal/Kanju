@@ -457,3 +457,8 @@ Lo que hay que cuidar:
 8. **手 «mano» y la て final suenan igual** y salen juntas en てをあらって. En los rótulos conviene escribir la terminación «～て».
 9. **てください no siempre es suave.** Es lo normal en carteles, clases y consultorios. A un superior puede sonar a instrucción. «Por favor» vale como traducción; no hace falta explicarlo ahora.
 10. **«て no cierra» y «entre amigos て sola pide» chocan** si no se dice dónde vale cada una: en el muro no cierra; al hablar, sí.
+
+
+## Cuento 9
+
+Aprobado por los tres revisores (IA) después de los cambios. Falta una persona nativa. Lo que ellos marcaron para confirmar con ella: el acento de ふく «soplar» y ふく «ropa», y 上着を三枚.

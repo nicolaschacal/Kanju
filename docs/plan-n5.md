@@ -2,7 +2,7 @@
 
 Hecho por una IA con criterio de especialista, no por una persona nativa. Antes de publicar, conviene que lo lea una.
 
-Los ocho primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
+Los nueve primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
 
 ## 1. Qué dice la bibliografía
 

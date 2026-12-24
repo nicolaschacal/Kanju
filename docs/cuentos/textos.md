@@ -2035,3 +2035,268 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 暗い台所で、誰かが言う。「いらっしゃいませ」  
 *En la cocina oscura alguien dice: «Bienvenidos»*
+
+## La ropa que buscaba a quién ponerse
+
+Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+
+**1. Alguien vino con el viento**
+
+秋だ。今日は曇りだ。  
+*Es otoño. Hoy está nublado*
+
+庭の木は寒い。  
+*El árbol del jardín tiene frío*
+
+火は台所の窓から木を見ている。  
+*El fuego está mirando al árbol desde la ventana de la cocina*
+
+火が言う。「今日は涼しいね」  
+*El fuego dice: «Hoy está fresco, ¿no?»*
+
+木が言う。「とても寒いよ」  
+*El árbol dice: «¡Tengo mucho frío!»*
+
+その時、風が吹いて、黒い服が来る。  
+*En ese momento sopla el viento y viene ropa negra*
+
+服は木の前で止まる。  
+*La ropa se detiene delante del árbol*
+
+中には誰もいない。  
+*Adentro no hay nadie*
+
+でも、服は立っている。  
+*Pero la ropa está de pie*
+
+
+**2. Le queda muy bien**
+
+木が聞く。「誰の服ですか」  
+*El árbol pregunta: «¿De quién es la ropa?»*
+
+誰も何も言わない。  
+*Nadie dice nada*
+
+木はとても寒い。だから、服を着る。  
+*El árbol tiene mucho frío. Por eso se pone la ropa*
+
+服にボタンが三つある。  
+*La ropa tiene tres botones*
+
+木が言う。「暖かいよ」  
+*El árbol dice: «¡Es abrigada!»*
+
+火が言う。「きれいな黒だね」  
+*El fuego dice: «Es un negro bonito, ¿no?»*
+
+夜、火は窓から庭を見る。  
+*De noche, el fuego mira el jardín desde la ventana*
+
+暗い庭に、誰かが立っている。  
+*En el jardín oscuro hay alguien de pie*
+
+火が言う。「誰？木かな」  
+*El fuego dice: «¿Quién es? ¿Será el árbol?»*
+
+木は黒い服を着ている。  
+*El árbol lleva puesta la ropa negra*
+
+
+**3. De la cabeza a los pies**
+
+朝、庭に帽子が二つある。  
+*A la mañana hay dos sombreros en el jardín*
+
+· 木は青い帽子をかぶる。  
+*El árbol se pone el sombrero azul*
+
+· 木は黄色い帽子をかぶる。  
+*El árbol se pone el sombrero amarillo*
+
+それから、黄色い靴が来る。  
+*Después vienen unos zapatos amarillos*
+
+火が言う。「赤い靴下もあるよ」  
+*El fuego dice: «¡También hay medias rojas!»*
+
+木は靴下をはいて、靴をはく。  
+*El árbol se pone las medias y se pone los zapatos*
+
+火が言う。「もう、人だね」  
+*El fuego dice: «Ya eres una persona, ¿no?»*
+
+木が言う。「違う。木だよ」  
+*El árbol dice: «No. ¡Soy un árbol!»*
+
+その時、道で人が言う。  
+*En ese momento, en el camino, una persona dice:*
+
+「すみません。駅はどこですか」  
+*«Disculpe. ¿Dónde está la estación?»*
+
+木は少し笑う。  
+*El árbol se ríe un poco*
+
+
+**4. No hay viento**
+
+今日は晴れだ。いい天気だ。  
+*Hoy es un día despejado. Hace buen tiempo*
+
+木の上に、青いシャツが一枚ある。  
+*Sobre el árbol hay una camisa azul*
+
+それから、また二枚来る。  
+*Después vienen dos más*
+
+木はシャツを三枚着て、ズボンをはく。  
+*El árbol se pone tres camisas y se pone un pantalón*
+
+セーターも、黒い上着も着る。  
+*También se pone un suéter y una chaqueta negra*
+
+火が言う。「服をたくさん着ているね」  
+*El fuego dice: «Llevas mucha ropa puesta, ¿no?»*
+
+木が言う。「いい天気だね。もう寒くないよ」  
+*El árbol dice: «Hace buen tiempo, ¿no? ¡Ya no tengo frío!»*
+
+空は晴れている。風は吹いていない。  
+*El cielo está despejado. No está soplando el viento*
+
+でも、上着がまた三枚来る。  
+*Pero vienen tres chaquetas más*
+
+
+**5. Zapatos en la lluvia**
+
+夜、雨がふっている。  
+*De noche está lloviendo*
+
+庭で、靴の音がする。  
+*En el jardín se oye un ruido de zapatos*
+
+火は窓を少し開ける。  
+*El fuego abre un poco la ventana*
+
+誰かが傘を差して、庭を歩いている。  
+*Alguien camina por el jardín con un paraguas abierto*
+
+帽子をかぶって、黒い服を着ている。  
+*Tiene un sombrero en la cabeza y lleva puesta ropa negra*
+
+火が聞く。「木？大丈夫？」  
+*El fuego pregunta: «¿Árbol? ¿Estás bien?»*
+
+その人は止まる。でも、何も言わない。  
+*Esa persona se detiene. Pero no dice nada*
+
+朝は曇りだ。火が言う。「昨日の夜、庭を歩いていたね」  
+*La mañana está nublada. El fuego dice: «Anoche estabas caminando por el jardín, ¿no?»*
+
+木が言う。「歩いていない。木だよ」  
+*El árbol dice: «No estuve caminando. ¡Soy un árbol!»*
+
+でも、木の靴の中に水がある。  
+*Pero adentro de los zapatos del árbol hay agua*
+
+
+**6. ¿Quién lleva a quién?**
+
+木は帽子を脱ぐ。でも、またかぶっている。  
+*El árbol se quita el sombrero. Pero lo lleva puesto otra vez*
+
+靴も脱ぐ。でも、またはいている。  
+*También se quita los zapatos. Pero los lleva puestos otra vez*
+
+ポケットの中に、手がある。  
+*Adentro del bolsillo hay una mano*
+
+それは木の手じゃない。  
+*Esa no es la mano del árbol*
+
+木が聞く。「誰ですか」  
+*El árbol pregunta: «¿Quién es?»*
+
+服が言う。「すみません。寒いです」  
+*La ropa dice: «Disculpe. Tengo frío»*
+
+木が言う。「服を脱ぎたいです」  
+*El árbol dice: «Quiero quitarme la ropa»*
+
+服が言う。「いいえ。私はまだ木を脱ぎたくないです」  
+*La ropa dice: «No. Yo todavía no quiero quitarme el árbol»*
+
+火が言う。「服が木を着ているよ」  
+*El fuego dice: «¡La ropa lleva puesto al árbol!»*
+
+
+**7. La ropa se quita el árbol**
+
+火がお日さまを呼ぶ。「お願いします」  
+*El fuego llama al sol: «Por favor»*
+
+空が晴れて、庭が暑くなる。  
+*El cielo se despeja y el jardín se pone caluroso*
+
+木が言う。「秋じゃないです。夏ですね」  
+*El árbol dice: «No es otoño. Es verano, ¿no?»*
+
+服が言う。「はい。夏はとても暑いです」  
+*La ropa dice: «Sí. En verano hace mucho calor»*
+
+· 服は帽子を脱ぐ。  
+*La ropa se quita el sombrero*
+
+· 服は靴を脱ぐ。  
+*La ropa se quita los zapatos*
+
+そして、ゆっくり木を脱ぐ。  
+*Y despacio se quita el árbol*
+
+服はまた一人で立っている。  
+*La ropa está otra vez de pie, sola*
+
+中には誰もいない。  
+*Adentro no hay nadie*
+
+服が言う。「ありがとうございました。暖かかったです」  
+*La ropa dice: «Muchas gracias. Era abrigado»*
+
+そして、道を歩いて、遠くへ行く。  
+*Y caminando por el camino se va lejos*
+
+
+**8. Talla pequeña**
+
+木はもう服を着ていない。  
+*El árbol ya no lleva puesta la ropa*
+
+· 庭にシャツが一枚だけある。  
+*En el jardín hay solo una camisa*
+
+· 庭に傘が一つだけある。  
+*En el jardín hay solo un paraguas*
+
+火が言う。「今日も晴れだね。でも、もうすぐ冬だよ」  
+*El fuego dice: «Hoy también está despejado, ¿no? Pero ¡pronto es invierno!»*
+
+木が言う。「うん、寒い。でも、大丈夫」  
+*El árbol dice: «Sí, tengo frío. Pero estoy bien»*
+
+朝、火はテーブルにパンを並べる。  
+*A la mañana, el fuego pone el pan en la mesa*
+
+椅子の上に、小さい服が一枚ある。  
+*Sobre la silla hay una prenda pequeña*
+
+黒じゃない。赤だ。  
+*No es negra. Es roja*
+
+風は吹いていない。  
+*No está soplando el viento*
+
+でも、ポケットが少しゆれている。  
+*Pero el bolsillo se está sacudiendo un poco*

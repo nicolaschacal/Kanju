@@ -1,6 +1,6 @@
 // ================= Montaje con borde de sticker vivo =================
 // Se dibuja dos veces: abajo una copia blanca y engordada que se mueve igual, así cada pieza lleva su borde.
-const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);
+const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消着被履脱差')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);
 const NS='http://www.w3.org/2000/svg';
 const cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
 // lo que un dibujo no puede contar antes de tiempo
@@ -27,7 +27,9 @@ const KIN={木:['木','Y1','き','Ki'],火:['火','F1','ひ','Hi'],ほのお:['�
  はな:['花','HANA','はな','Hana'],かわ:['川','KAWA','かわ','Kawa'],うみ:['海','UMI','うみ','Umi'],えき:['駅','EKI','えき','Eki'],くも:['雲','KUMO','くも','Kumo'],てがみ:['手紙','TEGAMI','てがみ','Tegami'],まど:['窓','MADO','まど','Mado'],たまご:['卵','TAMAGO','たまご','Tamago'],いぬ:['犬','INU','いぬ','Inu'],しゃしん:['写真','SHASHIN','しゃしん','Shashin'],おんな:['女','ONNA','おんな','Onna'],こ:['子','KO','こ','Ko'],すき:['好き','SUKI','すき','Suki','好'],
  まつ:['待','V待0','まつ','待つ'],はしる:['走','V走0','はしる','走る'],はなす:['話','V話0','はなす','話す'],
  みせ:['店','MISE','みせ','Mise'],よむ:['読','V読0','よむ','読む'],かく:['書','V書0','かく','書く'],きく:['聞','V聞0','きく','聞く'],あける:['開','V開0','あける','開ける'],わらう:['笑','V笑0','わらう','笑う'],たつ:['立','V立0','たつ','立つ'],かう:['買','V買0','かう','買う'],うる:['売','V売0','うる','売る'],
- さら:['皿','SARA','さら','Sara'],しょくどう:['食堂','SHOKU','しょくどう','Shokudō'],かみ:['紙','KAMI','かみ','Kami'],て:['手','TENO','て','Te'],にく:['肉','NIKU','にく','Niku'],おちゃ:['お茶','OCHA','おちゃ','Ocha'],しお:['塩','SHIO','しお','Shio'],あらう:['洗','V洗0','あらう','洗う'],かぞえる:['数','V数0','かぞえる','数える'],けす:['消','V消0','けす','消す']};
+ さら:['皿','SARA','さら','Sara'],しょくどう:['食堂','SHOKU','しょくどう','Shokudō'],かみ:['紙','KAMI','かみ','Kami'],て:['手','TENO','て','Te'],にく:['肉','NIKU','にく','Niku'],おちゃ:['お茶','OCHA','おちゃ','Ocha'],しお:['塩','SHIO','しお','Shio'],あらう:['洗','V洗0','あらう','洗う'],かぞえる:['数','V数0','かぞえる','数える'],けす:['消','V消0','けす','消す'],
+ '\u2060ふく':['服','FUKU','ふく','Fuku'],ぼうし:['帽子','BOUSHI','ぼうし','Bōshi'],くつ:['靴','KUTSU','くつ','Kutsu'],かさ:['傘','KASA','かさ','Kasa'],きる:['着','V着0','きる','着る'],かぶる:['被','V被0','かぶる','被る'],はく:['履','V履0','はく','履く'],ぬぐ:['脱','V脱0','ぬぐ','脱ぐ'],さす:['差','V差0','さす','差す']};
+Object.defineProperty(KJ,'\u2060ふく',{value:{a:'FUKU',kk:'服',r:'ふく',n:'Fuku',m:'ropa',bg:'#C9A9B4',fg:'#17130F',v:230,hi:'Disculpe. ¿Qué talla es? No, no me diga. Se nota desde aquí.'}});
 Object.defineProperty(KJ,'みず',{value:{...KJ.水,kk:'水',bg:'#9AD0DC',fg:'#17130F'}});
 Object.defineProperty(KJ,'いぬ',{value:{a:'INU',kk:'犬',r:'いぬ',n:'Inu',m:'perro',bg:'#A9B2D8',fg:'#17130F',v:210,hi:'¡Llegué! ¿Ya comieron? …¿Hace mucho?'}});
 Object.defineProperty(KJ,'しゃしん',{value:{a:'SHASHIN',kk:'写真',r:'しゃしん',n:'Shashin',m:'foto',bg:'#E3CFA4',fg:'#17130F',v:250,hi:'No se muevan. Uno, dos… Falta alguien. Siempre falta alguien.'}});
@@ -70,4 +72,7 @@ let alGuardar=null;const save=()=>{if(PRU||TODO)return;try{localStorage.setItem(
 let voice=null;const hasS='speechSynthesis'in window,pick=()=>voice=speechSynthesis.getVoices().find(x=>/^ja/i.test(x.lang))||null;if(hasS){pick();speechSynthesis.onvoiceschanged=pick}
 const RD={木:'き',火:'ひ',水:'みず',林:'はやし',森:'もり',炎:'ほのお',池:'いけ',猫:'ねこ',魚:'さかな',雨:'あめ',雪:'ゆき',食:'たべる',飲:'のむ',寝:'ねる',大:'おおきい',小:'ちいさい',赤:'あかい',熱:'あつい',速:'はやい',家:'いえ',庭:'にわ',飯:'はん',行:'いく',作:'つくる',静:'しずか',寒:'さむい',見:'みる',山:'やま',月:'つき',日:'ひ',明:'あ'};
 let TALE=0;/* en las historias el starter siempre va en su primera forma */const me=()=>{const d=KJ[S.k];return !TALE&&S.form===2&&S.sf!==1?{a:d.f2[0],k:d.f2[1],r:d.f2[2],m:d.f2[3]}:{a:d.a,k:d.kk||S.k,r:d.r,m:d.m}};
-const speak=t=>{if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+// Dos palabras que suenan igual (ふく soplar, ふく ropa) son dos claves: la segunda lleva delante una marca invisible.
+// En los datos se escribe «ふく2»; el conversor pone la marca. No se ve ni se oye.
+const MARCA='\u2060',suena=t=>t.replaceAll(MARCA,'');
+const speak=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};

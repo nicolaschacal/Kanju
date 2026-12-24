@@ -201,7 +201,7 @@ kana,kanji,español,cuento
 これ,,esto,7
 それ,,eso,7
 あれ,,aquello,7
-どれ,,cuál,10
+どれ,,cuál,12
 この,,este,7
 その,,ese,7
 あの,,aquel,7
@@ -279,27 +279,27 @@ kana,kanji,español,cuento
 はれ,晴れ,cielo despejado,9
 はれる,晴れる,despejarse,9
 くもり,曇り,nublado,9
-くもる,曇る,nublarse,9
+くもる,曇る,nublarse,14
 あつい,暑い,caluroso,9
 すずしい,涼しい,fresco,9
 なつ,夏,verano,9
 あき,秋,otoño,9
 ふく,服,ropa,9
-ようふく,洋服,ropa occidental,9
+ようふく,洋服,ropa occidental,20
 せびろ,背広,traje,0
 うわぎ,上着,"abrigo, saco",9
-コート,,abrigo,9
+コート,,abrigo,20
 シャツ,,camisa,9
 ワイシャツ,,camisa de vestir,0
 セーター,,suéter,9
-スカート,,falda,9
+スカート,,falda,20
 ズボン,,pantalón,9
 くつ,靴,zapatos,9
 くつした,靴下,medias,9
 スリッパ,,pantuflas,20
 ぼうし,帽子,sombrero,9
 ネクタイ,,corbata,19
-ハンカチ,,pañuelo,9
+ハンカチ,,pañuelo,20
 ポケット,,bolsillo,9
 ボタン,,botón,9
 きる,着る,ponerse (arriba),9
@@ -307,30 +307,30 @@ kana,kanji,español,cuento
 かぶる,被る,ponerse (en la cabeza),9
 ぬぐ,脱ぐ,quitarse (ropa),9
 さす,差す,abrir (un paraguas),9
-かける,掛ける,"colgar, ponerse (anteojos)",9
+かける,掛ける,"colgar, ponerse (anteojos)",15
 くろい,黒い,negro,9
 くろ,黒,negro (el color),9
-しろ,白,blanco (el color),9
-あか,赤,rojo (el color),9
+しろ,白,blanco (el color),21
+あか,赤,rojo (el color),21
 あおい,青い,azul,9
-あお,青,azul (el color),9
+あお,青,azul (el color),21
 せんたく,洗濯,lavado de ropa,15
 きいろい,黄色い,amarillo,9
-きいろ,黄色,amarillo (el color),9
-はやい,早い,temprano,10
+きいろ,黄色,amarillo (el color),21
+はやい,早い,temprano,18
 まち,町,"ciudad, pueblo",10
-むら,村,pueblo pequeño,10
+むら,村,pueblo pequeño,15
 ところ,所,lugar,10
 ここ,,aquí,2
 あそこ,,allá,10
 こちら,,por aquí,10
-そちら,,por ahí,10
-あちら,,por allá,10
+そちら,,por ahí,19
+あちら,,por allá,20
 どちら,,"por dónde, cuál de dos",10
 こっち,,por aquí (informal),10
-そっち,,por ahí (informal),10
+そっち,,por ahí (informal),21
 あっち,,por allá (informal),10
-どっち,,cuál de dos (informal),10
+どっち,,cuál de dos (informal),12
 よこ,横,costado,10
 むこう,向こう,del otro lado,10
 ひがし,東,este,10
@@ -347,10 +347,10 @@ kana,kanji,español,cuento
 こうえん,公園,parque,10
 たてもの,建物,edificio,10
 ぎんこう,銀行,banco,10
-ゆうびんきょく,郵便局,correo,10
+ゆうびんきょく,郵便局,correo,17
 としょかん,図書館,biblioteca,10
-えいがかん,映画館,cine,10
-びょういん,病院,hospital,10
+えいがかん,映画館,cine,16
+びょういん,病院,hospital,14
 ちかい,近い,cercano,10
 へん,辺,zona,10
 こうばん,交番,puesto de policía,10
@@ -360,18 +360,18 @@ kana,kanji,español,cuento
 きょうしつ,教室,aula,11
 せんせい,先生,profesor,11
 がくせい,学生,estudiante,11
-せいと,生徒,alumno,12
+せいと,生徒,alumno,21
 りゅうがくせい,留学生,estudiante extranjero,12
-クラス,,clase,11
+クラス,,clase,21
 じゅぎょう,授業,"clase, lección",11
 ほん,本,libro,11
 ほんだな,本棚,estante,15
-ほんや,本屋,librería,11
-じしょ,辞書,diccionario,11
+ほんや,本屋,librería,17
+じしょ,辞書,diccionario,12
 ノート,,cuaderno,11
 ペン,,bolígrafo,11
 えんぴつ,鉛筆,lápiz,11
-ボールペン,,bolígrafo,11
+ボールペン,,bolígrafo,15
 まんねんひつ,万年筆,pluma,0
 かみ,紙,papel,8
 ページ,,página,11
@@ -380,7 +380,7 @@ kana,kanji,español,cuento
 しゅくだい,宿題,tarea,11
 べんきょう,勉強,estudio,11
 べんきょうする,勉強する,estudiar,11
-ならう,習う,aprender,11
+ならう,習う,aprender,12
 おしえる,教える,enseñar,11
 おぼえる,覚える,memorizar,11
 わすれる,忘れる,olvidar,7
@@ -392,7 +392,7 @@ kana,kanji,español,cuento
 しつもん,質問,pregunta,11
 つくえ,机,escritorio,11
 かえす,返す,devolver,7
-かりる,借りる,pedir prestado,15
+かりる,借りる,pedir prestado,11
 なつやすみ,夏休み,vacaciones de verano,17
 ろうか,廊下,pasillo,15
 てつだう,手伝う,ayudar,19
@@ -431,7 +431,7 @@ kana,kanji,español,cuento
 じゃあ,,"entonces, bueno",12
 どうぞ,,"adelante, por favor",8
 どうも,,"gracias, muy",12
-もしもし,,hola (teléfono),12
+もしもし,,hola (teléfono),19
 あのう,,"este…, disculpe",12
 さあ,,"bueno, a ver",12
 たいへん,大変,"muy, terrible",12
@@ -591,7 +591,7 @@ kana,kanji,español,cuento
 およぐ,泳ぐ,nadar,16
 とぶ,飛ぶ,volar,16
 とり,鳥,pájaro,16
-あそぶ,遊ぶ,"jugar, divertirse",16
+あそぶ,遊ぶ,"jugar, divertirse",10
 ボール,,pelota,16
 なげる,投げる,lanzar,16
 グループ,,grupo,16
@@ -624,7 +624,7 @@ kana,kanji,español,cuento
 ポスト,,buzón,17
 はる,貼る,pegar,17
 おくる,送る,enviar,17
-でかける,出掛ける,salir (de casa),17
+でかける,出掛ける,salir (de casa),10
 かかる,掛かる,"tardar, costar",17
 どのくらい,,cuánto (tiempo),17
 どれくらい,,cuánto,18
@@ -663,7 +663,7 @@ kana,kanji,español,cuento
 たぶん,多分,quizás,18
 いろいろ,色々,variado,18
 いろ,色,color,16
-ちゃいろ,茶色,marrón,9
+ちゃいろ,茶色,marrón,20
 みどり,緑,verde,18
 ぐらい,,más o menos,18
 など,,etcétera,18
@@ -695,7 +695,7 @@ kana,kanji,español,cuento
 ばんごう,番号,número,19
 コピー,,copia,19
 コピーする,,copiar,19
-つかう,使う,usar,19
+つかう,使う,usar,11
 やる,,hacer (informal),19
 する,,hacer,19
 わたす,渡す,entregar,19
@@ -744,11 +744,11 @@ kana,kanji,español,cuento
 おねがいします,お願いします,por favor,8
 けっこう,結構,"está bien, no gracias",21
 しかし,,sin embargo,18
-では,,"bueno, entonces",21
+では,,"bueno, entonces",11
 それでは,,pues bien,21
 それじゃ,,"bueno, chau",21
 が,,pero (al unir frases),21
-から,,porque,21
+から,,porque,11
 ので,,porque (suave),21
 ながら,,mientras,0
 ほんとうに,本当に,de verdad,21
