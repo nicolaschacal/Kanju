@@ -963,6 +963,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 *¿De quién es la carta?*
 
 
+
 ## El perro que llegaba tarde
 
 
@@ -1016,8 +1017,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 「ぺた、ぺた、ぺた」  
 *«Paf, paf, paf»*
 
-犬は小さく鳴く。  
-*El perro ladra bajito*
+犬は少し鳴く。  
+*El perro ladra un poco*
 
 犬は言う。「怖い」  
 *El perro dice: «Tengo miedo»*
@@ -1031,11 +1032,11 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **3. Lo que oye el gato**
 
-六時半ごろ、火は晩ご飯を作っている。  
-*A eso de las seis y media, el fuego está preparando la cena*
+六時半に、火は晩ご飯を作っている。  
+*A las seis y media, el fuego está preparando la cena*
 
-猫は窓の前で道を見ている。  
-*Delante de la ventana, el gato está mirando el camino*
+猫は窓のそばで道を見ている。  
+*Al lado de la ventana, el gato está mirando el camino*
 
 外で音がする。  
 *Afuera se oye un ruido*
@@ -1043,8 +1044,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 火が聞く。「犬？」  
 *El fuego pregunta: «¿El perro?»*
 
-猫が言う。「違う」  
-*El gato dice: «No»*
+猫が言う。「犬じゃない」  
+*El gato dice: «No es el perro»*
 
 火が言う。「怖い」  
 *El fuego dice: «Tengo miedo»*
@@ -1061,8 +1062,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 犬の後ろで、誰かも休んでいる。  
 *Detrás del perro, alguien también está descansando*
 
-どうして犬は帰らないのかな。  
-*¿Por qué no volverá el perro?*
+犬は家に帰るのかな。  
+*¿Volverá el perro a la casa?*
 
 
 **4. Las siete, siempre**
@@ -1079,8 +1080,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 火が言う。「お腹がすいた」  
 *El fuego dice: «Tengo hambre»*
 
-家が言う。「大丈夫、犬はもうすぐ来る」  
-*La casa dice: «No pasa nada, el perro viene pronto»*
+家が言う。「犬はもうすぐ来る」  
+*La casa dice: «El perro viene pronto»*
 
 今、七時十分だ。  
 *Ahora son las siete y diez*
@@ -1121,8 +1122,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 「毎日、後ろに誰かいる」  
 *«Todos los días hay alguien detrás»*
 
-犬はお腹がすいて、家に帰りたい。  
-*El perro tiene hambre y quiere volver a la casa*
+犬はお腹がすいた。家に帰りたい。  
+*El perro tiene hambre. Quiere volver a la casa*
 
 でも、誰かも家に来る。  
 *Pero alguien también viene a la casa*
@@ -1157,8 +1158,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 犬の後ろで、誰かも止まる。  
 *Detrás del perro, alguien también se para*
 
-犬は小さく鳴く。  
-*El perro ladra bajito*
+犬は少し鳴く。  
+*El perro ladra un poco*
 
 みんなは犬の後ろを見る。  
 *Todos miran detrás del perro*
@@ -1190,8 +1191,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 犬が聞く。「大丈夫、一緒に食べる？」  
 *El perro pregunta: «No pasa nada, ¿comemos juntos?»*
 
-しっぽが言う。「うん、ちょっとお腹がすいた」  
-*La cola dice: «Sí, tengo un poco de hambre»*
+しっぽが言う。「ちょっとお腹がすいた」  
+*La cola dice: «Tengo un poco de hambre»*
 
 しっぽも家に着いた。  
 *La cola también llegó a la casa*
@@ -1202,10 +1203,10 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **8. Todos adentro**
 
-九時ごろ、晩ご飯が終わる。  
-*A eso de las nueve termina la cena*
+八時半ごろ、晩ご飯が終わる。  
+*A eso de las ocho y media termina la cena*
 
-犬もしっぽも、お腹がいっぱいだ。  
+犬としっぽは、お腹がいっぱいだ。  
 *El perro y la cola tienen la panza llena*
 
 時計は、もう止まっていない。  
@@ -1220,8 +1221,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 · 犬はしっぽと朝まで寝る。  
 *El perro duerme con la cola hasta la mañana*
 
-· 犬は後ろを見て、しっぽと朝まで寝る。  
-*El perro mira atrás y duerme con la cola hasta la mañana*
+· 犬は後ろを見る。そして、しっぽと朝まで寝る。  
+*El perro mira atrás. Y duerme con la cola hasta la mañana*
 
 今、みんなは家の中で寝ている。  
 *Ahora todos están durmiendo adentro de la casa*
@@ -1236,6 +1237,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 *Y el ruido se para*
 
 
+
 ## La foto donde faltaba uno
 
 
@@ -1244,8 +1246,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 ここはおじいさんの家です。  
 *Esta es la casa de mi abuelo*
 
-私の家族は五人です。  
-*En mi familia somos cinco*
+私の家族がいます。  
+*Está mi familia*
 
 父、母、兄、妹、私です。  
 *Mi papá, mi mamá, mi hermano, mi hermanita y yo*
@@ -1262,8 +1264,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 後ろに誰かいます。  
 *Atrás hay alguien*
 
-小さくて、白いです。  
-*Es pequeño y blanco*
+小さいです。そして、白いです。  
+*Es pequeño. Y es blanco*
 
 母が聞きます。「誰？」  
 *Mi mamá pregunta: «¿Quién es?»*
@@ -1295,8 +1297,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 大きい目があります。  
 *Tiene un ojo grande*
 
-父が言います。「分からない」  
-*Mi papá dice: «No sé»*
+父は何も言いません。  
+*Mi papá no dice nada*
 
 
 **3. La cuenta no da**
@@ -1370,8 +1372,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **5. Una sola cara**
 
-妹はまだ小さくて、かわいい子です。  
-*Mi hermanita todavía es una niña pequeña y tierna*
+妹はまだ小さいです。かわいい子です。  
+*Mi hermanita todavía es pequeña. Es una niña tierna*
 
 でも、妹が言います。「私も撮りたい」  
 *Pero mi hermanita dice: «Yo también quiero sacarla»*
@@ -1442,8 +1444,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 おじいさんはそこに座りました。  
 *Mi abuelo se sentaba ahí*
 
-だから、いつも五人でした。  
-*Por eso siempre éramos cinco*
+だから、いつも五人いました。  
+*Por eso siempre había cinco*
 
 父が呼びます。「お父さん、ここ」  
 *Mi papá llama: «Papá, aquí»*
@@ -1475,8 +1477,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 左は古い写真です。四人います。  
 *La de la izquierda es la foto vieja. Hay cuatro personas*
 
-女の人も子どもも笑っています。  
-*Tanto la mujer como los niños se están riendo*
+女の人と子どもは笑っています。  
+*La mujer y los niños se están riendo*
 
 右は新しい写真です。私の顔もあります。  
 *La de la derecha es la foto nueva. También está mi cara*
@@ -1504,6 +1506,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 でも、写真に人が七人います。  
 *Pero en la foto hay siete personas*
+
 
 
 ## La tienda que vendía de a uno
@@ -1776,6 +1779,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 *¿De quién será eso?*
 
 
+
 ## La montaña donde faltaba un plato
 
 
@@ -1814,8 +1818,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **2. Las manos, por favor**
 
-皿は白くて丸い。顔はない。  
-*El plato es blanco y redondo. No tiene cara*
+皿は白い。そして、丸い。顔はない。  
+*El plato es blanco. Y es redondo. No tiene cara*
 
 皿が言う。「どうぞ、そこに座ってください」  
 *El plato dice: «Adelante, siéntense ahí, por favor»*
@@ -1847,8 +1851,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 皿が聞く。「肉は好きですか」  
 *El plato pregunta: «¿Les gusta la carne?»*
 
-猫が言う。「はい、好きです。お願いします」  
-*El gato dice: «Sí, me gusta. Por favor»*
+猫が言う。「好きです。お願いします」  
+*El gato dice: «Me gusta. Por favor»*
 
 犬が言う。「野菜もお願いします」  
 *El perro dice: «Verdura también, por favor»*
@@ -1865,14 +1869,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 · 猫は野菜を全部食べる。  
 *El gato se come toda la verdura*
 
-お茶は熱くて、とても甘い。  
-*El té está caliente y es muy dulce*
+お茶は熱い。そして、とても甘い。  
+*El té está caliente. Y es muy dulce*
 
 皿が言う。「塩も入れてください。白くなります」  
 *El plato dice: «Pónganle también sal, por favor. Se pone blanco»*
 
-二人が言う。「ごちそうさまでした」  
-*Los dos dicen: «Gracias, estuvo muy rico»*
+二人が言う。「とてもおいしいです」  
+*Los dos dicen: «Está muy rico»*
 
 
 **4. Nueve**
@@ -1889,8 +1893,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 そして、ゆっくり数える。「一つ、二つ、三つ」  
 *Y cuenta despacio: «Uno, dos, tres»*
 
-「四つ、五つ、六つ、七つ、八つ、九つ」  
-*«Cuatro, cinco, seis, siete, ocho, nueve»*
+「四つ、五つ」  
+*«Cuatro, cinco»*
 
 猫が聞く。「すみません、皿はいくつありますか」  
 *El gato pregunta: «Disculpe, ¿cuántos platos hay?»*
@@ -1967,8 +1971,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 犬は猫のそばへ走る。  
 *El perro corre hacia donde está el gato*
 
-猫は寝ている。白くて、丸くて、とても冷たい。  
-*El gato está durmiendo. Está blanco, redondo y muy frío*
+猫は寝ている。白い。丸い。とても冷たい。  
+*El gato está durmiendo. Está blanco. Está redondo. Está muy frío*
 
 
 **7. Devuélvanlo, por favor**
@@ -2039,9 +2043,9 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 暗い台所で、誰かが言う。「いらっしゃいませ」  
 *En la cocina oscura alguien dice: «Bienvenidos»*
 
-## La ropa que buscaba a quién ponerse
 
-Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+## La ropa que buscaba a quién ponerse
 
 
 **1. Alguien vino con el viento**
@@ -2145,8 +2149,8 @@ Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
 
 **4. No hay viento**
 
-今日は晴れだ。いい天気だ。  
-*Hoy es un día despejado. Hace buen tiempo*
+今日は曇りじゃない。いい天気だ。  
+*Hoy no está nublado. Hace buen tiempo*
 
 木の上に、青いシャツが一枚ある。  
 *Sobre el árbol hay una camisa azul*
@@ -2166,8 +2170,8 @@ Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
 木が言う。「いい天気だね。もう寒くないよ」  
 *El árbol dice: «Hace buen tiempo, ¿no? ¡Ya no tengo frío!»*
 
-空は晴れている。風は吹いていない。  
-*El cielo está despejado. No está soplando el viento*
+空は青い。風は吹いていない。  
+*El cielo está azul. No está soplando el viento*
 
 でも、上着がまた三枚来る。  
 *Pero vienen tres chaquetas más*
@@ -2304,9 +2308,9 @@ Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
 でも、ポケットが少しゆれている。  
 *Pero el bolsillo se está sacudiendo un poco*
 
-## El mapa que invitaba
 
-Cuento 10 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+## El mapa que invitaba
 
 
 **1. Un mapa en el suelo**
@@ -2314,8 +2318,8 @@ Cuento 10 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 今日はいい天気です。  
 *Hoy hace buen tiempo*
 
-朝、兄と私は買い物に出かけます。  
-*A la mañana, mi hermano mayor y yo salimos de compras*
+朝、私は兄と買い物に出かけます。  
+*A la mañana salgo de compras con mi hermano mayor*
 
 母が言います。「りんごを三つ、お願い」  
 *Mi mamá dice: «Tres manzanas, por favor»*
@@ -2563,9 +2567,9 @@ Cuento 10 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 どちらが私の町かな。  
 *¿Cuál de las dos será mi ciudad?*
 
-## El libro que siempre decía por qué
 
-Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+## El libro que siempre decía por qué
 
 
 **1. ¿Se puede?**
@@ -2615,7 +2619,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 雪が聞く。「どうしてですか」  
 *La nieve pregunta: «¿Por qué?»*
 
-本が言う。「学生が寝ていますから」  
+本が言う。「学生が寝ています⁠から」  
 *El libro dice: «Porque los estudiantes están durmiendo»*
 
 雪は後ろを見る。椅子がたくさんある。  
@@ -2645,7 +2649,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 本が言う。「はい。三ページもどうぞ」  
 *El libro dice: «Sí. Adelante con la página tres»*
 
-雪は読む。「後ろで鉛筆が落ちる」  
+雪は読む。「後ろで鉛筆がおちる」  
 *La nieve lee: «Atrás se cae un lápiz»*
 
 その時、後ろで音がする。椅子の下に、鉛筆が落ちている。  
@@ -2654,7 +2658,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 雪が聞く。「この鉛筆を使ってもいいですか」  
 *La nieve pregunta: «¿Puedo usar este lápiz?»*
 
-本が言う。「いいえ、使わないでください。学生が使っていますから」  
+本が言う。「いいえ、使わないでください。学生が使っています⁠から」  
 *El libro dice: «No, no lo use, por favor. Porque lo está usando un estudiante»*
 
 「ペンは使ってもいいです」  
@@ -2672,8 +2676,8 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 五ページを読む。「でも、雪はとても見たい」  
 *Lee la página cinco: «Pero la nieve tiene muchas ganas de mirar»*
 
-雪が聞く。「六ページも、七ページも読んでもいいですか」  
-*La nieve pregunta: «¿Puedo leer también la página seis y la siete?»*
+雪が聞く。「六ページも読んでもいいですか」  
+*La nieve pregunta: «¿Puedo leer también la página seis?»*
 
 本が言う。「はい。八ページまで読んでもいいです」  
 *El libro dice: «Sí. Puede leer hasta la página ocho»*
@@ -2684,7 +2688,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 雪が言う。「質問があります。どうしてですか」  
 *La nieve dice: «Tengo una pregunta. ¿Por qué?»*
 
-本が言う。「今、書いていますから」  
+本が言う。「今、書いています⁠から」  
 *El libro dice: «Porque la estoy escribiendo ahora»*
 
 · 雪は九ページを少し見る。「雪は九ページを見る」  
@@ -2696,7 +2700,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 
 **5. La práctica**
 
-本が言う。「覚えてください。もうすぐテストですから」  
+本が言う。「覚えてください。もうすぐテストです⁠から」  
 *El libro dice: «Memorice, por favor. Porque pronto hay examen»*
 
 そして、ゆっくり教える。「一、二、三、四、五、六、七、八、九、十」  
@@ -2711,7 +2715,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 雪が聞く。「後ろを見てもいいですか」  
 *La nieve pregunta: «¿Puedo mirar atrás?»*
 
-本が言う。「いいえ、見ないでください。練習していますから」  
+本が言う。「いいえ、見ないでください。練習しています⁠から」  
 *El libro dice: «No, no mire, por favor. Porque están practicando»*
 
 雪が聞く。「何の練習ですか」  
@@ -2735,7 +2739,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 本が言う。「いいえ、まだ帰らないでください」  
 *El libro dice: «No, no se vaya todavía, por favor»*
 
-「今日の宿題は雪ですから」  
+「今日の宿題は雪です⁠から」  
 *«Porque la tarea de hoy es la nieve»*
 
 暗い教室で、誰かがゆっくり立つ。  
@@ -2801,7 +2805,7 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 火が言う。「うん。遅かったね。町まで探しに行ったよ」  
 *El fuego dice: «Sí. Llegaste tarde, ¿no? ¡Fui a buscarte hasta la ciudad!»*
 
-雪が言う。「すみません。もう寝てもいいですか。宿題がありますから」  
+雪が言う。「すみません。もう寝てもいいですか。宿題があります⁠から」  
 *La nieve dice: «Disculpe. ¿Ya puedo dormir? Porque tengo tarea»*
 
 雪は冷蔵庫に入る。  
@@ -2816,12 +2820,12 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 冷蔵庫の中で、雪が言う。「いいえ、まだ開けないでください」  
 *Adentro del refrigerador, la nieve dice: «No, no abra todavía, por favor»*
 
-「練習していますから」  
+「練習しています⁠から」  
 *«Porque estoy practicando»*
 
-## La voz que contestaba primero
 
-Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+## La voz que contestaba primero
 
 
 **1. Nadie preguntó**
@@ -2850,8 +2854,8 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 その時、声がする。「図書館です」  
 *En ese momento se oye una voz: «Es la biblioteca»*
 
-花が聞く。「あのう、すみません。ここはどこですか」  
-*La flor pregunta: «Este… disculpe. ¿Qué lugar es este?»*
+花が聞く。「すみません。ここはどこですか」  
+*La flor pregunta: «Disculpe. ¿Qué lugar es este?»*
 
 声は何も言わない。もう答えた。  
 *La voz no dice nada. Ya contestó*
@@ -2895,11 +2899,11 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 夜、学生はみんな帰る。外国人もみんな帰る。  
 *De noche todos los estudiantes se van a casa. Los extranjeros también se van todos*
 
-声は答えるが、質問を待たない。  
+声は答える⁠が、質問を待たない。  
 *La voz responde, pero no espera la pregunta*
 
-花は「いつ、どう、どんな、なぜ」という言葉を習う。  
-*La flor aprende las palabras «cuándo, cómo, qué clase de, por qué»*
+花は「誰、どう、どうして」という言葉を習う。  
+*La flor aprende las palabras «quién, cómo, por qué»*
 
 声が言う。「とても暑いです」  
 *La voz dice: «Hace mucho calor»*
@@ -2907,7 +2911,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 花が聞く。「日本の夏はどうですか」  
 *La flor pregunta: «¿Qué tal es el verano en Japón?»*
 
-そして、また聞く。「失礼ですが、どなたですか。なぜ私の質問が分かりますか」  
+そして、また聞く。「すみません⁠が、どなたですか。どうして私の質問が分かりますか」  
 *Y vuelve a preguntar: «Disculpe, pero ¿quién es usted? ¿Por qué sabe mis preguntas?»*
 
 声は何も言わない。  
@@ -2934,7 +2938,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 声が言う。「いいえ、ほかの質問の答えです」  
 *La voz dice: «No, es la respuesta a otra pregunta»*
 
-「お腹がすいていますから」  
+「お腹がすいています⁠から」  
 *«Porque tiene hambre»*
 
 花が聞く。「誰のお腹ですか」  
@@ -2964,7 +2968,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 「どこに来ますか。図書館です」  
 *«¿Adónde viene? A la biblioteca»*
 
-「なぜ来ますか。お腹がすいていますから」  
+「なぜ来ますか。お腹がすいています⁠から」  
 *«¿Por qué viene? Porque tiene hambre»*
 
 花は答えの意味が分かる。もう書きたくない。  
@@ -2994,17 +2998,17 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 花はノートを見る。  
 *La flor mira el cuaderno*
 
-答えは一つだが、質問は一つじゃない。  
+答えは一つだ⁠が、質問は一つじゃない。  
 *La respuesta es una, pero la pregunta no es una sola*
 
 花はすぐほかの質問を作る。  
 *La flor arma enseguida otra pregunta*
 
-· 花が聞く。「ここで、何が一番きれいですか」  
-*La flor pregunta: «¿Qué es lo más bonito de aquí?»*
+· 花が聞く。「じゃあ、ここで、何が一番きれいですか」  
+*La flor pregunta: «Entonces, ¿qué es lo más bonito de aquí?»*
 
-· 花が聞く。「春に、何が咲きますか」  
-*La flor pregunta: «¿Qué florece en primavera?»*
+· 花が聞く。「じゃあ、春に、何が咲きますか」  
+*La flor pregunta: «Entonces, ¿qué florece en primavera?»*
 
 声がもう一度言う。「花です」  
 *La voz dice una vez más: «Es una flor»*
@@ -3018,20 +3022,20 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 朝、声が言う。「辞書の中です」  
 *A la mañana la voz dice: «Adentro del diccionario»*
 
-花が聞く。「あのう、失礼ですが、どこに住んでいますか」  
+花が聞く。「あのう、失礼です⁠が、どこに住んでいますか」  
 *La flor pregunta: «Este… disculpe, pero ¿dónde vive?»*
 
 花は辞書を開ける。「質問の言葉はどれですか」  
 *La flor abre el diccionario: «¿Cuáles son las palabras para preguntar?»*
 
-声が言う。「答えはありますが、質問がありません」  
+声が言う。「答えはあります⁠が、質問がありません」  
 *La voz dice: «Hay respuestas, pero no hay preguntas»*
 
 「昔、全部なくしました」  
 *«Hace mucho las perdí todas»*
 
-花が言う。「本当ですか。じゃあ、私が教えます」  
-*La flor dice: «¿De verdad? Entonces le enseño yo»*
+花が言う。「そうですか。じゃあ、私が教えます」  
+*La flor dice: «¿Ah, sí? Entonces le enseño yo»*
 
 花は「いつ、なぜ、どんな」という言葉を教える。  
 *La flor le enseña las palabras «cuándo, por qué, qué clase de»*
@@ -3039,7 +3043,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 声が初めて聞く。「お国は、どんな国ですか」  
 *La voz pregunta por primera vez: «¿Cómo es su país?»*
 
-花が答える。「遠いですが、きれいな所です」  
+花が答える。「遠いです⁠が、きれいな所です」  
 *La flor responde: «Está lejos, pero es un lugar bonito»*
 
 声が言う。「どうもありがとうございます」  
@@ -3077,6 +3081,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 
 どんな質問かな。  
 *¿Qué pregunta será?*
+
 
 
 ## La semana sin domingo
@@ -3159,7 +3164,7 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 私は土曜日の九時に寝て、月曜日の七時に起きます。  
 *Me duermo el sábado a las nueve y me despierto el lunes a las siete*
 
-母が言います。「はやく。学校が始まるよ」  
+母が言います。「速く。学校が始まるよ」  
 *Mi mamá dice: «Rápido. ¡Empieza la escuela!»*
 
 みんな、もう急いでいます。  
@@ -3335,3 +3340,6 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 
 何曜日かな。  
 *¿Qué día de la semana será?*
+
+
+

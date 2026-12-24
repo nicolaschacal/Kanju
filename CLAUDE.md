@@ -11,7 +11,7 @@
 - `https://kanju.chaccal.com/?todo` abre una partida con todo desbloqueado, para mirar. No toca el avance guardado.
 - Antes de subir: `npm run build && npm test`.
 - Público: ya lee hiragana y katakana, pero no kanji, ni estructura, ni gramática. Enseñar el kana sería un módulo aparte.
-- Nada se lee sin haberlo armado antes en el muro, en esa parte o en una anterior (regla del dueño). Hecho en los cuentos 1 a 4; las excepciones las aprueba el dueño. Hoy hay una: «はじめまして».
+- Nada se lee sin haberlo armado antes en el muro, en esa parte o en una anterior (regla del dueño). Hecho en los 13 cuentos; las excepciones las aprueba el dueño. Hoy hay una: «はじめまして».
 - Cada parte: tres frases de repaso (`re`), los pedidos (`b`), el párrafo (`pr`) y dos o tres preguntas (`qs`). Al final, el cuento entero y cinco preguntas (`fin`): responderlas abre el siguiente. No hay límite de intentos ni castigo.
 - Las frases `re` repasan lo que menos se armó y estrenan lo que esa parte lee y ningún pedido usa: hasta dos palabras nuevas. No mueven la posición guardada: se marcan en `vi` como `R<parte>.<i>`. Otro día, el muro abre con tres de las que hace más que no se usan (`S.ud`, `S.dia`). En «Jugar libre» sale una de cada tres.
 - En una pregunta, la primera respuesta es la correcta y `l` es la línea que lo dice; el juego las mezcla. Se contestan leyendo, no por descarte.
@@ -31,7 +31,11 @@
 - Piezas que solo aparecen si Sensei las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`, `そして`, `それから`, `そのとき`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
 - Las uniones con «が» llevan la primera mitad en su forma de siempre; con «て» o «くて», `f:20`.
 - Un pedido reemplazado ocupa el mismo lugar del que sale: el avance guardado apunta a posiciones.
-- Solo para leer, a propósito, hasta que se revisen los cuentos 5 a 13: ね, よ, という delante de un nombre, かな, どう y どんな.
+- Frase hecha: `{sal:['にわ','は','すずしい','ね'],es:'…'}`, con `f` si la acción lleva terminación. Se arma pieza por pieza y vale solo esa. Es para saludos y piezas que no se combinan con nada más (ね, よ, だけ, たいです, という, かな, どう, どんな, ください detrás de を). Lo que se puede armar con los campos normales no va aquí. No se guarda en el diario.
+- Todo lo que se lee se explica una vez, corto, la primera vez que aparece (regla del dueño): en `ini` del pedido o de la frase de repaso, o en `nota` de la parte si no se arma (las comillas).
+- Toda forma o pieza se arma al menos en dos partes distintas.
+- Preguntas del final: tres sobre el cuento y dos con una frase nueva (`jp`), hecha con palabras conocidas, para leer y no recordar. En esas, `pi` es la pista si falla.
+- Lo que pide un cuento está revisado a mano: `pedida()` lo deja pasar aunque la lista de lo que combina (que cuida las frases libres) diga que no.
 - Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.
 - Fuera de una partida manda `src/js/casa.js`: portada, comienzo, inicio (un recuadro por cuento, con el vecino asomando) y partes. Usa las tapas, los colores y los yokai del juego; no lleva dibujos propios. Sin menú fijo mientras se juega.
