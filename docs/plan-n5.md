@@ -91,19 +91,19 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 | Cuento | Tema | Gramática nueva (máx. 3) | Campo léxico | Palabras |
 |---|---|---|---|---|
 | 8 | La montaña donde faltaba un plato | てください; て y くて para encadenar; contar hasta diez (y か, en una línea) | comida, mesa, fórmulas del comedor | 35 |
-| 9 | El paraguas | ている para la ropa puesta; まい, contar cosas planas; ね y よ | clima, ropa, colores | 40 |
-| 10 | El camino que se perdió | ませんか y ましょう; の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 40 |
-| 11 | La escuela de noche | てもいい; ないで ください; から, porque | clase, útiles, números | 40 |
-| 12 | El eco | los interrogativos; と いう; が, pero | idiomas, países, preguntas | 38 |
+| 9 | La ropa que buscaba a quién ponerse | ている para la ropa puesta; まい, contar cosas planas; ね y よ | clima, ropa, colores | 29 |
+| 10 | El mapa que invitaba | ませんか y ましょう (solo lectura); の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 32 |
+| 11 | El libro que siempre decía por qué | てもいい; ないで ください (solo lectura); から, porque (solo lectura) | clase, útiles, números | 39 |
+| 12 | El eco | los interrogativos; と いう; が, pero | idiomas, países, preguntas | 40 |
 | 13 | La semana sin domingo | fechas y días; まえに; てから | calendario, rutina | 40 |
-| 14 | El cuerpo | が いたい; てはいけない; ほうが いい | cuerpo, salud, baño | 38 |
-| 15 | La habitación de más | あく y あける (solo / alguien lo hace); まだ 〜ていない; や, など | casa, objetos de la casa | 38 |
+| 14 | El cuerpo | が いたい; てはいけない; ほうが いい | cuerpo, salud, baño | 40 |
+| 15 | La habitación de más | あく y あける (solo / alguien lo hace); まだ 〜ていない; や, など | casa, objetos de la casa | 40 |
 | 16 | La canción | verbo delante del nombre (うたう ひと); の が すき, じょうず; できる | ocio, gustos | 40 |
-| 17 | El viaje | contadores だい y かい; cuánto se tarda; つもり | transporte, horas, viaje | 39 |
-| 18 | El mercado de las medidas | より y の ほうが; いちばん; とき | comparar, cantidades | 39 |
-| 19 | El trabajo | あげる, もらう, くれる; でしょう; たり | trabajo, oficina, teléfono | 39 |
-| 20 | La cocina ajena | 〜に する, elegir; けど; repaso de contadores | comida, bebida, cubiertos, entrar y salir de casa | 34 |
-| 21 | La fiesta | ので; repaso general | saludos, familia ajena, fiesta | 35 |
+| 17 | El viaje | contadores だい y かい; cuánto se tarda; つもり | transporte, horas, viaje | 40 |
+| 18 | El mercado de las medidas | より y の ほうが; いちばん; とき | comparar, cantidades | 40 |
+| 19 | El trabajo | あげる, もらう, くれる; でしょう; たり | trabajo, oficina, teléfono | 40 |
+| 20 | La cocina ajena | 〜に する, elegir; けど; repaso de contadores | comida, bebida, cubiertos, entrar y salir de casa, ropa que faltaba | 40 |
+| 21 | La fiesta | ので; repaso general | saludos, familia ajena, fiesta | 40 |
 
 El título y la premisa del 9 al 21 son provisorios: cada encargo los decide.
 
