@@ -18,3 +18,5 @@
 - Dos palabras que suenan igual (ふく soplar, ふく ropa) son dos claves. En los datos la segunda lleva un número (`ふく2`); en el código, una marca invisible delante (`MARCA`, en `nucleo.js`). El jugador ve solo el sonido.
 - Una prenda plural (`num:'p'`) concuerda sola: «los zapatos son amarillos». El estado de un verbo de ropa va en `est` («lleva puesto»).
 - Un lugar se dibuja como lugar (banco, comisaría: edificios) y un verbo con algo que lo diga solo (buscar: una lupa). Si hay que explicarlo, no sirve.
+- Frases unidas en el muro (desde el cuento 13): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
+- Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.

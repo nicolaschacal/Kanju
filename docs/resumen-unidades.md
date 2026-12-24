@@ -1,4 +1,4 @@
-# Qué hay en cada unidad (cuentos 1 a 12)
+# Qué hay en cada unidad (cuentos 1 a 13)
 
 La tabla la armó la agente que revisa como profesora de japonés para extranjeros. Es una IA: falta la lectura de una persona nativa.
 
@@ -16,7 +16,8 @@ La tabla la armó la agente que revisa como profesora de japonés para extranjer
 | **10. El mapa** | ませんか, ましょう (invitar); の むこう, の よこ (posición); ～に いく (ir a) | ciudad, direcciones, puntos cardinales | 33 | El mapa invita y después ya no pregunta: la diferencia entre las dos formas es la historia. Flojo: esas dos formas de invitar se leen, pero no se arman en el muro. La posición, sí. |
 | **11. El libro** | てもいい (permiso); ないでください (pedir que no); から (porque) | escuela, estudio, números | 37 | Preguntar «¿puedo?» es de lo más útil para vivir en Japón. Cada prohibición trae un porqué que inquieta. Discutible: los números debieron llegar antes. |
 | **12. La voz** | いつ, どう, どんな, なぜ (preguntar); と いいます (se dice); が (pero) | idiomas, países, estudiar | 34 | Primero la respuesta, después la pregunta: así se aprende que el orden no cambia. Discutible: la regla para preguntar llega tarde, aunque だれ, どこ y なに ya salían, y las preguntas no se arman en el muro. |
+| **13. La semana sin domingo** | 〜て、… (dos acciones de la misma persona en una frase); に con el día de la semana | los siete días, la semana, trabajar, cansarse | 20 | Primera vez que el muro une dos ideas: ocho frases, la primera con una mitad ya pegada. Trae pocas palabras nuevas y recupera horas, familia y compras de los cuentos 5 a 7. Flojo: せんしゅう, いちにち y らいしゅう salen poco y tienen que volver en el 14. |
 
-- **Qué cubre:** 378 de las 756 palabras de nuestra lista del N5, la mitad justa. Los doce cuentos suman 398 palabras nuevas, porque algunas no están en esa lista. De la gramática está la base: presente, pasado, deseo, cortesía, pedir, invitar, permiso y preguntas.
-- **Qué falta:** 360 palabras, repartidas en los cuentos 13 a 21; otras 18 quedan afuera por anticuadas o poco usadas. De gramática: fechas, prohibir, comparar, dar y recibir, «antes de» y «después de», y describir con una frase («la persona que canta»). Del examen, la escucha.
-- **El punto más débil:** se aprende más de lo que se repasa. De las 99 palabras de los cuentos 5, 6 y 7, unas 38 no volvieron a aparecer en ningún cuento posterior, incluido el 12. Antes de sumar mucho más, el 13 y el 14 deberían recuperarlas, empezando por las horas, la familia y las compras.
+- **Qué cubre:** 398 de las 756 palabras de nuestra lista del N5, algo más de la mitad. Los trece cuentos suman 418 palabras nuevas, porque algunas no están en esa lista. De la gramática está la base: presente, pasado, deseo, cortesía, pedir, invitar, permiso y preguntas.
+- **Qué falta:** 340 palabras: 317 repartidas en los cuentos 14 a 21 y 23 sin cuento todavía (fechas, meses y otras de tiempo); otras 18 quedan afuera por anticuadas o poco usadas. De gramática: fechas, prohibir, comparar, dar y recibir, «antes de» y «después de», y describir con una frase («la persona que canta»). Del examen, la escucha.
+- **El punto más débil:** se aprende más de lo que se repasa. De las 99 palabras de los cuentos 5, 6 y 7, unas 38 no volvieron a aparecer en ningún cuento posterior, incluido el 12. El 13 empezó a recuperarlas (horas, familia, compras); el 14 debería seguir.

@@ -136,7 +136,7 @@ kana,kanji,español,cuento
 じゅう,十,diez,11
 はじまる,始まる,empezar,5
 おわる,終わる,terminar,5
-じかん,時間,"hora, tiempo",13
+じかん,時間,"hora, tiempo",
 まいあさ,毎朝,todas las mañanas,13
 まいにち,毎日,todos los días,5
 ごろ,,a eso de,5
@@ -155,7 +155,7 @@ kana,kanji,español,cuento
 なく,鳴く,"cantar, maullar",5
 つく,着く,llegar,5
 いそぐ,急ぐ,apurarse,5
-あと,後,después,13
+あと,後,después,
 もういちど,もう一度,una vez más,6
 ひと,人,persona,6
 おんな,女,mujer,6
@@ -450,39 +450,39 @@ kana,kanji,español,cuento
 もくようび,木曜日,jueves,13
 きんようび,金曜日,viernes,13
 どようび,土曜日,sábado,13
-ついたち,一日,día primero,13
-ふつか,二日,día dos,13
-みっか,三日,día tres,13
-よっか,四日,día cuatro,13
-いつか,五日,día cinco,13
-むいか,六日,día seis,13
-なのか,七日,día siete,13
-ようか,八日,día ocho,13
-ここのか,九日,día nueve,13
-とおか,十日,día diez,13
-はつか,二十日,día veinte,13
-しゅうかん,週間,semana (duración),13
+ついたち,一日,día primero,
+ふつか,二日,día dos,
+みっか,三日,día tres,
+よっか,四日,día cuatro,
+いつか,五日,día cinco,
+むいか,六日,día seis,
+なのか,七日,día siete,
+ようか,八日,día ocho,
+ここのか,九日,día nueve,
+とおか,十日,día diez,
+はつか,二十日,día veinte,
+しゅうかん,週間,semana (duración),
 こんしゅう,今週,esta semana,13
 せんしゅう,先週,la semana pasada,13
 らいしゅう,来週,la semana que viene,13
 まいしゅう,毎週,todas las semanas,13
-がつ,月,mes (del año),13
-かげつ,か月,mes (duración),13
-こんげつ,今月,este mes,13
-せんげつ,先月,el mes pasado,13
-らいげつ,来月,el mes que viene,13
-まいつき,毎月,todos los meses,13
+がつ,月,mes (del año),
+かげつ,か月,mes (duración),
+こんげつ,今月,este mes,
+せんげつ,先月,el mes pasado,
+らいげつ,来月,el mes que viene,
+まいつき,毎月,todos los meses,
 ひとつき,一月,un mes,0
 とし,年,año,21
-ねん,年,año (cuenta),13
+ねん,年,año (cuenta),
 ことし,今年,este año,17
 きょねん,去年,el año pasado,17
 らいねん,来年,el año que viene,17
 おととし,一昨年,hace dos años,0
 さらいねん,再来年,dentro de dos años,0
 まいとし,毎年,todos los años,17
-おととい,一昨日,anteayer,13
-あさって,明後日,pasado mañana,13
+おととい,一昨日,anteayer,
+あさって,明後日,pasado mañana,
 けさ,今朝,esta mañana,14
 こんばん,今晩,esta noche,21
 ゆうべ,昨夜,anoche,14
@@ -513,7 +513,7 @@ kana,kanji,español,cuento
 よわい,弱い,débil,14
 ふとい,太い,grueso,14
 ほそい,細い,delgado,14
-つかれる,疲れる,cansarse,14
+つかれる,疲れる,cansarse,13
 しぬ,死ぬ,morir,14
 うまれる,生まれる,nacer,14
 すう,吸う,"aspirar, fumar",14
@@ -686,9 +686,9 @@ kana,kanji,español,cuento
 さい,歳,años (edad),19
 はたち,二十歳,veinte años,19
 みなさん,皆さん,todos ustedes,21
-しごと,仕事,trabajo,19
+しごと,仕事,trabajo,13
 かいしゃ,会社,empresa,19
-はたらく,働く,trabajar,19
+はたらく,働く,trabajar,13
 つとめる,勤める,trabajar para,19
 でんわ,電話,teléfono,19
 でんわする,電話する,telefonear,19

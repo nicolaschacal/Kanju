@@ -463,6 +463,8 @@ Lo que hay que cuidar:
 
 Aprobado por los tres revisores (IA) después de los cambios. Falta una persona nativa. Lo que ellos marcaron para confirmar con ella: el acento de ふく «soplar» y ふく «ropa», y 上着を三枚.
 
-## Cuentos 10 a 12
+## Cuentos 10 a 13
 
 Aprobados por los tres revisores (IA) después de los cambios. Falta una persona nativa.
+
+En el 13 revisaron también los avisos del muro para la frase unida. Simplifican a propósito: el muro pide la misma persona en las dos mitades y siempre pone la coma, aunque el japonés no obliga a ninguna de las dos cosas.

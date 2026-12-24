@@ -1,4 +1,4 @@
-# Kanju: los ocho cuentos
+# Kanju: los trece cuentos
 
 Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que se elija en el muro.
 
@@ -3074,3 +3074,261 @@ Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 
 どんな質問かな。  
 *¿Qué pregunta será?*
+
+
+## La semana sin domingo
+
+
+**1. Ayer fue sábado**
+
+今日は月曜日です。  
+*Hoy es lunes*
+
+父は毎朝七時に起きて、仕事に行きます。  
+*Mi papá se despierta todas las mañanas a las siete y va al trabajo*
+
+母は朝ご飯を作って、仕事に行きます。  
+*Mi mamá prepara el desayuno y va al trabajo*
+
+兄と私はパンを食べて、学校へ急ぎます。  
+*Mi hermano mayor y yo comemos pan y nos apuramos hacia la escuela*
+
+みんな、とても忙しいです。  
+*Todos están muy ocupados*
+
+妹が聞きます。「昨日は何曜日だった？」  
+*Mi hermanita pregunta: «¿Qué día de la semana fue ayer?»*
+
+母が言います。「土曜日だったよ」  
+*Mi mamá dice: «¡Fue sábado!»*
+
+妹が言います。「でも、今日は月曜日だよ」  
+*Mi hermanita dice: «¡Pero hoy es lunes!»*
+
+誰も答えません。  
+*Nadie responde*
+
+
+**2. Seis**
+
+台所にカレンダーがあります。  
+*En la cocina hay un calendario*
+
+妹はカレンダーを見て、数えます。  
+*Mi hermanita mira el calendario y cuenta*
+
+「月曜日、火曜日、水曜日、木曜日、金曜日、土曜日」  
+*«Lunes, martes, miércoles, jueves, viernes, sábado»*
+
+「六つだけ」  
+*«Solo seis»*
+
+私が聞きます。「日曜日は？」  
+*Yo pregunto: «¿Y el domingo?»*
+
+父が言います。「日曜日？何、それ」  
+*Mi papá dice: «¿Domingo? ¿Qué es eso?»*
+
+土曜日の横に、黒い所があります。  
+*Al lado del sábado hay un lugar negro*
+
+風は吹いていません。でも、カレンダーは少し揺れています。  
+*No está soplando el viento. Pero el calendario se está sacudiendo un poco*
+
+先週も、日曜日はありませんでした。  
+*La semana pasada tampoco hubo domingo*
+
+
+**3. La coma**
+
+土曜日の夜です。みんなで晩ご飯を食べます。  
+*Es sábado por la noche. Cenamos todos juntos*
+
+私が言います。「明日は日曜日だね」  
+*Yo digo: «Mañana es domingo, ¿no?»*
+
+誰も何も言いません。  
+*Nadie dice nada*
+
+父は時計を見て、電気を消します。  
+*Mi papá mira el reloj y apaga la luz*
+
+私は土曜日の九時に寝て、月曜日の七時に起きます。  
+*Me duermo el sábado a las nueve y me despierto el lunes a las siete*
+
+母が言います。「はやく。学校が始まるよ」  
+*Mi mamá dice: «Rápido. ¡Empieza la escuela!»*
+
+みんな、もう急いでいます。  
+*Todos se están apurando ya*
+
+カレンダーの黒い所は、少し大きくなりました。  
+*El lugar negro del calendario se volvió un poco más grande*
+
+
+**4. Falta otro**
+
+今週も、みんな毎朝忙しいです。  
+*Esta semana también todos están ocupados todas las mañanas*
+
+兄は学校から帰って、宿題をします。  
+*Mi hermano mayor vuelve de la escuela y hace la tarea*
+
+父は夜まで働いて、八時に帰ります。  
+*Mi papá trabaja hasta la noche y vuelve a las ocho*
+
+母は疲れて、椅子で寝ています。  
+*Mi mamá se cansó y está durmiendo en la silla*
+
+妹が聞きます。「今日は何曜日？」  
+*Mi hermanita pregunta: «¿Qué día de la semana es hoy?»*
+
+金曜日です。カレンダーに、もう土曜日もありません。  
+*Es viernes. En el calendario ya tampoco está el sábado*
+
+私は金曜日の九時に寝て、月曜日の七時に起きます。  
+*Me duermo el viernes a las nueve y me despierto el lunes a las siete*
+
+黒い所に、小さい紙があります。  
+*En el lugar negro hay un papel pequeño*
+
+「毎週、一人で働きました。疲れました。今週は休みます」  
+*«Todas las semanas trabajé solo. Me cansé. Esta semana descanso»*
+
+名前もあります。「日曜日」  
+*También hay un nombre: «Domingo»*
+
+
+**5. El tren de la semana**
+
+兄と妹と私は、日曜日を探しに行きます。  
+*Mi hermano mayor, mi hermanita y yo vamos a buscar el domingo*
+
+駅へ行って、電車に乗ります。  
+*Vamos hacia la estación y nos subimos al tren*
+
+火曜日の駅はとても暑いです。  
+*En la estación del martes hace mucho calor*
+
+水曜日の駅では、雨が降っています。  
+*En la estación del miércoles está lloviendo*
+
+木曜日の駅には、木がたくさんあります。  
+*En la estación del jueves hay muchos árboles*
+
+金曜日の駅では、みんながお金を数えています。  
+*En la estación del viernes todos están contando dinero*
+
+土曜日の駅は暗くて、誰もいません。  
+*La estación del sábado está oscura y no hay nadie*
+
+電車は日曜日の駅に止まりません。  
+*El tren no para en la estación del domingo*
+
+でも、窓から駅を見ます。誰かが椅子に座っています。  
+*Pero miramos la estación desde la ventana. Alguien está sentado en una silla*
+
+月曜日の駅で降りて、日曜日の駅まで歩きます。  
+*Nos bajamos en la estación del lunes y caminamos hasta la estación del domingo*
+
+
+**6. Alguien en la silla**
+
+日曜日の駅はとても静かです。  
+*La estación del domingo está muy tranquila*
+
+椅子の人は大きくて、丸いです。赤い帽子を被っています。  
+*La persona de la silla es grande y redonda. Lleva puesto un sombrero rojo*
+
+私が聞きます。「あのう、お名前は日曜日ですか」  
+*Yo pregunto: «Este… ¿se llama usted Domingo?»*
+
+「はい、日曜日です。先週も休みました。でも、まだ疲れています」  
+*«Sí, soy el domingo. La semana pasada también descansé. Pero todavía estoy cansado»*
+
+「日曜日は、みんな休みます。でも、私は毎週働きました」  
+*«El domingo todos descansan. Pero yo trabajé todas las semanas»*
+
+「夜、一人で帰って、一人で食べます」  
+*«De noche vuelvo solo y como solo»*
+
+妹が聞きます。「昼も一人？」  
+*Mi hermanita pregunta: «¿Al mediodía también estás solo?»*
+
+「はい、昼も一人です」  
+*«Sí, al mediodía también estoy solo»*
+
+· 妹が日曜日を呼びます。「一緒に食べましょう」  
+*Mi hermanita llama al domingo: «Comamos juntos»*
+
+· 兄が日曜日のかばんを持ちます。「一緒に食べましょう」  
+*Mi hermano mayor agarra el bolso del domingo: «Comamos juntos»*
+
+日曜日は少し待って、ゆっくり立ちます。  
+*El domingo espera un poco y se pone de pie despacio*
+
+
+**7. No hacer nada**
+
+七時に、みんなで家に着きます。  
+*A las siete llegamos todos juntos a casa*
+
+母は晩ご飯を作って、待っています。  
+*Mi mamá preparó la cena y está esperando*
+
+日曜日は手を洗って、椅子に座ります。  
+*El domingo se lava las manos y se sienta en la silla*
+
+みんなが言います。「いただきます」  
+*Todos dicen: «Gracias por la comida»*
+
+日曜日はたくさん食べて、すぐ寝ます。  
+*El domingo come mucho y se duerme enseguida*
+
+朝になります。今日は日曜日です。  
+*Llega la mañana. Hoy es domingo*
+
+父は仕事に行きません。昼まで寝ています。  
+*Mi papá no va al trabajo. Duerme hasta el mediodía*
+
+母はお茶を飲んで、庭を見ています。  
+*Mi mamá toma té y está mirando el jardín*
+
+とても長い一日です。誰も時計を見ません。  
+*Es un día muy largo. Nadie mira el reloj*
+
+夜、日曜日が言います。「ごちそうさまでした。来週も来ます」  
+*De noche, el domingo dice: «Gracias, estuvo muy rico. La semana que viene también vengo»*
+
+
+**8. Ocho**
+
+月曜日です。父は七時に起きて、仕事に行きます。  
+*Es lunes. Mi papá se despierta a las siete y va al trabajo*
+
+みんな、また忙しいです。でも、カレンダーの黒い所は、もうありません。  
+*Todos están ocupados otra vez. Pero el lugar negro del calendario ya no está*
+
+私は土曜日の九時に寝て、日曜日の八時に起きます。  
+*Me duermo el sábado a las nueve y me despierto el domingo a las ocho*
+
+日曜日は毎週家に来て、一日休みます。  
+*El domingo viene a casa todas las semanas y descansa un día entero*
+
+土曜日の夜、妹はまたカレンダーを見て、数えます。  
+*El sábado por la noche, mi hermanita mira otra vez el calendario y cuenta*
+
+「今週は七つ。来週は八つあるよ」  
+*«Esta semana, siete. ¡La semana que viene hay ocho!»*
+
+日曜日の横に、白い所があります。名前はありません。  
+*Al lado del domingo hay un lugar blanco. No tiene nombre*
+
+その時、ドアの外で誰かが言います。「すみません」  
+*En ese momento, afuera de la puerta alguien dice: «Disculpen»*
+
+「私も来ました。晩ご飯は七時からですか」  
+*«Yo también vine. ¿La cena es desde las siete?»*
+
+何曜日かな。  
+*¿Qué día de la semana será?*

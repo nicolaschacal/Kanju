@@ -2,7 +2,7 @@
 
 Hecho por una IA con criterio de especialista, no por una persona nativa. Antes de publicar, conviene que lo lea una.
 
-Los doce primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
+Los trece primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
 
 ## 1. Qué dice la bibliografía
 
@@ -95,7 +95,7 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 | 10 | El mapa que invitaba | ませんか y ましょう (solo lectura); の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 32 |
 | 11 | El libro que siempre decía por qué | てもいい; ないで ください (solo lectura); から, porque (solo lectura) | clase, útiles, números | 39 |
 | 12 | La voz que contestaba primero | los interrogativos; と いいます y という; が, pero (todo en la lectura) | idiomas, países, preguntas | 41 |
-| 13 | La semana sin domingo | fechas y días; まえに; てから | calendario, rutina | 40 |
+| 13 | La semana sin domingo | 〜て、… : dos acciones de la misma persona en una frase, también en el muro; に con el día de la semana | los siete días, la semana, el trabajo | 20 |
 | 14 | El cuerpo | が いたい; てはいけない; ほうが いい | cuerpo, salud, baño | 40 |
 | 15 | La habitación de más | あく y あける (solo / alguien lo hace); まだ 〜ていない; や, など | casa, objetos de la casa | 40 |
 | 16 | La canción | verbo delante del nombre (うたう ひと); の が すき, じょうず; できる | ocio, gustos | 40 |
@@ -105,7 +105,9 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 | 20 | La cocina ajena | 〜に する, elegir; けど; repaso de contadores | comida, bebida, cubiertos, entrar y salir de casa, ropa que faltaba | 40 |
 | 21 | La fiesta | ので; repaso general | saludos, familia ajena, fiesta | 40 |
 
-El título y la premisa del 9 al 21 son provisorios: cada encargo los decide.
+El título y la premisa del 14 al 21 son provisorios: cada encargo los decide.
+
+El 13 bajó a 20 palabras nuevas para dar lugar a la primera frase unida y al repaso. Quedaron 23 palabras de su lista sin cuento (las fechas, los meses, じかん, あと, おととい, あさって, しゅうかん y ねん): en el CSV tienen la columna `cuento` vacía. まえに y てから también esperan uno.
 
 ### Para tener en cuenta
 1. **El 9 repite palabras del 8:** al menos いいえ, おねがいします, パン y ならべる. Además retoma los platos con まい (さらを いちまい), que es como se cuentan de verdad. Los números que haga falta van con su traducción; se enseñan en el 11.
@@ -130,7 +132,7 @@ El título y la premisa del 9 al 21 son provisorios: cada encargo los decide.
 | いる | haber, estar (1) | hacer falta (19) |
 | あめ | lluvia (1) | caramelo (20) |
 
-5. **まえ** se enseñó como lugar (delante). El sentido de tiempo (antes) va en el 13.
+5. **まえ** se enseñó como lugar (delante). El sentido de tiempo (antes) iba en el 13 y sigue sin cuento.
 6. **きく** se enseñó como preguntar. Falta escuchar: va en el 16, con la música.
 
 
