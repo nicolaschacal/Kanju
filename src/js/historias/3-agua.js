@@ -3,7 +3,7 @@
 CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,tierra:'#4FA0BD',kgc:'#1F6F8C',apag:['#86BDCB','#71A9BA'],una:'#93B9C6',
  llega:['Mi tinta está seca. Anoche el frasco estaba lleno. Lo dejé tapado.','Escribe 水. Cuatro trazos. Apúrate, que siempre se está yendo. Y no la mires con sed.'],
  trazos:['Una gota.','Dos gotas. Bosteza.','Ya mira la puerta.',''],
- ya:[['Fude','Mi tinta está seca. Anoche el frasco estaba lleno. Lo dejé tapado.'],['Fude','A Mizu ya lo conoces: lo pintaste tú. Llegó, se lo bebieron un poco y se fue. Siempre lo vemos irse.'],['Mizu','Ah. ¿Me buscaban? Qué lástima. Justo me iba.']],
+ ya:[['Sensei','Mi tinta está seca. Anoche el frasco estaba lleno. Lo dejé tapado.'],['Sensei','A Mizu ya lo conoces: lo pintaste tú. Llegó, se lo bebieron un poco y se fue. Siempre lo vemos irse.'],['Mizu','Ah. ¿Me buscaban? Qué lástima. Justo me iba.']],
  kg:()=>'水',
  fig:(f,m)=>{if(m>=8)pone(f,'IE',45,38,54,33);else if(m>=6)pone(f,'AME',52,66,44,22);pone(f,'A1',4,31,74,44);if(m>=4)pone(f,'CAT',66,37,30,13,4)},
  mini:()=>'A1',
@@ -14,10 +14,10 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
  base:['みず'],
  fin:[
   {q:'El primer día, ¿quién prepara la comida?',r:['火','木','ねこ'],p:0,l:2,si:'Cocinó para alguien que no come.'},
-  {q:'Cuando el árbol bebe, ¿qué le pasa a él?',r:['すこし おおきく なる','すこし ちいさく なる','みず に なる'],p:1,l:9,si:'Las cuentas cierran.'},
   {q:'¿En qué se convierte el agua en el cielo?',r:['くも に なる','かぜ に なる','はな に なる'],p:5,l:0,si:'Hasta ahí le llegó la voz.'},
-  {q:'¿Por qué el agua ya no quiere subirse al tren?',r:['みんな と いっしょに いたい','でんしゃ は とても ふるい','うみ へ いきたい'],p:6,l:9,si:'Todos. También los que bebían.'},
-  {q:'¿Qué pasó la última noche?',r:['だれか が みず を のんだ','みず が でんしゃ に のった','みず が うみ に かえった'],p:7,l:9,si:'Todos dicen que durmieron.'}],
+  {q:'¿Qué pasó la última noche?',r:['だれか が みず を のんだ','みず が でんしゃ に のった','みず が うみ に かえった'],p:7,l:9,si:'Todos dicen que durmieron.'},
+  {jp:'はな は うみ に いきたくない',r:['La flor no quiere ir al mar','La flor quiere ir al mar','La flor no fue al mar'],pi:'«たい» es querer. Mira qué trae detrás.',si:'Allá no hay raíces.'},
+  {jp:'木 は 、ねこ と かわ で みず を のんだ',r:['El árbol bebió agua en el río con el gato','El gato bebió agua en el río con el árbol','El árbol bebe agua en el río con el gato'],pi:'«は» dice de quién hablamos. El final, si ya pasó.',si:'El río amaneció más bajo.'}],
  pts:[
  {t:'Justo me iba',s:[,,['しずか','つめたい'],,['ゆっくり']],re:[
   {v:'あかるい',s:'ほのお',a:'とても',con:'は',es:'La llama es muy luminosa'},
@@ -68,10 +68,10 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {v:'ある',s:'はな',d:'にわ',a:'たくさん',es:'En el jardín hay muchas flores'},
   {v:'いく',s:'木',d:'えき',he:1,a:'ゆっくり',es:'El árbol va despacio hacia la estación'}],b:[
   {v:'くる',s:'ねこ',md:{ねこ:{a:'げんき'}},dice:['Neko','Alguien dijo «agua» y salí corriendo. Todavía no sé si detrás o delante.'],es:'El gato enérgico viene',n:0},
-  {v:'はいる',s:'みず',d:'なか',po:{なか:'かわ'},es:'El agua se mete adentro del río',dice:['Fude','Se escondió en el río. Agua en el agua. Es muy buena idea. O muy mala.'],n:0},
+  {v:'はいる',s:'みず',d:'なか',po:{なか:'かわ'},es:'El agua se mete adentro del río',dice:['Sensei','Se escondió en el río. Agua en el agua. Es muy buena idea. O muy mala.'],n:0},
   {v:'はしる',s:'ねこ',a:'いっしょに',tb:1,es:'El gato también corre, junto con ella',con:'も',dice:['Neko','No la persigo. Voy para el mismo lado, a la misma velocidad.'],n:1},
   {v:'いく',s:'みず',a:'はやく',con:'は',dice:['Mizu','No miro atrás. Atrás siempre hay alguien con un vaso.'],es:'El agua se va rápido',n:0},
-  {v:'いる',s:'みず',f:1,con:'は',dice:['Fude','Estaba ahí. Miré un segundo al gato, y ya no estaba.'],es:'El agua no está',n:1}],
+  {v:'いる',s:'みず',f:1,con:'は',dice:['Sensei','Estaba ahí. Miré un segundo al gato, y ya no estaba.'],es:'El agua no está',n:1}],
   pr:['もり に かわ が ある|En el bosque hay un río','みず は かわ の なか に はいる|El agua se mete adentro del río','そこ に 、げんきな ねこ が くる|En eso viene el gato enérgico','みず は はやく いく|El agua se va rápido','ねこ も いっしょに はしる|El gato corre con ella','ねこ が いう 。「いっしょに いく」|El gato dice: «Voy contigo»','かわ に さかな が たくさん いる|En el río hay muchos peces','でも 、みず は 、もう いない|Pero el agua ya no está','ねこ が いう 。「みず？」|El gato dice: «¿Agua?»'],
   qs:[
   {q:'¿Dónde se mete el agua?',r:['かわ の なか','木 の うえ','いえ の なか'],l:1,si:'Agua en el agua. Búscala.'},
@@ -81,11 +81,11 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {v:'はしる',s:'木',a:'はやく',tb:1,es:'El árbol también corre rápido',con:'も'},
   {v:'くらい',s:'なか',po:{なか:'かわ'},con:'は',es:'Adentro del río está oscuro'},
   {v:'ねる',s:'ねこ',md:{ねこ:{a:'しずか'}},p:'うえ',es:'Un gato tranquilo duerme arriba'}],b:[
-  {v:'とおい',s:'うみ',con:'は',dice:['Fude','El río tarda tres días en llegar. Se queja todo el camino.'],es:'El mar está lejos',n:0},
+  {v:'とおい',s:'うみ',con:'は',dice:['Sensei','El río tarda tres días en llegar. Se queja todo el camino.'],es:'El mar está lejos',n:0},
   {v:'いく',s:'みず',d:'うみ',he:1,con:'は',dice:['Mizu','Llegué. Era todo agua. Levanté la mano, y nadie supo cuál era yo. Yo tampoco.'],es:'El agua va hacia el mar',n:0},
   {v:'かえる',s:'みず',d:'いえ',p:'でんしゃ',dice:['La casa','Volviste. …Estás más flaca. ¿Quién te hizo eso?'],es:'El agua vuelve a casa en tren',n:1},
   {v:'あつい',s:'火',con:'は',dice:['Hi','¡NO LA TOQUÉ! ¡SOLO LE DIJE BUENAS TARDES! …De cerca.'],es:'El fuego está caliente',n:0},
-  {v:'のぼる',s:'みず',d:'そら',es:'El agua sube al cielo',dice:['Fude','Se hizo vapor. Míralo. Ni para irse usa la puerta.'],n:1},
+  {v:'のぼる',s:'みず',d:'そら',es:'El agua sube al cielo',dice:['Sensei','Se hizo vapor. Míralo. Ni para irse usa la puerta.'],n:1},
   {v:'しずか',s:'いえ',con:'は',dice:['La casa','Demasiado. …¿Mizu?'],es:'La casa está tranquila',n:0}],
   pr:['うみ は とおい|El mar está lejos','でも 、みず は うみ へ いく|Pero el agua va hacia el mar','うみ で 、みず は たくさん の みず に あう|En el mar, el agua se encuentra con mucha agua','うみ の みず は なにも いわない|El agua del mar no dice nada','みず は うみ が すき じゃない|Al agua no le gusta el mar','だから 、でんしゃ で いえ に かえる|Por eso vuelve a la casa en tren','でも 、いえ の 火 は とても あつい|Pero el fuego de la casa está muy caliente','みず は そら に のぼる|El agua sube al cielo','火 が いう 。「もう いく？」|El fuego dice: «¿Ya te vas?»','みず は 、もう いえ に いない|El agua ya no está en la casa'],
   qs:[
@@ -96,9 +96,9 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {v:'とおい',s:'えき',a:'とても',con:'は',es:'La estación está muy lejos'},
   {v:'たべる',s:'ねこ',con:'は',p:'うみ',o:'なにも',f:1,es:'En el mar, el gato no come nada'},
   {v:'かえる',s:'みんな',a:'いっしょに',es:'Todos vuelven juntos'}],b:[
-  {v:'ある',s:'くも',dice:['Fude','Hay una nube. Tiene cara de estar escondiéndose.'],es:'Hay una nube',n:0,ini:['Un nombre no cambia delante de «なる»: lleva «に». くもに なる, volverse nube.']},
+  {v:'ある',s:'くも',dice:['Sensei','Hay una nube. Tiene cara de estar escondiéndose.'],es:'Hay una nube',n:0,ini:['Un nombre no cambia delante de «なる»: lleva «に». くもに なる, volverse nube.']},
   {v:'ねる',s:'みず',f:4,con:'は',fr:3,ini:['Hasta ahora contaste lo que pasa. Hoy vas a contar lo que alguien quiere. Eso termina en たい.','Pon la acción, toca su terminación y busca la fila Deseo. Si no quiere: たくない.','En el muro, quien desea va con «は».'],dice:['Mizu','Aquí no hay nadie. Nadie. Por fin puedo cerrar los ojos. …¿Oyeron eso?'],es:'El agua quiere dormir',n:0},
-  {v:'のむ',s:'だれか',o:'みず',dice:['Fude','Se oye beber, abajo. No es uno. Son muchos.'],es:'Alguien bebe agua',n:1},
+  {v:'のむ',s:'だれか',o:'みず',dice:['Sensei','Se oye beber, abajo. No es uno. Son muchos.'],es:'Alguien bebe agua',n:1},
   {v:'かえる',s:'みず',d:'いえ',f:4,con:'は',fr:3,ini:['Al hablar, lo que deseas suele llevar «が»: みずが のみたい, quiero beber agua.','Con «を» también se dice.'],dice:['Mizu','No lo digas tan fuerte. Tengo fama de irme.'],es:'El agua quiere volver a casa',n:0},
   {v:'いく',s:'みず',d:'した',f:5,con:'は',fr:3,es:'El agua no quiere ir abajo',dice:['Ame, la lluvia','¿Bajas? Yo te llevo. Pero no elijo dónde caemos. Nunca elegí.'],n:1},
   {k:'cae',op:[{v:'おちる',s:'みず',d:'いえ',dice:['La casa','Entró por la gotera. Corre. Métete aquí. No hagas ruido.'],es:'El agua se cae sobre la casa'},{v:'おちる',s:'みず',d:'にわ',dice:['El jardín','¡Volviste! …Shhh. No, no lo digo yo. Lo dicen las raíces.'],es:'El agua se cae sobre el jardín'}],n:0}],

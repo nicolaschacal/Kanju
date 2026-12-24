@@ -18,7 +18,7 @@ async function iniciaCuenta(){if(TODO||!/^http/.test(location.protocol))return;
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&CT.token&&CT.sucio)sube({keepalive:true}).catch(()=>{})});
   try{const r=await pide('GET','config');if(r.ok)NUBE=r.d}catch(e){return}
   if(CT.token){try{if(CT.sucio)return await sube();const r=await pide('GET','progreso');if(r.st===401)vencida();else if(r.ok&&r.d.version!==CT.ver&&!CT.sucio)adopta(r.d.progreso,r.d.version)}catch(e){}return}
-  if(!S.k&&(NUBE.google||NUBE.apple)&&$('dark'))btn(foot,'Ya tengo avance guardado',()=>entraCuenta(),'link')}
+  CASA.ofrece()}
 const guion=u=>new Promise((ok,mal)=>{const s=document.createElement('script');s.src=u;s.async=true;s.onload=ok;s.onerror=()=>{s.remove();mal(new Error('red'))};document.head.append(s)});
 const PROV={google:'Google',apple:'Apple'};
 function entraCuenta(){const h=hoja('Guardar mi avance',[]),c=h.firstChild;c.querySelector('h2').insertAdjacentHTML('afterend','<p>Si cambias de teléfono, sigues donde ibas. No guardamos tu correo.</p><div class="prov"></div><p class="av2" role="status"></p><p class="chico"><a href="/privacidad.html" target="_blank" rel="noopener">Privacidad</a></p>');

@@ -5,10 +5,12 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 ## Cómo está armado
 - `src/js/historias/`: un archivo por historia (textos, palabras, frases y párrafos). Para sumar una, crea el archivo y agrégala a `ORDEN` en `src/js/cuento.js`.
 - `src/js/motor.js`: el muro, la gramática y la escena. `src/js/cuento.js`: el hilo de las historias, el diario y las pantallas. `src/js/arte.js`: los yokai y los trazos de los kanji.
+- `src/js/casa.js` y `src/css/casa.css`: lo que se ve fuera de una partida: portada, comienzo, inicio con un recuadro por cuento y partes. `src/js/repaso.js`: «Repaso» y «Jugar libre».
 - `src/js/cuenta.js` y `api/`: guardar el avance con Google o Apple (opcional para quien juega).
 - `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
 - `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
 - `src/js/arte-tenebroso.js`: árbol, fuego, agua, gato y compañía, más beber, dormir e ir. `src/js/arte-cielo.js`: la montaña y los rayos del sol. `docs/historia-4/` guarda el guion original y la hoja de criaturas.
+- `src/js/voz.js` y `src/voz/`: la voz grabada, un paquete por cuento que se baja al abrirlo. Si falta un audio, habla la voz del teléfono.
 
 ## Variables en Vercel
 | Variable | Qué es |
@@ -29,4 +31,4 @@ Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igua
 2. En el Services ID, configurar «Sign in with Apple»: el dominio del juego y, como Return URL, la dirección completa con barra final.
 
 ## Créditos
-Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, OFL.
+Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Voz: hecha con Qwen3-TTS, Apache 2.0. Letras: Potta One y Zen Maru Gothic, OFL.

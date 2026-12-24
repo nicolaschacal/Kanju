@@ -13,20 +13,20 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
  base:['火','ほのお'],
  fin:[
   {q:'¿La casa se ilumina una sola noche?',r:['まいばん あかるく なる','きょう あかるく なる','きのう あかるく なった'],p:1,l:8,si:'Desde lejos parecía habitada.'},
-  {q:'¿Cómo está el huevo de la cocina?',r:['とても あつい','とても おおきい','とても ふるい'],p:4,l:4,si:'Recién hecho. Para nadie.'},
   {q:'¿Cómo estaba antes el fuego pequeño?',r:['いつも ひとり だった','木 の ともだち だった','ねこ の ともだち だった'],p:6,l:4,si:'Por eso robaba comida.'},
-  {q:'¿De quién es la comida que comen todos?',r:['ほのお の ごはん','ねこ の ごはん','木 の ごはん'],p:7,l:1,si:'Con sal y sin sal.'},
-  {q:'¿Quién habla al lado de la ventana?',r:['ねこ が いう','いえ が いう','ほのお が いう'],p:7,l:8,si:'Otra vez. Y en la casa están todos.'}],
+  {q:'¿Quién habla al lado de la ventana?',r:['ねこ が いう','いえ が いう','ほのお が いう'],p:7,l:8,si:'Otra vez. Y en la casa están todos.'},
+  {jp:'ねこ は だいどころ で たまご を たべた',r:['El gato se comió el huevo en la cocina','El gato se come el huevo en la cocina','El gato no se comió el huevo en la cocina'],pi:'El final dice si ya pasó.',si:'Con razón no quedaba ninguno.'},
+  {jp:'きのう 、ともだち が いえ に きた 。でも 、もう いない',r:['Ayer vino un amigo a la casa. Pero ya no está','Ayer vino un amigo a la casa. Pero todavía no come','Hoy viene un amigo a la casa. Pero ya no hay nadie'],pi:'Empieza por el día: «きのう».',si:'Cerró la puerta al salir. Eso espero.'}],
  pts:[
  {t:'Un metro de mal humor',s:[,['あかい','あかるい'],,,['あつい','まつ']],re:[
   {v:'いる',s:'ねこ',d:'もり',a:'もう',f:1,con:'は',es:'El gato ya no está en el bosque'},
   {v:'だ',s:'さかな',nb:'ともだち',f:1,con:'は',es:'El pescado no es un amigo'},
   {v:'くる',s:'ともだち',f:1,ab:'でも',con:'は',es:'Pero el amigo no viene',antes:'ねこ が くる|El gato viene'}],b:[
-  {v:'いう',s:'火',es:'El fuego dice',dice:['Hi','¡¿QUÉ?! ¡¿NUNCA VISTE UN FUEGO?!'],n:0,ini:['En estos cuentos, lo que alguien dice va después de «いう», entre 「 y 」.']},
+  {v:'いう',s:'火',es:'El fuego dice',dice:['Hi','¡¿QUÉ?! ¡¿NUNCA VISTE UN FUEGO?!'],n:0,ini:['Lo que alguien dice va después de «いう».']},
   {v:'あかい',s:'火',con:'は',dice:['Hi','¡NO ESTOY ROJO! ¡ES MI COLOR!'],es:'El fuego es rojo',n:0},
   {v:'あかるい',s:'火',con:'は',ab:'そして',es:'Y el fuego es luminoso',dice:['Hi','¡ALUMBRO! ¡Y NO ME GUSTA LO QUE SE VE! …¿Quién anda ahí?'],n:1,ini:['«そして» suma algo más: «y». Abre la frase, igual que «でも».']},
   {v:'くる',s:'木',d:'そこ',es:'Ahí viene el árbol',dice:['Ki','Hola, vecino. Vine a… uy. ¿No hace un poquito de calor?'],n:0,ini:['«そこ» es «ahí». Es un lugar: lleva «に».']},
-  {v:'あつい',s:'火',con:'は',dice:['Fude','Ki ya no está. No sabía que los árboles corrían.'],es:'El fuego está caliente',n:1},
+  {v:'あつい',s:'火',con:'は',dice:['Sensei','Ki ya no está. No sabía que los árboles corrían.'],es:'El fuego está caliente',n:1},
   {v:'まつ',s:'火',o:'木',con:'は',dice:['Hi','¡NO LO ESTOY ESPERANDO! ¡ESTOY PARADO AQUÍ, SOLO, DE NOCHE, PORQUE QUIERO!'],es:'El fuego espera al árbol',n:0}],
   pr:['火 が いる|Hay un fuego, y es alguien','火 は あかい 。そして 、あかるい|El fuego es rojo. Y es luminoso','ともだち が いない|No tiene amigos','そこ に 木 が くる|Ahí viene el árbol','でも 、火 は あつい|Pero el fuego está caliente','木 は 、もう いく|El árbol ya se va','火 が いう 。「もう いく？」|El fuego dice: «¿Ya te vas?»','火 は 木 を まつ|El fuego espera al árbol','でも 、木 は こない|Pero el árbol no viene','そして 、あめ が ふる|Y llueve'],
   qs:[
@@ -37,7 +37,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'まつ',s:'木',o:'ともだち',a:'まいばん',con:'は',es:'El árbol espera al amigo todas las noches',ini:['«まいばん» va sin pegamento. «きょう» y «きのう», también.']},
   {v:'ある',s:'木',d:'そこ',md:{木:{a:'あかい'}},es:'Ahí hay un árbol rojo'},
   {v:'ねる',s:'ねこ',a:'また',ab:'そして',con:'は',es:'Y el gato duerme otra vez',antes:'ねこ は さかな を たべる|El gato come pescado'}],b:[
-  {v:'ある',s:'いえ',md:{いえ:{a:'ふるい'}},dice:['Fude','Ahí no vive nadie. Eso dicen. Pero todas las noches, desde lejos, se ve una luz.'],es:'Hay una casa vieja',n:0},
+  {v:'ある',s:'いえ',md:{いえ:{a:'ふるい'}},dice:['Sensei','Ahí no vive nadie. Eso dicen. Pero todas las noches, desde lejos, se ve una luz.'],es:'Hay una casa vieja',n:0},
   {v:'くらい',s:'いえ',con:'は',dice:['La casa','Estoy durmiendo. Con el ojo abierto, sí. Es una costumbre.'],es:'La casa está oscura',n:0},
   {v:'はいる',s:'火',d:'いえ',a:'すぐ',con:'は',es:'El fuego entra enseguida a la casa',dice:['Hi','¡SOLO VINE A SECARME! ¡YA ME VOY! …¿Quién dejó la puerta abierta?'],n:1},
   {v:'なる',s:'火',cu:'ちいさい',con:'は',es:'El fuego se vuelve pequeño',dice:['Hi','¡GOTERAS! ¡¿QUIÉN CONSTRUYÓ ES…? psss.'],ini:['Cuando algo cambia, la い se vuelve く y va con なる: ちいさく なる, volverse pequeño.'],n:0},
@@ -85,7 +85,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'たべる',s:'だれか',o:'さかな',f:2,fr:2,dice:['Neko','Por primera vez en mi vida, no fui yo. Odio cómo suena.'],es:'Alguien se comió el pescado',n:0},
   {v:'あける',s:'だれか',o:'まど',f:2,fr:2,dice:['La casa','Hacía calor. Digo… no sé quién fue.'],es:'Alguien abrió la ventana',n:1},
   {v:'つくる',s:'だれか',o:'たまご',f:2,fr:2,ini:['Un aviso: algunos verbos tropiezan antes de la た. つくる dice つくった. いく, いった. A veces suena だ: のむ, のんだ.'],dice:['Hi','¡YO NO FUI! ¡Y ESTÁ MEJOR QUE LOS MÍOS!'],es:'Alguien preparó un huevo',n:0},
-  {v:'でる',s:'ねこ',o:'いえ',f:2,con:'は',fr:2,dice:['Fude','Por la ventana. La puerta estaba abierta. No quiso pasar por la cocina.'],es:'El gato salió de la casa',n:1,ini:['Con «でる», «を» marca de dónde sales: いえを でる.']},
+  {v:'でる',s:'ねこ',o:'いえ',f:2,con:'は',fr:2,dice:['Sensei','Por la ventana. La puerta estaba abierta. No quiso pasar por la cocina.'],es:'El gato salió de la casa',n:1,ini:['Con «でる», «を» marca de dónde sales: いえを でる.']},
   {v:'いく',s:'ねこ',d:'もり',f:2,con:'は',fr:2,dice:['Hi','¡PUES QUE SE VAYA! …¿Dijo a qué hora vuelve? No quiero estar solo con eso.'],es:'El gato fue al bosque',n:0}],
   pr:['きのう 、火 は まど の そば で ねた|Ayer el fuego durmió al lado de la ventana','だれか が まど を あけた|Alguien abrió la ventana','だれか が ねこ の さかな を たべた|Alguien se comió el pescado del gato','だいどころ に 、たまご が あった|En la cocina había un huevo','たまご は とても あつい|El huevo está muy caliente','でも 、だいどころ に だれも いない|Pero en la cocina no hay nadie','火 が いう 。「きのう 、だれか いた？」|El fuego dice: «Ayer, ¿había alguien?»','ねこ が いう 。「もう いく」|El gato dice: «Ya me voy»','ねこ は いえ を でた 。すぐ もり に いった|El gato salió de la casa. Se fue enseguida al bosque'],
   qs:[
@@ -100,7 +100,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'ふる',s:'あめ',d:'いえ',f:2,fr:2,es:'También llovió en la casa',wa:'にも',dice:['Ame, la lluvia','Perdón. Me dijeron que había un fuego suelto. ¿Eras tú? …¿Y el otro?'],n:0,ini:['Si lo que se suma es un lugar, «も» va detrás de «に»: いえ に も, también en la casa.']},
   {v:'なる',s:'火',cu:'ちいさい',a:'すこし',con:'は',es:'El fuego se vuelve un poco más pequeño',dice:['Hi','estoy bien. no estoy gritando porque no quiero.'],n:1},
   {v:'くる',s:'木',dice:['Ki','Toma. Una rama. Es de las secas, no me duele. Bueno, un poco. Agárrala antes de que me arrepienta.'],es:'El árbol viene',n:0},
-  {v:'まつ',s:'だれか',p:'だいどころ',ab:'でも',antes:'木 が くる|El árbol viene',es:'Pero alguien espera en la cocina',dice:['Fude','No se va. No sale. Todas las noches, a oscuras, esperando. ¿Qué espera?'],n:1}],
+  {v:'まつ',s:'だれか',p:'だいどころ',ab:'でも',antes:'木 が くる|El árbol viene',es:'Pero alguien espera en la cocina',dice:['Sensei','No se va. No sale. Todas las noches, a oscuras, esperando. ¿Qué espera?'],n:1}],
   pr:[{k:'busca',o:['火 は もり に いく|El fuego va al bosque','火 は いえ に いる|El fuego está en la casa']},'きょう も あめ が ふる|Hoy también llueve','火 は すこし ちいさく なる|El fuego se vuelve un poco más pequeño','そのとき 、木 が くる|En ese momento viene el árbol','木 が いう 。「たべる？」|El árbol dice: «¿Comes?»','火 は すこし おおきく なる|El fuego se vuelve un poco más grande','木 は 火 の ともだち だ|El árbol es amigo del fuego','でも 、いえ の だいどころ は あかるい|Pero la cocina de la casa está iluminada','だれか が まど を あける|Alguien abre la ventana','火 は ここ に いる|El fuego está aquí'],
   qs:[
   {q:'¿Quién viene mientras llueve?',r:['木 が くる','ねこ が くる','だれも こない'],l:3,si:'Trae una rama. Es suya.'},
@@ -114,7 +114,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'いる',s:'火',d:'だいどころ',md:{火:{a:'ちいさい'}},dice:['El otro','…no grites, por favor. me apago.'],es:'En la cocina hay un fuego pequeño, y es alguien',n:0},
   {fus:['火','火','ほのお'],n:1,pide:'Pega un fuego sobre el otro',tx:'',dice:['Honoo','¡AHORA GRITO CON DOS BOCAS! ¡yo no grito! ¡YO SÍ!']},
   {v:'おおきい',s:'ほのお',con:'は',dice:['La casa','Me pidió que no dijera nada. Era muy tímido. Yo soy una tumba. Digo, una casa.'],es:'La llama es grande',n:0},
-  {v:'だ',s:'火',nb:'ひとり',f:2,con:'は',fr:2,md:{火:{a:'ちいさい'}},es:'El fuego pequeño estaba solo',dice:['Fude','Mira la cocina ahora. No había ningún monstruo. Había un plato lavado.'],n:1,ini:['El pasado de «だ» es «だった»: ひとり だった.']},
+  {v:'だ',s:'火',nb:'ひとり',f:2,con:'は',fr:2,md:{火:{a:'ちいさい'}},es:'El fuego pequeño estaba solo',dice:['Sensei','Mira la cocina ahora. No había ningún monstruo. Había un plato lavado.'],n:1,ini:['El pasado de «だ» es «だった»: ひとり だった.']},
   {v:'くる',s:'ねこ',q:'木',f:2,fr:2,es:'El gato vino con el árbol',dice:['Neko','Vi la luz desde el bosque. Pensé: cena. ¿Así que fuiste tú? …Buen huevo.'],n:0,ini:['Un pegamento para dos: «と». Quiere decir «con». Va detrás de la compañía.']}],
   pr:['くらい だいどころ に 、あかい め が ある|En la cocina oscura hay un ojo rojo','火 が いう 。「だれか いる？」|El fuego dice: «¿Hay alguien?»','そこ に 、ちいさい 火 が いる|Ahí hay un fuego pequeño, y es alguien','でんき じゃない 。火 だ|No es una luz eléctrica. Es un fuego','ちいさい 火 は 、いつも ひとり だった|El fuego pequeño estaba siempre solo','だから 、まいばん だれか を まった|Por eso, todas las noches esperó a alguien','きのう の たまご も 、ちいさい 火 が つくった|El huevo de ayer también lo preparó el fuego pequeño','ちいさい 火 が いう 。「ごはん は いつも おいしい」|El fuego pequeño dice: «La comida siempre está rica»','ちいさい 火 は 、もう ちいさくない 。ほのお だ|El fuego pequeño ya no es pequeño. Es una llama','いえ は とても あかるい|La casa está muy iluminada'],
   qs:[

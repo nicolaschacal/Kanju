@@ -4,7 +4,7 @@
 CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4,una:'#D3E2EC',
  llega:['¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.','Se le está borrando el nombre. Escribe 雪. Son once trazos: tiene mucha ropa puesta. No le des la mano.'],
  trazos:['Un copo. No hay nubes.','Refrescó. ¿Tú abriste la ventana?','Se está poniendo la bufanda. Se queda.',''],
- ya:[['Fude','¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.'],['Fude','Es Yuki. La pintaste tú. Pero hasta hoy solo la habíamos visto caer.'],['Yuki','Buenas noches. Si molesto, me derrito. Es un chiste. Más o menos.']],
+ ya:[['Sensei','¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.'],['Sensei','Es Yuki. La pintaste tú. Pero hasta hoy solo la habíamos visto caer.'],['Yuki','Buenas noches. Si molesto, me derrito. Es un chiste. Más o menos.']],
  tierra:'#EAF3FA',kgc:'#6F93B8',apag:['#A9C1D6','#93AEC6'],
  kg:m=>m>=8?'明':'雪',
  fig:(f,m)=>{if(m>=3)pone(f,'YAMA',34,34,66,42);if(m>=4&&m<8)pone(f,'TSUKI',58,68,30,17);if(m>=8)pone(f,'AKARI',52,64,40,23);pone(f,'YUKI',4,31,64,40)},
@@ -17,10 +17,10 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
  base:['ゆき','あかり'],
  fin:[
   {q:'¿Qué dice la montaña al ver a la nieve?',r:['「また？」','「だれ ですか」','「はじめて です」'],p:2,l:7,si:'La montaña sí se acuerda.'},
-  {q:'¿Qué le pregunta la nieve a la luna?',r:['だれ の ひかり ですか','だれ の てがみ ですか','まだ さむいですか'],p:3,l:4,si:'La respuesta tardó varias noches.'},
   {q:'¿A quién quería ver la nieve?',r:['おひさま に あいたい','つき に あいたい','みず に あいたい'],p:4,l:0,si:'Justo a quien no podía.'},
-  {q:'La primera vez que ve el sol, ¿qué le pasa?',r:['とけます','ねます','おおきく なります'],p:5,l:6,si:'Y aun así quiso volver.'},
-  {q:'¿Cómo está la nieve al final?',r:['もう ひとり じゃないです','まだ ひとり です','もう さむくないです'],p:8,l:3,si:'Frío sí tiene, todavía.'}],
+  {q:'¿Cómo está la nieve al final?',r:['もう ひとり じゃないです','まだ ひとり です','もう さむくないです'],p:8,l:3,si:'Frío sí tiene, todavía.'},
+  {jp:'火 は 、まど の そば で ゆき を まちました',r:['El fuego esperó a la nieve al lado de la ventana','La nieve esperó al fuego al lado de la ventana','El fuego espera a la nieve al lado de la ventana'],pi:'«を» marca a quién se espera. El final, si ya pasó.',si:'Toda la noche. Sin acercarse.'},
+  {jp:'だれ が やま に いきました か',r:['¿Quién fue a la montaña?','¿Quién va a la montaña?','¿Quién vino de la montaña?'],pi:'El verbo es «いく», y ya pasó.',si:'Buena pregunta. Hay huellas de ida.'}],
  pts:[
  {t:'Una visita educada',s:[,,['しろい','さむい']],re:[
   {v:'つめたい',s:'みず',po:{みず:'コップ'},con:'は',es:'El agua del vaso está fría'},
@@ -73,7 +73,7 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
   {v:'みる',s:'つき',o:'ゆき',f:6,con:'は',fr:4,ka:1,es:'¿La luna mira la nieve?, con cortesía',dice:['Yuki','Disculpe la hora. Usted ve todo desde ahí. ¿No me ha visto antes?'],n:1},
   {v:'はなす',s:'ゆき',q:'つき',f:6,con:'は',fr:4,dice:['Tsuki, la luna','Todos los inviernos, querida. Todos los inviernos me preguntas lo mismo.'],es:'La nieve habla con la luna, con cortesía',n:0},
   {v:'きく',s:'ゆき',d:'つき',f:6,con:'は',fr:4,dice:['Yuki','La luz. ¿De quién es la luz?'],es:'La nieve le pregunta a la luna, con cortesía',n:1},
-  {v:'しずか',s:'つき',f:6,con:'は',fr:4,dice:['Fude','No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir.'],es:'La luna está tranquila, con cortesía',n:0}],
+  {v:'しずか',s:'つき',f:6,con:'は',fr:4,dice:['Sensei','No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir.'],es:'La luna está tranquila, con cortesía',n:0}],
   pr:['よる 、つき が たかい やま の うえ に のぼります|De noche, la luna sube por encima de la montaña alta','つき は そら で いちばん あかるいです|La luna es la más luminosa del cielo','そして 、とても きれいです|Y es muy bonita','ゆき は はじめて つき と はなします|La nieve habla con la luna por primera vez','ゆき が ききます 。「だれ の ひかり ですか」|La nieve pregunta: «¿De quién es la luz?»','つき は なにも いいません|La luna no dice nada','それから 、とおく に いきます|Después se va lejos','よる の そら は くらいです|El cielo de noche está oscuro','ゆき は また いいます 。「あいたい」|La nieve vuelve a decir: «Quiero verlo»'],
   qs:[
   {q:'¿Qué contesta la luna?',r:['なにも いいません','「つき の ひかり です」','「ゆき の ひかり です」'],l:5,si:'Callar también es contestar.'},

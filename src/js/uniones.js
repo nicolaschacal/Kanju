@@ -82,9 +82,8 @@ const deben=()=>{if(PRU)return null;const L=[...new Set(vistos().flatMap(h=>CUEN
 const sabeUnir=()=>!PRU&&!!S.te&&sabe('te');
 const nUn=()=>Object.keys(S.ph).filter(k=>k.includes(COMA)&&!ESK[k]).length;
 let ritmo=-1,saltos=0;const espera1=()=>saltos<2&&(nUn()>5||otros().length)?1:2,otros=()=>Object.keys(TEMA).filter(t=>t!=='te'&&NUEVAS.some(m=>m.t===t)&&sabe(t));
-// Al jugar libre, una de cada tres sale de las frases escritas que abren las partes: la que hace más que no se arma
-let PEND=null,turnoR=0;
-const tocaUnir=()=>{if(PRU)return null;if(PEND){const m=PEND;PEND=null;return m}if(!enHilo()&&(turnoR=(turnoR+1)%3)===2){const m=viejas();if(m){const {ini,...b}=m;return{...b,t:'re',re:1}}}const o=otros(),u=sabeUnir();if(!o.length&&!u)return null;if(ritmo<0)ritmo=espera1()-1;if(ritmo<espera1())return null;
+let PEND=null;
+const tocaUnir=()=>{if(PRU)return null;if(PEND){const m=PEND;PEND=null;return m}const o=otros(),u=sabeUnir();if(!o.length&&!u)return null;if(ritmo<0)ritmo=espera1()-1;if(ritmo<espera1())return null;
   // Una de cada dos de estas es una unión. En el cuento que las estrena mandan sus pedidos: ahí solo si no queda otra cosa
   const est=enHilo()&&!vistos().some(h=>h!==S.h&&armo('te',h)),un=u&&!est&&(!o.length||Math.random()<.5);return(un?unida()||nueva(o):nueva(o)||u&&!est&&unida())||null};
 // La frase escrita que toca: el tema menos practicado, con palabras que ya tiene
