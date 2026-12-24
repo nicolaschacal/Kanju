@@ -187,3 +187,4 @@ input{width:100%;min-height:60px;border-radius:18px;border:4px solid var(--fg);b
 h2{margin:0;font-size:22px;line-height:1.25;font-weight:900}
 .prov{display:grid;gap:12px;justify-items:center;margin:4px 0 2px}.prov .g{min-height:44px;color-scheme:light}.hoja .manzana{display:flex;align-items:center;justify-content:center;gap:9px;width:280px;height:44px;min-height:44px;border-radius:22px;background:#000;color:#fff;font:500 16px -apple-system,system-ui,sans-serif}.hoja .manzana:disabled{opacity:.5}.hoja .av2:empty{display:none}.hoja .chico{font-size:14px;margin:4px 0 0}.hoja .chico a{color:inherit}
 #stage.osc #sc{animation:osc 1.3s}#stage.claro #sc{animation:claro .9s}@keyframes osc{30%,75%{filter:brightness(.35)}}@keyframes claro{40%{filter:brightness(1.5)}}
+.lee .or.dial{display:block;padding-left:.9em;margin:.1em 0}

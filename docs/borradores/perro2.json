@@ -1,0 +1,1418 @@
+{
+ "palabras": {
+  "perro": [
+   {
+    "w": "いぬ",
+    "kj": "犬",
+    "c": "n",
+    "es": "perro",
+    "g": "m",
+    "ind": "un perro",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "みち",
+     "もり",
+     "えき"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ろくじ",
+    "kj": "六時",
+    "c": "n",
+    "es": "seis",
+    "g": "f",
+    "ind": "las seis",
+    "tipo": "hora",
+    "sitio": [],
+    "parte": 1,
+    "art": "las"
+   },
+   {
+    "w": "しっぽ",
+    "kj": "",
+    "c": "n",
+    "es": "cola",
+    "g": "f",
+    "ind": "una cola",
+    "tipo": "ser",
+    "sitio": [
+     "うしろ",
+     "いえ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ながい",
+    "kj": "長い",
+    "c": "a",
+    "na": 0,
+    "es_m": "largo",
+    "es_f": "larga",
+    "ser": "es",
+    "de": [
+     "しっぽ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "あるく",
+    "kj": "歩く",
+    "c": "v",
+    "grupo": 1,
+    "es": "caminar",
+    "pres": "camina",
+    "pas": "caminó",
+    "ger": "caminando",
+    "rige": "を",
+    "sujetos": [
+     "いぬ",
+     "だれか"
+    ],
+    "objetos": [
+     "うしろ"
+    ],
+    "efecto": "mueve",
+    "parte": 1
+   },
+   {
+    "w": "だれか",
+    "kj": "誰か",
+    "c": "n",
+    "es": "alguien",
+    "g": "m",
+    "ind": "alguien",
+    "tipo": "ser",
+    "sitio": [
+     "うしろ",
+     "もり"
+    ],
+    "parte": 1,
+    "art": ""
+   },
+   {
+    "w": "うしろ",
+    "kj": "後ろ",
+    "c": "n",
+    "es": "atrás",
+    "g": "m",
+    "ind": "atrás",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1,
+    "art": ""
+   },
+   {
+    "w": "みち",
+    "kj": "道",
+    "c": "l",
+    "es": "camino",
+    "parte": 1
+   },
+   {
+    "w": "おと",
+    "kj": "音",
+    "c": "l",
+    "es": "ruido",
+    "parte": 1
+   },
+   {
+    "w": "ぺた",
+    "kj": "",
+    "c": "l",
+    "es": "(un paso blando)",
+    "parte": 1
+   },
+   {
+    "w": "いう",
+    "kj": "言う",
+    "c": "l",
+    "es": "decir",
+    "parte": 2
+   },
+   {
+    "w": "だいじょうぶ",
+    "kj": "大丈夫",
+    "c": "l",
+    "es": "estoy bien, no pasa nada",
+    "parte": 4
+   },
+   {
+    "w": "とまる",
+    "kj": "止まる",
+    "c": "v",
+    "grupo": 1,
+    "es": "pararse",
+    "pres": "se para",
+    "pas": "se paró",
+    "ger": "parándose",
+    "rige": "",
+    "sujetos": [
+     "いぬ",
+     "だれか",
+     "とけい"
+    ],
+    "objetos": [],
+    "efecto": "para",
+    "parte": 2,
+    "est": "está parado"
+   },
+   {
+    "w": "いそぐ",
+    "kj": "急ぐ",
+    "c": "v",
+    "grupo": 1,
+    "es": "apurarse",
+    "pres": "se apura",
+    "pas": "se apuró",
+    "ger": "apurándose",
+    "rige": "",
+    "sujetos": [
+     "いぬ",
+     "だれか"
+    ],
+    "objetos": [],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "なく",
+    "kj": "鳴く",
+    "c": "v",
+    "grupo": 1,
+    "es": "ladrar",
+    "pres": "ladra",
+    "pas": "ladró",
+    "ger": "ladrando",
+    "rige": "",
+    "sujetos": [
+     "いぬ"
+    ],
+    "objetos": [],
+    "efecto": "ladra",
+    "parte": 2,
+    "nm": "ladrar (y la voz de cualquier animal)"
+   },
+   {
+    "w": "こわい",
+    "kj": "怖い",
+    "c": "l",
+    "es": "da miedo",
+    "parte": 2
+   },
+   {
+    "w": "ちょっと",
+    "kj": "",
+    "c": "l",
+    "es": "un poco",
+    "parte": 2
+   },
+   {
+    "w": "じゅっぷん",
+    "kj": "十分",
+    "c": "l",
+    "es": "diez minutos; y diez (en la hora)",
+    "parte": 2
+   },
+   {
+    "w": "いま",
+    "kj": "今",
+    "c": "d",
+    "es": "ahora",
+    "parte": 3
+   },
+   {
+    "w": "ばんごはん",
+    "kj": "晩ご飯",
+    "c": "n",
+    "es": "cena",
+    "g": "f",
+    "ind": "una cena",
+    "tipo": "comida",
+    "sitio": [
+     "だいどころ",
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "やすむ",
+    "kj": "休む",
+    "c": "v",
+    "grupo": 1,
+    "es": "descansar",
+    "pres": "descansa",
+    "pas": "descansó",
+    "ger": "descansando",
+    "rige": "",
+    "sujetos": [
+     "いぬ",
+     "しっぽ"
+    ],
+    "objetos": [],
+    "efecto": "descansa",
+    "parte": 3
+   },
+   {
+    "w": "まえ",
+    "kj": "前",
+    "c": "l",
+    "es": "delante",
+    "parte": 3
+   },
+   {
+    "w": "ごろ",
+    "kj": "",
+    "c": "l",
+    "es": "a eso de",
+    "parte": 3
+   },
+   {
+    "w": "どうして",
+    "kj": "",
+    "c": "l",
+    "es": "por qué",
+    "parte": 3
+   },
+   {
+    "w": "とけい",
+    "kj": "時計",
+    "c": "n",
+    "es": "reloj",
+    "g": "m",
+    "ind": "un reloj",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "しちじ",
+    "kj": "七時",
+    "c": "n",
+    "es": "siete",
+    "g": "f",
+    "ind": "las siete",
+    "tipo": "hora",
+    "sitio": [],
+    "parte": 4,
+    "art": "las"
+   },
+   {
+    "w": "まいにち",
+    "kj": "毎日",
+    "c": "d",
+    "es": "todos los días",
+    "parte": 4
+   },
+   {
+    "w": "おそい",
+    "kj": "遅い",
+    "c": "a",
+    "na": 0,
+    "es_m": "lento",
+    "es_f": "lenta",
+    "ser": "es",
+    "de": [
+     "いぬ"
+    ],
+    "parte": 4,
+    "nm": "lento; tarde"
+   },
+   {
+    "w": "はじまる",
+    "kj": "始まる",
+    "c": "v",
+    "grupo": 1,
+    "es": "empezar",
+    "pres": "empieza",
+    "pas": "empezó",
+    "ger": "empezando",
+    "rige": "",
+    "sujetos": [
+     "ばんごはん"
+    ],
+    "objetos": [],
+    "efecto": "empieza",
+    "parte": 4
+   },
+   {
+    "w": "おわる",
+    "kj": "終わる",
+    "c": "v",
+    "grupo": 1,
+    "es": "terminar",
+    "pres": "termina",
+    "pas": "terminó",
+    "ger": "terminando",
+    "rige": "",
+    "sujetos": [
+     "ばんごはん"
+    ],
+    "objetos": [],
+    "efecto": "para",
+    "parte": 5
+   },
+   {
+    "w": "おなか",
+    "kj": "お腹",
+    "c": "l",
+    "es": "panza",
+    "parte": 4
+   },
+   {
+    "w": "はちじ",
+    "kj": "八時",
+    "c": "n",
+    "es": "ocho",
+    "g": "f",
+    "ind": "las ocho",
+    "tipo": "hora",
+    "sitio": [],
+    "parte": 5,
+    "art": "las"
+   },
+   {
+    "w": "つく",
+    "kj": "着く",
+    "c": "v",
+    "grupo": 1,
+    "es": "llegar",
+    "pres": "llega",
+    "pas": "llegó",
+    "ger": "llegando",
+    "rige": "に",
+    "sujetos": [
+     "いぬ",
+     "だれか"
+    ],
+    "objetos": [
+     "いえ"
+    ],
+    "efecto": "mueve",
+    "parte": 6
+   }
+  ]
+ },
+ "cuentos": {
+  "perro": {
+   "t": "El perro que llegaba tarde",
+   "k": "いぬ",
+   "llega": [
+    "Shhh. ¿Oyes esas patas? Vienen de la estación. Son cuatro. …Espera. Cuéntalas otra vez.",
+    "Es un perro, y es bueno. Sale a las seis y llega a las ocho. El camino es de diez minutos.",
+    "Escribe 犬. Es 大, «grande», con un punto arriba, justo detrás de la cabeza. No le digas que está ahí."
+   ],
+   "trazos": [
+    "Una línea. Es el camino, de noche.",
+    "Ya tiene patas. Ya camina.",
+    "Listo. …No. Todavía falta el punto.",
+    ""
+   ],
+   "vida": {
+    "いぬ": "Conoce de memoria todo lo que tiene delante. De lo que tiene detrás prefiere no hablar: nunca, ni una sola vez, se dio vuelta a mirar.",
+    "とけい": "Medía el tiempo en una casa donde todos se iban temprano. Aprendió a quedarse callado un momento, para oír si alguien volvía."
+   },
+   "ex": [
+    {
+     "v": "つく",
+     "s": "いぬ",
+     "h": "はちじ",
+     "d": "いえ",
+     "es": "El perro llega a casa a las ocho"
+    },
+    {
+     "v": "とまる",
+     "s": "だれか",
+     "con": "も",
+     "es": "Alguien también se para"
+    },
+    {
+     "v": "はしる",
+     "s": "いぬ",
+     "a": "いま",
+     "f": 10,
+     "es": "Ahora el perro está corriendo"
+    },
+    {
+     "v": "あるく",
+     "s": "いぬ",
+     "de": "えき",
+     "a_": "いえ",
+     "es": "El perro camina desde la estación hasta la casa"
+    },
+    {
+     "v": "みる",
+     "s": "いぬ",
+     "con": "は",
+     "o": "うしろ",
+     "f": 1,
+     "es": "El perro no mira atrás"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Cuatro patas",
+     "sobres": {
+      "0": [
+       "ろくじ",
+       "しっぽ",
+       "ながい"
+      ],
+      "2": [
+       "あるく",
+       "だれか",
+       "うしろ"
+      ]
+     },
+     "b": [
+      {
+       "v": "おりる",
+       "s": "いぬ",
+       "o": "でんしゃ",
+       "h": "ろくじ",
+       "ini": [
+        "La hora también lleva «に»: a las seis, ろくじに.",
+        "Aquí «に» marca un punto exacto en el tiempo: la hora en que algo pasa."
+       ],
+       "es": "El perro se baja del tren a las seis",
+       "dice": [
+        "El tren",
+        "Bajó uno. Yo conté uno. Pero la puerta tardó en cerrarse, como si bajaran dos."
+       ]
+      },
+      {
+       "v": "ながい",
+       "s": "しっぽ",
+       "con": "は",
+       "poss": {
+        "しっぽ": "いぬ"
+       },
+       "es": "La cola del perro es larga",
+       "dice": [
+        "Inu, el perro",
+        "Es de familia. Nunca la vi entera. ¿Por qué? ¿Tiene algo?"
+       ]
+      },
+      {
+       "v": "あるく",
+       "s": "いぬ",
+       "a": "ゆっくり",
+       "es": "El perro camina despacio",
+       "dice": [
+        "Fude",
+        "Tac, tac, tac, tac. Cuatro patas. Cuéntalas conmigo."
+       ]
+      },
+      {
+       "v": "あるく",
+       "s": "だれか",
+       "o": "うしろ",
+       "ini": [
+        "«を» también marca por dónde caminas o corres: うしろを あるく, caminar por detrás."
+       ],
+       "es": "Alguien camina detrás",
+       "dice": [
+        "Fude",
+        "Tac, tac, tac, tac. …Paf. Cinco."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "いぬ",
+       "con": "は",
+       "o": "うしろ",
+       "f": 1,
+       "es": "El perro no mira atrás",
+       "dice": [
+        "Inu, el perro",
+        "No hay nada. Y no voy a mirar, porque no hay nada."
+       ]
+      }
+     ],
+     "pr": [
+      "ろくじ に 、いぬ が でんしゃ を おりる|A las seis, el perro se baja del tren",
+      "いぬ の しっぽ は とても ながい|La cola del perro es muy larga",
+      "よる の みち は くらい|El camino de noche está oscuro",
+      "いぬ は ゆっくり あるく|El perro camina despacio",
+      "うしろ で おと が する|Atrás se oye un ruido",
+      "「ぺた 、ぺた 、ぺた」|«Paf, paf, paf»",
+      "いぬ は きく 。「だれか いる？」|El perro pregunta: «¿Hay alguien?»",
+      "おと は 、もう しない|El ruido ya no se oye",
+      "でも 、いぬ は うしろ を みない|Pero el perro no mira atrás"
+     ]
+    },
+    {
+     "t": "Si se para, se para",
+     "sobres": {
+      "0": [
+       "とまる"
+      ],
+      "2": [
+       "いそぐ",
+       "なく"
+      ]
+     },
+     "b": [
+      {
+       "v": "とまる",
+       "s": "いぬ",
+       "es": "El perro se para",
+       "dice": [
+        "Fude",
+        "Tac, tac, tac, tac. Nada."
+       ]
+      },
+      {
+       "v": "とまる",
+       "s": "だれか",
+       "con": "も",
+       "es": "Alguien también se para",
+       "dice": [
+        "Fude",
+        "…Paf. Y nada."
+       ]
+      },
+      {
+       "v": "いそぐ",
+       "s": "いぬ",
+       "es": "El perro se apura",
+       "dice": [
+        "Inu, el perro",
+        "No tengo miedo. Tengo prisa. Se parecen mucho."
+       ]
+      },
+      {
+       "v": "いそぐ",
+       "s": "だれか",
+       "con": "も",
+       "es": "Alguien también se apura",
+       "dice": [
+        "Fude",
+        "Yo quería contar uno de gatos. Tú abriste este."
+       ]
+      },
+      {
+       "v": "なく",
+       "s": "いぬ",
+       "es": "El perro ladra",
+       "dice": [
+        "Inu, el perro",
+        "¡Guau! …No contesta nadie. Eso es peor que si contestara."
+       ]
+      },
+      {
+       "v": "はしる",
+       "s": "だれか",
+       "o": "うしろ",
+       "es": "Alguien corre detrás",
+       "dice": [
+        "La flor",
+        "Él pasó sin saludarme, y siempre saluda. Después pasó algo más. Eso tampoco saludó."
+       ]
+      }
+     ],
+     "pr": [
+      "ろくじ じゅっぷん に 、いぬ は みち で とまる|A las seis y diez, el perro se para en el camino",
+      "だれか も とまる|Alguien también se para",
+      "いぬ は ちょっと まつ 。だれか も まつ|El perro espera un poco. Alguien también espera",
+      "いぬ は いそぐ 。だれか も いそぐ|El perro se apura. Alguien también se apura",
+      "いぬ は はしる 。だれか も はしる|El perro corre. Alguien también corre",
+      "「ぺた 、ぺた 、ぺた」|«Paf, paf, paf»",
+      "いぬ は ちいさく なく|El perro ladra bajito",
+      "いぬ は いう 。「こわい」|El perro dice: «Tengo miedo»",
+      "うしろ で 、だれか が いう|Atrás, alguien dice",
+      "「まって」|«Espera»"
+     ]
+    },
+    {
+     "t": "Lo que oye el gato",
+     "sobres": {
+      "0": [
+       "いま",
+       "ばんごはん"
+      ],
+      "3": [
+       "やすむ"
+      ]
+     },
+     "b": [
+      {
+       "v": "はしる",
+       "s": "いぬ",
+       "a": "いま",
+       "f": 10,
+       "ini": [
+        "Lo que está pasando ahora mismo termina en ている: はしる, corre; はしっている, está corriendo.",
+        "Busca la fila nueva al final de la lista. Si no está pasando: ていない.",
+        "Se arma como el pasado: はしった, はしっている. Si el pasado es だ, es でいる: やすんだ, やすんでいる."
+       ],
+       "es": "Ahora el perro está corriendo",
+       "dice": [
+        "Ki",
+        "Pasó corriendo. Le dije hola. Le dije hola también al que venía después. No me contestó."
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "火",
+       "o": "ばんごはん",
+       "f": 10,
+       "es": "El fuego está preparando la cena",
+       "dice": [
+        "Hi",
+        "¡NO ESTOY TEMBLANDO! ¡LAS LLAMAS SE MUEVEN ASÍ! …¿Qué fue eso?"
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "ねこ",
+       "con": "は",
+       "f": 11,
+       "es": "El gato no está durmiendo",
+       "dice": [
+        "Neko",
+        "Oigo cuatro patas. Esas son de él. Y oigo otra cosa. Esa no sé de quién es."
+       ]
+      },
+      {
+       "k": "queda",
+       "op": [
+        {
+         "v": "やすむ",
+         "s": "いぬ",
+         "p": "かわ",
+         "es": "El perro descansa en el río",
+         "dice": [
+          "El río",
+          "Se escondió a mi lado, bajito. Le habría dicho que en el agua se refleja todo."
+         ]
+        },
+        {
+         "v": "やすむ",
+         "s": "いぬ",
+         "p": "もり",
+         "es": "El perro descansa en el bosque",
+         "dice": [
+          "Mori",
+          "Se escondió entre nosotros. Nos contamos, para estar seguros. Sobraba uno."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "まつ",
+       "s": "だれか",
+       "f": 10,
+       "es": "Alguien está esperando",
+       "dice": [
+        "Fude",
+        "No se acerca. No se va. Espera. Es lo peor que puede hacer."
+       ]
+      }
+     ],
+     "pr": [
+      "ろくじ はん ごろ 、火 は ばんごはん を つくっている|A eso de las seis y media, el fuego está preparando la cena",
+      "ねこ は まど の まえ で みち を みている|Delante de la ventana, el gato está mirando el camino",
+      "とおく で おと が する|A lo lejos se oye un ruido",
+      "火 が きく 。「いぬ？」|El fuego pregunta: «¿El perro?»",
+      "ねこ が いう 。「ちがう」|El gato dice: «No»",
+      "火 が いう 。「こわい」|El fuego dice: «Tengo miedo»",
+      "いぬ は まだ いえ に かえらない|El perro todavía no vuelve a la casa",
+      {
+       "k": "queda",
+       "o": [
+        "いぬ は かわ の そば で やすんでいる|El perro está descansando al lado del río",
+        "いぬ は もり で やすんでいる|El perro está descansando en el bosque"
+       ]
+      },
+      "いぬ の うしろ で 、だれか も やすんでいる|Detrás del perro, alguien también está descansando",
+      "どうして いぬ は かえらない のかな|¿Por qué no volverá el perro?"
+     ]
+    },
+    {
+     "t": "Las siete, siempre",
+     "sobres": {
+      "0": [
+       "とけい",
+       "しちじ",
+       "まいにち"
+      ],
+      "2": [
+       "おそい",
+       "はじまる"
+      ]
+     },
+     "b": [
+      {
+       "v": "とまる",
+       "s": "とけい",
+       "h": "しちじ",
+       "a": "まいにち",
+       "ini": [
+        "La hora lleva «に». Pero «まいにち» e «いま» van solas, sin pegamento."
+       ],
+       "es": "Todos los días el reloj se para a las siete",
+       "dice": [
+        "El reloj",
+        "No estoy roto. A esta hora escucho, y no puedo hacer las dos cosas."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ねこ",
+       "o": "とけい",
+       "f": 10,
+       "es": "El gato está mirando el reloj",
+       "dice": [
+        "Neko",
+        "Se paró. Ayer también. No me gusta que él oiga algo que yo no oigo."
+       ]
+      },
+      {
+       "v": "おそい",
+       "s": "いぬ",
+       "con": "は",
+       "ini": [
+        "«おそい» es lento, y también que llega tarde."
+       ],
+       "es": "El perro es lento",
+       "dice": [
+        "La casa",
+        "Sale a las seis. El camino es corto. Era corto, la última vez que lo miré."
+       ]
+      },
+      {
+       "v": "はじまる",
+       "s": "ばんごはん",
+       "con": "は",
+       "f": 1,
+       "es": "La cena no empieza",
+       "dice": [
+        "La casa",
+        "Está servida. Nadie se sienta. Nadie dice por qué."
+       ]
+      },
+      {
+       "v": "つける",
+       "s": "いえ",
+       "o": "でんき",
+       "es": "La casa prende la luz",
+       "dice": [
+        "La casa",
+        "Las prendo todas. También la del pasillo. Nunca me gustó el pasillo."
+       ]
+      }
+     ],
+     "pr": [
+      "とけい は まいにち しちじ に とまる|El reloj se para todos los días a las siete",
+      "ばんごはん は しちじ に はじまる|La cena empieza a las siete",
+      "どうして いぬ は おそい のかな|¿Por qué tardará el perro?",
+      "火 が いう 。「おなか が すいた」|El fuego dice: «Tengo hambre»",
+      "いえ が いう 。「だいじょうぶ 、いぬ は もう すぐ くる」|La casa dice: «No pasa nada, el perro viene pronto»",
+      "いま 、しちじ じゅっぷん だ|Ahora son las siete y diez",
+      "いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」|Delante de la casa se oye un ruido: «Paf, paf, paf»",
+      "ねこ は まど から みち を みる|El gato mira el camino desde la ventana",
+      "でも 、だれも いない|Pero no hay nadie",
+      "おと は まだ とまらない|El ruido todavía no se para"
+     ]
+    },
+    {
+     "t": "El camino de diez minutos",
+     "sobres": {
+      "4": [
+       "はちじ",
+       "おわる"
+      ]
+     },
+     "b": [
+      {
+       "v": "あるく",
+       "s": "いぬ",
+       "de": "えき",
+       "a_": "いえ",
+       "ini": [
+        "Dos pegamentos que suelen ir juntos: «から» es desde, «まで» es hasta.",
+        "Sirven para los lugares y para las horas: えきから いえまで, ろくじから はちじまで."
+       ],
+       "es": "El perro camina desde la estación hasta la casa",
+       "dice": [
+        "El tren",
+        "Son diez minutos. Él tarda dos horas. Nunca le pregunté. Ahora tampoco quiero."
+       ]
+      },
+      {
+       "v": "あう",
+       "s": "いぬ",
+       "a": "まいにち",
+       "d": "はな",
+       "es": "Todos los días el perro se encuentra con la flor",
+       "dice": [
+        "La flor",
+        "Da toda la vuelta para pasar por aquí. Yo no quedo de paso a ninguna parte."
+       ]
+      },
+      {
+       "k": "saluda",
+       "op": [
+        {
+         "v": "はなす",
+         "s": "いぬ",
+         "q": "はな",
+         "es": "El perro habla con la flor",
+         "dice": [
+          "La flor",
+          "Me dijo bajito que no podía ir derecho a la casa. Que algo iba a entrar con él."
+         ]
+        },
+        {
+         "v": "はなす",
+         "s": "いぬ",
+         "q": "木",
+         "es": "El perro habla con el árbol",
+         "dice": [
+          "Ki",
+          "Me dijo que a la casa no lo puede llevar. No me dijo a quién. Me preguntó cómo estaba yo."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "だれか",
+       "d": "うしろ",
+       "poss": {
+        "うしろ": "木"
+       },
+       "es": "Alguien está detrás del árbol",
+       "dice": [
+        "Ki",
+        "¿Detrás de mí? …¿AHORA?"
+       ]
+      },
+      {
+       "v": "あるく",
+       "s": "いぬ",
+       "de": "ろくじ",
+       "a_": "はちじ",
+       "es": "El perro camina desde las seis hasta las ocho",
+       "dice": [
+        "Fude",
+        "Dos horas, todas las noches, para que eso se canse. Eso no se cansa."
+       ]
+      }
+     ],
+     "pr": [
+      "えき から いえ まで じゅっぷん だ|De la estación a la casa son diez minutos",
+      "でも 、いぬ は ろくじ から はちじ まで あるく|Pero el perro camina desde las seis hasta las ocho",
+      "いま 、しちじ はん だ|Ahora son las siete y media",
+      {
+       "k": "saluda",
+       "o": [
+        "はな が きく 。「だいじょうぶ？」|La flor pregunta: «¿Estás bien?»",
+        "木 が きく 。「だいじょうぶ？」|El árbol pregunta: «¿Estás bien?»"
+       ]
+      },
+      "いぬ が いう 。「ちょっと こわい」|El perro dice: «Tengo un poco de miedo»",
+      "「まいにち 、うしろ に だれか いる」|«Todos los días hay alguien detrás»",
+      "いぬ は おなか が すいて 、いえ に かえりたい|El perro tiene hambre y quiere volver a la casa",
+      "でも 、だれか も いえ に くる|Pero alguien también viene a la casa",
+      "だから 、いぬ は ながい みち を あるく|Por eso el perro camina por un camino largo",
+      "みち は まだ おわらない|El camino todavía no termina"
+     ]
+    },
+    {
+     "t": "Delante de la puerta",
+     "sobres": {
+      "3": [
+       "つく"
+      ]
+     },
+     "b": [
+      {
+       "v": "のぼる",
+       "s": "つき",
+       "es": "La luna sube",
+       "dice": [
+        "Tsuki, la luna",
+        "Desde aquí se ve el camino entero. Veo al perro. …No me preguntes qué más veo."
+       ]
+      },
+      {
+       "v": "とまる",
+       "s": "とけい",
+       "con": "は",
+       "f": 10,
+       "ini": [
+        "«とまる» pasa en un instante. Por eso とまっている no es «se está parando».",
+        "Es que ya se paró y sigue así: está parado."
+       ],
+       "es": "El reloj está parado",
+       "dice": [
+        "El reloj",
+        "Sigo en las siete. Sigo escuchando. Ya está muy cerca."
+       ]
+      },
+      {
+       "v": "いそぐ",
+       "s": "いぬ",
+       "con": "は",
+       "f": 1,
+       "es": "El perro no se apura",
+       "dice": [
+        "Inu, el perro",
+        "Si corro, corre. Si me paro, se para. Estoy cansado. Hoy camino."
+       ]
+      },
+      {
+       "v": "つく",
+       "s": "いぬ",
+       "d": "いえ",
+       "h": "はちじ",
+       "es": "El perro llega a casa a las ocho",
+       "dice": [
+        "La casa",
+        "Le abrí antes de que tocara. Primero le conté las patas."
+       ]
+      },
+      {
+       "v": "つく",
+       "s": "だれか",
+       "con": "も",
+       "d": "いえ",
+       "es": "Alguien también llega a casa",
+       "dice": [
+        "Fude",
+        "Perdón. Esto también pasó."
+       ]
+      },
+      {
+       "v": "なく",
+       "s": "いぬ",
+       "f": 10,
+       "es": "El perro está ladrando",
+       "dice": [
+        "Hi",
+        "¡ENTRA! ¡ENTRA YA! …¡ESPERA! ¡TODAVÍA NO!"
+       ]
+      }
+     ],
+     "pr": [
+      "はちじ ごろ 、ながい みち が おわる|A eso de las ocho termina el camino largo",
+      "いぬ は いえ の まえ に つく|El perro llega delante de la casa",
+      "ねこ が いう 。「おそい」|El gato dice: «Qué tarde»",
+      "でも 、いぬ は いえ に はいらない|Pero el perro no entra a la casa",
+      "どうして いぬ は はいらない のかな|¿Por qué no entrará el perro?",
+      "いぬ が いう 。「ちょっと まって」|El perro dice: «Esperen un poco»",
+      "いぬ の うしろ で 、だれか も とまる|Detrás del perro, alguien también se para",
+      "いぬ は ちいさく なく|El perro ladra bajito",
+      "みんな は いぬ の うしろ を みる|Todos miran detrás del perro",
+      "火 が きく 。「だれ？」|El fuego pregunta: «¿Quién es?»"
+     ]
+    },
+    {
+     "t": "Mirar atrás",
+     "sobres": {},
+     "b": [
+      {
+       "v": "みる",
+       "s": "いぬ",
+       "o": "うしろ",
+       "es": "El perro mira atrás",
+       "dice": [
+        "Fude",
+        "Yo cierro los ojos. Tú mira, y después me cuentas."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "しっぽ",
+       "d": "うしろ",
+       "poss": {
+        "うしろ": "いぬ"
+       },
+       "es": "La cola está detrás del perro",
+       "dice": [
+        "Fude",
+        "«いる». No «ある»: «いる». Hay alguien. Siempre hubo alguien."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "しっぽ",
+       "o": "いぬ",
+       "f": 10,
+       "es": "La cola está mirando al perro",
+       "dice": [
+        "Inu, el perro",
+        "Tienes un ojo. —Y dientes. —¿Desde cuándo? —Desde siempre. Nunca miraste."
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "しっぽ",
+       "q": "いぬ",
+       "es": "La cola habla con el perro",
+       "dice": [
+        "La cola",
+        "Todos llegan a algún lado. Yo llego siempre un poquito después. Y corrías tanto…"
+       ]
+      },
+      {
+       "v": "はじまる",
+       "s": "ばんごはん",
+       "es": "La cena empieza",
+       "dice": [
+        "La casa",
+        "¡Dos platos! Uno alto y uno bajito. Y que alguien me explique lo del pasillo."
+       ]
+      },
+      {
+       "v": "たべる",
+       "s": "しっぽ",
+       "o": "ばんごはん",
+       "es": "La cola se come la cena",
+       "dice": [
+        "Hi",
+        "¡COME MÁS QUE ÉL! ¡Y VA TODO A LA MISMA PANZA!"
+       ]
+      }
+     ],
+     "pr": [
+      "いぬ は ゆっくり うしろ を みる|El perro mira despacio atrás",
+      "うしろ に 、ながい しっぽ が いる|Atrás está la cola larga",
+      "しっぽ に 、め と くち が ある|La cola tiene un ojo y una boca",
+      "うしろ の だれか は 、いぬ の しっぽ だった|El alguien de atrás era la cola del perro",
+      "いぬ が きく 。「どうして？」|El perro pregunta: «¿Por qué?»",
+      "しっぽ が いう 。「ひとり は こわい」|La cola dice: «Estar sola da miedo»",
+      "いぬ が きく 。「だいじょうぶ 、いっしょに たべる？」|El perro pregunta: «No pasa nada, ¿comemos juntos?»",
+      "しっぽ が いう 。「うん 、ちょっと おなか が すいた」|La cola dice: «Sí, tengo un poco de hambre»",
+      "しっぽ も いえ に ついた|La cola también llegó a la casa",
+      "はちじ じゅっぷん ごろ 、ばんごはん が はじまる|A eso de las ocho y diez empieza la cena"
+     ]
+    },
+    {
+     "t": "Todos adentro",
+     "sobres": {},
+     "b": [
+      {
+       "v": "おわる",
+       "s": "ばんごはん",
+       "f": 2,
+       "es": "La cena terminó",
+       "dice": [
+        "La casa",
+        "Dos platos limpios. Uno, lamido dos veces."
+       ]
+      },
+      {
+       "v": "やすむ",
+       "s": "しっぽ",
+       "f": 10,
+       "es": "La cola está descansando",
+       "dice": [
+        "La cola",
+        "Una noche entera sin correr. No sabía que existían."
+       ]
+      },
+      {
+       "v": "とまる",
+       "s": "とけい",
+       "con": "は",
+       "f": 11,
+       "es": "El reloj no está parado",
+       "dice": [
+        "El reloj",
+        "Tic. Tac. Ya no hay nada que escuchar. Qué alivio."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "ねこ",
+       "f": 10,
+       "es": "El gato está durmiendo",
+       "dice": [
+        "Neko",
+        "Cuatro patas y una cola. Está todo contado. Ahora sí."
+       ]
+      },
+      {
+       "k": "fin",
+       "op": [
+        {
+         "v": "ねる",
+         "s": "いぬ",
+         "q": "しっぽ",
+         "es": "El perro duerme con la cola",
+         "dice": [
+          "La cola",
+          "Hoy llegamos al mismo tiempo."
+         ]
+        },
+        {
+         "v": "みる",
+         "s": "いぬ",
+         "o": "うしろ",
+         "es": "El perro mira atrás",
+         "dice": [
+          "Inu, el perro",
+          "Es para darle las buenas noches. Ahora me gusta mirar."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "あるく",
+       "s": "だれか",
+       "f": 10,
+       "es": "Alguien está caminando",
+       "dice": [
+        "Fude",
+        "…Paf. …No. No oíste nada. Están todos adentro. Apaga la luz. O no la apagues."
+       ]
+      }
+     ],
+     "pr": [
+      "くじ ごろ 、ばんごはん が おわる|A eso de las nueve termina la cena",
+      "いぬ も しっぽ も 、おなか が いっぱい だ|El perro y la cola tienen la panza llena",
+      "とけい は 、もう とまっていない|El reloj ya no está parado",
+      "あした 、いぬ は おそく ならない|Mañana el perro no va a llegar tarde",
+      "ねこ が いう 。「だいじょうぶ 、おやすみ」|El gato dice: «No pasa nada, buenas noches»",
+      {
+       "k": "fin",
+       "o": [
+        "いぬ は しっぽ と あさ まで ねる|El perro duerme con la cola hasta la mañana",
+        "いぬ は うしろ を みて 、しっぽ と あさ まで ねる|El perro mira atrás y duerme con la cola hasta la mañana"
+       ]
+      },
+      "いま 、みんな は いえ の なか で ねている|Ahora todos están durmiendo adentro de la casa",
+      "いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」|Delante de la casa se oye un ruido: «Paf, paf, paf»",
+      "だれか が まだ あるいている|Alguien todavía está caminando",
+      "そして 、おと が とまる|Y el ruido se para"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "ねている": {
+   "kj": "寝ている",
+   "es": "está durmiendo"
+  },
+  "まって": {
+   "kj": "待って",
+   "es": "espera, esperen"
+  },
+  "はいらない": {
+   "kj": "入らない",
+   "es": "no entra"
+  },
+  "ならない": {
+   "kj": "ならない",
+   "es": "no se vuelve"
+  },
+  "つくっている": {
+   "kj": "作っている",
+   "es": "está preparando"
+  },
+  "かえらない": {
+   "kj": "帰らない",
+   "es": "no vuelve"
+  },
+  "みない": {
+   "kj": "見ない",
+   "es": "no mira"
+  },
+  "みている": {
+   "kj": "見ている",
+   "es": "está mirando"
+  },
+  "みて": {
+   "kj": "見て",
+   "es": "mira y…"
+  },
+  "あるいている": {
+   "kj": "歩いている",
+   "es": "está caminando"
+  },
+  "とまらない": {
+   "kj": "止まらない",
+   "es": "no se para"
+  },
+  "とまっていない": {
+   "kj": "止まっていない",
+   "es": "no está parado"
+  },
+  "やすんでいる": {
+   "kj": "休んでいる",
+   "es": "está descansando"
+  },
+  "おわらない": {
+   "kj": "終わらない",
+   "es": "no termina"
+  },
+  "ついた": {
+   "kj": "着いた",
+   "es": "llegó"
+  },
+  "おそく": {
+   "kj": "遅く",
+   "es": "tarde (cómo queda)"
+  },
+  "はん": {
+   "kj": "半",
+   "es": "y media"
+  },
+  "いっぱい": {
+   "kj": "いっぱい",
+   "es": "lleno"
+  },
+  "ちがう": {
+   "kj": "違う",
+   "es": "no es eso, no"
+  },
+  "うん": {
+   "kj": "うん",
+   "es": "sí, entre amigos"
+  },
+  "おやすみ": {
+   "kj": "おやすみ",
+   "es": "buenas noches, al ir a dormir"
+  },
+  "すいた": {
+   "kj": "すいた",
+   "es": "se vació (おなかがすいた: tengo hambre)"
+  },
+  "め": {
+   "kj": "目",
+   "es": "ojo"
+  },
+  "くち": {
+   "kj": "口",
+   "es": "boca"
+  },
+  "する": {
+   "kj": "する",
+   "es": "hace (おとがする: se oye un ruido)"
+  },
+  "しない": {
+   "kj": "しない",
+   "es": "no hace (おとがしない: no se oye nada)"
+  },
+  "だった": {
+   "kj": "だった",
+   "es": "era"
+  },
+  "くじ": {
+   "kj": "九時",
+   "es": "las nueve"
+  },
+  "すいて": {
+   "kj": "すいて",
+   "es": "vacío y…"
+  },
+  "まで": {
+   "kj": "まで",
+   "es": "hasta"
+  }
+ },
+ "amplia": [
+  {
+   "w": "おりる",
+   "objetos": [],
+   "sujetos": [
+    "いぬ"
+   ]
+  },
+  {
+   "w": "みる",
+   "objetos": [
+    "うしろ",
+    "とけい",
+    "いぬ"
+   ],
+   "sujetos": [
+    "いぬ",
+    "しっぽ"
+   ]
+  },
+  {
+   "w": "はしる",
+   "objetos": [],
+   "sujetos": [
+    "だれか",
+    "いぬ"
+   ]
+  },
+  {
+   "w": "つくる",
+   "objetos": [
+    "ばんごはん"
+   ],
+   "sujetos": []
+  },
+  {
+   "w": "ねる",
+   "objetos": [
+    "しっぽ"
+   ],
+   "sujetos": [
+    "ねこ",
+    "いぬ"
+   ]
+  },
+  {
+   "w": "まつ",
+   "objetos": [],
+   "sujetos": [
+    "だれか"
+   ]
+  },
+  {
+   "w": "あう",
+   "objetos": [],
+   "sujetos": [
+    "いぬ"
+   ]
+  },
+  {
+   "w": "はなす",
+   "objetos": [
+    "はな",
+    "いぬ"
+   ],
+   "sujetos": [
+    "いぬ",
+    "しっぽ"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "うしろ"
+   ],
+   "sujetos": [
+    "だれか",
+    "しっぽ"
+   ]
+  },
+  {
+   "w": "のぼる",
+   "objetos": [],
+   "sujetos": [
+    "つき"
+   ]
+  },
+  {
+   "w": "たべる",
+   "objetos": [
+    "ばんごはん"
+   ],
+   "sujetos": [
+    "しっぽ"
+   ]
+  }
+ ]
+}
