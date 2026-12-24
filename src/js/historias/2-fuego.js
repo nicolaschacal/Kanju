@@ -108,7 +108,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {q:'¿Quién abre la ventana?',r:['だれか が あける','火 が あける','木 が あける'],l:8,si:'Desde adentro.'}]},
  {t:'Dos bocas',re:[
   {v:'ある',s:'まど',d:'だいどころ',es:'En la cocina también hay una ventana',wa:'にも'},
-  {v:'あかるい',s:'もり',a:'もう',f:1,con:'は',es:'El bosque ya no está iluminado'},
+  {v:'だ',s:'さかな',nb:'ごはん',con:'は',es:'El pescado es la comida'},
   {v:'おおきい',s:'さかな',a:'とても',con:'は',ab:'でも',es:'Pero el pescado es muy grande',antes:'ねこ は ちいさい|El gato es pequeño'}],b:[
   {v:'はいる',s:'火',d:'だいどころ',con:'は',dice:['Hi','¡SAL DE AHÍ! ¡NO TENGO MIEDO! ¡TENGO… tengo un poco de miedo!'],es:'El fuego entra a la cocina',n:0},
   {v:'いる',s:'火',d:'だいどころ',md:{火:{a:'ちいさい'}},dice:['El otro','…no grites, por favor. me apago.'],es:'En la cocina hay un fuego pequeño, y es alguien',n:0},

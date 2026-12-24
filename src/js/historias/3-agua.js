@@ -34,7 +34,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {q:'¿Cómo sale el agua de la casa?',r:['ゆっくり でる','すぐ でる','火 と でる'],l:6,si:'Nadie oyó la puerta.'},
   {q:'Al final, ¿qué hace el fuego?',r:['みず を まつ','ごはん を つくる','いえ を でる'],l:7,si:'Él dice que no la espera.'}]},
  {t:'Un boleto de ida',s:[['でんしゃ','えき'],['のる','おりる']],re:[
-  {v:'つめたい',s:'ごはん',a:'とても',con:'は',es:'La comida está muy fría'},
+  {v:'いう',s:'だれも',f:1,ab:'でも',antes:'だれか が いる|Hay alguien',es:'Pero nadie lo dice'},
   {v:'くる',s:'ねこ',d:'いえ',a:'あした',es:'Mañana el gato viene a casa'},
   {v:'すき',s:'いえ',md:{いえ:{a:'くらい'}},es:'Me gusta la casa oscura',ini:['«すき» es «gustar». Lo que gusta lleva «が»; a quién le gusta, «は».']}],b:[
   {v:'くる',s:'でんしゃ',d:'えき',a:'ときどき',es:'A veces el tren viene a la estación',dice:['El tren','Suban. El último vagón va vacío. Siempre. No miren el último vagón.'],n:0},
@@ -50,8 +50,8 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {q:'El árbol ya bebió. ¿Qué le pasa al agua?',r:['ちいさく なる','おおきく なる','でんしゃ に のる'],l:8,si:'Baja con menos de lo que subió.'}]},
  {t:'Arriba no llegan',s:[['なる'],['のぼる','おちる','ゆれる'],,,['はな','あう']],re:[
   {v:'おりる',s:'だれか',p:'えき',es:'Alguien se baja en la estación'},
-  {v:'のる',s:'木',d:'でんしゃ',a:'あした',es:'Mañana el árbol se sube al tren'},
-  {v:'ふく',s:'かぜ',md:{かぜ:{a:'つめたい'}},es:'Sopla un viento frío'}],b:[
+  {v:'のる',s:'木',d:'でんしゃ',a:'きょう',con:'は',es:'Hoy el árbol se sube al tren'},
+  {v:'ふく',s:'かぜ',md:{かぜ:{a:'つめたい'}},ab:'そのとき',antes:'でんしゃ が いく|El tren se va',es:'En ese momento sopla un viento frío'}],b:[
   {v:'なる',s:'みず',cu:'ちいさい',con:'は',dice:['Mizu','Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto.'],es:'El agua se vuelve pequeña',n:0},
   {v:'のぼる',s:'みず',d:'うえ',po:{うえ:'木'},es:'El agua se sube a lo alto del árbol',dice:['Ki','¿Qué haces ahí arriba? Baja. …No te voy a hacer nada. Baja.'],n:0},
   {v:'ゆれる',s:'木',dice:['Ki','Yo no fui. Fue el viento. Yo solo lo aproveché.'],es:'El árbol se sacude',n:1},
@@ -125,7 +125,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
  {t:'El vaso de la ventana',s:[,['コップ']],re:[
   {v:'とおい',s:'うみ',a:'とても',f:2,con:'は',fr:2,es:'El mar estaba muy lejos'},
   {v:'でる',s:'木',con:'は',o:'もり',f:5,es:'El árbol no quiere salir del bosque',fr:3},
-  {v:'おりる',s:'だれも',p:'えき',f:1,es:'Nadie se baja en la estación'}],b:[
+  {v:'いる',s:'だれも',d:'うみ',wa:'には',f:1,es:'En el mar no hay nadie'}],b:[
   {v:'いる',s:'みず',d:'いえ',con:'は',dice:['La casa','Te guardé una cosa. Está en la ventana. No es para lo que tú crees.'],es:'El agua está en casa',n:0},
   {v:'はいる',s:'みず',d:'コップ',po:{コップ:'いえ'},dice:['La casa','Es una cama. Siempre fue una cama. Los demás lo usaban mal.'],es:'El agua entra al vaso de la casa',n:0},
   {v:'げんき',s:'みず',con:'は',dice:['Mizu','Dormí toda la noche. Conté mis gotas. Estaban todas. No sabía que se podía.'],es:'El agua está enérgica',n:1},

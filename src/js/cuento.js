@@ -4,7 +4,7 @@ const carga=()=>{if(!CUENTOS[S.h])S.h='arbol';CU=CUENTOS[S.h];NP=CU.pts.length;P
 function pon(h){if(h===S.h)return;S.hs[S.h]={p:S.p,b:S.b,fb:S.fb,mx:S.mx,vi:S.vi,bk:S.bk,el:S.el};const q=S.hs[h]||{};Object.assign(S,{p:q.p|0,b:q.b|0,fb:q.fb|0,mx:q.mx|0,vi:q.vi||[],bk:q.bk||null,el:q.el||{}});delete S.hs[h];if(S.h==='arbol'&&!S.aw.includes(S.k))S.aw.push(S.k);S.h=h;S.k=CUENTOS[h].k;S.ld='';MI=null;FOCO='';HAND=[];vBaja(h);carga();save()}
 const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat()).filter(w=>!WD[w]);
 // Todo lo que una parte lleva al muro: sus sobres, y lo que piden sus frases de repaso y sus pedidos
-const pideP=L=>L.flatMap(b=>b.op||b.une||[b]).filter(b=>b.v).flatMap(usaPal).filter(w=>WD[w]),palP=p=>[...new Set([...(p.s||[]).flat(),...pideP([...(p.re||[]),...(p.b||[])])])];
+const pideP=L=>L.flatMap(b=>b.op||b.une||[b]).filter(b=>b.v||b.sal).flatMap(usaPal).filter(w=>WD[w]),palP=p=>[...new Set([...(p.s||[]).flat(),...pideP([...(p.re||[]),...(p.b||[])])])];
 // Lo que se lee en una parte, según lo que elegiste
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
 const soloLee=w=>!WD[w]&&!ESP.includes(w);
@@ -65,7 +65,7 @@ const KJL={くる:'来る',こない:'来ない',ある:'ある',いる:'いる'
 // toda forma del pasado o del «no» sabe de qué palabra viene
 const INF={};Object.keys(VS).forEach(w=>VS[w].e.forEach((e,f)=>{if(f)INF[sF(w,f)+e]??={w,f}}));NA.forEach(w=>INF[w+'な']={w,f:-1});
 const escr=(w,all)=>{all=all||S.nv===2;if(w.endsWith('たいです'))return escr(w.slice(0,-2),all)+'です';if(w==='おひさま')return all||wk('ひ')?'お日さま':w;if(KJ[w]&&!KJ[w].kk)return w;const fk=FOR[w]?.kj;if(fk)return all||Object.keys(KIN).some(k=>KIN[k][0][0]===fk[0]&&wk(k))?fk:w;const q=!EXT[w]&&INF[w];if(q)return all&&!TAB[q.w]?.txt||wk(q.w)?(q.w==='くる'?'来':q.w==='ある'?sF(q.w,q.f):VS[q.w].ka)+(q.f<0?'な':VS[q.w].e[q.f]):w;if(w==='ちいさくない')return all||wk('ちいさい')?'小さくない':w;if(all&&KJL[w])return KJL[w];if(!KIN[w]||!(all||wk(w)))return w;if(ADV[w])return KIN[w][3];return VS[w]?VS[w].ka+(isNa(w)?'':VS[w].e[0]):KIN[w][0]};
-const leeK=w=>KJ[w]?.r||w,sigW=w=>EXT[w]||FOR[w]?.es||(w.endsWith('たいです')?sigW(w.slice(0,-2))+', con cortesía':'')||(INF[w]?.f<0?WD[INF[w].w][0]:INF[w]?.f===TE?es({v:INF[w].w,s:S.k,f:0,solo:1}).toLowerCase()+' y…':INF[w]?es({v:INF[w].w,s:S.k,f:INF[w].f,solo:1}).toLowerCase():WD[w]?.[0]||G[w]||'');
+const leeK=w=>KJ[w]?.r||w,sigW=w=>EXT[w]||FOR[w]?.es||(w.length>2&&w.endsWith('か')&&!TAB[w]&&sigW(w.slice(0,-1))?'¿'+sigW(w.slice(0,-1))+'?':'')||(w.endsWith('たいです')?sigW(w.slice(0,-2))+', con cortesía':'')||(INF[w]?.f<0?WD[INF[w].w][0]:INF[w]?.f===TE?es({v:INF[w].w,s:S.k,f:0,solo:1}).toLowerCase()+' y…':INF[w]?es({v:INF[w].w,s:S.k,f:INF[w].f,solo:1}).toLowerCase():WD[w]?.[0]||G[w]||'');
 const limpia=w=>w.replace(/[、。「」？]/g,'');
 const vozO=t=>t.split(' ').map(limpia).map(w=>w==='は'?'わ':w==='へ'?'え':leeK(w)).join('');
 const jpLinea=t=>t.split(' ').map(w=>{const c=/^[、。]/.test(w)?w[0]:'',v=limpia(w);return c+(w.includes('「')?'「':'')+escr(v)+(w.match(/[？」]+$/)?.[0]||'')}).join('');
@@ -171,6 +171,7 @@ if(TODO)abreTodo();carga();
 if(S.k&&!TODO)ORDEN.forEach(h=>{const n=prog(h);n&&S.w.push(...[...new Set([...CUENTOS[h].para.slice(0,n).flat(),...CUENTOS[h].pts.slice(0,n).flatMap(palP)])].filter(w=>WD[w]&&APARTE.includes(w)&&!S.w.includes(w)));if(!S.v2&&lista(h)){const v=h===S.h?S.vi:S.hs[h].vi??=[];v.includes('F')||v.push('F')}});if(!S.v2)S.v2=1;
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática
+Object.values(CUENTOS).forEach(c=>c.pts.forEach(p=>[...(p.re||[]),...(p.b||[])].forEach(b=>b.sal&&sueltas(b).forEach(w=>ESP.includes(w)||ESP.push(w)))));
 Object.values(CUENTOS).forEach(c=>[...c.pts,...c.pts.map(p=>({b:p.re})),{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
 // Pedidos que ya no están en los cuentos, pero siguen en el diario de quien los armó
 Object.entries({'いる|こ||しゃしん|6||こ:ちいさい':'En la foto hay un niño pequeño, con cortesía','くる|ひと|||3':'La gente no vino','あらう|ねこ|て|':'El gato se lava las manos','かぞえる|さら|コップ||10':'El plato está contando los vasos','でる|いぬ||||||||k=しょくどう':'El perro sale del comedor','あたたかい|セーター||':'El suéter es abrigado',['でる|'+MARCA+'ふく||||||||k=にわ']:'La ropa sale del jardín','かく|はな|さくぶん||10':'La flor está escribiendo una redacción','つくる|はな|しつもん|':'La flor prepara una pregunta'}).forEach(([k,t])=>{ESK[k]??=t});

@@ -25,3 +25,5 @@ Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sub
   if(q.c==='r'){AA.push(w);RE.push(w);PA[w]=['',PAPEL[i%PAPEL.length]];AJ[w]=[q.es_m,q.es_f];WD[w][0]=q.nm||q.es_m}
   // c: x es ください: no es terminación ni nombre. Se pega detrás de una acción en て
   if(q.c==='d'){ADV[w]=q.es;PA[w]=['',PAPEL[i%PAPEL.length]]}});
+// «する» cambia de raíz: す, し
+if(VS.する)Object.assign(VS.する,{st:'す',ka:'す',e:conTe(['る',...RU.slice(1)],'て')});
