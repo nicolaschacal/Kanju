@@ -31,6 +31,6 @@
 - «Repaso» pide frases de todos los cuentos hasta donde llegó la persona; «Jugar libre», al final de las partes de un cuento, solo con lo suyo. Ninguno mueve el avance (`src/js/repaso.js`).
 - El comienzo termina con la parte 1 hecha y enseña 木, ある, いる y ねる. «くる» llega en el sobre del gato.
 - El pago está apagado hasta que se pueda cobrar: se enciende con `PAGO=1` en Vercel (hay que volver a publicar). Sin eso, el juego va entero y nada del pago se ve. Con eso, el muro sale al terminar el primer cuento, y los demás los entrega el servidor (`api/v1/cuentos.js`) solo a quien los tiene. Los archivos de los cuentos se escriben igual que siempre.
-- El precio, y si es pago único o suscripción, se lee de Paddle: nunca escribirlo en el juego. Nada de descuentos que no existan.
+- El precio, y si es pago único o suscripción, se lee de Paddle: nunca escribirlo en el juego. Nada de descuentos que no existan. Tampoco decir cuántos cuentos o partes hay: se siguen sumando.
 - Quién pagó lo decide el servidor (tabla `pases`), nunca el navegador. Todo lo que se habla con Paddle está en `api/_lib/cobro.js`.
 - Con el pago encendido, `?todo` abre todo solo en un navegador donde ya entró una cuenta con Kanju completo.

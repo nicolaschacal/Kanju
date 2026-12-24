@@ -35,8 +35,8 @@ async function restaura(){if(!CT.token){if(!NUBE.google&&!NUBE.apple)return avis
   hoja('No hay una compra en esta cuenta',[]).querySelector('h2').insertAdjacentHTML('afterend','<p>Si pagaste con otra, cierra sesión en tu perfil y entra con esa. Si no aparece, escribe a <a href="mailto:support@chaccal.com" style="color:inherit">support@chaccal.com</a>.</p>')}
 
 // ---------- La fila del perfil ----------
-function filaPase(f){if(!COBRA||TODO)return;const p=CT.pase,L=ORDEN.slice(1).filter(debe).length;
-  if(!p){const q=()=>`${L} cuentos más`+(PRE.precio&&!(PRE.regalo&&veterano())?' · '+plata(PRE.precio)+(PRE.precio.cada?' '+cadaCuanto(PRE.precio):''):'');f(`<b>Kanju completo</b><small class="kc">${q()}</small>`,()=>CASA.muralla());
+function filaPase(f){if(!COBRA||TODO)return;const p=CT.pase;
+  if(!p){const q=()=>'Más cuentos para aprender'+(PRE.precio&&!(PRE.regalo&&veterano())?' · '+plata(PRE.precio)+(PRE.precio.cada?' '+cadaCuanto(PRE.precio):''):'');f(`<b>Kanju completo</b><small class="kc">${q()}</small>`,()=>CASA.muralla());
     if(!PRE.precio&&!PRE.pide)cargaPrecio().then(()=>{const e=document.querySelector('.kc');if(e)e.textContent=q()});return}
   f('<b>Kanju completo</b><small>'+(p.hasta?'Suscripción activa':'Ya es tuyo')+'</small>',()=>{const h=hoja('Kanju completo',p.recibo?[[p.hasta?'Administrar mi suscripción':'Ver mi recibo',recibo]]:[]);
     h.querySelector('h2').insertAdjacentHTML('afterend',`<p>${p.origen==='regalo'?'Ya jugabas antes de que se cobrara: es tuyo, con cada cuento nuevo.':p.hasta?`Tienes todos los cuentos hasta el ${dia(p.hasta)}. Ahí puedes cancelar o cambiar cómo pagas.`:`Lo compraste el ${dia(p.desde)}. Incluye cada cuento nuevo.`}</p>`)})}

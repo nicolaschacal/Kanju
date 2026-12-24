@@ -306,14 +306,16 @@ function otraVez(i,j){const o=LISTA()[i],q=o.partes[j],h=266+sB,v=pon(esc,{x:0,y
 // ---------- 8. Kanju completo: después del primer cuento ----------
 const perfil=()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.usuario();modo('juego')};
 // Las tapas que siguen, lo que ya hiciste, qué incluye y un botón. «vuelve» es a dónde lleva la ×
-function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuelve));papelDe(e);const O=LISTA(),L=O.filter(o=>o.h!==ORDEN[0]&&debe(o.h)),n=L.length,he=O.filter(o=>o.mx>=o.n),nP=L.reduce((s,o)=>s+o.n,0);
-  const yb=H-sB-104,yc=yb-128,ti=[`Abre los ${n} cuentos`,'que siguen'],yt=yc-34-ti.length*36-28,a0=sT+72,hc=Math.min(yt-a0-26,340),w=hc*.664,y=a0+(yt-a0-26-hc)*.45,paso=w+20;
+function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuelve));papelDe(e);const O=LISTA(),F=O.filter(o=>o.h!==ORDEN[0]&&debe(o.h)),q0=Math.max(0,F.findIndex(o=>o.pago&&o.mx<o.n)),L=[...F.slice(q0),...F.slice(0,q0)],n=L.length,he=O.filter(o=>o.mx>=o.n).length; // al centro, el que le toca
+  // sin cantidades: se siguen sumando cuentos
+
+  const yb=H-sB-104,yc=yb-128,ti=['Alguien te espera','en el próximo'],gan=['Desbloquea los cuentos que vienen','y sigue aprendiendo japonés.'],yt=yc-34-ti.length*36-52,a0=sT+72,hc=Math.min(yt-a0-26,340),w=hc*.664,y=a0+(yt-a0-26-hc)*.45,paso=w+20;
   // tres tapas a la vista; cada tanto pasa una
   const pi=pon(e,{x:0,y:y-14,w:W,h:hc+28});let c=0;const T=new Map(),lugar=(i,ani)=>{for(let j=-2;j<=2;j++){const z=i+j;if(!T.has(z)){const t=pon(pi,{x:(W-w)/2,y:14,w,h:hc,dx:(z-c)*paso,r:Math.sign(z-c)*3});caja(t,'none',20,2);const q=tapa(t,L[(z%n+n)%n],{w,h:hc});q.caja.r=20;q.style.borderRadius='20px';T.set(z,t)}}
     c=i;T.forEach((t,z)=>{const d={dx:(z-c)*paso,r:Math.sign(z-c)*3};if(Math.abs(z-c)>2){t.remove();T.delete(z)}else if(ani)mueve(t,d,900,'cubic-bezier(.5,0,.15,1)');else{Object.assign(t._,d);pinta(t)}})};
   if(n){lugar(0);if(!RED()&&n>3){const gira=()=>setTimeout(()=>{if(!sigue()||!e.isConnected)return;if(!document.hidden)lugar(c+1,1);gira()},2800);gira()}}
-  const hizo=he.length>1?`Terminaste ${he.length} cuentos`:he.length?`Terminaste «${he[0].t}»`:'El primer cuento es gratis';
-  letras(e,{x:0,y:yt,w:W},[[hizo,cabe([hizo],15.500,42),{c:'#A3441F',w:900}],...ti.map((t,i)=>[t,30,{po:1,c:NO,i:i?1.18:1.32}]),[`${nP} partes, y cada cuento nuevo`,16.500,{c:GR,i:1.75}]]);
+  const hizo=he>1?'Ya lees cuentos en japonés':he?'Leíste tu primer cuento en japonés':'El primer cuento es gratis';
+  letras(e,{x:0,y:yt,w:W},[[hizo,cabe([hizo],15.500,42),{c:'#A3441F',w:900}],...ti.map((t,i)=>[t,30,{po:1,c:NO,i:i?1.18:1.32}]),...gan.map((t,i)=>[t,16.500,{c:GR,i:i?1.32:1.75}])]);
   const cu=caja(pon(e,{x:24,y:yc,w:342,h:112}),CR,24,1);let bo;
   const fila=(y,t,d,der,abajo,c=NO)=>tx(t,20,y,17,{a:'start',c:NO,w:900})+(d?tx(d,20,y+20,cabe([d],14,abajo?26:33),{a:'start',c:GR}):'')+tx(der,322,y,17,{a:'end',c,w:900})+(abajo?tx(abajo,322,y+20,13,{a:'end',c:GR}):'');
   // el precio llega del servidor: mientras tanto no se puede tocar nada que cobre
@@ -321,7 +323,7 @@ function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuel
     cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${fila(30,'Kanju completo',gr?'Ya jugabas antes de que se cobrara':!p?'':k?'Se renueva hasta que canceles':'Un solo pago, sin suscripción',gr?'Gratis':p?plata(p):'',gr||!p?'':p.incluyeImpuestos?(k||''):(k?k+' + impuestos':'más impuestos'))}<path d="M20,68H322" stroke="#EFE3C4" stroke-width="2"/>${fila(95,'Cada cuento nuevo','','Incluido','','#4F7F2F')}</svg>`;
     const t=PRE.pide?'Un momento…':gr?'Seguir gratis':p?`Desbloquear · ${plata(p)}${k?' '+k:''}`:'Probar de nuevo';bo?.remove();bo=boton(e,t,yb,()=>PRE.pide?0:gr?restaura():p?compra(dibuja_):cargaPrecio().then(dibuja_),{c:NO,f:CR});bo.classList.add('pre');bo.style.opacity=PRE.pide?.55:1;
     if(!p&&!gr&&!PRE.pide)cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${tx('No pudimos cargar el precio.',171,50,17,{c:NO,w:900})+tx('Revisa tu conexión.',171,74,15,{c:GR})}</svg>`;
-    di(`${hizo}. ${ti.join(' ')}. ${nP} partes, y cada cuento nuevo. ${gr?'Gratis para ti':p?plata(p)+(k?' '+k:', un solo pago'):''}`)};
+    di(`${hizo}. ${ti.join(' ')}. ${gan.join(' ')} Cada cuento nuevo, incluido. ${gr?'Gratis para ti':p?plata(p)+(k?' '+k:', un solo pago'):''}`)};
   [['Términos y devoluciones','/terminos.html',55,172,'end'],['Privacidad','/privacidad.html',247,90,'start']].forEach(([t,u,x,w,a])=>pon(e,{x,y:H-sB-44,w,h:44,btn:t,cls:'pre',fn:()=>open(u,'_blank','noopener')},tx(t,a==='end'?w:0,25,14,{c:GR,a})));pon(e,{x:232,y:H-sB-44,w:10,h:44},tx('·',5,25,14,{c:GR}));
   pon(e,{x:16,y:sT+10,w:112,h:48,btn:'Restaurar mi compra',cls:'pre',fn:()=>{son('toca');restaura()}},tx('Restaurar',8,30,16.500,{a:'start',c:GR}));
   redondo(e,{x:W-66,y:sT+10,d:46,ic:c=>`<path d="M-6,-6L6,6M6,-6L-6,6" fill="none" stroke="${c}" stroke-width="2.900" stroke-linecap="round"/>`,t:'Cerrar',fn:()=>aparece(vuelve,-1)});
