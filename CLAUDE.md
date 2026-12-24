@@ -9,6 +9,12 @@
 - Al servidor no se manda correo ni nombre de la cuenta. Si cambia lo que se guarda, actualizar `src/paginas/privacidad.html`.
 - `https://kanju.chaccal.com/?todo` abre una partida con todo desbloqueado, para mirar. No toca el avance guardado.
 - Antes de subir: `npm run build && npm test`.
+- Público: ya lee hiragana y katakana, pero no kanji, ni estructura, ni gramática. Enseñar el kana sería un módulo aparte.
+- Nada se lee sin haberlo armado antes en el muro, en esa parte o en una anterior (regla del dueño). Hecho en los cuentos 1 a 4; las excepciones las aprueba el dueño. Hoy hay una: «はじめまして».
+- Cada parte: tres frases de repaso (`re`), los pedidos (`b`), el párrafo (`pr`) y dos o tres preguntas (`qs`). Al final, el cuento entero y cinco preguntas (`fin`): responderlas abre el siguiente. No hay límite de intentos ni castigo.
+- Las frases `re` repasan lo que menos se armó y estrenan lo que esa parte lee y ningún pedido usa: hasta dos palabras nuevas. No mueven la posición guardada: se marcan en `vi` como `R<parte>.<i>`. Otro día, el muro abre con tres de las que hace más que no se usan (`S.ud`, `S.dia`). En «Jugar libre» sale una de cada tres.
+- En una pregunta, la primera respuesta es la correcta y `l` es la línea que lo dice; el juego las mezcla. Se contestan leyendo, no por descarte.
+- Las palabras que antes solo se leían y ahora se arman están en el grupo `repaso` de `0-palabras.js`; no salen solas, solo cuando Fude las pide. `wa:'には'` (o にも, では) es un segundo pegamento encima del primero.
 - Palabras nuevas: se agregan en `src/js/historias/0-palabras.js` (tabla); `src/js/palabras.js` las conjuga y las traduce. Sin dibujo aprobado salen como sticker de texto y no se pintan.
 - El rumbo es el N5, en 21 cuentos: `docs/plan-n5.md` y `docs/n5-palabras.csv` dicen qué trae cada cuento. Meta por cuento: 32 a 40 palabras, 16 a 22 en el muro.
 - Tono: cuentos inquietantes, casi literales, con diálogos cortos de japonés real. Cada uno cierra con su propia duda; no hay un hilo común entre cuentos.
@@ -21,9 +27,9 @@
 - Frases unidas en el muro (desde el cuento 8): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
 - Práctica libre: quien terminó un cuento con frases unidas también las recibe ahí. Salen de `src/js/uniones.js`, una lista escrita y revisada (primera mitad, segunda, quién): dos acciones al azar no siempre tienen sentido juntas. Una de cada tres pedidos; con seis armadas, una de cada dos, nunca dos seguidas.
 - Lo que un cuento enseña al leer se arma en su muro (regla del dueño). Lo nuevo sale en los pedidos del cuento, en las frases libres del camino y en «Jugar libre», nunca antes del cuento que lo estrena: `TEMA` y `sabe()` en `uniones.js`; las frases, en `nuevas.js`.
-- Piezas que solo aparecen si Fude las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
+- Piezas que solo aparecen si Fude las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`, `そして`, `それから`, `そのとき`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
 - Las uniones con «が» llevan la primera mitad en su forma de siempre; con «て» o «くて», `f:20`.
 - Un pedido reemplazado ocupa el mismo lugar del que sale: el avance guardado apunta a posiciones.
-- Solo para leer, a propósito: ね, よ, そして, それから, という delante de un nombre, かな, どう y どんな.
+- Solo para leer, a propósito, hasta que se revisen los cuentos 5 a 13: ね, よ, という delante de un nombre, かな, どう y どんな.
 - Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.

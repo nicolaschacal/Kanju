@@ -13,11 +13,12 @@ VS.いる.e=conTe([...RU],'て');VERB.push('おちる');VS.おちる={st:'おち
 ['たべる','ねる','みる','とける','くる','ゆれる','おちる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
 // «No hay» es ない, entero: no queda nada de あ
 VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る','ない','った','なかった',,,'ります','りません','りました','りませんでした']};
+APARTE.push(...PAL.repaso.map(q=>q.w));
 const AJ={};
 // くて y で: una cualidad que se une con otra
 [...new Set(AA.map(a=>VS[a].e))].forEach(e=>e[20]=e[0]==='だ'?'で':'くて');
 Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sube)return;TAB[w]=q;if(q.c==='l')return;const col=COL[i%COL.length];WD[w]=[q.nm||q.es,col];
-  if(q.c==='n'){TIPO[w]=q.tipo;NN.push(w);if(q.tipo==='lugar')PL.push(w);const a=q.art??(q.g==='f'?'la':'el');ES[w]=()=>[`${a} ${q.es}`.trim(),q.g]}
+  if(q.c==='n'){TIPO[w]=q.tipo;NN.push(w);if(q.tipo==='lugar')PL.push(w);const a=q.art??(q.g==='f'?'la':'el');ES[w]=()=>[`${a} ${q.es}`.trim(),q.g];if(q.adv)ADV[w]=q.adv}
   if(q.c==='v'){VV.push(w);VERB.push(w);const s=q.grupo===3&&w.endsWith('する')?2:1;VS[w]={st:w.slice(0,-s),ka:(q.kj||w).slice(0,-s),tail:'',c:col,e:q.grupo===3?conTe(['する','しない','した','しなかった','したい','したくない','します','しません','しました','しませんでした'],'して'):colas(w,q.grupo)};CJ[w]=[q.pres,q.pas,q.es.replace(/ \(.*\)/,''),q.ger];if(KIN[w]){VS[w].k=KIN[w][0];VERBK.push(w)}}
   if(q.c==='a'){AA.push(w);PA[w]=['',PAPEL[i%PAPEL.length]];AJ[w]=[q.es_m,q.es_f||q.es_m];WD[w][0]=q.nm||q.es_m;if(q.ser==='está')EST.push(w);if(q.na)NA.push(w);VS[w]=q.na?{st:w,ka:q.kj||w,tail:'',c:col,e:VS.しずか.e}:{st:w.slice(0,-1),ka:(q.kj||w).slice(0,-1),tail:'',c:col,e:VS.あつい.e}}
   // この, その, あの: van pegadas delante del nombre y nunca cierran la frase

@@ -14,10 +14,10 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 木がいる。  
 *Hay un árbol, y es alguien*
 
-木は、いつも一人だ。  
-*El árbol siempre está solo*
+「いる？」  
+*«¿Hay alguien?»*
 
-木は寝る。  
+木が寝る。  
 *El árbol duerme*
 
 
@@ -29,14 +29,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 猫は魚を食べる。  
 *El gato se come un pescado*
 
-でも、猫は行く。  
-*Pero el gato se va*
+猫は行く。  
+*El gato se va*
 
 「もう行く？」  
 *«¿Ya te vas?»*
 
-木は、また一人だ。  
-*El árbol está solo otra vez*
+木は、いつも一人でいる。  
+*El árbol siempre está solo*
 
 
 **3. No para de llover**
@@ -119,8 +119,9 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 猫は寝る。  
 *El gato duerme*
 
-森に、また小さい木がある。  
-*En el bosque hay otra vez un árbol pequeño*
+森に、小さい木がある。  
+*En el bosque hay un árbol pequeño*
+
 
 
 ## El fuego que gritaba
@@ -131,14 +132,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 火がいる。  
 *Hay un fuego, y es alguien*
 
-火は赤くて、明るい。  
-*El fuego es rojo y luminoso*
+火は赤い。そして、明るい。  
+*El fuego es rojo. Y es luminoso*
 
-火は友達がいない。  
-*El fuego no tiene amigos*
+友達がいない。  
+*No tiene amigos*
 
 そこに木が来る。  
-*En eso viene el árbol*
+*Ahí viene el árbol*
 
 でも、火は熱い。  
 *Pero el fuego está caliente*
@@ -146,8 +147,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 木は、もう行く。  
 *El árbol ya se va*
 
-火が言う。「待って」  
-*El fuego dice: «Espera»*
+火が言う。「もう行く？」  
+*El fuego dice: «¿Ya te vas?»*
 
 火は木を待つ。  
 *El fuego espera al árbol*
@@ -170,20 +171,20 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 火はすぐ家に入る。  
 *El fuego entra enseguida a la casa*
 
-でも、家にも雨がふる。  
-*Pero en la casa también llueve*
+でも、家に雨がふる。  
+*Pero en la casa llueve*
 
 火は小さくなる。  
 *El fuego se vuelve pequeño*
 
-その時、家が明るくなる。  
-*En ese momento, la casa se ilumina*
+そして、家が明るくなる。  
+*Y la casa se ilumina*
 
 火は電気をつけない。  
 *El fuego no prende la luz*
 
-火が言う。「誰？」  
-*El fuego dice: «¿Quién es?»*
+火が言う。「いる？」  
+*El fuego dice: «¿Hay alguien?»*
 
 毎晩、家は明るくなる。  
 *Todas las noches la casa se ilumina*
@@ -239,8 +240,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 でも、猫は少し待つ。  
 *Pero el gato espera un poco*
 
-その時、台所が暗くなる。  
-*En ese momento, la cocina se oscurece*
+そして、台所が暗くなる。  
+*Y la cocina se oscurece*
 
 そこに、また赤い目がある。  
 *Ahí está otra vez el ojo rojo*
@@ -251,8 +252,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 誰かが言う。「おいしい」  
 *Alguien dice: «Qué rico»*
 
-火が言う。「誰？」  
-*El fuego dice: «¿Quién es?»*
+火が言う。「誰かいる？」  
+*El fuego dice: «¿Hay alguien?»*
 
 でも、誰もいない。  
 *Pero no hay nadie*
@@ -275,14 +276,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 台所に、卵があった。  
 *En la cocina había un huevo*
 
-卵はとても熱かった。  
-*El huevo estaba muy caliente*
+卵はとても熱い。  
+*El huevo está muy caliente*
 
-でも、台所には誰もいなかった。  
-*Pero en la cocina no había nadie*
+でも、台所に誰もいない。  
+*Pero en la cocina no hay nadie*
 
-火が言う。「昨日、誰がいた？」  
-*El fuego dice: «Ayer, ¿quién estaba?»*
+火が言う。「昨日、誰かいた？」  
+*El fuego dice: «Ayer, ¿había alguien?»*
 
 猫が言う。「もう行く」  
 *El gato dice: «Ya me voy»*
@@ -305,8 +306,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 火は少し小さくなる。  
 *El fuego se vuelve un poco más pequeño*
 
-そこに木が来る。  
-*En eso viene el árbol*
+その時、木が来る。  
+*En ese momento viene el árbol*
 
 木が言う。「食べる？」  
 *El árbol dice: «¿Comes?»*
@@ -323,8 +324,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 誰かが窓を開ける。  
 *Alguien abre la ventana*
 
-火も木もここにいる。誰かな。  
-*El fuego y el árbol están aquí. ¿Quién será?*
+火はここにいる。  
+*El fuego está aquí*
 
 
 **7. Dos bocas**
@@ -332,8 +333,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 暗い台所に、赤い目がある。  
 *En la cocina oscura hay un ojo rojo*
 
-火が言う。「誰？」  
-*El fuego dice: «¿Quién es?»*
+火が言う。「誰かいる？」  
+*El fuego dice: «¿Hay alguien?»*
 
 そこに、小さい火がいる。  
 *Ahí hay un fuego pequeño, y es alguien*
@@ -350,11 +351,11 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 昨日の卵も、小さい火が作った。  
 *El huevo de ayer también lo preparó el fuego pequeño*
 
-小さい火が言う。「ご飯、おいしかった」  
-*El fuego pequeño dice: «La comida estaba rica»*
+小さい火が言う。「ご飯はいつもおいしい」  
+*El fuego pequeño dice: «La comida siempre está rica»*
 
-火と火は炎になる。  
-*El fuego y el fuego se vuelven una llama*
+小さい火は、もう小さくない。炎だ。  
+*El fuego pequeño ya no es pequeño. Es una llama*
 
 家はとても明るい。  
 *La casa está muy iluminada*
@@ -396,6 +397,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 *En el bosque oscuro hay un ojo rojo*
 
 
+
 ## El agua que se iba siempre
 
 
@@ -404,8 +406,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 今日の朝、家に水が来る。  
 *Esta mañana viene el agua a la casa*
 
-水は冷たくて、静かだ。  
-*El agua es fría y tranquila*
+水は冷たい。そして、静かだ。  
+*El agua es fría. Y es tranquila*
 
 火はご飯を作る。  
 *El fuego prepara comida*
@@ -422,8 +424,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 水はゆっくり家を出る。  
 *El agua sale despacio de la casa*
 
-どこに行くのかな。  
-*¿Adónde irá?*
+火は水を待つ。  
+*El fuego espera al agua*
 
 
 **2. Un boleto de ida**
@@ -458,8 +460,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 水は小さくなる。  
 *El agua se vuelve pequeña*
 
-どこに行くのかな。  
-*¿Adónde irá?*
+木は少し大きくなる。  
+*El árbol se vuelve un poco más grande*
 
 
 **3. Arriba no llegan**
@@ -476,14 +478,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 木がゆれる。  
 *El árbol se sacude*
 
-水は下に落ちる。  
+水は下におちる。  
 *El agua se cae abajo*
 
 下で、水は花に会う。  
 *Abajo, el agua se encuentra con una flor*
 
-花が言う。「少し、いい？」  
-*La flor dice: «¿Puedo, un poco?»*
+花が言う。「友達？」  
+*La flor dice: «¿Amigas?»*
 
 花も水を飲む。  
 *La flor también bebe agua*
@@ -512,8 +514,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 猫も一緒に走る。  
 *El gato corre con ella*
 
-猫が言う。「待って」  
-*El gato dice: «Espera»*
+猫が言う。「一緒に行く」  
+*El gato dice: «Voy contigo»*
 
 川に魚がたくさんいる。  
 *En el río hay muchos peces*
@@ -521,8 +523,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 でも、水は、もういない。  
 *Pero el agua ya no está*
 
-猫が言う。「どこ？」  
-*El gato dice: «¿Dónde está?»*
+猫が言う。「水？」  
+*El gato dice: «¿Agua?»*
 
 
 **5. Ninguna es ella**
@@ -536,8 +538,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 海で、水はたくさんの水に会う。  
 *En el mar, el agua se encuentra con mucha agua*
 
-水はどこにいるのかな。  
-*¿Dónde estará el agua?*
+海の水は何も言わない。  
+*El agua del mar no dice nada*
 
 水は海が好きじゃない。  
 *Al agua no le gusta el mar*
@@ -551,8 +553,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 水は空にのぼる。  
 *El agua sube al cielo*
 
-火が言う。「待って」  
-*El fuego dice: «Espera»*
+火が言う。「もう行く？」  
+*El fuego dice: «¿Ya te vas?»*
 
 水は、もう家にいない。  
 *El agua ya no está en la casa*
@@ -584,13 +586,13 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 でも、家に帰りたい。  
 *Pero quiere volver a la casa*
 
-風が吹いて、雲がゆれる。雨がふる。  
-*Sopla el viento y la nube se sacude. Llueve*
+風が吹く。雲がゆれる。雨がふる。  
+*Sopla el viento. La nube se sacude. Llueve*
 
-· そして、水は家に落ちる。  
+· そして、水は家におちる。  
 *Y el agua se cae sobre la casa*
 
-· そして、水は庭に落ちる。  
+· そして、水は庭におちる。  
 *Y el agua se cae sobre el jardín*
 
 
@@ -641,8 +643,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 水はコップが好きだ。  
 *Al agua le gusta el vaso*
 
-時々風が吹いて、花がゆれる。  
-*A veces sopla el viento y la flor se sacude*
+時々風が吹く。花がゆれる。  
+*A veces sopla el viento. La flor se sacude*
 
 でも、誰も水を飲まない。  
 *Pero nadie bebe el agua*
@@ -659,8 +661,9 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 朝、水は少し小さくなった。  
 *A la mañana, el agua se volvió un poco más pequeña*
 
-誰が飲んだのかな。  
-*¿Quién la habrá bebido?*
+誰かが水を飲んだ。  
+*Alguien bebió el agua*
+
 
 
 ## Alguien con frío
@@ -668,14 +671,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **1. Una visita educada**
 
-冬の夜です。  
-*Es una noche de invierno*
+冬の夜は寒いです。  
+*La noche de invierno es fría*
 
 家の近くに、誰かいます。  
 *Cerca de la casa hay alguien*
 
-白くて、とても静かです。  
-*Es blanco y muy tranquilo*
+白いです。とても小さいです。  
+*Es blanco. Es muy pequeño*
 
 誰かが言います。「寒いです」  
 *Alguien dice: «Tengo frío»*
@@ -683,14 +686,14 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 家は窓を開けます。  
 *La casa abre la ventana*
 
-雪です。  
-*Es la nieve*
+雪がいます。  
+*Está la nieve*
 
 雪はいつも寒いです。  
 *La nieve siempre tiene frío*
 
-でも、家に入りません。  
-*Pero no entra a la casa*
+でも、窓のそばで待ちます。  
+*Pero espera al lado de la ventana*
 
 そこに、火が来ます。  
 *En eso viene el fuego*
@@ -713,8 +716,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 でも、家は暖かいです。  
 *Pero la casa está cálida*
 
-雪が言います。「冷蔵庫はどこですか」  
-*La nieve dice: «¿Dónde está el refrigerador?»*
+雪が言います。「とけます」  
+*La nieve dice: «Me derrito»*
 
 雪は冷蔵庫で寝ます。  
 *La nieve duerme en el refrigerador*
@@ -722,7 +725,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 夜、冷蔵庫の中で、雪が言います。  
 *De noche, adentro del refrigerador, la nieve dice*
 
-「会いたいです」  
+「会いたい」  
 *«Quiero verlo»*
 
 
@@ -785,13 +788,13 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 夜の空は暗いです。  
 *El cielo de noche está oscuro*
 
-雪はまた言います。「会いたいです」  
+雪はまた言います。「会いたい」  
 *La nieve vuelve a decir: «Quiero verlo»*
 
 
 **5. A quien no se puede ver**
 
-雪が言います。「お日さまに会いたいです」  
+雪が言います。「お日さまに会いたい」  
 *La nieve dice: «Quiero encontrarme con el sol»*
 
 でも、お日さまはとても熱いです。  
@@ -815,8 +818,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 雪が聞きます。「とけますか」  
 *La nieve pregunta: «¿Me derrito?»*
 
-水が言います。「はい。でも、また雪になります」  
-*El agua dice: «Sí. Pero otra vez se vuelve nieve»*
+水が言います。「とけます。でも、また雪になります」  
+*El agua dice: «Te derrites. Pero otra vez te vuelves nieve»*
 
 明日、雪はお日さまに会います。  
 *Mañana la nieve se encuentra con el sol*
@@ -953,8 +956,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 朝、家に手紙があります。  
 *A la mañana hay una carta en la casa*
 
-手紙は白くて、とても冷たいです。  
-*La carta es blanca y está muy fría*
+手紙は白いです。とても冷たいです。  
+*La carta es blanca. Está muy fría*
 
 誰の手紙ですか。  
 *¿De quién es la carta?*

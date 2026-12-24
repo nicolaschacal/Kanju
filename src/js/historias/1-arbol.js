@@ -7,39 +7,83 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',tierra:'#93BE42',
  mini:m=>m>=6?'Y3':m>=5?'Y2':'Y1',
  pw:['き','ねこ','あめ','にわ','はやし','もり'],sk:['#FFE08A','#F59A6C','#8FC0D6','#FFE08A','#CFE38A','#A9D3C0'],
  ar:[[['Y1',12,8,76,80]],[['CAT',13,8,74,72]],[['AME',38,32,58,64],['Y1',2,5,50,56]],[['NIWA',9,8,82,80]],[['Y2',9,6,82,84]],[['Y3',5,6,90,86]]],
- para:[['ひとり','いつも'],['でも','もう','また'],[],[],[],[]],
+ para:[[],['ひとりで','いつも','もう'],['でも'],[],[],[]],
  ex:[{v:'たべる',s:'ねこ',o:'さかな'},{v:'のむ',s:'木',o:'みず',md:{木:{a:'ちいさい'}}},{v:'いる',s:'ねこ',d:'にわ'},{v:'ふる',s:'あめ',f:1},{v:'くる',s:'ねこ',f:1}],
  base:['木','ある','いる','くる','ねる','はやし','もり'],
+ fin:[
+  {q:'Cuando para la lluvia, ¿duerme el árbol?',r:['木 は ねない','木 は もう ねる','木 は いつも ねる'],p:2,l:5,si:'Alguien más bebía.'},
+  {q:'¿Adónde va el árbol?',r:['にわ に いく','もり に いく','はやし に いく'],p:3,l:0,si:'Sin pies. Pero va.'},
+  {q:'¿Cómo es después el árbol pequeño?',r:['もう おおきい','いつも ちいさい','もう いない'],p:4,l:4,si:'Creció porque lo miraban.'},
+  {q:'¿Qué es ahora la arboleda?',r:['もう もり だ','もう にわ だ','もう ひとり だ'],p:5,l:0,si:'Nadie plantó nada.'},
+  {q:'¿Qué hace el gato al final?',r:['ねこ は ねる','ねこ は もう いく','ねこ は さかな を たべる'],p:5,l:4,si:'Con un ojo abierto.'}],
  pts:[
  {t:'Alguien despierta',
-  pr:['木 が ある|Hay un árbol','木 が いる|Hay un árbol, y es alguien','木 は 、いつも ひとり だ|El árbol siempre está solo','木 は ねる|El árbol duerme']},
- {t:'Viene un gato',s:[['ねこ','さかな'],,['たべる','いく']],b:[
+  pr:['木 が ある|Hay un árbol','木 が いる|Hay un árbol, y es alguien','「いる？」|«¿Hay alguien?»','木 が ねる|El árbol duerme'],
+  qs:[
+  {q:'¿Cómo se sabe que el árbol es alguien?',r:['木 が いる','木 が ある','木 が くる'],l:1,si:'Una cosa no te mira.'},
+  {q:'¿Qué pregunta alguien?',r:['「いる？」','「くる？」','「ねる？」'],l:2,si:'Nadie contesta. Todavía.'}]},
+ {t:'Viene un gato',s:[['ねこ','さかな'],,['たべる','いく']],re:[
+  {v:'いる',s:'木',a:'ひとりで',es:'El árbol está solo',ini:['«ひとりで» dice cómo pasa algo: a solas. Va sin pegamento, antes de la acción.']},
+  {v:'ねる',s:'木',a:'いつも',es:'El árbol siempre duerme'},
+  {v:'ねる',s:'木',a:'ひとりで',es:'El árbol duerme solo'}],b:[
   {v:'くる',s:'ねこ',dice:['Ki','Un gato. Justo lo que no pedí. …¿Se queda?'],es:'El gato viene',n:0},
   {v:'ある',s:'さかな',dice:['Fude','El pescado va con «ある»: ya es cena. Una silla, una piedra y él, todos «ある». Ninguno te mira.'],es:'Hay un pescado',n:0},
   {v:'たべる',s:'ねこ',o:'さかな',dice:['Fude','Come rápido. Come mirando para atrás.'],es:'El gato se come el pescado',n:1},
-  {v:'いく',s:'ねこ',dice:['Neko','No es por ti, árbol. Es por lo que tienes detrás.'],es:'El gato se va',n:0}],
-  pr:['ねこ が くる|Viene un gato','ねこ は さかな を たべる|El gato se come un pescado','でも 、ねこ は いく|Pero el gato se va','「もう いく？」|«¿Ya te vas?»','木 は 、また ひとり だ|El árbol está solo otra vez']},
- {t:'No para de llover',s:[['あめ','ふる'],['みず','のむ']],b:[
+  {v:'いく',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va',dice:['Neko','No es por ti, árbol. Es por lo que tienes detrás.'],n:0}],
+  pr:['ねこ が くる|Viene un gato','ねこ は さかな を たべる|El gato se come un pescado','ねこ は いく|El gato se va','「もう いく？」|«¿Ya te vas?»','木 は 、いつも ひとりで いる|El árbol siempre está solo'],
+  qs:[
+  {q:'¿Quién come?',r:['ねこ が たべる','木 が たべる','さかな が たべる'],l:1,si:'No quedaron ni las espinas.'},
+  {q:'¿Qué hace el gato después de comer?',r:['ねこ は いく','ねこ は ねる','ねこ は いつも いる'],l:2,si:'Sin mirar atrás.'},
+  {q:'¿Qué pasa con el árbol al final?',r:['木 は いつも ひとりで いる','木 は もう ねる','木 は もう いく'],l:4,si:'Ya conoce esa parte.'}]},
+ {t:'No para de llover',s:[['あめ','ふる'],['みず','のむ']],re:[
+  {v:'たべる',s:'ねこ',o:'さかな',a:'いつも',con:'は',es:'El gato siempre come pescado'},
+  {v:'ねる',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va a dormir'},
+  {v:'ねる',s:'木',a:'いつも',con:'は',ab:'でも',es:'Pero el árbol siempre duerme',antes:'ねこ が くる|El gato viene',ini:['«でも» es «pero». Va al principio de todo.']}],b:[
   {v:'ふる',s:'あめ',dice:['Fude','Con la lluvia no se oye si alguien viene. Tampoco si alguien se va.'],es:'Llueve',n:0},
   {v:'のむ',s:'木',o:'みず',dice:['Ki','Qué rico. Bueno, ya. Ya está. …¿Alguien más está bebiendo? Se oyen dos.'],es:'El árbol bebe agua',n:0},
   {v:'くる',s:'ねこ',f:1,ini:['Hoy aprendes a decir que no. En japonés, el «no» no va suelto: va pegado al final.','Pon la acción y toca su terminación. る es que pasa. ない es que no pasa.','Ojo con «くる»: para decir que no, se vuelve こない. Es así de caprichoso.'],dice:['Ki','No lo estoy esperando. Miro el camino porque me gusta el camino.'],es:'El gato no viene',n:1},
   {v:'ふる',s:'あめ',f:1,dice:['Fude','Paró. Y ahora, en el silencio, se oye beber. Ki ya terminó hace rato.'],es:'No llueve',n:0}],
-  pr:['あめ が ふる|Llueve','木 は みず を のむ|El árbol bebe agua','でも 、ねこ は こない|Pero el gato no viene','「ねこ？」|«¿Gato?»','あめ は 、もう ふらない|Ya no llueve','でも 、木 は ねない|Pero el árbol no duerme']},
- {t:'El jardín de al lado',s:[['にわ'],,['ちいさい']],b:[
+  pr:['あめ が ふる|Llueve','木 は みず を のむ|El árbol bebe agua','でも 、ねこ は こない|Pero el gato no viene','「ねこ？」|«¿Gato?»','あめ は 、もう ふらない|Ya no llueve','でも 、木 は ねない|Pero el árbol no duerme'],
+  qs:[
+  {q:'¿Qué hace el árbol mientras llueve?',r:['みず を のむ','さかな を たべる','ひとりで ねる'],l:1,si:'Despacio. Como quien espera.'},
+  {q:'¿Viene el gato?',r:['ねこ は こない','ねこ は くる','ねこ は もう いる'],l:2,si:'El camino sigue vacío.'},
+  {q:'¿Sigue lloviendo?',r:['あめ は もう ふらない','あめ は ふる','あめ は いつも ふる'],l:4,si:'Ahora se oye todo.'}]},
+ {t:'El jardín de al lado',s:[['にわ'],,['ちいさい']],re:[
+  {v:'のむ',s:'ねこ',o:'みず',a:'もう',f:1,con:'は',es:'El gato ya no bebe agua',ini:['Con un «no», «もう» es «ya no»: もう こない, ya no viene.']},
+  {v:'ふる',s:'あめ',a:'いつも',ab:'でも',con:'は',es:'Pero siempre llueve',antes:'木 は みず を のまない|El árbol no bebe agua'},
+  {v:'たべる',s:'木',o:'さかな',f:1,con:'は',es:'El árbol no come pescado'}],b:[
   {v:'いく',s:'木',d:'にわ',dice:['Fude','Un árbol que camina, de noche. No mires los pies. No tiene.'],es:'El árbol va al jardín',n:0},
   {v:'いる',s:'ねこ',d:'にわ',dice:['Ki','¿ESTABAS AL LADO? ¿TODO ESTE TIEMPO? …¿Qué miras?'],es:'El gato está en el jardín',n:0},
   {v:'ある',s:'木',d:'にわ',md:{木:{a:'ちいさい'}},dice:['Neko','Eso miro. Ayer no estaba.'],es:'Hay un árbol pequeño en el jardín',n:1},
   {v:'ふる',s:'あめ',d:'にわ',dice:['Fude','¿Viste eso? Abrió un ojo. Lo juro por mis tres pelos. Y lo cerró cuando lo miré.'],es:'Llueve en el jardín',n:0}],
-  pr:['木 は にわ に いく|El árbol va al jardín','にわ に ねこ が いる|En el jardín está el gato','ねこ は 、さかな を たべない|El gato no come pescado','にわ に 、ちいさい 木 が ある|En el jardín hay un árbol pequeño','あめ が ふる|Llueve','ちいさい 木 は みず を のむ|El árbol pequeño bebe agua']},
- {t:'Otro árbol',s:[,['おおきい']],b:[
+  pr:['木 は にわ に いく|El árbol va al jardín','にわ に ねこ が いる|En el jardín está el gato','ねこ は 、さかな を たべない|El gato no come pescado','にわ に 、ちいさい 木 が ある|En el jardín hay un árbol pequeño','あめ が ふる|Llueve','ちいさい 木 は みず を のむ|El árbol pequeño bebe agua'],
+  qs:[
+  {q:'¿Qué hace el gato en el jardín?',r:['さかな を たべない','みず を のむ','さかな を たべる'],l:2,si:'Un gato sin hambre está mirando algo.'},
+  {q:'Además del gato, ¿qué hay en el jardín?',r:['ちいさい 木 が ある','ちいさい さかな が ある','ちいさい ねこ が いる'],l:3,si:'Ayer no estaba.'},
+  {q:'¿Qué hace el árbol pequeño?',r:['みず を のむ','さかな を たべる','もう ねる'],l:5,si:'Dijimos «ある». Y bebe.'}]},
+ {t:'Otro árbol',s:[,['おおきい']],re:[
+  {v:'いる',s:'ねこ',d:'にわ',a:'もう',f:1,con:'は',es:'El gato ya no está en el jardín'},
+  {v:'のむ',s:'ねこ',o:'みず',md:{ねこ:{a:'ちいさい'}},es:'Un gato pequeño bebe agua'},
+  {v:'ちいさい',s:'さかな',con:'は',ab:'でも',es:'Pero el pescado es pequeño',antes:'ねこ は さかな を たべる|El gato se come el pescado',ini:['Una cualidad también puede cerrar la frase. Entonces no hace falta ninguna acción.']}],b:[
   {v:'いる',s:'木',d:'にわ',md:{木:{a:'ちいさい'}},ini:['Ayer dijiste «ある»: era un árbol como cualquiera. Hoy abrió un ojo, y no lo cerró.','¿Te acuerdas de cómo se dice que hay alguien, y no algo?'],dice:['El arbolito','…¿Hola?'],es:'En el jardín está el árbol pequeño',n:0},
-  {v:'のむ',s:'木',o:'みず',con:'は',md:{木:{a:'ちいさい'}},dice:['Ki','Eras tú. Lo de anoche. …Bebes haciendo mucho ruido, ¿sabes?'],es:'El árbol pequeño bebe agua',n:0},
+  {v:'だ',s:'木',nb:'ひとり',con:'は',md:{木:{a:'ちいさい'}},es:'El árbol pequeño está solo',dice:['Ki','Eras tú el que bebía anoche. …¿Solo? Yo no te pregunté nada. Yo también.'],n:0,ini:['Para decir qué es alguien, o que está solo, la palabra va al final con «だ»: ひとり だ.']},
   {v:'おおきい',s:'木',con:'は',dice:['El arbolito','Crecí. Es que me estabas mirando. Nunca me había mirado nadie.'],es:'El árbol es grande',n:1},
   {fus:['木','木','はやし'],n:1,pide:'Pega un árbol sobre el otro',tx:'',dice:['Hayashi','Ahora somos dos. Yo estoy de acuerdo. El otro no.']}],
-  pr:['にわ に ちいさい 木 が いる|En el jardín hay un árbol pequeño, y es alguien','ちいさい 木 は 、いつも ひとり だ|El árbol pequeño siempre está solo','「ひとり？」|«¿Solo?»','木 は いかない|El árbol no se va','ちいさい 木 は 、もう おおきい|El árbol pequeño ya es grande','にわ に はやし が ある|En el jardín hay una arboleda']},
- {t:'El bosque',b:[
+  pr:['にわ に ちいさい 木 が いる|En el jardín hay un árbol pequeño, y es alguien','ちいさい 木 は 、いつも ひとり だ|El árbol pequeño siempre está solo','「ひとり？」|«¿Solo?»','木 は いかない|El árbol no se va','ちいさい 木 は 、もう おおきい|El árbol pequeño ya es grande','にわ に はやし が ある|En el jardín hay una arboleda'],
+  qs:[
+  {q:'¿Cómo está siempre el árbol pequeño?',r:['いつも ひとり だ','いつも おおきい','いつも ねる'],l:1,si:'Lo dijo sin que le preguntaran.'},
+  {q:'¿Se va el otro árbol?',r:['木 は いかない','木 は もう いく','木 は もう いない'],l:3,si:'Esta vez alguien se queda.'},
+  {q:'¿Qué hay al final en el jardín?',r:['はやし が ある','さかな が ある','ねこ が いる'],l:5,si:'Eran dos. Creo.'}]},
+ {t:'El bosque',re:[
+  {v:'だ',s:'ねこ',nb:'ひとり',con:'は',es:'El gato está solo'},
+  {v:'たべる',s:'ねこ',o:'さかな',con:'は',md:{さかな:{a:'おおきい'}},es:'El gato se come un pescado grande'},
+  {v:'のむ',s:'木',o:'みず',a:'いつも',con:'は',es:'El árbol siempre bebe agua'}],b:[
   {v:'ちいさい',s:'木',f:1,con:'は',ini:['Desde aquí yo lo veo chiquito. ¿No? Los adjetivos también saben decir que no.','«ちいさい» suelta la い y se pone くない. Toca su terminación.'],dice:['Fude','Tengo cien años y ningún anteojo. Pero eso lo vi: creció mientras yo parpadeaba.'],es:'El árbol no es pequeño',n:0},
-  {v:'ふる',s:'あめ',d:'はやし',dice:['Fude','Brotó uno más. Con este van tres. Yo no planté ninguno.'],es:'Llueve en la arboleda',n:0},
+  {v:'だ',s:'はやし',nb:'ひとり',f:1,con:'は',es:'La arboleda no está sola',dice:['Fude','Brotó uno más. Con este van tres. Yo no planté ninguno.'],n:0,ini:['El «no» de «だ» es «じゃない»: ひとり じゃない.']},
   {fus:['はやし','木','もり'],n:1,pide:'Pega el árbol sobre la arboleda',tx:'',dice:['Mori','Hablamos los tres a la vez. De noche, más bajito.']},
   {v:'いる',s:'ねこ',d:'もり',con:'は',dice:['Neko','Me quedo. Ya sé qué había detrás. Era otro que no quería estar solo.'],es:'El gato está en el bosque',n:0}],
-  pr:['はやし は 、もう もり だ|La arboleda ya es un bosque','もり に ねこ が いる|En el bosque está el gato','あめ が ふる 。でも 、ねこ は いかない|Llueve. Pero el gato no se va','木 は 、もう ひとり じゃない|El árbol ya no está solo','ねこ は ねる|El gato duerme','もり に 、また ちいさい 木 が ある|En el bosque hay otra vez un árbol pequeño']}]};
+  pr:['はやし は 、もう もり だ|La arboleda ya es un bosque','もり に ねこ が いる|En el bosque está el gato','あめ が ふる 。でも 、ねこ は いかない|Llueve. Pero el gato no se va','木 は 、もう ひとり じゃない|El árbol ya no está solo','ねこ は ねる|El gato duerme','もり に 、ちいさい 木 が ある|En el bosque hay un árbol pequeño'],
+  qs:[
+  {q:'Llueve. ¿Qué hace el gato?',r:['ねこ は いかない','ねこ は もう いく','ねこ は みず を のむ'],l:2,si:'Se moja, pero se queda.'},
+  {q:'¿Cómo está ahora el árbol?',r:['もう ひとり じゃない','いつも ひとり だ','もう いない'],l:3,si:'Son tres. Por ahora.'},
+  {q:'Además del gato, ¿qué hay en el bosque?',r:['ちいさい 木 が ある','ちいさい はやし が ある','おおきい さかな が ある'],l:5,si:'Todavía no abre el ojo.'}]}]};

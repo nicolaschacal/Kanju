@@ -1,10 +1,13 @@
 // El diario es uno solo; de cada historia se guarda aparte solo por dónde vas
-const ORDEN=['arbol','fuego','agua','nieve','perro','foto','tienda','plato','ropa','mapa','libro','voz','semana'],prog=h=>h===S.h?Math.max(S.mx,0):S.hs[h]?.mx||0,lista=h=>prog(h)>=CUENTOS[h].pts.length,abierta=h=>{const i=ORDEN.indexOf(h);return i<1||lista(ORDEN[i-1])||prog(h)>0};
+const ORDEN=['arbol','fuego','agua','nieve','perro','foto','tienda','plato','ropa','mapa','libro','voz','semana'],prog=h=>h===S.h?Math.max(S.mx,0):S.hs[h]?.mx||0,lista=h=>prog(h)>=CUENTOS[h].pts.length,leida=h=>lista(h)&&(!CUENTOS[h].fin||(h===S.h?S.vi:S.hs[h]?.vi||[]).includes('F')),abierta=h=>{const i=ORDEN.indexOf(h);return i<1||leida(ORDEN[i-1])||prog(h)>0};
 const carga=()=>{if(!CUENTOS[S.h])S.h='arbol';CU=CUENTOS[S.h];NP=CU.pts.length;PARA=CU.para;EXAMEN=CU.ex;if(S.h!=='arbol'){S.k=CU.k;['木'].forEach(w=>{if(!S.aw.includes(w))S.aw.push(w)})}};
 function pon(h){if(h===S.h)return;S.hs[S.h]={p:S.p,b:S.b,fb:S.fb,mx:S.mx,vi:S.vi,bk:S.bk,el:S.el};const q=S.hs[h]||{};Object.assign(S,{p:q.p|0,b:q.b|0,fb:q.fb|0,mx:q.mx|0,vi:q.vi||[],bk:q.bk||null,el:q.el||{}});delete S.hs[h];if(S.h==='arbol'&&!S.aw.includes(S.k))S.aw.push(S.k);S.h=h;S.k=CUENTOS[h].k;S.ld='';MI=null;FOCO='';HAND=[];carga();save()}
-const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat());
+const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat()).filter(w=>!WD[w]);
+// Todo lo que una parte lleva al muro: sus sobres, y lo que piden sus frases de repaso y sus pedidos
+const pideP=L=>L.flatMap(b=>b.op||b.une||[b]).filter(b=>b.v).flatMap(usaPal).filter(w=>WD[w]),palP=p=>[...new Set([...(p.s||[]).flat(),...pideP([...(p.re||[]),...(p.b||[])])])];
 // Lo que se lee en una parte, según lo que elegiste
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
+const soloLee=w=>!WD[w]&&!ESP.includes(w);
 const parte=()=>CU.pts[S.p],enHilo=()=>S.p<NP&&(S.p>0||!!CU.muro);
 const EXT={ひとり:'solo',だ:'es, está',でも:'pero',もう:'ya',じゃない:'no es, no está',こない:'no viene',ちいさくない:'no es pequeño',そして:'y entonces',きのう:'ayer',みんな:'todos',また:'otra vez',よる:'de noche',あさ:'a la mañana',いつも:'siempre',そこ:'ahí',まだ:'todavía',おひさま:'el sol, con cariño',あります:'hay, con cortesía',じゃないです:'no es, no está, con cortesía'};
 Object.values(PAL).flat().forEach(q=>{if(q.c==='l')EXT[q.w]=q.es});Object.entries(FOR).forEach(([w,q])=>{if(!EXT[w]&&(!TAB[w]||TAB[w].c==='l'))EXT[w]=q.es});
@@ -12,14 +15,20 @@ const indef={火:'un fuego',ほのお:'una llama',木:'un árbol',ねこ:'un gat
 Object.values(TAB).forEach(q=>{if(q.c==='n')indef[q.w]=q.ind});
 const lluvia={木:'árboles',ねこ:'gatos',さかな:'pescados',みず:'agua',ごはん:'comida'};
 // Qué toca ahora: el momento del cuento, si ya practicaste, o una frase libre
-const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
-const sobre=()=>{if(!enHilo())return null;const s=parte().s||[];for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return deben()};
-const visto=()=>S.p+'.'+S.b;
+// ---- Repaso: tres frases abren cada parte (`re`) y retoman lo de antes. Otro día, otras tres de lo que hace más que no usas ----
+const hoy=()=>{const d=new Date;return Math.floor((d-d.getTimezoneOffset()*6e4)/864e5)},hoyUsas=T=>new Set(T).forEach(w=>{if(WD[w])(S.ud??={})[w]=hoy()});
+let VIEJA=null;
+const viejas=()=>{const L=ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap((p,i)=>i<prog(h)&&(h!==S.h||i<S.p)?p.re||[]:[])).filter(b=>(b.fr||1)<=S.fr&&(!b.te||S.te)&&usaPal(b).every(w=>!WD[w]||S.w.includes(w)));return L.map(b=>{const W=usaPal(b).filter(w=>WD[w]);return[W.reduce((n,w)=>n+(S.ud[w]||0),0)/W.length+Math.random()*.3,b]}).sort((a,b)=>a[0]-b[0])[0]?.[1]};
+const repasa=()=>{if(PRU||!enHilo())return null;if(S.rp>0){VIEJA??=viejas();if(VIEJA){const {ini,...b}=VIEJA;return{...b,hilo:1,rep:2}}S.rp=0}const p=parte();if(S.b||!p.re)return null;const i=p.re.findIndex((_,i)=>!S.vi.includes('R'+S.p+'.'+i));return i<0?null:{...p.re[i],hilo:1,rep:1,ri:i}};
+const nuevoDia=()=>{const d=hoy();if(S.dia===d||PRU)return;if(S.dia&&S.dia<d&&enHilo()){S.rp=3;VIEJA=null}S.dia=d};
+const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const r=repasa();if(r)return sobre()?null:r;const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
+const sobre=()=>{if(!enHilo())return null;const R=repasa(),pd=R?.rep===2?[]:pideP(R?parte().re:parte().b.slice(S.b,S.b+1)).filter((w,i,A)=>!S.w.includes(w)&&A.indexOf(w)===i);if(R)return pd.length?pd.slice(0,4):R.rep===2?null:deben();if(pd.length&&!(parte().s?.[S.b]||[]).length)return pd.slice(0,4);const s=(parte().s||[]).map((x,i)=>i===S.b?[...new Set([...x,...pd])]:x);for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return deben()};
+const visto=()=>{const r=repasa();return r?.rep===1?'r'+S.p+'.'+r.ri:S.p+'.'+S.b};
 async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Fude'?150:q==='Hi'||q==='Honoo'?190:260)}
-async function avanza(b){const id=run;busy=1;S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
+async function avanza(b){const id=run;busy=1;if(b.rep){b.rep===2?(S.rp--,VIEJA=null):S.vi.push('R'+S.p+'.'+b.ri);MI=null;save();busy=0;return repasa()?.ini||parte().b[S.b]?.ini?home():ui()}S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
   busy=0;if(S.b>=parte().b.length)return finParte();b.dice?home():ui()}
 async function finParte(){busy=1;const p=S.p;S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;S.done=1;save();const id=run;jin(523,659,784,1047,1175);await wait(700);busy=0;if(id!==run)return;
-  const L=()=>lector([p],()=>S.p===p+1&&p+1<NP?carta(p+1):p+1>=NP?lector([...CU.pts.keys()],inicio,{fin:1}):inicio(),{fin:1});PARA[p].length&&!S.vi.includes('L'+p)?openPack(PARA[p],()=>{S.vi.push('L'+p);save();L()}):L()}
+  const L=()=>lector([p],()=>S.p===p+1&&p+1<NP?carta(p+1):p+1>=NP?lector([...CU.pts.keys()],inicio,{fin:1}):inicio(),{fin:1});PARA[p].some(soloLee)&&!S.vi.includes('L'+p)?openPack(PARA[p].filter(soloLee),()=>{S.vi.push('L'+p);save();L()}):L()}
 function carta(p){const id=scr('',`<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 24px"><p style="margin:0;font-weight:900">Parte ${p+1}</p><h1 class="po pop" style="margin:0;font-size:46px;line-height:1.12;font-weight:400">${CU.pts[p].t}</h1></div>`,'');color(KJ[S.k].bg,KJ[S.k].fg);
   btn(foot,'Empezar',()=>home(p===1&&!nPh()));if(S.nv===2||!p)btn(foot,'Saltar al cuento',saltar,'go cl');const v=btn(foot,'Ahora no',inicio,'link');v.style.color='inherit'}
 function jugar(p=S.p){if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();p===0&&!CU.muro?story():S.b||S.fb?home():carta(p)}
@@ -32,7 +41,7 @@ async function despierta(){const k=S.k,d=KJ[k];TALE=1;color('#17130F','#FFF8E6')
 // Si su protagonista ya estaba pintado, no se vuelve a escribir: solo se saludan
 async function saluda(){const d=KJ[S.k],id=scr('',wallScene(),'');color(d.bg,d.fg);mundo();S.vi.push('hola');save();for(const [q,t] of CU.ya){await dice(q,t);if(id!==run)return}carta(0)}
 const entra=h=>{pon(h);if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();S.aw.includes(S.k)||S.h==='arbol'?inicio():despierta()};
-function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.p=p;S.b=0;S.fb=0;save();jugar(p)}
+function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
 
 // Fusión: un sticker encima de otro, sin pegamento
 function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)return awake(falta1);const [x,y,r]=b.fus,R=KIN[r],id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',`<div id="fz"></div>`,`<p class="ped">${b.pide}</p><div id="zona"><i class="a"></i><i class="b"></i></div><p id="es">${b.tx}</p>`);top_.firstChild.onclick=inicio;puntos();
@@ -45,7 +54,7 @@ function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)retur
   [A,B].forEach(e=>{e.onpointerdown=v=>{if(ok)return;g=e;dx=v.clientX;dy=v.clientY;e.style.zIndex=3;try{e.setPointerCapture(v.pointerId)}catch(q){}};e.onpointermove=v=>{if(g!==e||ok)return;e.style.transform=`translate(${v.clientX-dx}px,${v.clientY-dy}px) scale(1.08)`};
    e.onpointerup=e.onpointercancel=()=>{if(g!==e||ok)return;g=null;e.style.zIndex='';if(cerca()){e.style.transform='';une()}else{e.style.transform='';son('despega')}}})}
 const kj1=w=>w===S.k?S.k:KIN[w][0];
-const puntos=()=>{const e=top_.querySelector('.pts');if(e&&PRU){e.innerHTML=EXAMEN.map((_,i)=>`<i class="${i<PRU.i?'f':i===PRU.i?'y':''}"></i>`).join('')}else if(e&&enHilo()){const n=parte().b.length;e.innerHTML=parte().b.map((_,i)=>`<i class="${i<S.b?'f':i===S.b?'y':''}"></i>`).join('');e.setAttribute('role','img');e.setAttribute('aria-label',`Paso ${S.b+1} de ${n}`)}else if(e)e.innerHTML=''};
+const puntos=()=>{const e=top_.querySelector('.pts');if(e&&PRU){e.innerHTML=EXAMEN.map((_,i)=>`<i class="${i<PRU.i?'f':i===PRU.i?'y':''}"></i>`).join('')}else if(e&&enHilo()){const re=parte().re||[],r=repasa(),h=r?r.rep===2?0:r.ri:re.length+S.b,n=re.length+parte().b.length;e.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i<h?'f':i===h?'y':''}"></i>`).join('');e.setAttribute('role','img');e.setAttribute('aria-label',`Paso ${h+1} de ${n}`)}else if(e)e.innerHTML=''};
 
 // Lo que aún no despertó es solo su palabra
 const cartel=w=>`<b class="wd po" lang="ja" style="--c:${WD[w][1]};--n:${txt(w).length}">${txt(w)}</b>`;
@@ -60,10 +69,11 @@ const escr=(w,all)=>{all=all||S.nv===2;if(w.endsWith('たいです'))return escr
 const leeK=w=>KJ[w]?.r||w,sigW=w=>EXT[w]||FOR[w]?.es||(w.endsWith('たいです')?sigW(w.slice(0,-2))+', con cortesía':'')||(INF[w]?.f<0?WD[INF[w].w][0]:INF[w]?.f===TE?es({v:INF[w].w,s:S.k,f:0,solo:1}).toLowerCase()+' y…':INF[w]?es({v:INF[w].w,s:S.k,f:INF[w].f,solo:1}).toLowerCase():WD[w]?.[0]||G[w]||'');
 const limpia=w=>w.replace(/[、。「」？]/g,'');
 const vozO=t=>t.split(' ').map(limpia).map(w=>w==='は'?'わ':w==='へ'?'え':leeK(w)).join('');
+const jpLinea=t=>t.split(' ').map(w=>{const c=/^[、。]/.test(w)?w[0]:'',v=limpia(w);return c+(w.includes('「')?'「':'')+escr(v)+(w.match(/[？」]+$/)?.[0]||'')}).join('');
 function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F');l.classList.add('lee');
   l.innerHTML=`<header><button class="xx" aria-label="Cerrar">${EQ}</button><b>${o.antes?'Léelo primero':todo?'El cuento entero':'Parte '+(ps[0]+1)}</b><span></span></header><article lang="ja"></article><footer><div class="gl"><p></p></div></footer>`;
   const A=l.querySelector('article'),gl=l.querySelector('.gl'),F=l.querySelector('footer');if(todo)A.insertAdjacentHTML('beforeend',`<h1 class="po" lang="es">${CU.t}</h1>`);let act=null;
-  const nue=o.antes?[]:ps.length===1?PARA[ps[0]]:[];
+  const nue=o.antes?[]:ps.length===1?PARA[ps[0]].filter(soloLee):[];
   if(nue.length)A.insertAdjacentHTML('beforeend',`<div class="nue" lang="es">${nue.map(w=>`<span><b class="po" lang="ja">${w}</b>${S.nv===0?roma(w)+' · ':''}${EXT[w]}</span>`).join('')}</div>`);
   ps.forEach(p=>{const P=document.createElement('p');prs(p).forEach(q=>{const [t,es_]=q.split('|'),s=document.createElement('span');s.className='or';let u=null;t.split(' ').forEach(w=>{const c=w[0]==='、'||w[0]==='。'?w[0]:'',v=limpia(w),b=document.createElement('button');if(c&&u)u.append(c);if(!u||!G[v]&&v!=='だ'){u=document.createElement('span');u.className='jt';s.append(u)}b.textContent=(w.includes('「')?'「':'')+escr(v,o.antes)+(w.match(/[？」]+$/)?.[0]||'');if(nue.includes(v))b.className='nv';b.onclick=()=>toca1(v,b,s,t,es_);u.append(b)});if(t.startsWith('「'))s.classList.add('dial');if(!/[？」]$/.test(t))u.append('。');P.append(s);if(t.endsWith('」')&&!t.startsWith('「'))P.append(document.createElement('br'))});A.append(P)});
   function toca1(w,b,s,t,e){act?.forEach(x=>x.classList.remove('on','pal'));act=[s,b];s.classList.add('on');b.classList.add('pal');speak(vozO(t));const k=leeK(w);
@@ -72,7 +82,14 @@ function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F')
   const oir=async()=>{const id=run;for(const s of A.querySelectorAll('.or')){if(!l.isConnected||id!==run)return;s.classList.add('on');const t=[...s.querySelectorAll('button')].map(b=>b.k).join('');speak(t);await wait(700+t.length*230);s.classList.remove('on')}};
   A.querySelectorAll('.or').forEach((s,i)=>{const all=ps.flatMap(prs);[...s.querySelectorAll('button')].forEach((b,j)=>b.k=vozO(all[i].split('|')[0].split(' ')[j]))});
   const r=document.createElement('div');r.className='row';F.append(r);const e=document.createElement('button');e.className='ear';e.setAttribute('aria-label','Escuchar todo');e.innerHTML=EAR;e.onclick=oir;r.append(e);
-  const fin=()=>{try{speechSynthesis.cancel()}catch(x){}l.remove();luego?.()};l.querySelector('.xx').onclick=o.antes?()=>{l.remove();o.no()}:fin;const g=btn(r,o.antes?'Lo entendí':luego===null?'Listo':'Seguir',fin);g.style.flex='1';if(o.antes)btn(F,'Me perdí. Quiero jugarlo',()=>{l.remove();o.no()},'link').style.color='inherit';return l}
+  const fin=()=>{try{speechSynthesis.cancel()}catch(x){}l.remove();luego?.()};l.querySelector('.xx').onclick=o.antes?()=>{l.remove();o.no()}:fin;const QS=o.fin?todo?CU.fin?.map(q=>({...q,l:ps.slice(0,q.p).reduce((n,p)=>n+prs(p).length,0)+q.l})):CU.pts[ps[0]].qs:null,g=btn(r,o.antes?'Lo entendí':luego===null?'Listo':QS?'Ya lo leí':'Seguir',()=>QS?preguntas():fin());g.style.flex='1';
+  if(o.fin&&!todo&&(ps[0]>0||CU.muro))btn(F,'Practicar otra vez',()=>{try{speechSynthesis.cancel()}catch(x){}l.remove();repetir(ps[0])},'link').style.color='inherit';
+  // El texto es la prueba: preguntas con la página a la vista. Si fallas, se marca dónde mirar y vuelves a elegir
+  function preguntas(k=0){const q=QS[k],or=A.querySelectorAll('.or'),marca=i=>{act?.forEach(x=>x.classList.remove('on','pal'));act=null;or.forEach((s,j)=>s.classList.toggle('on',j===i));if(i>=0)or[i].scrollIntoView({block:'center',behavior:'smooth'})};marca(-1);F.classList.add('pre');
+    gl.innerHTML=`<p class="pg"></p><div class="ops2"></div><p role="status">Pregunta ${k+1} de ${QS.length}. Puedes volver a mirar el texto.</p>`;gl.querySelector('.pg').textContent=q.q;const O=gl.querySelector('.ops2'),D=gl.lastChild;let ya=0;
+    rnd(q.r.map((t,i)=>[t,i])).forEach(([t,i])=>{const b=document.createElement('button');b.className='po';b.lang='ja';b.textContent=jpLinea(t);b.onclick=()=>{if(ya)return;speak(vozO(t));marca(q.l);if(i){b.classList.add('no');b.disabled=true;son('mal',0,.6);D.textContent='No es eso. Mira la frase marcada y elige otra.';return}
+      ya=1;b.classList.add('si');jin(784,988,1175);D.textContent=q.si;const n=btn(gl,k+1<QS.length?'Siguiente':'Listo',()=>{if(k+1<QS.length)return preguntas(k+1);if(todo&&!S.vi.includes('F')){S.vi.push('F');save()}fin()},'go');n.focus?.({preventScroll:true})};O.append(b)})}
+if(o.antes)btn(F,'Me perdí. Quiero jugarlo',()=>{l.remove();o.no()},'link').style.color='inherit';return l}
 
 // ================= Pantallas =================
 const EQ='<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5L21 21M21 5L5 21"/></svg>';
@@ -81,10 +98,10 @@ const CUA='<svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" a
 function pan(bg,fg){const e=document.createElement('div');e.className='pan';e.style.background=bg;e.style.color=fg;document.body.append(e);return e}
 const pone=(e,a,l,b,w,h,r=0,c='')=>{const i=document.createElement('i');i.className=c;i.style.cssText=`left:${l}%;bottom:${b}%;width:${w}%;height:${h}%;transform:rotate(${r}deg)`;e.append(i);mount(i,a,BRD[a]||17);return i};
 const cierra=e=>{e.querySelectorAll('.xx').forEach(x=>x.onclick=()=>e.remove())};
-function inicio(){finPrueba();FOCO='';if(!S.k)return title();if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;save()}const d=KJ[S.k],fin=S.mx>=NP,sg=fin&&!TODO&&ORDEN.find(h=>h!==S.h&&!lista(h));scr();color(d.bg,d.fg);const e=pan(d.bg,d.fg);e.classList.add('ini');
+function inicio(){finPrueba();FOCO='';if(!S.k)return title();if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;save()}const d=KJ[S.k],fin=S.mx>=NP,fal=fin&&!TODO&&!leida(S.h),sg=fin&&!fal&&!TODO&&ORDEN.find(h=>h!==S.h&&!lista(h));scr();color(d.bg,d.fg);const e=pan(d.bg,d.fg);e.classList.add('ini');
   e.innerHTML=`<div class="fig"><b class="kg po" lang="ja" style="color:${CU.kgc}">${CU.kg(S.mx)}</b><div class="col" style="background:${CU.tierra}"></div></div><header><button class="his">${CUA}Historias</button><button class="av" aria-label="Tu perfil y ajustes"></button></header><footer><h1 class="po">${CU.t}</h1><button class="pr2">${fin?'Cuento completo':`${S.mx} de ${NP} partes`}<svg width="14" height="14" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L18 13L9 22"/></svg></button><div class="row"><button class="go">${fin?(sg?'Siguiente historia':TODO?'Jugar desde el principio':'Leer el cuento'):S.mx||S.b?'Seguir':'Empezar'}</button><button class="lib" aria-label="Diario">${LIB}</button></div>${fin?`<div class="dos">${sg||TODO?'<button class="link lx">Leer el cuento</button>':''}<button class="link">Jugar libre</button></div>`:S.nv===2?'<button class="link">Saltar al cuento</button>':''}</footer>`;
   CU.fig(e.querySelector('.fig'),S.mx);
-  const q=s=>e.querySelector(s);cara(q('.av'));q('.his').onclick=estante;q('.av').onclick=usuario;q('.pr2').onclick=partes;q('.lib').onclick=()=>diario();q('.go').onclick=()=>{jin(523,784);fin?sg?entra(sg):TODO?desdeCero():lector([...CU.pts.keys()],null):jugar()};if(q('.lx'))q('.lx').onclick=()=>lector([...CU.pts.keys()],null);const j=q('footer .link:not(.lx)');if(j)j.onclick=()=>fin?home():saltar()}
+  const q=s=>e.querySelector(s);cara(q('.av'));q('.his').onclick=estante;q('.av').onclick=usuario;q('.pr2').onclick=partes;q('.lib').onclick=()=>diario();q('.go').onclick=()=>{jin(523,784);fin?sg?entra(sg):TODO?desdeCero():fal?lector([...CU.pts.keys()],inicio,{fin:1}):lector([...CU.pts.keys()],null):jugar()};if(q('.lx'))q('.lx').onclick=()=>lector([...CU.pts.keys()],null);const j=q('footer .link:not(.lx)');if(j)j.onclick=()=>fin?home():saltar()}
 const cara=h=>{const i=document.createElement('i');h.append(i);mount(i,KJ[S.k]?.a||'FU',0)};
 function partes(){const d=KJ[S.k],e=pan(d.bg,d.fg);e.innerHTML=`<header><button class="xx" aria-label="Volver">${EQ}</button><h1 class="po">${CU.t}</h1></header><main class="pg2"></main>`;cierra(e);const g=e.lastChild;
   const {ar:AR,pw:PW,sk:SK,tierra,apag}=CU;
@@ -150,21 +167,23 @@ function usuario(){const d=KJ[S.k],e=pan(d.bg,d.fg);const n=S.w.length;
 // ---------- Cuánto japonés sabes ----------
 function nivel(){return new Promise(r=>{foot.innerHTML='<h2>¿Cuánto japonés sabes?</h2>';foot.style.gap='10px';[['Nada',0],['Leo hiragana',1],['Ya leo algunas frases',2]].forEach(([t,n],i)=>btn(foot,t,()=>{S.nv=n;save();foot.style.gap='';r(n)},'go'+(i?' cl':'')))})}
 // Para saltar hay que mostrar que ya sabes: cinco frases del cuento, sin ayuda. Se permite un error.
-const palabrasCU=()=>[...new Set(CU.pts.flatMap(p=>(p.s||[]).flat()).concat(CU.base))].filter(Boolean);
+const palabrasCU=()=>[...new Set(CU.pts.flatMap(palP).concat(CU.base))].filter(Boolean);
 function saltar(){const h=hoja('¿Ya sabes todo esto?',[['Hacer la prueba',()=>{PRU={i:0,mal:0,S:JSON.stringify(S)};S.w=[...new Set([...palabrasCU(),...S.w])];S.mx=S.p=NP;S.nv=2;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}S.ph={};home()}]]);h.querySelector('h2').insertAdjacentHTML('afterend','<p>Fude te pide cinco frases del cuento, sin ayuda. Puedes fallar una. Si te salen, vas directo a leerlo.</p>')}
 function finPrueba(){if(!PRU)return;S=JSON.parse(PRU.S);PRU=null}
 async function sigueP(ok){const id=run;if(!ok){if(++PRU.mal>1){busy=1;await wait(1700);if(id!==run)return;finPrueba();son('mal');await dice('Fude','Casi. Mejor juega el cuento: esas frases salen solas al tercer día.');if(id===run)inicio()}return}
   if(++PRU.i<EXAMEN.length){MI=null;puntos();return ui()}busy=1;await wait(500);if(id!==run)return;finPrueba();jin(523,659,784,1047,1175);await dice('Fude','Vaya. Sabías de verdad. Pasa, el cuento te espera.');if(id===run)lector([...CU.pts.keys()],yaSabe,{salto:1})}
 function yaSabe(){if(S.mx>=NP)return inicio();const w=palabrasCU();w.forEach(x=>{if(!S.w.includes(x))S.w.push(x);S.u[x]=Math.max(S.u[x]||0,3)});S.mx=S.p=NP;S.b=S.fb=0;S.done=1;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}save();inicio()}
-function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h].pts.length,vi:['hola'],bk:null,el:{}});
-  Object.assign(S,fin('arbol'),{h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>(p.s||[]).flat()).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
+function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h].pts.length,vi:['hola','F'],bk:null,el:{}});
+  Object.assign(S,fin('arbol'),{dia:hoy(),h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>palP(p)).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
 // Con todo abierto, un cuento se juega entero como si recién llegaras: sabes lo de los anteriores y nada del suyo
-function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>(p.s||[]).flat()).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
+function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>palP(p)).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
   Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:i>2?4:i>1?3:i+1,te:i>4?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;
   if(!i)return story();carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
 if(TODO)abreTodo();carga();
+// Lo que ya se había leído en su sobre y ahora se arma, pasa al muro sin otro sobre. Quien terminó un cuento antes de las preguntas lo conserva terminado
+if(S.k&&!TODO)ORDEN.forEach(h=>{const n=prog(h);n&&S.w.push(...[...new Set([...CUENTOS[h].para.slice(0,n).flat(),...CUENTOS[h].pts.slice(0,n).flatMap(palP)])].filter(w=>WD[w]&&APARTE.includes(w)&&!S.w.includes(w)));if(!S.v2&&lista(h)){const v=h===S.h?S.vi:S.hs[h].vi??=[];v.includes('F')||v.push('F')}});if(!S.v2)S.v2=1;
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática
-Object.values(CUENTOS).forEach(c=>[...c.pts,{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
+Object.values(CUENTOS).forEach(c=>[...c.pts,...c.pts.map(p=>({b:p.re})),{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
 // Pedidos que ya no están en los cuentos, pero siguen en el diario de quien los armó
 Object.entries({'いる|こ||しゃしん|6||こ:ちいさい':'En la foto hay un niño pequeño, con cortesía','くる|ひと|||3':'La gente no vino','あらう|ねこ|て|':'El gato se lava las manos','かぞえる|さら|コップ||10':'El plato está contando los vasos','でる|いぬ||||||||k=しょくどう':'El perro sale del comedor','あたたかい|セーター||':'El suéter es abrigado',['でる|'+MARCA+'ふく||||||||k=にわ']:'La ropa sale del jardín','かく|はな|さくぶん||10':'La flor está escribiendo una redacción','つくる|はな|しつもん|':'La flor prepara una pregunta'}).forEach(([k,t])=>{ESK[k]??=t});
