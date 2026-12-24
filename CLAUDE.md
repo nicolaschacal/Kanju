@@ -7,6 +7,7 @@
 - El juego se llama Kanju y vive en https://kanju.chaccal.com.
 - No cambiar las claves de `localStorage` (`kanjuu-cuento`, `kanjuu-cuenta`): ahí está el avance de la gente.
 - Al servidor no se manda correo ni nombre de la cuenta. Si cambia lo que se guarda, actualizar `src/paginas/privacidad.html`.
+- `https://kanju.chaccal.com/?todo` abre una partida con todo desbloqueado, para mirar. No toca el avance guardado.
 - Antes de subir: `npm run build && npm test`.
 - Palabras nuevas: se agregan en `src/js/historias/0-palabras.js` (tabla); `src/js/palabras.js` las conjuga y las traduce. Sin dibujo aprobado salen como sticker de texto y no se pintan.
 - El rumbo es el N5: `docs/plan-n5.md` y `docs/n5-palabras.csv` dicen qué trae cada cuento. Meta por cuento: 32 a 40 palabras, 16 a 22 en el muro.

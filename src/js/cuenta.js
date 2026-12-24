@@ -1,7 +1,7 @@
 // ================= Cuenta: guardar el avance con Google o Apple (opcional) =================
 // Sin cuenta el juego funciona igual y todo queda en el dispositivo. Los botones solo aparecen si el servidor
 // dice qué proveedores están configurados (GET /api/v1/config). Al servidor va el avance (con el nombre que la persona escribió en el juego) y nada más: ni correo ni nombre de la cuenta.
-const LLAVE_C='kanjuu-cuenta',API='/api/v1/';let NUBE={},CT={};try{CT=JSON.parse(localStorage.getItem(LLAVE_C))||{}}catch(e){}
+const LLAVE_C=TODO?'kanjuu-todo-cuenta':'kanjuu-cuenta',API='/api/v1/';let NUBE={},CT={};try{CT=JSON.parse(localStorage.getItem(LLAVE_C))||{}}catch(e){}
 const guardaCT=()=>{try{CT.token?localStorage.setItem(LLAVE_C,JSON.stringify(CT)):localStorage.removeItem(LLAVE_C)}catch(e){}};
 const pide=async(m,ruta,cuerpo,o={})=>{const r=await fetch(API+ruta,{method:m,headers:{...(cuerpo?{'Content-Type':'application/json'}:{}),...(CT.token?{Authorization:'Bearer '+CT.token}:{})},body:cuerpo?JSON.stringify(cuerpo):undefined,...o});const d=await r.json().catch(()=>({}));return{ok:r.ok,st:r.status,d}};
 const local=()=>{try{return JSON.parse(localStorage.getItem(LLAVE))||{}}catch(e){return{}}};
@@ -13,7 +13,7 @@ function sube(o){clearTimeout(subeT);return subiendo??=(async()=>{const n=CT.suc
   if(r.ok){CT.ver=r.d.version;if(CT.sucio===n)CT.sucio=0;guardaCT();if(CT.sucio)subeT=setTimeout(()=>sube().catch(()=>{}),2500);return true}
   if(r.st===409){if(r.d.gana==='cuenta'){adopta(r.d.progreso,r.d.version);return true}CT.ver=r.d.version;guardaCT();subeT=setTimeout(()=>sube().catch(()=>{}),300)}
   if(r.st===401)vencida();return false})().finally(()=>subiendo=null)}
-async function iniciaCuenta(){if(!/^http/.test(location.protocol))return;
+async function iniciaCuenta(){if(TODO||!/^http/.test(location.protocol))return;
   alGuardar=()=>{if(!CT.token)return;CT.sucio=(CT.sucio|0)+1;guardaCT();clearTimeout(subeT);subeT=setTimeout(()=>sube().catch(()=>{}),2500)};
   document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='hidden'&&CT.token&&CT.sucio)sube({keepalive:true}).catch(()=>{})});
   try{const r=await pide('GET','config');if(r.ok)NUBE=r.d}catch(e){return}

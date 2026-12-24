@@ -157,7 +157,9 @@ function finPrueba(){if(!PRU)return;S=JSON.parse(PRU.S);PRU=null}
 async function sigueP(ok){const id=run;if(!ok){if(++PRU.mal>1){busy=1;await wait(1700);if(id!==run)return;finPrueba();son('mal');await dice('Fude','Casi. Mejor juega el cuento: esas frases salen solas al tercer día.');if(id===run)inicio()}return}
   if(++PRU.i<EXAMEN.length){MI=null;puntos();return ui()}busy=1;await wait(500);if(id!==run)return;finPrueba();jin(523,659,784,1047,1175);await dice('Fude','Vaya. Sabías de verdad. Pasa, el cuento te espera.');if(id===run)lector([...CU.pts.keys()],yaSabe,{salto:1})}
 function yaSabe(){if(S.mx>=NP)return inicio();const w=palabrasCU();w.forEach(x=>{if(!S.w.includes(x))S.w.push(x);S.u[x]=Math.max(S.u[x]||0,3)});S.mx=S.p=NP;S.b=S.fb=0;S.done=1;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);save();inicio()}
-carga();
+function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h].pts.length,vi:['hola'],bk:null,el:{}});
+  Object.assign(S,fin('arbol'),{h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>(p.s||[]).flat()).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
+if(TODO)abreTodo();carga();
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática
 Object.values(CUENTOS).forEach(c=>c.pts.forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));
