@@ -19,4 +19,6 @@
 - Una prenda plural (`num:'p'`) concuerda sola: «los zapatos son amarillos». El estado de un verbo de ropa va en `est` («lleva puesto»).
 - Un lugar se dibuja como lugar (banco, comisaría: edificios) y un verbo con algo que lo diga solo (buscar: una lupa). Si hay que explicarlo, no sirve.
 - Frases unidas en el muro (desde el cuento 13): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
+- Práctica libre: quien terminó un cuento con frases unidas también las recibe ahí. Salen de `src/js/uniones.js`, una lista escrita y revisada (primera mitad, segunda, quién): dos acciones al azar no siempre tienen sentido juntas. Una de cada tres pedidos; con seis armadas, una de cada dos, nunca dos seguidas.
+- Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.
