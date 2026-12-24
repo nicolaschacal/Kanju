@@ -193,5 +193,6 @@ h2{margin:0;font-size:22px;line-height:1.25;font-weight:900}
 
 .sheet .gr .an{grid-column:span 2}
 /* En el diario, los yokai y las palabras van pegados como stickers: cada uno con su inclinación, siempre la misma. Lo demás, derecho */
-.cu .g3>*,.cu .pl>*{--r:-4deg}.cu :is(.g3,.pl)>:nth-child(7n+2){--r:3deg}.cu :is(.g3,.pl)>:nth-child(7n+3){--r:-3deg}.cu :is(.g3,.pl)>:nth-child(7n+4){--r:4.5deg}.cu :is(.g3,.pl)>:nth-child(7n+5){--r:2.5deg}.cu :is(.g3,.pl)>:nth-child(7n+6){--r:-4.5deg}.cu :is(.g3,.pl)>:nth-child(7n){--r:3.5deg}
+.cu .g3>*{--r:-6deg}.cu .g3>:nth-child(7n+2){--r:5deg}.cu .g3>:nth-child(7n+3){--r:-5deg}.cu .g3>:nth-child(7n+4){--r:7deg}.cu .g3>:nth-child(7n+5){--r:4deg}.cu .g3>:nth-child(7n+6){--r:-7deg}.cu .g3>:nth-child(7n){--r:5.5deg}
+.cu .pl>*{--r:-4deg}.cu .pl>:nth-child(7n+2){--r:3deg}.cu .pl>:nth-child(7n+3){--r:-3deg}.cu .pl>:nth-child(7n+4){--r:4.5deg}.cu .pl>:nth-child(7n+5){--r:2.5deg}.cu .pl>:nth-child(7n+6){--r:-4.5deg}.cu .pl>:nth-child(7n){--r:3.5deg}
 .cu .g3>:not(.no)>i{transform:rotate(var(--r))}.cu .pl>.stk{--q:var(--r)}.cu .pl>.pap{--q:0deg}.cu .pl>.pap b{transform:rotate(var(--r))}
