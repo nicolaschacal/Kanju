@@ -590,7 +590,7 @@ function banner(){const m=$('mis');if(!m)return;if(PRU){m.innerHTML='<p><span></
   if(z)return set('Un sticker se mueve',`«${txt(z)}» quiere un cuerpo.`,'Despertar',()=>awake(z),'go');
   if(packReady())return set('Fude',enHilo()?'Llegó un sobre.':`${nPh()} frases. Te ganaste un sobre.`,'Abrir',openPack,'go');
   if(MI?.fus)return set('',MI.pide+'.','Fusionar',()=>fusion(MI),'go');if(MI?.op){m.className='';m.innerHTML='<p class="elige"><small>Tú decides qué pasa</small><span></span><i>o</i><span></span></p>';m.querySelectorAll('span').forEach((x,i)=>x.textContent=punto(es(MI.op[i])));return}if(MI?.hilo)return set('',punto(es(MI)),'',()=>{},'nada');
-  if(MI)set('',punto(es(MI)),'Otra',()=>{if(MI.une||MI.t){saltos++;ritmo=0;MI=null;FR=[];return ui()}const a=missions().filter(q=>key(q)!==key(MI));MI=a[Math.random()*Math.min(5,a.length)|0]||MI;ui()},'link');else m.innerHTML='<p><small>Fude</small>Hiciste todo lo que se me ocurrió. Ahora sorpréndeme.</p>'}
+  if(MI)set('',punto(es(MI)),'Otra',()=>{if(MI.une||MI.t){saltos++;ritmo=0;MI=null;FR=[];return ui()}cuentaUn(MI);if(ritmo>=espera1()){MI=null;FR=[];return ui()}const a=missions().filter(q=>key(q)!==key(MI));MI=a[Math.random()*Math.min(5,a.length)|0]||MI;ui()},'link');else m.innerHTML='<p><small>Fude</small>Hiciste todo lo que se me ocurrió. Ahora sorpréndeme.</p>'}
 // Tocar pega o despega. Arrastrar también, y reordena.
 function grab(b,w){let sx,sy,g=null,ok=0;const inL=()=>b.dataset.i!==undefined;
   b.onpointerdown=e=>{if(inL()&&fija(+b.dataset.i))return;sx=e.clientX;sy=e.clientY;ok=1};
