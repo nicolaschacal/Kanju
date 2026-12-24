@@ -1,4 +1,4 @@
-# Kanju: los siete cuentos
+# Kanju: los ocho cuentos
 
 Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que se elija en el muro.
 
@@ -815,8 +815,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 雪が聞きます。「とけますか」  
 *La nieve pregunta: «¿Me derrito?»*
 
-水が言います。「はい。でも、また帰ります」  
-*El agua dice: «Sí. Pero después se vuelve»*
+水が言います。「はい。でも、また雪になります」  
+*El agua dice: «Sí. Pero otra vez se vuelve nieve»*
 
 明日、雪はお日さまに会います。  
 *Mañana la nieve se encuentra con el sol*
@@ -1406,11 +1406,11 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 父はおじいさんのカメラを持っています。  
 *Mi papá tiene en la mano la cámara de mi abuelo*
 
-おじいさんが古い写真を撮りました。  
+古い写真は、おじいさんが撮りました。  
 *La foto vieja la sacó mi abuelo*
 
-いつもカメラの後ろにいました。  
-*Siempre estaba detrás de la cámara*
+おじいさんはいつもカメラの後ろにいました。  
+*Mi abuelo siempre estaba detrás de la cámara*
 
 おじいさんはいつも子どもの名前を呼びました。  
 *Mi abuelo llamaba siempre a sus hijos por su nombre*
@@ -1772,8 +1772,8 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 それは誰のかな。  
 *¿De quién será eso?*
 
+
 ## La montaña donde faltaba un plato
-Cuento 8 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
 
 
 **1. Una luz en la montaña**

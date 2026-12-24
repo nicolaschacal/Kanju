@@ -44,6 +44,14 @@
     "parte": 1
    },
    {
+    "w": "ください",
+    "c": "x",
+    "es": "por favor",
+    "nm": "por favor",
+    "parte": 1,
+    "sube": 1
+   },
+   {
     "w": "いらっしゃいませ",
     "kj": "",
     "c": "l",
@@ -499,6 +507,9 @@
       "1": [
        "しょくどう",
        "かみ"
+      ],
+      "3": [
+       "ください"
       ]
      },
      "b": [
@@ -541,9 +552,9 @@
        "d": "しょくどう",
        "f": 13,
        "ini": [
-        "Para pedir algo con cortesía: て y ください. はいって ください, entre, por favor.",
-        "Se arma como ている: はいっている, はいって. Toca la terminación y busca la fila Pedido.",
-        "En el muro, a quien se lo pides va con «は». Al hablar, casi nunca se dice."
+        "Con «て» y «ください» pides que alguien haga algo: はいって ください, entre, por favor.",
+        "«ください» es la orden de «くださる», «dar» dicho con respeto: deme. Aquí, hágame el favor de entrar.",
+        "Va al final. En el muro, a quien se lo pides va con «は». Al hablar, casi nunca se dice."
        ],
        "es": "Perro, entra al comedor, por favor",
        "dice": [
@@ -606,8 +617,9 @@
        "s": "ねこ",
        "o": "て",
        "ini": [
-        "La misma て, sola, encadena: てを あらって、すわる. Se lava las manos y se sienta.",
-        "Las cualidades cambian い por くて: しろくて まるい, blanco y redondo."
+        "«て» también une dos acciones, en orden: てを あらって、すわる. Se lava las manos y se sienta.",
+        "El tiempo lo pone la última: あらって、すわった, se lavó y se sentó. Y la て de «mano» es otra palabra.",
+        "Las cualidades en い cambian い por くて: しろくて まるい, blanco y redondo."
        ],
        "es": "El gato se lava las manos",
        "dice": [
@@ -870,8 +882,8 @@
         "て": "ねこ"
        },
        "ini": [
-        "Entre amigos basta con て, sin ください: てを みせて, muéstrame las manos.",
-        "Ya lo conocías: まって, espera."
+        "Entre amigos, al hablar, «て» sola ya es un pedido: てを みせて, muéstrame las manos.",
+        "Ya lo conocías: まって, espera. El «ください» se calla, y se entiende igual."
        ],
        "es": "La mano del gato es blanca",
        "dice": [
@@ -1330,6 +1342,10 @@
   "もうひとつ": {
    "kj": "もう一つ",
    "es": "una cosa más; el otro"
+  },
+  "ください": {
+   "kj": "",
+   "es": "deme, por favor; detrás de て: hágalo, por favor"
   }
  },
  "amplia": [

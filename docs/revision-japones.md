@@ -334,3 +334,126 @@ Intriga y se entiende. El orden de las pistas funciona: el pescado que «ya se f
 10. **ながら** es más bien N4: puede salir. **ちゃいろ** no debería quedar en 0: va con los colores del 9.
 
 **Palabras que suenan igual:** el aviso es correcto; faltan あめ (lluvia / caramelo, 20), つく (llegar / prenderse, 15), ひく (14 / 16) y ご (11 / 12). Hay que resolverlo antes del 9.
+# Revisión lingüística (tercera lectura): cuentos 1 a 8 y el método «て + sticker»
+
+Quién revisa: una IA que lee desde la lingüística japonesa (gramática y pragmática), no una persona nativa. Lo marcado **[nativo]** pide confirmación de un hablante nativo humano.
+
+P = parte, L = línea del párrafo, M = momento del muro.
+
+| Cuento | Veredicto |
+|---|---|
+| 1, árbol | Aprobado |
+| 2, fuego | Aprobado con 1 glosa (まって, compartida con el 8) |
+| 3, agua | Aprobado |
+| 4, nieve | Aprobado con 1 cambio |
+| 5, perro | Aprobado; hay que rehacer los `ini` de ている por el método nuevo |
+| 6, foto | Aprobado con 1 cambio |
+| 7, tienda | Aprobado |
+| 8, plato | Aprobado con 1 glosa (ください); hay que rehacer los `ini` de て por el método nuevo |
+
+## 1. Obligatorios (4)
+
+| # | Dónde | Actual | Corregido | Traducción | Por qué |
+|---|---|---|---|---|---|
+| 1 | Nieve, P5 L9 | `みず が いいます 。「はい 。でも 、また かえります」` | `みず が いいます 。「はい 。でも 、また ゆき に なります」` | El agua dice: «Sí. Pero otra vez se vuelve nieve» | また帰ります, dicho por el agua, se entiende como «yo me vuelvo a ir a casa». No dice que quien se derrite regresa |
+| 2 | Foto, P6 L3 | `おじいさん が ふるい しゃしん を とりました` | `ふるい しゃしん は 、おじいさん が とりました` | La foto vieja la sacó mi abuelo (igual) | 古い写真を撮る suena a sacar una foto que ya era vieja. La foto ya se conoce: va primero, con は |
+| 3 | Glosa de ください | «por favor, deme» | «deme, por favor; detrás de て: hágalo, por favor» | | En 座ってください nadie pide un objeto. La glosa del 7 es falsa en todo el 8 |
+| 4 | Glosa de まって | «espera, esperen» | «espera, esperen (al pedirlo); espera y…» | | En 猫は少し待って、言う (8, P8) no es un pedido: une dos acciones |
+
+### Donde no coincido con los otros dos revisores
+- **Nieve, P5 L9 (su cambio 14):** ellos pusieron また帰ります aquí, y en la P9 lo quitaron porque «se entiende como se vuelve a ir». Esa razón, correcta, vale igual para la P5. なる ya es del cuento 2. Si se quiere guardar el misterio: `また きます`, «vengo otra vez».
+- **Foto, P6 L3:** lo dejaron opcional porque el objeto con は «no se enseñó». Pero la misma parte ya dice 自分の顔は撮りませんでした, y el 7, あれは売らない. Lo subo a obligatorio.
+- **九つ para platos:** de acuerdo con ellos. Se espera 枚, pero se entiende. No lo cambiaría ahora. **[nativo]**
+- **猫を持つ, 二人 para gato y perro, しっぽがいる:** de acuerdo, valen como cuento.
+
+## 2. Opcionales
+- **Árbol, P3 L5** `雨は、もうふらない`: dice «ya no va a llover», no «paró». «Paró» sería 雨がやんだ; やむ se puede guardar para más adelante.
+- **Árbol, P2 L4** 「もう行く？」: más vivo 「もう行くの？」, pero の no se enseñó con ese uso. Se queda.
+- **Fuego, P7 L6** `毎晩誰かを待った`: lo más natural es 待っていた, que llega en el 5. Se queda.
+- **Agua, P4 L3** `水は速く行く`: de oído parece 早く行く, «se va temprano». Se entiende por la escena. **[nativo]**
+- **Agua, P6 L9** `雲がゆれる`: una nube más bien 流れる o 動く. Vale como imagen.
+- **Nieve, P5 L8** 「とけますか」: sin sujeto, una pregunta suele apuntar a quien escucha: «¿te derrites?». Con la respuesta nueva funciona con las dos lecturas. **[nativo]**
+- **Nieve, muro, `ひ を みる`:** para mirar el sol se dice お日さま o 太陽. Es un límite del muro; el párrafo ya usa おひさま.
+- **Perro, P4 L9** `でも 、そと に だれも いない` → `でも 、そと に は だれも いない`, igual que 台所には誰もいなかった en el 2.
+- **Foto, P7 L2** `おじいさんは そこに 座りました`: そこ no tiene un lugar claro detrás. Mejor `おじいさん は その ひと の いす に すわりました`, «Mi abuelo se sentaba en la silla de esa persona», con その en glosa. **[nativo]**
+- **Foto, P6 M5** `しゃしんが すきです`: sin sujeto y con です, se oye «me gusta». La traducción dice «le gusta». Conviene «Me gusta la foto», como en el propio `ini`.
+- **Foto, glosa de もっています:** «está sosteniendo» → «tiene en la mano»: es estado.
+- **Tienda, P7 L2** `それから 、だれも こなかった` → `それから は 、だれも こなかった`: «desde entonces».
+- **Tienda, P4 L8** `毎日少し重くなる`: lo más natural es 少しずつ.
+- **Tienda, P8 L3** 「りんごを二つください。いくら？」: posible al hablar. Con いくらですか queda parejo con la P3.
+- **Plato, P1 L7** `「ドア を あけて ください 。なか に はいって ください」` → `「ドア を あけて 、なか に はいって ください」`, «Abran la puerta y entren, por favor». Es más natural y muestra en una línea la て que une y la que pide.
+- **Apuntes, に:** «Va detrás de un lugar» se queda corto desde el 3 (花に会う) y el 5 (六時に). Agregar «de una hora o de una persona».
+
+## 3. «て»: textos de Fude
+
+Orden: **て + いる entra en el 5**, así que (a) y (b) van ahí; (c), (d) y (e), en el 8. Cada idea se dice una sola vez.
+
+### (a) Cómo se arma, y por qué no cierra. Cuento 5, P3 M1
+- «て» sale del pasado de la acción: た pasa a て, y だ pasa a で. はしった, はしって. のんだ, のんで.
+- En el muro, con «て» sola la frase no termina. Queda con la puerta abierta, y algo tiene que entrar.
+
+### (b) て + いる. Primera línea en el 5, P3 M1; las otras dos en el 5, P6 M2 (とけい・とまる)
+- Pega «いる» detrás: está pasando ahora. はしって いる, está corriendo. Si no: はしって いない.
+- Si la acción dura un instante, cuenta cómo quedó. とまって いる no es «se está parando»: es «está parado».
+- Este «いる» solo ayuda a la acción. Por eso sirve también para las cosas. El reloj no es alguien. Creo.
+
+### (c) て + ください. Cuento 8, P1 M4
+- Con «て» y «ください» pides que alguien haga algo: はいって ください, entre, por favor.
+- «ください» es la orden de «くださる», «dar» dicho con respeto: deme. Aquí, deme el favor de entrar.
+- Va al final. En el muro, a quien se lo pides va con «は». Al hablar, casi nunca se dice.
+
+### (d) て une. Cuento 8, P2 M2
+- «て» también une dos acciones, en orden: てを あらって、すわる. Se lava las manos y se sienta.
+- El tiempo lo pone la última: あらって、すわった, se lavó y se sentó. Y la て de «mano» es otra palabra.
+- Las cualidades en い cambian い por くて: しろくて まるい, blanco y redondo. Dos nombres se unen con «と».
+
+### (e) Entre amigos. Cuento 8, P5 M1
+- Entre amigos, al hablar, «て» sola ya es un pedido: てを みせて, muéstrame las manos.
+- Ya lo conocías: まって, espera. El «ください» se calla, y se entiende igual.
+
+Reemplazan a los `ini` actuales de esos cinco momentos.
+
+### Apuntes: «て»
+> Sale del pasado: た → て, だ → で. En el muro, sola no termina.  
+> 1. て + いる: está pasando, o quedó así. たべて いる, está comiendo.  
+> 2. て + ください: un pedido. たべて ください, coma, por favor.  
+> 3. て + otra acción: una y después la otra. たべて、ねる, come y duerme.
+
+### Apuntes: «ください»
+> Con «を» pide una cosa: りんごを ください, deme una manzana. Detrás de «て» pide una acción: まって ください, espere, por favor. Es la orden de «くださる», «dar» con respeto.
+
+## 4. ¿Tiene trampas el método?
+
+**Es correcto.** La gramática escolar japonesa separa 食べて｜いる y 食べて｜ください: いる y ください son ahí auxiliares. Un sticker aparte enseña eso mejor que una fila más en la tabla.
+
+Lo que hay que cuidar:
+
+1. **いる tiene dos trabajos.** Solo es «estar», y pide a alguien. Detrás de て es auxiliar y vale para cosas: 時計が止まっている. La regla «いる es para alguien» no debe aplicarse ahí.
+2. **«Está …ndo» falla con los verbos de cambio.** Es la trampa mayor. En `0-palabras.js` solo とまる, もつ y すわる tienen `est`; los demás se traducen con gerundio:
+
+   | Forma | No es | Es |
+   |---|---|---|
+   | いっている | está yendo | se fue, y está allá |
+   | きている | está viniendo | vino, y está aquí |
+   | かえっている | está volviendo | ya volvió |
+   | はいっている | está entrando | está adentro |
+   | でている | está saliendo | salió, está afuera |
+   | ついている | está llegando | ya llegó |
+   | のっている | se está subiendo | está a bordo |
+   | おりている | se está bajando | ya se bajó |
+   | たっている | se está parando | está de pie |
+   | ならんでいる | se está poniendo en fila | está en fila |
+   | おきている | se está despertando | está despierto |
+   | おちている | se está cayendo | está caído, en el suelo |
+   | わすれている | se está olvidando | lo tiene olvidado |
+   | はじまっている / おわっている | está empezando / terminando | ya empezó / ya terminó |
+
+   とけている y のぼっている admiten las dos lecturas: ahí el gerundio puede quedarse.
+3. **El «no», el pasado y la cortesía van en いる, no en て:** 食べていない, 食べていた, 食べています. La て no tiene tiempo: lo da el final.
+4. **ください, como pedido, no se conjuga.** «Por favor, no…» es 食べないでください, otra pieza (cuento 11). Un ている negativo no sirve para pedir.
+5. **Bloquear:** ある + て + いる / ください; いて + いる; cualidad en くて + いる / ください. **Permitir** いて + ください: ここにいてください, «quédese aquí», es muy usual. Hoy `parse` rechaza también ese caso, con el aviso de «いる» detrás de «いる».
+6. **Nada entre て y su sticker:** ni pegamento ni coma. Con una cosa, ください pide を (りんごをください); con una acción, no.
+7. **て une acciones y cualidades, no nombres.** «Gato y perro» es 猫と犬. Un hispanohablante va a probar 猫て犬.
+8. **手 «mano» y la て final suenan igual** y salen juntas en てをあらって. En los rótulos conviene escribir la terminación «～て».
+9. **てください no siempre es suave.** Es lo normal en carteles, clases y consultorios. A un superior puede sonar a instrucción. «Por favor» vale como traducción; no hace falta explicarlo ahora.
+10. **«て no cierra» y «entre amigos て sola pide» chocan** si no se dice dónde vale cada una: en el muro no cierra; al hablar, sí.

@@ -629,9 +629,9 @@
        "a": "いま",
        "f": 10,
        "ini": [
-        "Lo que está pasando ahora mismo termina en ている: はしる, corre; はしっている, está corriendo.",
-        "Busca la fila nueva al final de la lista. Si no está pasando: ていない.",
-        "Se arma como el pasado: はしった, はしっている. Si el pasado es だ, es でいる: やすんだ, やすんでいる."
+        "«て» sale del pasado de la acción: た pasa a て, y だ pasa a で. はしった, はしって. のんだ, のんで.",
+        "En el muro, con «て» sola la frase no termina. Queda con la puerta abierta, y algo tiene que entrar.",
+        "Pega «いる» detrás: está pasando ahora. はしって いる, está corriendo. Si no: はしって いない."
        ],
        "es": "Ahora el perro está corriendo",
        "dice": [
@@ -930,8 +930,8 @@
        "con": "は",
        "f": 10,
        "ini": [
-        "«とまる» pasa en un instante. Por eso とまっている no es «se está parando».",
-        "Es que ya se paró y sigue así: está parado."
+        "Si la acción dura un instante, cuenta cómo quedó. とまって いる no es «se está parando»: es «está parado».",
+        "Este «いる» solo ayuda a la acción. Por eso sirve también para las cosas. El reloj no es alguien. Creo."
        ],
        "es": "El reloj está parado",
        "dice": [
