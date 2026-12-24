@@ -699,6 +699,9 @@
     {
      "t": "Arriba no llegan",
      "sobres": {
+      "0": [
+       "なる"
+      ],
       "1": [
        "のぼる",
        "おちる",
@@ -711,10 +714,14 @@
      },
      "b": [
       {
-       "v": "ちいさい",
+       "v": "なる",
        "s": "みず",
        "con": "は",
-       "es": "El agua es pequeña",
+       "cu": "ちいさい",
+       "ini": [
+        "Hoy «なる», volverse, llega al muro. Ponlo detrás de la cualidad: ella sola cambia su final."
+       ],
+       "es": "El agua se vuelve pequeña",
        "dice": [
         "Mizu",
         "Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto."
@@ -1081,14 +1088,18 @@
        ]
       },
       {
-       "v": "くる",
+       "v": "ちいさい",
        "s": "みず",
        "con": "は",
+       "a": "とても",
        "f": 2,
-       "es": "El agua vino",
+       "ini": [
+        "Las cualidades en い también tienen pasado: cambian い por かった. つめたい, つめたかった."
+       ],
+       "es": "El agua era muy pequeña",
        "dice": [
         "La casa",
-        "Ocho veces vino. ¿Quieren saber por qué se va? Mírense la boca."
+        "Ocho veces vino. La última, por debajo de la puerta. ¿Quieren saber por qué se va? Mírense la boca."
        ]
       },
       {

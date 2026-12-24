@@ -611,16 +611,21 @@
        ]
       },
       {
-       "v": "いる",
+       "v": "だ",
        "s": "こ",
-       "f": 6,
-       "d": "しゃしん",
+       "con": "は",
+       "nb": "ちち",
        "md": {
         "こ": {
          "a": "ちいさい"
         }
        },
-       "es": "En la foto hay un niño pequeño, con cortesía",
+       "f": 6,
+       "ini": [
+        "Un nombre también puede cerrar la frase: いぬだ, es un perro.",
+        "Ponlo al final y toca su terminación. Con cortesía: です."
+       ],
+       "es": "El niño pequeño es mi papá, con cortesía",
        "dice": [
         "El papá",
         "Ese soy yo. El que está por estornudar."
@@ -729,12 +734,17 @@
        ]
       },
       {
+       "ab": "だから",
+       "antes": "ちち が しゃしん を とりました|Mi papá sacó la foto",
        "v": "いる",
        "s": "ちち",
-       "f": 7,
        "con": "は",
        "d": "しゃしん",
-       "es": "Mi papá no está en la foto, con cortesía",
+       "f": 7,
+       "ini": [
+        "«だから» es «por eso». Abre la frase y se apoya en la de antes, que ya está puesta arriba."
+       ],
+       "es": "Por eso mi papá no está en la foto, con cortesía",
        "dice": [
         "El papá",
         "Claro que no estoy: la saqué yo. Entonces somos cuatro. …¿Por qué cuento cinco?"
@@ -919,14 +929,17 @@
        ]
       },
       {
+       "ab": "でも",
+       "antes": "いもうと が しゃしん を とりました|Mi hermanita sacó la foto",
        "v": "わらう",
        "s": "はは",
-       "f": 9,
        "con": "は",
+       "f": 9,
        "ini": [
-        "ました es que ya pasó, con cortesía. Si no pasó: ませんでした. Dos pasos, una sola terminación."
+        "ました es que ya pasó, con cortesía. Si no pasó: ませんでした. Fila «Cortés, pasado», columna No.",
+        "«でも» es «pero». También abre la frase."
        ],
-       "es": "Mi mamá no se rió, con cortesía",
+       "es": "Pero mi mamá no se rió, con cortesía",
        "dice": [
         "La mamá",
         "Esa cara la vi antes. En algún lado. Todos los días."

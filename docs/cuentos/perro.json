@@ -727,6 +727,9 @@
       "2": [
        "おそい",
        "はじまる"
+      ],
+      "3": [
+       "まだ"
       ]
      },
      "b": [
@@ -772,8 +775,12 @@
        "v": "はじまる",
        "s": "ばんごはん",
        "con": "は",
+       "a": "まだ",
        "f": 1,
-       "es": "La cena no empieza",
+       "ini": [
+        "«まだ» es «todavía». Va sin pegamento, como «まいにち»."
+       ],
+       "es": "La cena todavía no empieza",
        "dice": [
         "La casa",
         "Está servida. Nadie se sienta. Nadie dice por qué."
@@ -1079,7 +1086,11 @@
     },
     {
      "t": "Todos adentro",
-     "sobres": {},
+     "sobres": {
+      "2": [
+       "もう"
+      ]
+     },
      "b": [
       {
        "v": "おわる",
@@ -1105,8 +1116,12 @@
        "v": "とまる",
        "s": "とけい",
        "con": "は",
+       "a": "もう",
        "f": 11,
-       "es": "El reloj no está parado",
+       "ini": [
+        "«もう» es «ya». Con un «no», «ya no»: もう いない, ya no está."
+       ],
+       "es": "El reloj ya no está parado",
        "dice": [
         "El reloj",
         "Tic. Tac. Ya no hay nada que escuchar. Qué alivio."
