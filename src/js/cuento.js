@@ -15,7 +15,7 @@ const lluvia={木:'árboles',ねこ:'gatos',さかな:'pescados',みず:'agua',�
 const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
 const sobre=()=>{if(!enHilo())return null;const s=parte().s||[];for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return deben()};
 const visto=()=>S.p+'.'+S.b;
-async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Fude'?150:q==='Hi'||q==='Honoo'?190:260)}
+async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Sensei'?150:q==='Hi'||q==='Honoo'?190:260)}
 async function avanza(b){const id=run;busy=1;S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
   busy=0;if(S.b>=parte().b.length)return finParte();b.dice?home():ui()}
 async function finParte(){busy=1;const p=S.p;S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;S.done=1;save();const id=run;jin(523,659,784,1047,1175);await wait(700);busy=0;if(id!==run)return;
@@ -25,7 +25,7 @@ function carta(p){const id=scr('',`<div style="position:absolute;inset:0;display
 function jugar(p=S.p){LIBRE='';CASA.juego();if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();p===0&&!CU.muro?CASA.comienzo():S.b||S.fb?home():carta(p)}
 // Un yokai que llega con su propia historia: primero lo escribes
 async function despierta(){LIBRE='';CASA.juego();const k=S.k,d=KJ[k];TALE=1;color('#17130F','#FFF8E6');const id=scr('',scene());world(k);const a=$('act');a.classList.add('w0');$('kj').style.opacity=0;
-  const kj=me().k;await dice('Fude',CU.llega||['¿Ves mi frasco? Vacío. Con el bosque se me fue toda la tinta.','La tinta se hace con hollín. Y el hollín, con fuego. Así que… respira hondo.',`Escribe ${k}. Cuatro trazos. Si grita, es normal.`]);if(id!==run)return;$('kj').style.opacity='';color(d.bg,d.fg);
+  const kj=me().k;await dice('Sensei',CU.llega||['¿Ves mi frasco? Vacío. Con el bosque se me fue toda la tinta.','La tinta se hace con hollín. Y el hollín, con fuego. Así que… respira hondo.',`Escribe ${k}. Cuatro trazos. Si grita, es normal.`]);if(id!==run)return;$('kj').style.opacity='';color(d.bg,d.fg);
   const pinta=n=>{a.classList.remove('w'+(n-1));if(n<4)a.classList.add('w'+n);$('kj').classList.remove('pop');void $('kj').offsetWidth;$('kj').classList.add('pop')},N=nst(kj);let q=0;
   if(kj.length>1)await wrall(kj,i=>{const n=i>=N?4:Math.floor(i*4/N);while(q<n){pinta(++q);if(CU.trazos[q-1])$('es').textContent=CU.trazos[q-1]}});else await write(kj,3,pinta,CU.trazos||['Una chispa.','Dos chispas. Ya se queja.','Tápate los oídos.','']);if(id!==run)return;
   [S.w,S.aw].forEach(L=>L.includes(k)||L.push(k));save();jin(523,659,784,1047);fx('hap',900);hop();speak(k);pf(d.r);await talk(d.n,[d.hi],a,d.v);if(id===run)carta(0)}
@@ -84,7 +84,7 @@ const pone=(e,a,l,b,w,h,r=0,c='')=>{const i=document.createElement('i');i.classN
 const cierra=e=>{e.querySelectorAll('.xx').forEach(x=>x.onclick=()=>{e.remove();if(!JU.querySelector('.pan')&&!top_.innerHTML&&!stage.innerHTML)inicio()})};
 // Salir de cualquier pantalla del juego: vuelve a donde estabas
 function inicio(){finPrueba();FOCO='';if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;save()}CASA.salir()}
-const cara=h=>{const i=document.createElement('i');h.append(i);mount(i,KJ[S.k]?.a||'FU',0)};
+const cara=h=>{const i=document.createElement('i');h.append(i);mount(i,KJ[S.k]?.a||'GUIA',0)};
 function hoja(t,L){const s=document.createElement('div');s.className='hoja';s.innerHTML='<div><h2></h2></div>';s.querySelector('h2').textContent=t;const c=s.firstChild;L.forEach(([n,f],i)=>btn(c,n,()=>{s.remove();f()},i?'go cl':'go'));btn(c,'Cerrar',()=>s.remove(),'link');s.onclick=e=>{if(e.target===s)s.remove()};(JU.classList.contains('fuera')?document.body:JU).append(s);return s}
 // ---------- Diario ----------
 const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)).map(q=>q.w);
@@ -138,10 +138,10 @@ function usuario(){const d=KJ[S.k],e=pan(d.bg,d.fg);const n=S.w.length;
   f('Créditos',()=>{const s=hoja('Créditos',[]);s.querySelector('h2').insertAdjacentHTML('afterend','<p>Trazos de los kanji: KanjiVG, de Ulrich Apel, con licencia CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, licencia OFL.</p>')})}
 // Para saltar hay que mostrar que ya sabes: cinco frases del cuento, sin ayuda. Se permite un error.
 const palabrasCU=()=>[...new Set(CU.pts.flatMap(p=>(p.s||[]).flat()).concat(CU.base))].filter(Boolean);
-function saltar(){const h=hoja('¿Ya sabes todo esto?',[['Hacer la prueba',()=>{PRU={i:0,mal:0,S:JSON.stringify(S)};S.w=[...new Set([...palabrasCU(),...S.w])];S.mx=S.p=NP;S.nv=2;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}S.ph={};home()}]]);h.querySelector('h2').insertAdjacentHTML('afterend','<p>Fude te pide cinco frases del cuento, sin ayuda. Puedes fallar una. Si te salen, vas directo a leerlo.</p>')}
+function saltar(){const h=hoja('¿Ya sabes todo esto?',[['Hacer la prueba',()=>{PRU={i:0,mal:0,S:JSON.stringify(S)};S.w=[...new Set([...palabrasCU(),...S.w])];S.mx=S.p=NP;S.nv=2;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}S.ph={};home()}]]);h.querySelector('h2').insertAdjacentHTML('afterend','<p>Sensei te pide cinco frases del cuento, sin ayuda. Puedes fallar una. Si te salen, vas directo a leerlo.</p>')}
 function finPrueba(){if(!PRU)return;S=JSON.parse(PRU.S);PRU=null}
-async function sigueP(ok){const id=run;if(!ok){if(++PRU.mal>1){busy=1;await wait(1700);if(id!==run)return;finPrueba();son('mal');await dice('Fude','Casi. Mejor juega el cuento: esas frases salen solas al tercer día.');if(id===run)inicio()}return}
-  if(++PRU.i<EXAMEN.length){MI=null;puntos();return ui()}busy=1;await wait(500);if(id!==run)return;finPrueba();jin(523,659,784,1047,1175);await dice('Fude','Vaya. Sabías de verdad. Pasa, el cuento te espera.');if(id===run)lector([...CU.pts.keys()],yaSabe,{salto:1})}
+async function sigueP(ok){const id=run;if(!ok){if(++PRU.mal>1){busy=1;await wait(1700);if(id!==run)return;finPrueba();son('mal');await dice('Sensei','Casi. Mejor juega el cuento: esas frases salen solas al tercer día.');if(id===run)inicio()}return}
+  if(++PRU.i<EXAMEN.length){MI=null;puntos();return ui()}busy=1;await wait(500);if(id!==run)return;finPrueba();jin(523,659,784,1047,1175);await dice('Sensei','Vaya. Sabías de verdad. Pasa, el cuento te espera.');if(id===run)lector([...CU.pts.keys()],yaSabe,{salto:1})}
 function yaSabe(){if(S.mx>=NP)return inicio();const w=palabrasCU();w.forEach(x=>{if(!S.w.includes(x))S.w.push(x);S.u[x]=Math.max(S.u[x]||0,3)});S.mx=S.p=NP;S.b=S.fb=0;S.done=1;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}save();inicio()}
 function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h].pts.length,vi:['hola'],bk:null,el:{}});
   Object.assign(S,fin('arbol'),{h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>(p.s||[]).flat()).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
