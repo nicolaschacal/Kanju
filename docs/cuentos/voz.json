@@ -1,0 +1,1485 @@
+{
+ "palabras": {
+  "voz": [
+   {
+    "w": "こえ",
+    "kj": "声",
+    "c": "n",
+    "es": "voz",
+    "g": "f",
+    "ind": "una voz",
+    "tipo": "ser",
+    "sitio": [
+     "としょかん"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "がいこく",
+    "kj": "外国",
+    "c": "n",
+    "es": "país extranjero",
+    "g": "m",
+    "ind": "un país extranjero",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1,
+    "nm": "el extranjero, otro país"
+   },
+   {
+    "w": "りゅうがくせい",
+    "kj": "留学生",
+    "c": "n",
+    "es": "estudiante extranjero",
+    "g": "m",
+    "ind": "un estudiante extranjero",
+    "tipo": "ser",
+    "sitio": [
+     "だいがく",
+     "としょかん"
+    ],
+    "parte": 1,
+    "nm": "estudiante extranjero, estudiante extranjera"
+   },
+   {
+    "w": "くに",
+    "kj": "国",
+    "c": "n",
+    "es": "país",
+    "g": "m",
+    "ind": "un país",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1
+   },
+   {
+    "w": "にほんご",
+    "kj": "日本語",
+    "c": "n",
+    "es": "japonés",
+    "g": "m",
+    "ind": "japonés",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 1,
+    "nm": "japonés (el idioma)"
+   },
+   {
+    "w": "ならう",
+    "kj": "習う",
+    "c": "v",
+    "grupo": 1,
+    "es": "aprender",
+    "pres": "aprende",
+    "pas": "aprendió",
+    "ger": "aprendiendo",
+    "rige": "を",
+    "sujetos": [
+     "はな",
+     "こ"
+    ],
+    "objetos": [
+     "にほんご",
+     "かんじ",
+     "ひらがな"
+    ],
+    "efecto": "aprende",
+    "parte": 1,
+    "nm": "aprender (de alguien, en una clase)"
+   },
+   {
+    "w": "だいがく",
+    "kj": "大学",
+    "c": "l",
+    "es": "universidad",
+    "parte": 1
+   },
+   {
+    "w": "にほん",
+    "kj": "日本",
+    "c": "l",
+    "es": "Japón",
+    "parte": 1
+   },
+   {
+    "w": "がいこくじん",
+    "kj": "外国人",
+    "c": "l",
+    "es": "extranjero (persona); a alguien, cara a cara, mejor がいこくの かた",
+    "parte": 1
+   },
+   {
+    "w": "あのう",
+    "kj": "",
+    "c": "l",
+    "es": "este…, disculpe (para empezar a hablar)",
+    "parte": 1
+   },
+   {
+    "w": "ことば",
+    "kj": "言葉",
+    "c": "n",
+    "es": "palabra",
+    "g": "f",
+    "ind": "una palabra",
+    "tipo": "cosa",
+    "sitio": [
+     "ノート"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "わかる",
+    "kj": "分かる",
+    "c": "v",
+    "grupo": 1,
+    "es": "entenderse",
+    "pres": "se entiende",
+    "pas": "se entendió",
+    "ger": "entendiéndose",
+    "rige": "",
+    "sujetos": [
+     "ことば",
+     "しつもん",
+     "いみ",
+     "にほんご"
+    ],
+    "objetos": [],
+    "efecto": "entiende",
+    "parte": 2,
+    "nm": "entenderse, estar claro"
+   },
+   {
+    "w": "ひらがな",
+    "kj": "",
+    "c": "n",
+    "es": "hiragana",
+    "g": "m",
+    "ind": "hiragana",
+    "tipo": "cosa",
+    "sitio": [
+     "ノート"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "かんじ",
+    "kj": "漢字",
+    "c": "n",
+    "es": "kanji",
+    "g": "m",
+    "ind": "un kanji",
+    "tipo": "cosa",
+    "sitio": [
+     "ノート"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "そう",
+    "kj": "",
+    "c": "l",
+    "es": "así, así es",
+    "parte": 2
+   },
+   {
+    "w": "かたかな",
+    "kj": "カタカナ",
+    "c": "l",
+    "es": "katakana",
+    "parte": 2
+   },
+   {
+    "w": "しつもん",
+    "kj": "質問",
+    "c": "n",
+    "es": "pregunta",
+    "g": "f",
+    "ind": "una pregunta",
+    "tipo": "cosa",
+    "sitio": [
+     "ノート"
+    ],
+    "parte": 3,
+    "sube": 1
+   },
+   {
+    "w": "が2",
+    "kj": "",
+    "c": "l",
+    "es": "pero (entre dos frases)",
+    "parte": 3
+   },
+   {
+    "w": "いつ",
+    "kj": "",
+    "c": "l",
+    "es": "cuándo",
+    "parte": 3
+   },
+   {
+    "w": "どう",
+    "kj": "",
+    "c": "l",
+    "es": "cómo, qué tal",
+    "parte": 3
+   },
+   {
+    "w": "どんな",
+    "kj": "",
+    "c": "l",
+    "es": "qué clase de, cómo (delante de un nombre)",
+    "parte": 3
+   },
+   {
+    "w": "なぜ",
+    "kj": "",
+    "c": "l",
+    "es": "por qué",
+    "parte": 3
+   },
+   {
+    "w": "しつれい",
+    "kj": "失礼",
+    "c": "l",
+    "es": "descortesía (しつれいですが: disculpe la pregunta)",
+    "parte": 3
+   },
+   {
+    "w": "じしょ",
+    "kj": "辞書",
+    "c": "n",
+    "es": "diccionario",
+    "g": "m",
+    "ind": "un diccionario",
+    "tipo": "cosa",
+    "sitio": [
+     "つくえ"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "さくぶん",
+    "kj": "作文",
+    "c": "n",
+    "es": "redacción",
+    "g": "f",
+    "ind": "una redacción",
+    "tipo": "cosa",
+    "sitio": [
+     "つくえ"
+    ],
+    "parte": 4,
+    "nm": "redacción (de la escuela)"
+   },
+   {
+    "w": "ほか",
+    "kj": "",
+    "c": "l",
+    "es": "otro, otra cosa",
+    "parte": 4
+   },
+   {
+    "w": "こたえ",
+    "kj": "答え",
+    "c": "l",
+    "es": "respuesta",
+    "parte": 4
+   },
+   {
+    "w": "ぶんしょう",
+    "kj": "文章",
+    "c": "l",
+    "es": "texto",
+    "parte": 4
+   },
+   {
+    "w": "いみ",
+    "kj": "意味",
+    "c": "n",
+    "es": "significado",
+    "g": "m",
+    "ind": "un significado",
+    "tipo": "cosa",
+    "sitio": [
+     "じしょ"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "さく",
+    "kj": "咲く",
+    "c": "v",
+    "grupo": 1,
+    "es": "florecer",
+    "pres": "florece",
+    "pas": "floreció",
+    "ger": "floreciendo",
+    "rige": "",
+    "sujetos": [
+     "はな"
+    ],
+    "objetos": [],
+    "efecto": "florece",
+    "parte": 6,
+    "est": "está en flor"
+   },
+   {
+    "w": "すむ",
+    "kj": "住む",
+    "c": "v",
+    "grupo": 1,
+    "es": "vivir",
+    "pres": "vive",
+    "pas": "vivió",
+    "ger": "viviendo",
+    "rige": "に",
+    "sujetos": [
+     "こえ",
+     "おまわりさん"
+    ],
+    "objetos": [
+     "じしょ",
+     "まち"
+    ],
+    "efecto": "se queda",
+    "parte": 7,
+    "est": "vive",
+    "nm": "vivir (en un lugar)"
+   },
+   {
+    "w": "なくす",
+    "kj": "無くす",
+    "c": "v",
+    "grupo": 1,
+    "es": "perder",
+    "pres": "pierde",
+    "pas": "perdió",
+    "ger": "perdiendo",
+    "rige": "を",
+    "sujetos": [
+     "こえ",
+     "いぬ"
+    ],
+    "objetos": [
+     "しつもん",
+     "かばん"
+    ],
+    "efecto": "otro: lo que tenía ya no está",
+    "parte": 7,
+    "txt": "なくす",
+    "nm": "perder (una cosa)"
+   },
+   {
+    "w": "ほんとう",
+    "kj": "本当",
+    "c": "l",
+    "es": "verdad",
+    "parte": 7
+   },
+   {
+    "w": "えいご",
+    "kj": "英語",
+    "c": "n",
+    "es": "inglés",
+    "g": "m",
+    "ind": "inglés",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 8,
+    "nm": "inglés (el idioma)"
+   },
+   {
+    "w": "はなし",
+    "kj": "話",
+    "c": "n",
+    "es": "charla",
+    "g": "f",
+    "ind": "una charla",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 8,
+    "nm": "charla, historia"
+   }
+  ]
+ },
+ "cuentos": {
+  "voz": {
+   "t": "La voz que contestaba primero",
+   "k": "こえ",
+   "llega": [
+    "Hay alguien hablando en una sala vacía. Habla claro y despacio, como quien contesta. Falta un detalle: nadie preguntó nada.",
+    "No la busques detrás de la puerta. Una voz no ocupa lugar. Esta ocupa un poco: el aire se corre cuando pasa.",
+    "Escribe 声. Siete trazos. Cuando termines, no digas «¿hola?». Ya te contestó."
+   ],
+   "trazos": [
+    "Una línea arriba. Alguien tomó aire.",
+    "Ahora la abre un poco. Se oye algo, muy bajo.",
+    "Está por decirlo. Tú todavía no sabes qué ibas a preguntar.",
+    ""
+   ],
+   "vida": {
+    "こえ": "Salió de una boca hace mucho y nunca volvió a entrar. Contesta todo lo que le preguntas, y también lo que vas a preguntar.",
+    "くに": "Un pedazo de tierra con frontera, bandera y boca. Deja pasar a casi todos. Cuando baja la barrera, mastica.",
+    "りゅうがくせい": "Viaja con el agua de su río en la cabeza. Hace reverencias muy cortas para no derramarla. En la maleta lleva más agua.",
+    "じしょ": "Tiene una lengua por cada letra. Si le buscas una palabra, te lame el dedo y pasa la página. No le busques tu nombre.",
+    "ことば": "Tres letras que caminan siempre en el mismo orden. Una vez probaron al revés. No dijeron nada, pero algo las oyó.",
+    "ならう": "Una mano grande guía a una chica. La grande nunca se cansa. La chica ya querría escribir otra cosa.",
+    "わかる": "Se enciende cuando alguien entiende. Pasa meses a oscuras. Cuando por fin brilla, se le ve todo lo que tiene en la cabeza.",
+    "さく": "Una rama con capullos que se abren de golpe, y en cada uno hay una cara que se ríe. No les cuentes un chiste: se caen los pétalos.",
+    "すむ": "Un caracol que alquila su casa. Hay luz en la ventana y un nombre en el buzón. El caracol todavía no conoce al inquilino.",
+    "なくす": "Un bolsillo con un agujero. Se mira por adentro para ver qué falta, y se le cae otra cosa."
+   },
+   "ex": [
+    {
+     "v": "ならう",
+     "s": "こ",
+     "md": {
+      "こ": {
+       "a": "ちいさい"
+      }
+     },
+     "con": "は",
+     "o": "ひらがな",
+     "f": 10,
+     "es": "El niño pequeño está aprendiendo hiragana"
+    },
+    {
+     "v": "すむ",
+     "s": "おまわりさん",
+     "con": "は",
+     "d": "まち",
+     "f": 10,
+     "es": "El policía vive en la ciudad"
+    },
+    {
+     "v": "なくす",
+     "s": "いぬ",
+     "o": "かばん",
+     "f": 2,
+     "es": "El perro perdió el bolso"
+    },
+    {
+     "v": "わかる",
+     "s": "いみ",
+     "con": "は",
+     "f": 1,
+     "es": "El significado no se entiende"
+    },
+    {
+     "v": "つかう",
+     "s": "がくせい",
+     "con": "は",
+     "o": "じしょ",
+     "f": 13,
+     "es": "Estudiante, usa el diccionario, por favor"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Nadie preguntó",
+     "sobres": {
+      "0": [
+       "がいこく",
+       "りゅうがくせい",
+       "くに"
+      ],
+      "3": [
+       "にほんご",
+       "ならう"
+      ]
+     },
+     "b": [
+      {
+       "v": "くる",
+       "s": "はな",
+       "de": "がいこく",
+       "es": "La flor viene de un país extranjero",
+       "dice": [
+        "La flor",
+        "Once horas en un vaso. Me tocó ventanilla. Era la ventanilla del vaso."
+       ]
+      },
+      {
+       "v": "とおい",
+       "s": "くに",
+       "con": "は",
+       "poss": {
+        "くに": "はな"
+       },
+       "es": "El país de la flor está lejos",
+       "dice": [
+        "La flor",
+        "Cuando allá es de día, aquí es de noche. Me abro a cualquier hora. Me da vergüenza."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "りゅうがくせい",
+       "d": "としょかん",
+       "es": "En la biblioteca hay un estudiante extranjero",
+       "dice": [
+        "Fude",
+        "Es ella. En los papeles figura así. Donde dice «altura», puso «depende»."
+       ]
+      },
+      {
+       "v": "ならう",
+       "s": "はな",
+       "con": "は",
+       "o": "にほんご",
+       "f": 10,
+       "ini": [
+        "Con «ご» detrás sale el idioma: にほん, Japón; にほんご, japonés. El inglés es えいご.",
+        "Con «じん», la persona: がいこく, otro país; がいこくじん, alguien de otro país.",
+        "A alguien, cara a cara, mejor がいこくの かた: suena más cortés."
+       ],
+       "es": "La flor está aprendiendo japonés",
+       "dice": [
+        "La flor",
+        "Ya sé pedir agua. Es lo único que necesito. Pero me gustaría saber qué más hay."
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "としょかん",
+       "con": "は",
+       "es": "La biblioteca está tranquila",
+       "dice": [
+        "La flor",
+        "No hay nadie. Lo digo en voz alta para practicar: no hay nadie."
+       ]
+      },
+      {
+       "v": "こたえる",
+       "s": "こえ",
+       "d": "はな",
+       "es": "La voz le responde a la flor",
+       "dice": [
+        "La flor",
+        "Muchas gracias. …¿Qué le pregunté?"
+       ]
+      }
+     ],
+     "pr": [
+      "はる だ 。はな は がいこく から にほん の だいがく へ くる|Es primavera. La flor viene de un país extranjero a una universidad de Japón",
+      "はな は りゅうがくせい だ 。にほんご を ならっている|La flor es una estudiante extranjera. Está aprendiendo japonés",
+      "だいがく に は 、がいこくじん も いる|En la universidad también hay extranjeros",
+      "だれか が きく 。「がいこく の かた ですか 。こちら へ どうぞ」|Alguien pregunta: «¿Es usted extranjera? Pase por aquí»",
+      "はな が こたえる 。「いいえ 、がいこく の はな です 。くに は とおいです」|La flor responde: «No, soy una flor extranjera. Mi país está lejos»",
+      "だいがく の としょかん は ふるい たてもの だ 。よる は だれも いない|La biblioteca de la universidad es un edificio viejo. De noche no hay nadie",
+      "はな は まど の そば で べんきょう している|La flor está estudiando al lado de la ventana",
+      "そのとき 、こえ が する 。「としょかん です」|En ese momento se oye una voz: «Es la biblioteca»",
+      "はな が きく 。「あのう 、すみません 。ここ は どこ ですか」|La flor pregunta: «Este… disculpe. ¿Qué lugar es este?»",
+      "こえ は なにも いわない 。もう こたえた|La voz no dice nada. Ya contestó"
+     ]
+    },
+    {
+     "t": "¿Cómo se dice?",
+     "sobres": {
+      "0": [
+       "ことば",
+       "わかる"
+      ],
+      "3": [
+       "ひらがな",
+       "かんじ"
+      ]
+     },
+     "b": [
+      {
+       "v": "わかる",
+       "s": "ことば",
+       "con": "が",
+       "f": 1,
+       "ini": [
+        "Lo que se entiende lleva «が», no «を»: ことばが わかる, la palabra se entiende.",
+        "Si dices quién entiende, va con «は»: はなは ことばが わかる, la flor entiende la palabra.",
+        "Sirve también para saber algo: わからない, no sé."
+       ],
+       "es": "La palabra no se entiende",
+       "dice": [
+        "La flor",
+        "Sé decirla en mi idioma. Aquí la digo y todos miran para otro lado."
+       ]
+      },
+      {
+       "v": "おしえる",
+       "s": "こえ",
+       "d": "はな",
+       "o": "ことば",
+       "ini": [
+        "«と» también cierra lo que se dice: まどと いいます, se dice «ventana». Para preguntarlo: なんと いいますか.",
+        "Delante de un nombre, «という» es «que se llama» o «que dice»: まどという ことば, la palabra «ventana»."
+       ],
+       "es": "La voz le enseña una palabra a la flor",
+       "dice": [
+        "La voz",
+        "Ventana. …Ah, ¿todavía no llegaste a esa parte? Espero."
+       ]
+      },
+      {
+       "v": "わかる",
+       "s": "ことば",
+       "ini": [
+        "«なに» y «なん» son la misma palabra. Delante de «です», de «の» y de este «と» se dice «なん»."
+       ],
+       "es": "La palabra se entiende",
+       "dice": [
+        "La flor",
+        "¡Ventana! Hace un mes que vivo al lado de una y no sabía con quién vivía."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "はな",
+       "con": "は",
+       "o": "ひらがな",
+       "es": "La flor escribe hiragana",
+       "dice": [
+        "La flor",
+        "Son redonditos. Me salen todos con pétalos."
+       ]
+      },
+      {
+       "v": "ならう",
+       "s": "はな",
+       "con": "は",
+       "o": "かんじ",
+       "es": "La flor aprende un kanji",
+       "dice": [
+        "La flor",
+        "Dicen que ese soy yo. Siete trazos. De perfil me veo bien."
+       ]
+      }
+     ],
+     "pr": [
+      "はな は まど を みる 。でも 、ことば が わからない|La flor mira la ventana. Pero no sabe la palabra",
+      "こえ が いう 。「まど と いいます」|La voz dice: «Se dice ventana»",
+      "はな は まだ なにも きいていない|La flor todavía no preguntó nada",
+      "はな が きく 。「これ は にほんご で なん と いいますか」|La flor pregunta: «¿Cómo se dice esto en japonés?»",
+      "「まど という ことば ですか」|«¿Es la palabra ventana?»",
+      "こえ が いう 。「ええ 、そう です」|La voz dice: «Sí, así es»",
+      "はな は ことば を ひらがな で かく 。くに の なまえ は かたかな で かく|La flor escribe la palabra en hiragana. El nombre de su país lo escribe en katakana",
+      "こえ が また いう 。「はな です」|La voz vuelve a decir: «Es una flor»",
+      "はな が きく 。「わたし は にほんご で なん ですか」|La flor pregunta: «¿Qué soy yo en japonés?»",
+      "はな は 、はな という かんじ を ならう|La flor aprende el kanji «flor»"
+     ]
+    },
+    {
+     "t": "La respuesta de más",
+     "sobres": {
+      "0": [
+       "しつもん"
+      ]
+     },
+     "b": [
+      {
+       "v": "かく",
+       "s": "はな",
+       "d": "ノート",
+       "o": "しつもん",
+       "ini": [
+        "Para preguntar no cambia el orden. La palabra de pregunta va donde iría la respuesta.",
+        "あした きます, viene mañana. いつ きますか, ¿cuándo viene?",
+        "どんな va pegada a un nombre: どんな くに, qué clase de país. どう va sin nombre: どうですか, ¿qué tal?"
+       ],
+       "es": "La flor escribe una pregunta en el cuaderno",
+       "dice": [
+        "La flor",
+        "Así, cuando me conteste, yo ya la tengo lista. Hay que llevar un orden."
+       ]
+      },
+      {
+       "v": "まつ",
+       "s": "こえ",
+       "con": "は",
+       "o": "しつもん",
+       "f": 1,
+       "ini": [
+        "Este «が» no es el pegamento. Va al final de una frase entera y quiere decir «pero».",
+        "しつれいですが es «disculpe, pero…». Abre una pregunta delicada."
+       ],
+       "es": "La voz no espera la pregunta",
+       "dice": [
+        "La voz",
+        "Es que ya la oí. La oí mañana."
+       ]
+      },
+      {
+       "v": "おぼえる",
+       "s": "はな",
+       "con": "は",
+       "o": "ことば",
+       "es": "La flor memoriza una palabra",
+       "dice": [
+        "La flor",
+        "«Por qué.» La más corta y la que más problemas trae."
+       ]
+      },
+      {
+       "v": "あつい2",
+       "s": "としょかん",
+       "con": "は",
+       "f": 1,
+       "es": "En la biblioteca no hace calor",
+       "dice": [
+        "La flor",
+        "Al contrario. Desde hace un rato hay una corriente. Viene de adentro."
+       ]
+      },
+      {
+       "v": "わかる",
+       "s": "しつもん",
+       "con": "は",
+       "f": 1,
+       "es": "La pregunta no se entiende",
+       "dice": [
+        "La flor",
+        "Tengo la respuesta en la mano y no sé de qué es. Como una llave."
+       ]
+      }
+     ],
+     "pr": [
+      "よる 、がくせい は みんな かえる 。がいこくじん も みんな かえる|De noche todos los estudiantes se van a casa. Los extranjeros también se van todos",
+      "こえ は こたえる が2 、しつもん を またない|La voz responde, pero no espera la pregunta",
+      "はな は 「いつ 、どう 、どんな 、なぜ」 という ことば を ならう|La flor aprende las palabras «cuándo, cómo, qué clase de, por qué»",
+      "こえ が いう 。「とても あつい2 です」|La voz dice: «Hace mucho calor»",
+      "はな が きく 。「にほん の なつ は どう ですか」|La flor pregunta: «¿Qué tal es el verano en Japón?»",
+      "そして 、また きく 。「しつれい です が2 、どなた ですか 。なぜ わたし の しつもん が わかりますか」|Y vuelve a preguntar: «Disculpe, pero ¿quién es usted? ¿Por qué sabe mis preguntas?»",
+      "こえ は なにも いわない|La voz no dice nada",
+      "それから 、ゆっくり いう 。「きょう の よる です」|Después dice despacio: «Es esta noche»",
+      "はな は 、その しつもん が わからない|La flor no sabe cuál es esa pregunta"
+     ]
+    },
+    {
+     "t": "Cuatro respuestas",
+     "sobres": {
+      "0": [
+       "じしょ",
+       "さくぶん"
+      ]
+     },
+     "b": [
+      {
+       "v": "かく",
+       "s": "はな",
+       "con": "は",
+       "o": "さくぶん",
+       "f": 10,
+       "es": "La flor está escribiendo una redacción",
+       "dice": [
+        "La flor",
+        "Tema: «Mi nueva casa». Puse que es tranquila. Lo voy a tachar."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "じしょ",
+       "d": "つくえ",
+       "es": "En el escritorio hay un diccionario",
+       "dice": [
+        "La flor",
+        "Es grueso y nadie lo pidió nunca. Lo abrí y estaba tibio."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "ことば",
+       "d": "じしょ",
+       "es": "En el diccionario hay palabras",
+       "dice": [
+        "Fude",
+        "Todas. También las que todavía no te hicieron falta."
+       ]
+      },
+      {
+       "v": "こたえる",
+       "s": "こえ",
+       "con": "は",
+       "d": "はな",
+       "es": "La voz le responde a la flor",
+       "dice": [
+        "La voz",
+        "Porque tiene hambre. …No, no es para ti. Bueno. Es para ti."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "しつもん",
+       "con": "は",
+       "d": "ノート",
+       "f": 1,
+       "es": "En el cuaderno no hay preguntas",
+       "dice": [
+        "La flor",
+        "Cuatro respuestas y ninguna pregunta. Es como un examen, pero del otro lado."
+       ]
+      }
+     ],
+     "pr": [
+      "よる 、はな は ながい ぶんしょう を よんで 、さくぶん を かいている|De noche, la flor lee un texto largo y se pone a escribir una redacción",
+      "こえ が いう 。「としょかん です」|La voz dice: «Es la biblioteca»",
+      "はな が いう 。「ええ 、もう ききました」|La flor dice: «Sí, ya lo pregunté»",
+      "こえ が いう 。「いいえ 、ほか の しつもん の こたえ です」|La voz dice: «No, es la respuesta a otra pregunta»",
+      "「おなか が すいています から2」|«Porque tiene hambre»",
+      "はな が きく 。「だれ の おなか ですか」|La flor pregunta: «¿El estómago de quién?»",
+      "こえ が いう 。「さあ」|La voz dice: «Quién sabe»",
+      "そして 、もういちど いう 。「はな です」|Y dice una vez más: «Es una flor»",
+      "はな は こたえ を ノート に かく 。よっつ ある|La flor escribe las respuestas en el cuaderno. Hay cuatro",
+      "でも 、しつもん は ひとつ も ない|Pero no hay ni una pregunta"
+     ]
+    },
+    {
+     "t": "Las preguntas",
+     "sobres": {
+      "2": [
+       "いみ"
+      ]
+     },
+     "b": [
+      {
+       "v": "つかう",
+       "s": "はな",
+       "con": "は",
+       "o": "じしょ",
+       "es": "La flor usa el diccionario",
+       "dice": [
+        "La flor",
+        "Busco «cuándo». Me manda a ver «quién». Prefiero no ver «quién»."
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "はな",
+       "con": "は",
+       "o": "しつもん",
+       "ini": [
+        "«なぜ» y «どうして» preguntan lo mismo: por qué. «なぜ» suena más a libro."
+       ],
+       "es": "La flor prepara una pregunta",
+       "dice": [
+        "La flor",
+        "Es como un rompecabezas. Encaja. …Qué mal, encaja."
+       ]
+      },
+      {
+       "v": "わかる",
+       "s": "いみ",
+       "con": "が",
+       "es": "El significado se entiende",
+       "dice": [
+        "La flor",
+        "Es la primera vez que entiendo todo. No era tan lindo como decían."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "はな",
+       "con": "は",
+       "o": "しつもん",
+       "f": 5,
+       "es": "La flor no quiere escribir la pregunta",
+       "dice": [
+        "La flor",
+        "Si no la escribo, no la pregunté. Si no la pregunté, no hay respuesta. …Ya hay respuesta."
+       ]
+      },
+      {
+       "v": "くらい",
+       "s": "としょかん",
+       "con": "は",
+       "es": "La biblioteca está oscura",
+       "dice": [
+        "Fude",
+        "Hace un momento había una lámpara. No voy a preguntar por la lámpara."
+       ]
+      }
+     ],
+     "pr": [
+      "はな は じしょ を つかって 、しつもん を つくる|La flor usa el diccionario y arma preguntas",
+      "ノート に かく 。「いつ きますか 。きょう の よる です」|Escribe en el cuaderno: «¿Cuándo viene? Esta noche»",
+      "「どこ に きますか 。としょかん です」|«¿Adónde viene? A la biblioteca»",
+      "「なぜ きますか 。おなか が すいています から2」|«¿Por qué viene? Porque tiene hambre»",
+      "はな は こたえ の いみ が わかる 。もう かきたくない|La flor entiende el significado de las respuestas. Ya no quiere escribir",
+      "でも 、こたえ が まだ ひとつ ある 。「はな です」|Pero todavía hay una respuesta: «Es una flor»",
+      "はな は ゆっくり かく 。「なに を たべますか」|La flor escribe despacio: «¿Qué come?»",
+      "そのとき 、とおく で おおきい おと が する|En ese momento, a lo lejos se oye un ruido grande"
+     ]
+    },
+    {
+     "t": "Otra pregunta",
+     "sobres": {
+      "3": [
+       "さく"
+      ]
+     },
+     "b": [
+      {
+       "v": "しめる",
+       "s": "はな",
+       "con": "は",
+       "o": "まど",
+       "es": "La flor cierra la ventana",
+       "dice": [
+        "La flor",
+        "Tengo dos hojas. Con una cierro y con la otra me tapo."
+       ]
+      },
+      {
+       "v": "よぶ",
+       "s": "こえ",
+       "o": "はな",
+       "es": "La voz llama a la flor",
+       "dice": [
+        "La voz",
+        "Es una flor. Es una flor. Pregunta, por favor. Está en la puerta."
+       ]
+      },
+      {
+       "v": "まつ",
+       "s": "こえ",
+       "con": "は",
+       "o": "しつもん",
+       "f": 10,
+       "es": "La voz está esperando la pregunta",
+       "dice": [
+        "La voz",
+        "Es la primera vez que espero. No me gusta. ¿Ustedes viven así?"
+       ]
+      },
+      {
+       "k": "salva",
+       "ini": [
+        "«なに» y «だれ» no llevan «は». Si preguntas por el sujeto, van con «が»: なにが さきますか, ¿qué florece?",
+        "Y la respuesta también lleva «が»: はなが さきます, florece la flor."
+       ],
+       "op": [
+        {
+         "v": "きれい",
+         "s": "はな",
+         "es": "La flor es bonita",
+         "dice": [
+          "La flor",
+          "No es vanidad. Es una emergencia."
+         ]
+        },
+        {
+         "v": "さく",
+         "s": "はな",
+         "es": "La flor florece",
+         "dice": [
+          "La flor",
+          "De golpe, entera, a las tres de la mañana. Que se note que estoy ocupada."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "さく",
+       "s": "はな",
+       "con": "は",
+       "f": 10,
+       "es": "La flor está en flor",
+       "dice": [
+        "Fude",
+        "El ruido se quedó un rato en la puerta. Después se fue. Creo que dijo «permiso»."
+       ]
+      }
+     ],
+     "pr": [
+      "おと は まっすぐ としょかん へ くる|El ruido viene derecho hacia la biblioteca",
+      "ドア の まえ で 、おと が とまる|Delante de la puerta, el ruido se para",
+      "こえ が いう 。「はな です」|La voz dice: «Es una flor»",
+      "はな は ノート を みる|La flor mira el cuaderno",
+      "こたえ は ひとつ だ が2 、しつもん は ひとつ じゃない|La respuesta es una, pero la pregunta no es una sola",
+      "はな は すぐ ほか の しつもん を つくる|La flor arma enseguida otra pregunta",
+      {
+       "k": "salva",
+       "o": [
+        "はな が きく 。「ここ で 、なに が いちばん きれい ですか」|La flor pregunta: «¿Qué es lo más bonito de aquí?»",
+        "はな が きく 。「はる に 、なに が さきますか」|La flor pregunta: «¿Qué florece en primavera?»"
+       ]
+      },
+      "こえ が もういちど いう 。「はな です」|La voz dice una vez más: «Es una flor»",
+      "おと は ゆっくり とおく なる 。としょかん は また しずか だ|El ruido se aleja despacio. La biblioteca está tranquila otra vez"
+     ]
+    },
+    {
+     "t": "Lo que perdió la voz",
+     "sobres": {
+      "0": [
+       "すむ"
+      ],
+      "2": [
+       "なくす"
+      ]
+     },
+     "b": [
+      {
+       "v": "すむ",
+       "s": "こえ",
+       "con": "は",
+       "d": "じしょ",
+       "f": 10,
+       "ini": [
+        "Vivir en un lugar es algo que dura: すんで いる. El lugar lleva «に»: まちに すんで いる."
+       ],
+       "es": "La voz vive en el diccionario",
+       "dice": [
+        "La voz",
+        "Entre «vivo» y «vocal». Es angosto, pero hay buena conversación."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "はな",
+       "con": "は",
+       "o": "じしょ",
+       "es": "La flor abre el diccionario",
+       "dice": [
+        "La flor",
+        "Permiso. ¿Se puede? Ya sé: «adelante». Me lo dijo ayer."
+       ]
+      },
+      {
+       "v": "なくす",
+       "s": "こえ",
+       "con": "は",
+       "o": "しつもん",
+       "f": 2,
+       "es": "La voz perdió una pregunta",
+       "dice": [
+        "La voz",
+        "Primero una. Después otra. Un día quise saber dónde estaban y no supe cómo preguntarlo."
+       ]
+      },
+      {
+       "v": "おしえる",
+       "s": "はな",
+       "con": "は",
+       "d": "こえ",
+       "o": "しつもん",
+       "es": "La flor le enseña una pregunta a la voz",
+       "dice": [
+        "La flor",
+        "Repita conmigo: ¿cómo está? No, no me diga cómo está. PREGÚNTEMELO."
+       ]
+      },
+      {
+       "v": "きく",
+       "s": "こえ",
+       "d": "はな",
+       "es": "La voz le pregunta a la flor",
+       "dice": [
+        "La voz",
+        "¿Lo hice bien? ¡Esa también era una! ¿Era una? ¡Otra!"
+       ]
+      }
+     ],
+     "pr": [
+      "あさ 、こえ が いう 。「じしょ の なか です」|A la mañana la voz dice: «Adentro del diccionario»",
+      "はな が きく 。「あのう 、しつれい です が2 、どこ に すんでいますか」|La flor pregunta: «Este… disculpe, pero ¿dónde vive?»",
+      "はな は じしょ を あける 。「しつもん の ことば は どれ ですか」|La flor abre el diccionario: «¿Cuáles son las palabras para preguntar?»",
+      "こえ が いう 。「こたえ は あります が2 、しつもん が ありません」|La voz dice: «Hay respuestas, pero no hay preguntas»",
+      "「むかし 、ぜんぶ なくしました」|«Hace mucho las perdí todas»",
+      "はな が いう 。「ほんとう ですか 。じゃあ 、わたし が おしえます」|La flor dice: «¿De verdad? Entonces le enseño yo»",
+      "はな は 「いつ 、なぜ 、どんな」 という ことば を おしえる|La flor le enseña las palabras «cuándo, por qué, qué clase de»",
+      "こえ が はじめて きく 。「おくに は 、どんな くに ですか」|La voz pregunta por primera vez: «¿Cómo es su país?»",
+      "はな が こたえる 。「とおいです が2 、きれいな ところ です」|La flor responde: «Está lejos, pero es un lugar bonito»",
+      "こえ が いう 。「どうも ありがとうございます」|La voz dice: «Muchísimas gracias»"
+     ]
+    },
+    {
+     "t": "Sí",
+     "sobres": {
+      "0": [
+       "えいご"
+      ],
+      "2": [
+       "はなし"
+      ]
+     },
+     "b": [
+      {
+       "v": "おしえる",
+       "s": "はな",
+       "con": "は",
+       "d": "こえ",
+       "o": "えいご",
+       "es": "La flor le enseña inglés a la voz",
+       "dice": [
+        "La voz",
+        "¿Y esto cómo se dice? ¿Y esto? ¿Y esto? Qué lindo es no saber."
+       ]
+      },
+      {
+       "v": "わかる",
+       "s": "にほんご",
+       "con": "が",
+       "es": "Se entiende el japonés",
+       "dice": [
+        "La flor",
+        "Anoche soñé en japonés. No entendí el sueño, pero el japonés, perfecto."
+       ]
+      },
+      {
+       "v": "ながい",
+       "s": "はなし",
+       "con": "は",
+       "es": "La charla es larga",
+       "dice": [
+        "Fude",
+        "Una pregunta, una respuesta. En ese orden. Da gusto oírlas."
+       ]
+      },
+      {
+       "v": "こたえる",
+       "s": "こえ",
+       "con": "は",
+       "f": 11,
+       "es": "La voz no está respondiendo",
+       "dice": [
+        "La voz",
+        "Yo ya no hago eso. Ahora pregunto. ¿Quién contestó?"
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "はな",
+       "con": "は",
+       "o": "しつもん",
+       "f": 1,
+       "es": "La flor no escribe la pregunta",
+       "dice": [
+        "La flor",
+        "Tengo el lápiz en la mano. Y ahí se queda."
+       ]
+      }
+     ],
+     "pr": [
+      "なつ だ 。はな は まだ さいている 。もう ながい ぶんしょう も よむ|Es verano. La flor todavía está en flor. Ya lee también textos largos",
+      "まいばん 、こえ が きく 。「これ は えいご で なん と いいますか」|Todas las noches la voz pregunta: «¿Cómo se dice esto en inglés?»",
+      "はな は すぐ こたえて 、かたかな で かく 。ふたり の はなし は いつも ながい|La flor responde enseguida y lo escribe en katakana. Las charlas de los dos siempre son largas",
+      "きょう の よる 、はな は さくぶん を かいている 。とても しずか だ|Esta noche, la flor está escribiendo una redacción. Está muy tranquilo",
+      "そのとき 、だれか が いう 。「はい」|En ese momento, alguien dice: «Sí»",
+      "はな が きく 。「あのう 、なん の こたえ ですか」|La flor pregunta: «Este… ¿a qué responde?»",
+      "こえ が いう 。「わたし は なにも いっていません2」|La voz dice: «Yo no dije nada»",
+      "はな が きく 。「そう ですか 。ほんとう ですか」|La flor pregunta: «¿Ah, sí? ¿De verdad?»",
+      "くらい おく で 、だれか が もういちど いう 。「はい」|En el fondo oscuro, alguien dice una vez más: «Sí»",
+      "どんな しつもん かな|¿Qué pregunta será?"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "またない": {
+   "kj": "待たない",
+   "es": "no espera"
+  },
+  "ききました": {
+   "kj": "聞きました",
+   "es": "preguntó, con cortesía"
+  },
+  "きいていない": {
+   "kj": "聞いていない",
+   "es": "no está preguntando; no preguntó (hasta ahora)"
+  },
+  "かきたくない": {
+   "kj": "書きたくない",
+   "es": "no quiere escribir"
+  },
+  "かいている": {
+   "kj": "書いている",
+   "es": "está escribiendo"
+  },
+  "おしえます": {
+   "kj": "教えます",
+   "es": "enseña, con cortesía"
+  },
+  "こたえた": {
+   "kj": "答えた",
+   "es": "respondió"
+  },
+  "こたえて": {
+   "kj": "答えて",
+   "es": "responde y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "ならっている": {
+   "kj": "習っている",
+   "es": "está aprendiendo"
+  },
+  "さいている": {
+   "kj": "咲いている",
+   "es": "está en flor"
+  },
+  "なくしました": {
+   "kj": "なくしました",
+   "es": "perdió, con cortesía"
+  },
+  "とおいです": {
+   "kj": "遠いです",
+   "es": "lejano, con cortesía"
+  },
+  "している": {
+   "kj": "している",
+   "es": "está haciendo (べんきょう している: está estudiando)"
+  },
+  "いいますか": {
+   "kj": "言いますか",
+   "es": "¿dice?, ¿se dice?, con cortesía"
+  },
+  "いっていません2": {
+   "kj": "言っていません",
+   "es": "no está diciendo; no dijo (hasta ahora), con cortesía"
+  },
+  "わかりますか": {
+   "kj": "分かりますか",
+   "es": "¿se entiende?, ¿lo sabe?, con cortesía"
+  },
+  "きますか": {
+   "kj": "来ますか",
+   "es": "¿viene?, con cortesía"
+  },
+  "たべますか": {
+   "kj": "食べますか",
+   "es": "¿come?, con cortesía"
+  },
+  "さきますか": {
+   "kj": "咲きますか",
+   "es": "¿florece?, con cortesía"
+  },
+  "すんでいますか": {
+   "kj": "住んでいますか",
+   "es": "¿vive?, con cortesía"
+  },
+  "すいています": {
+   "kj": "すいています",
+   "es": "está vacío, con cortesía (おなかが すいています: tiene hambre)"
+  },
+  "かた": {
+   "kj": "方",
+   "es": "persona, con cortesía"
+  },
+  "おくに": {
+   "kj": "お国",
+   "es": "país (el de otro, con cortesía)"
+  },
+  "どなた": {
+   "kj": "どなた",
+   "es": "quién, con cortesía"
+  },
+  "どれ": {
+   "kj": "どれ",
+   "es": "cuál (entre varios)"
+  },
+  "ええ": {
+   "kj": "ええ",
+   "es": "sí (más suave que はい)"
+  },
+  "さあ": {
+   "kj": "さあ",
+   "es": "quién sabe; a ver"
+  },
+  "じゃあ": {
+   "kj": "じゃあ",
+   "es": "entonces (al hablar)"
+  },
+  "という": {
+   "kj": "という",
+   "es": "que se llama, que dice (まどという ことば: la palabra «ventana»)"
+  },
+  "どうも": {
+   "kj": "どうも",
+   "es": "muchísimas (delante de ありがとう); gracias"
+  },
+  "つかって": {
+   "kj": "使って",
+   "es": "usa y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "よんで": {
+   "kj": "読んで",
+   "es": "lee y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "わからない": {
+   "kj": "分からない",
+   "es": "no sé, no entiendo; no se entiende"
+  }
+ },
+ "amplia": [
+  {
+   "w": "くる",
+   "objetos": [],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "とおい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "くに"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "としょかん"
+   ],
+   "sujetos": [
+    "りゅうがくせい"
+   ]
+  },
+  {
+   "w": "しずか",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "としょかん"
+   ]
+  },
+  {
+   "w": "こたえる",
+   "objetos": [
+    "はな"
+   ],
+   "sujetos": [
+    "こえ"
+   ]
+  },
+  {
+   "w": "おしえる",
+   "objetos": [
+    "ことば",
+    "しつもん",
+    "えいご"
+   ],
+   "sujetos": [
+    "こえ",
+    "はな"
+   ]
+  },
+  {
+   "w": "かく",
+   "objetos": [
+    "ひらがな",
+    "しつもん",
+    "さくぶん"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "まつ",
+   "objetos": [
+    "しつもん"
+   ],
+   "sujetos": [
+    "こえ"
+   ]
+  },
+  {
+   "w": "おぼえる",
+   "objetos": [
+    "ことば"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "あつい2",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "としょかん"
+   ]
+  },
+  {
+   "w": "ある",
+   "objetos": [
+    "つくえ",
+    "じしょ",
+    "ノート"
+   ],
+   "sujetos": [
+    "じしょ",
+    "ことば",
+    "しつもん"
+   ]
+  },
+  {
+   "w": "つかう",
+   "objetos": [
+    "じしょ"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "つくる",
+   "objetos": [
+    "しつもん"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "くらい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "としょかん"
+   ]
+  },
+  {
+   "w": "しめる",
+   "objetos": [
+    "まど"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "よぶ",
+   "objetos": [
+    "はな"
+   ],
+   "sujetos": [
+    "こえ"
+   ]
+  },
+  {
+   "w": "あける",
+   "objetos": [
+    "じしょ"
+   ],
+   "sujetos": [
+    "はな"
+   ]
+  },
+  {
+   "w": "きく",
+   "objetos": [
+    "はな"
+   ],
+   "sujetos": [
+    "こえ"
+   ]
+  },
+  {
+   "w": "ながい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "はなし"
+   ]
+  }
+ ]
+}

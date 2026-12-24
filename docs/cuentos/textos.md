@@ -2815,3 +2815,262 @@ Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro
 
 「練習していますから」  
 *«Porque estoy practicando»*
+
+## La voz que contestaba primero
+
+Cuento 12 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+
+**1. Nadie preguntó**
+
+春だ。花は外国から日本の大学へ来る。  
+*Es primavera. La flor viene de un país extranjero a una universidad de Japón*
+
+花は留学生だ。日本語を習っている。  
+*La flor es una estudiante extranjera. Está aprendiendo japonés*
+
+大学には、外国人もいる。  
+*En la universidad también hay extranjeros*
+
+誰かが聞く。「外国の方ですか。こちらへどうぞ」  
+*Alguien pregunta: «¿Es usted extranjera? Pase por aquí»*
+
+花が答える。「いいえ、外国の花です。国は遠いです」  
+*La flor responde: «No, soy una flor extranjera. Mi país está lejos»*
+
+大学の図書館は古い建物だ。夜は誰もいない。  
+*La biblioteca de la universidad es un edificio viejo. De noche no hay nadie*
+
+花は窓のそばで勉強している。  
+*La flor está estudiando al lado de la ventana*
+
+その時、声がする。「図書館です」  
+*En ese momento se oye una voz: «Es la biblioteca»*
+
+花が聞く。「あのう、すみません。ここはどこですか」  
+*La flor pregunta: «Este… disculpe. ¿Qué lugar es este?»*
+
+声は何も言わない。もう答えた。  
+*La voz no dice nada. Ya contestó*
+
+
+**2. ¿Cómo se dice?**
+
+花は窓を見る。でも、言葉が分からない。  
+*La flor mira la ventana. Pero no sabe la palabra*
+
+声が言う。「窓と言います」  
+*La voz dice: «Se dice ventana»*
+
+花はまだ何も聞いていない。  
+*La flor todavía no preguntó nada*
+
+花が聞く。「これは日本語で何と言いますか」  
+*La flor pregunta: «¿Cómo se dice esto en japonés?»*
+
+「窓という言葉ですか」  
+*«¿Es la palabra ventana?»*
+
+声が言う。「ええ、そうです」  
+*La voz dice: «Sí, así es»*
+
+花は言葉をひらがなで書く。国の名前はカタカナで書く。  
+*La flor escribe la palabra en hiragana. El nombre de su país lo escribe en katakana*
+
+声がまた言う。「花です」  
+*La voz vuelve a decir: «Es una flor»*
+
+花が聞く。「私は日本語で何ですか」  
+*La flor pregunta: «¿Qué soy yo en japonés?»*
+
+花は、花という漢字を習う。  
+*La flor aprende el kanji «flor»*
+
+
+**3. La respuesta de más**
+
+夜、学生はみんな帰る。外国人もみんな帰る。  
+*De noche todos los estudiantes se van a casa. Los extranjeros también se van todos*
+
+声は答えるが、質問を待たない。  
+*La voz responde, pero no espera la pregunta*
+
+花は「いつ、どう、どんな、なぜ」という言葉を習う。  
+*La flor aprende las palabras «cuándo, cómo, qué clase de, por qué»*
+
+声が言う。「とても暑いです」  
+*La voz dice: «Hace mucho calor»*
+
+花が聞く。「日本の夏はどうですか」  
+*La flor pregunta: «¿Qué tal es el verano en Japón?»*
+
+そして、また聞く。「失礼ですが、どなたですか。なぜ私の質問が分かりますか」  
+*Y vuelve a preguntar: «Disculpe, pero ¿quién es usted? ¿Por qué sabe mis preguntas?»*
+
+声は何も言わない。  
+*La voz no dice nada*
+
+それから、ゆっくり言う。「今日の夜です」  
+*Después dice despacio: «Es esta noche»*
+
+花は、その質問が分からない。  
+*La flor no sabe cuál es esa pregunta*
+
+
+**4. Cuatro respuestas**
+
+夜、花は長い文章を読んで、作文を書いている。  
+*De noche, la flor lee un texto largo y se pone a escribir una redacción*
+
+声が言う。「図書館です」  
+*La voz dice: «Es la biblioteca»*
+
+花が言う。「ええ、もう聞きました」  
+*La flor dice: «Sí, ya lo pregunté»*
+
+声が言う。「いいえ、ほかの質問の答えです」  
+*La voz dice: «No, es la respuesta a otra pregunta»*
+
+「お腹がすいていますから」  
+*«Porque tiene hambre»*
+
+花が聞く。「誰のお腹ですか」  
+*La flor pregunta: «¿El estómago de quién?»*
+
+声が言う。「さあ」  
+*La voz dice: «Quién sabe»*
+
+そして、もう一度言う。「花です」  
+*Y dice una vez más: «Es una flor»*
+
+花は答えをノートに書く。四つある。  
+*La flor escribe las respuestas en el cuaderno. Hay cuatro*
+
+でも、質問は一つもない。  
+*Pero no hay ni una pregunta*
+
+
+**5. Las preguntas**
+
+花は辞書を使って、質問を作る。  
+*La flor usa el diccionario y arma preguntas*
+
+ノートに書く。「いつ来ますか。今日の夜です」  
+*Escribe en el cuaderno: «¿Cuándo viene? Esta noche»*
+
+「どこに来ますか。図書館です」  
+*«¿Adónde viene? A la biblioteca»*
+
+「なぜ来ますか。お腹がすいていますから」  
+*«¿Por qué viene? Porque tiene hambre»*
+
+花は答えの意味が分かる。もう書きたくない。  
+*La flor entiende el significado de las respuestas. Ya no quiere escribir*
+
+でも、答えがまだ一つある。「花です」  
+*Pero todavía hay una respuesta: «Es una flor»*
+
+花はゆっくり書く。「何を食べますか」  
+*La flor escribe despacio: «¿Qué come?»*
+
+その時、遠くで大きい音がする。  
+*En ese momento, a lo lejos se oye un ruido grande*
+
+
+**6. Otra pregunta**
+
+音はまっすぐ図書館へ来る。  
+*El ruido viene derecho hacia la biblioteca*
+
+ドアの前で、音が止まる。  
+*Delante de la puerta, el ruido se para*
+
+声が言う。「花です」  
+*La voz dice: «Es una flor»*
+
+花はノートを見る。  
+*La flor mira el cuaderno*
+
+答えは一つだが、質問は一つじゃない。  
+*La respuesta es una, pero la pregunta no es una sola*
+
+花はすぐほかの質問を作る。  
+*La flor arma enseguida otra pregunta*
+
+· 花が聞く。「ここで、何が一番きれいですか」  
+*La flor pregunta: «¿Qué es lo más bonito de aquí?»*
+
+· 花が聞く。「春に、何が咲きますか」  
+*La flor pregunta: «¿Qué florece en primavera?»*
+
+声がもう一度言う。「花です」  
+*La voz dice una vez más: «Es una flor»*
+
+音はゆっくり遠くなる。図書館はまた静かだ。  
+*El ruido se aleja despacio. La biblioteca está tranquila otra vez*
+
+
+**7. Lo que perdió la voz**
+
+朝、声が言う。「辞書の中です」  
+*A la mañana la voz dice: «Adentro del diccionario»*
+
+花が聞く。「あのう、失礼ですが、どこに住んでいますか」  
+*La flor pregunta: «Este… disculpe, pero ¿dónde vive?»*
+
+花は辞書を開ける。「質問の言葉はどれですか」  
+*La flor abre el diccionario: «¿Cuáles son las palabras para preguntar?»*
+
+声が言う。「答えはありますが、質問がありません」  
+*La voz dice: «Hay respuestas, pero no hay preguntas»*
+
+「昔、全部なくしました」  
+*«Hace mucho las perdí todas»*
+
+花が言う。「本当ですか。じゃあ、私が教えます」  
+*La flor dice: «¿De verdad? Entonces le enseño yo»*
+
+花は「いつ、なぜ、どんな」という言葉を教える。  
+*La flor le enseña las palabras «cuándo, por qué, qué clase de»*
+
+声が初めて聞く。「お国は、どんな国ですか」  
+*La voz pregunta por primera vez: «¿Cómo es su país?»*
+
+花が答える。「遠いですが、きれいな所です」  
+*La flor responde: «Está lejos, pero es un lugar bonito»*
+
+声が言う。「どうもありがとうございます」  
+*La voz dice: «Muchísimas gracias»*
+
+
+**8. Sí**
+
+夏だ。花はまだ咲いている。もう長い文章も読む。  
+*Es verano. La flor todavía está en flor. Ya lee también textos largos*
+
+毎晩、声が聞く。「これは英語で何と言いますか」  
+*Todas las noches la voz pregunta: «¿Cómo se dice esto en inglés?»*
+
+花はすぐ答えて、カタカナで書く。二人の話はいつも長い。  
+*La flor responde enseguida y lo escribe en katakana. Las charlas de los dos siempre son largas*
+
+今日の夜、花は作文を書いている。とても静かだ。  
+*Esta noche, la flor está escribiendo una redacción. Está muy tranquilo*
+
+その時、誰かが言う。「はい」  
+*En ese momento, alguien dice: «Sí»*
+
+花が聞く。「あのう、何の答えですか」  
+*La flor pregunta: «Este… ¿a qué responde?»*
+
+声が言う。「私は何も言っていません」  
+*La voz dice: «Yo no dije nada»*
+
+花が聞く。「そうですか。本当ですか」  
+*La flor pregunta: «¿Ah, sí? ¿De verdad?»*
+
+暗い奥で、誰かがもう一度言う。「はい」  
+*En el fondo oscuro, alguien dice una vez más: «Sí»*
+
+どんな質問かな。  
+*¿Qué pregunta será?*

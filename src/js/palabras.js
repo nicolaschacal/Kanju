@@ -11,7 +11,8 @@ const GOD=['いく','のむ','つくる','ふる','のぼる'];
 VERB.push('ゆれる');VS.ゆれる={st:'ゆれ',ka:'ゆれ',tail:'',c:'#8E4A12'};CJ.ゆれる=['se sacude','se sacudió','sacudirse'];GE.ゆれる='sacudiéndose';
 VS.いる.e[20]='て';VERB.push('おちる');VS.おちる={st:'おち',ka:'落ち',tail:'',c:'#5B6B7A'};CJ.おちる=['se cae','se cayó','caerse'];GE.おちる='cayéndose';
 ['たべる','ねる','みる','とける','くる','ゆれる','おちる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
-VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る',,'った',,,,'ります','りません','りました','りませんでした']};
+// «No hay» es ない, entero: no queda nada de あ
+VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る','ない','った','なかった',,,'ります','りません','りました','りませんでした']};
 const AJ={};
 Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sube)return;TAB[w]=q;if(q.c==='l')return;const col=COL[i%COL.length];WD[w]=[q.nm||q.es,col];
   if(q.c==='n'){TIPO[w]=q.tipo;NN.push(w);if(q.tipo==='lugar')PL.push(w);const a=q.art??(q.g==='f'?'la':'el');ES[w]=()=>[`${a} ${q.es}`.trim(),q.g]}

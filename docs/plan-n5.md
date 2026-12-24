@@ -2,7 +2,7 @@
 
 Hecho por una IA con criterio de especialista, no por una persona nativa. Antes de publicar, conviene que lo lea una.
 
-Los once primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
+Los doce primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
 
 ## 1. Qué dice la bibliografía
 
@@ -94,7 +94,7 @@ La lista N5 tiene 756 entradas. Con los ocho primeros quedan cubiertas 237. Van 
 | 9 | La ropa que buscaba a quién ponerse | ている para la ropa puesta; まい, contar cosas planas; ね y よ | clima, ropa, colores | 29 |
 | 10 | El mapa que invitaba | ませんか y ましょう (solo lectura); の + よこ, むこう; 〜に いく (かいものに いく) | ciudad, direcciones | 32 |
 | 11 | El libro que siempre decía por qué | てもいい; ないで ください (solo lectura); から, porque (solo lectura) | clase, útiles, números | 39 |
-| 12 | El eco | los interrogativos; と いう; が, pero | idiomas, países, preguntas | 40 |
+| 12 | La voz que contestaba primero | los interrogativos; と いいます y という; が, pero (todo en la lectura) | idiomas, países, preguntas | 41 |
 | 13 | La semana sin domingo | fechas y días; まえに; てから | calendario, rutina | 40 |
 | 14 | El cuerpo | が いたい; てはいけない; ほうが いい | cuerpo, salud, baño | 40 |
 | 15 | La habitación de más | あく y あける (solo / alguien lo hace); まだ 〜ていない; や, など | casa, objetos de la casa | 40 |

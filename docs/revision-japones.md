@@ -463,6 +463,6 @@ Lo que hay que cuidar:
 
 Aprobado por los tres revisores (IA) después de los cambios. Falta una persona nativa. Lo que ellos marcaron para confirmar con ella: el acento de ふく «soplar» y ふく «ropa», y 上着を三枚.
 
-## Cuentos 10 y 11
+## Cuentos 10 a 12
 
 Aprobados por los tres revisores (IA) después de los cambios. Falta una persona nativa.

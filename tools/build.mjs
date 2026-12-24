@@ -6,7 +6,7 @@ const raiz = fileURLToPath(new URL('..', import.meta.url)), src = raiz + 'src/',
 const css = ['base', 'muro', 'cuento'].map(n => lee(`${src}css/${n}.css`, 'utf8')).join('');
 // El orden importa: todo comparte un mismo ámbito. Las historias van en orden de nombre de archivo.
 const historias = readdirSync(src + 'js/historias').filter(f => f.endsWith('.js')).sort((a, b) => parseInt(a) - parseInt(b)).map(f => 'historias/' + f.slice(0, -3));
-const js = ['arte', 'arte-cielo', 'arte-cuentos', 'arte-tenebroso', 'arte-plato', 'arte-ropa', 'arte-mapa', 'arte-libro', 'nucleo', 'sonido-datos', 'sonido', 'motor', ...historias.slice(0, 1), 'palabras', ...historias.slice(1), 'cuento', 'cuenta'].map(n => lee(`${src}js/${n}.js`, 'utf8')).join('\n');
+const js = ['arte', 'arte-cielo', 'arte-cuentos', 'arte-tenebroso', 'arte-plato', 'arte-ropa', 'arte-mapa', 'arte-libro', 'arte-voz', 'nucleo', 'sonido-datos', 'sonido', 'motor', ...historias.slice(0, 1), 'palabras', ...historias.slice(1), 'cuento', 'cuenta'].map(n => lee(`${src}js/${n}.js`, 'utf8')).join('\n');
 rmSync(sal, { recursive: true, force: true }); mkdirSync(sal, { recursive: true });
 const temp = sal + '_rev.js'; writeFileSync(temp, `{\n${js}\n}`); execFileSync(process.execPath, ['--check', temp]); rmSync(temp);
 const html = lee(src + 'index.html', 'utf8').replace('/*CSS*/', () => css).replace('/*JS*/', () => js);

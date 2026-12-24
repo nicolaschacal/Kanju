@@ -330,7 +330,7 @@ kana,kanji,español,cuento
 こっち,,por aquí (informal),10
 そっち,,por ahí (informal),21
 あっち,,por allá (informal),10
-どっち,,cuál de dos (informal),12
+どっち,,cuál de dos (informal),21
 よこ,横,costado,10
 むこう,向こう,del otro lado,10
 ひがし,東,este,10
@@ -399,13 +399,13 @@ kana,kanji,español,cuento
 なに,何,qué,7
 なん,何,qué (otra lectura),12
 だれ,誰,quién,2
-どなた,,quién (cortés),0
+どなた,,quién (cortés),12
 いつ,,cuándo,12
 なぜ,,por qué,12
 どう,,cómo,12
 どんな,,qué clase de,12
-いかが,,qué tal (cortés),12
-こんな,,"así, como este",12
+いかが,,qué tal (cortés),19
+こんな,,"así, como este",16
 いう,言う,decir,2
 ことば,言葉,palabra,12
 はなし,話,"charla, historia",12
@@ -434,7 +434,7 @@ kana,kanji,español,cuento
 もしもし,,hola (teléfono),19
 あのう,,"este…, disculpe",12
 さあ,,"bueno, a ver",12
-たいへん,大変,"muy, terrible",12
+たいへん,大変,"muy, terrible",19
 ほんとう,本当,verdad,12
 おなじ,同じ,igual,6
 ちがう,違う,ser distinto,5
@@ -601,7 +601,7 @@ kana,kanji,español,cuento
 どうぶつ,動物,animal,16
 さんぽ,散歩,paseo,16
 さんぽする,散歩する,pasear,16
-さく,咲く,florecer,16
+さく,咲く,florecer,12
 せん,千,mil,17
 まん,万,diez mil,17
 デパート,,gran tienda,17
@@ -682,7 +682,7 @@ kana,kanji,español,cuento
 ぼく,僕,yo (masculino),19
 あなた,,tú,19
 けっこん,結婚,matrimonio,19
-すむ,住む,vivir (en un lugar),19
+すむ,住む,vivir (en un lugar),12
 さい,歳,años (edad),19
 はたち,二十歳,veinte años,19
 みなさん,皆さん,todos ustedes,21
@@ -707,7 +707,7 @@ kana,kanji,español,cuento
 けいかん,警官,policía,0
 おす,押す,"empujar, apretar",19
 とる,取る,"tomar, agarrar",19
-なくす,無くす,perder,19
+なくす,無くす,perder,12
 こまる,困る,estar en apuros,19
 たのむ,頼む,pedir,19
 いる,要る,hacer falta,19
@@ -747,7 +747,7 @@ kana,kanji,español,cuento
 では,,"bueno, entonces",11
 それでは,,pues bien,21
 それじゃ,,"bueno, chau",21
-が,,pero (al unir frases),21
+が,,pero (al unir frases),12
 から,,porque,11
 ので,,porque (suave),21
 ながら,,mientras,0
