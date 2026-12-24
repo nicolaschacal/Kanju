@@ -38,7 +38,6 @@ Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igua
 | `PADDLE_API_KEY`, `PADDLE_CLIENT_TOKEN` | Claves de Paddle. Con las de prueba (`_sdbx_`, `test_`) no se cobra de verdad. |
 | `PADDLE_PRICE_ID` | El precio que se vende. Si cambia, el nuevo va primero y el anterior después, separado por coma. |
 | `PADDLE_WEBHOOK_SECRET` | Firma de los avisos. |
-| `REGALO_HASTA` | Opcional, una fecha (`2027-01-31`). Hasta ese día, quien ya iba por el segundo cuento lo recibe gratis al entrar con su cuenta. |
 
 Para encenderlo, en este orden:
 1. `GOOGLE_CLIENT_ID` o `APPLE_CLIENT_ID` puestos: la compra queda en una cuenta.
@@ -46,6 +45,8 @@ Para encenderlo, en este orden:
 3. En Paddle: un producto con su precio (con los impuestos incluidos, así se cobra lo mismo que se ve) y un aviso a `/api/v1/aviso` con `transaction.completed`, `transaction.paid`, `adjustment.created`, `adjustment.updated` y todos los `subscription.*`.
 4. Primero con el Paddle de prueba en una versión aparte, con su propia base. Después, las claves reales.
 5. Fecha nueva en `privacidad.html` y `terminos.html`, y `PAGO=1`.
+
+La cuenta del dueño lleva un pase puesto a mano, para mirar todo con `?todo`: entra una vez con su cuenta y se agrega su fila (`INSERT INTO pases (cuenta_id, origen) VALUES ('<id de su cuenta>', 'regalo')`). Nadie más lo recibe: Kanju arranca de cero.
 
 El repo no puede ser público con el pago encendido: los cuentos están aquí.
 

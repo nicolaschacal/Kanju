@@ -71,6 +71,6 @@ test('una suscripción vale hasta su fecha, se renueva y se cancela al borrar la
   SU.sub_prueba1.status = 'active'; await aviso('subscription.resumed', { id: 'sub_prueba1' }); caido = true; assert.equal((await llama('cuenta', 'DELETE', undefined, t)).st, 502); caido = false; assert.ok(await tiene(t));
   await llama('cuenta', 'DELETE', undefined, t); assert.deepEqual(canceladas, ['sub_prueba1']); assert.equal(await aviso('subscription.canceled', { id: 'sub_prueba1' }), 200); });
 test('sin conexión con Paddle, quien pagó sigue jugando y nadie paga dos veces', async () => { const t = await entra('p3'); caido = true; const r = await llama('pase', 'GET', undefined, t); assert.ok(r.d.pase); assert.equal((await cuentos(t)).st, 200); const u = await entra('p6'); assert.equal((await llama('compra', 'POST', {}, u)).st, 502); assert.equal(await aviso('transaction.completed', { id: 'txn_prueba1' }), 500); caido = false; });
-test('el regalo es para quien ya iba por el segundo cuento, y solo mientras dura', async () => {
-  const v = await entra('p7', P(2, { h: 'fuego', hs: { arbol: { mx: 6 } } })), nuevo = await entra('p8', P(6, { h: 'arbol' })); assert.equal(await tiene(v), null);
-  process.env.REGALO_HASTA = '2999-01-01'; assert.equal((await tiene(v)).origen, 'regalo'); assert.equal(await tiene(nuevo), null); process.env.REGALO_HASTA = '2020-01-01'; assert.equal((await tiene(v)).origen, 'regalo'); assert.equal((await cuentos(v)).st, 200); });
+test('haber jugado antes no abre nada; el pase puesto a mano sí', async () => {
+  const v = await entra('p7', P(2, { h: 'fuego', hs: { arbol: { mx: 6 } } })); assert.equal(await tiene(v), null); assert.equal((await cuentos(v)).st, 402);
+  await db.query("INSERT INTO pases (cuenta_id, origen) SELECT id, 'regalo' FROM cuentas WHERE proveedor_sub = 'p7'"); assert.equal((await tiene(v)).origen, 'regalo'); assert.equal((await cuentos(v)).st, 200); });

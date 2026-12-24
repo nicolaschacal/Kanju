@@ -319,11 +319,11 @@ function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuel
   const cu=caja(pon(e,{x:24,y:yc,w:342,h:112}),CR,24,1);let bo;
   const fila=(y,t,d,der,abajo,c=NO)=>tx(t,20,y,17,{a:'start',c:NO,w:900})+(d?tx(d,20,y+20,cabe([d],14,abajo?26:33),{a:'start',c:GR}):'')+tx(der,322,y,17,{a:'end',c,w:900})+(abajo?tx(abajo,322,y+20,13,{a:'end',c:GR}):'');
   // el precio llega del servidor: mientras tanto no se puede tocar nada que cobre
-  const dibuja_=()=>{if(!sigue())return;const p=PRE.precio,gr=PRE.regalo&&veterano(),k=p&&cadaCuanto(p);
-    cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${fila(30,'Kanju completo',gr?'Ya jugabas antes de que se cobrara':!p?'':k?'Se renueva hasta que canceles':'Un solo pago, sin suscripción',gr?'Gratis':p?plata(p):'',gr||!p?'':p.incluyeImpuestos?(k||''):(k?k+' + impuestos':'más impuestos'))}<path d="M20,68H322" stroke="#EFE3C4" stroke-width="2"/>${fila(95,'Cada cuento nuevo','','Incluido','','#4F7F2F')}</svg>`;
-    const t=PRE.pide?'Un momento…':gr?'Seguir gratis':p?`Desbloquear · ${plata(p)}${k?' '+k:''}`:'Probar de nuevo';bo?.remove();bo=boton(e,t,yb,()=>PRE.pide?0:gr?restaura():p?compra(dibuja_):cargaPrecio().then(dibuja_),{c:NO,f:CR});bo.classList.add('pre');bo.style.opacity=PRE.pide?.55:1;
-    if(!p&&!gr&&!PRE.pide)cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${tx('No pudimos cargar el precio.',171,50,17,{c:NO,w:900})+tx('Revisa tu conexión.',171,74,15,{c:GR})}</svg>`;
-    di(`${hizo}. ${ti.join(' ')}. ${gan.join(' ')} Cada cuento nuevo, incluido. ${gr?'Gratis para ti':p?plata(p)+(k?' '+k:', un solo pago'):''}`)};
+  const dibuja_=()=>{if(!sigue())return;const p=PRE.precio,k=p&&cadaCuanto(p);
+    cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${fila(30,'Kanju completo',!p?'':k?'Se renueva hasta que canceles':'Un solo pago, sin suscripción',p?plata(p):'',!p?'':p.incluyeImpuestos?(k||''):(k?k+' + impuestos':'más impuestos'))}<path d="M20,68H322" stroke="#EFE3C4" stroke-width="2"/>${fila(95,'Cada cuento nuevo','','Incluido','','#4F7F2F')}</svg>`;
+    const t=PRE.pide?'Un momento…':p?`Desbloquear · ${plata(p)}${k?' '+k:''}`:'Probar de nuevo';bo?.remove();bo=boton(e,t,yb,()=>PRE.pide?0:p?compra(dibuja_):cargaPrecio().then(dibuja_),{c:NO,f:CR});bo.classList.add('pre');bo.style.opacity=PRE.pide?.55:1;
+    if(!p&&!PRE.pide)cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${tx('No pudimos cargar el precio.',171,50,17,{c:NO,w:900})+tx('Revisa tu conexión.',171,74,15,{c:GR})}</svg>`;
+    di(`${hizo}. ${ti.join(' ')}. ${gan.join(' ')} Cada cuento nuevo, incluido. ${p?plata(p)+(k?' '+k:', un solo pago'):''}`)};
   [['Términos y devoluciones','/terminos.html',55,172,'end'],['Privacidad','/privacidad.html',247,90,'start']].forEach(([t,u,x,w,a])=>pon(e,{x,y:H-sB-44,w,h:44,btn:t,cls:'pre',fn:()=>open(u,'_blank','noopener')},tx(t,a==='end'?w:0,25,14,{c:GR,a})));pon(e,{x:232,y:H-sB-44,w:10,h:44},tx('·',5,25,14,{c:GR}));
   pon(e,{x:16,y:sT+10,w:112,h:48,btn:'Restaurar mi compra',cls:'pre',fn:()=>{son('toca');restaura()}},tx('Restaurar',8,30,16.500,{a:'start',c:GR}));
   redondo(e,{x:W-66,y:sT+10,d:46,ic:c=>`<path d="M-6,-6L6,6M6,-6L-6,6" fill="none" stroke="${c}" stroke-width="2.900" stroke-linecap="round"/>`,t:'Cerrar',fn:()=>aparece(vuelve,-1)});
