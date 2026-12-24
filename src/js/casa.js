@@ -170,7 +170,7 @@ const panel=(e,m)=>caja(pon(e,{x:14,y:m.lin-13,w:W-28,h:90}),'rgba(255,248,230,.
 async function muro(){const{e,viva}=escena(muro),m=medidas();papelDe(e,AMA);panel(e,m);const t=arbol(e,'cosa',m),h=frase(e,m.lin,['木','が','_ある']);
   let c=letras(e,{x:0,y:m.cap+12,w:W},[['Este es tu muro.',24,{po:1,c:NO}],['Arrastra el sticker, o tócalo.',17,{c:'#4F3E14',i:1.6}]]);let S=[sticker(e,'ある',W/2,m.ban)];entran(S);
   await viva(pegar(S,h));await fuera(c,120);c=letras(e,{x:0,y:m.cap+8,w:W},[['Hay un árbol.',32,{po:1,c:NO}],['«ある» quiere decir «hay».',17,{c:'#4F3E14',i:1.7}]]);
-  await viva(espera(1700));const enc=[sticker(e,'いる',W/2,m.ban)];entran(enc);await viva(espera(300));await fuera(c,140);c=letras(e,{x:0,y:m.cap+34,w:W},[['Ahora pega este encima.',17,{c:'#4F3E14'}]]);
+  await viva(espera(2300));const enc=[sticker(e,'いる',W/2,m.ban)];entran(enc);await viva(espera(300));await fuera(c,140);c=letras(e,{x:0,y:m.cap+34,w:W},[['Ahora pega este encima.',17,{c:'#4F3E14'}]]);
   await viva(pegar(enc,h));await fuera(c,60);await viva(espera(240));await despierta(e,t,h,m);await viva(espera(1900));
   [...e.children].forEach(x=>{if(x!==t)fuera(x,200)});await viva(espera(200));explica({pie:t.o.y+t.o.h,alto:t.o.h*t._.s})}
 // El momento: silencio, un parpadeo solo en la escena, y te mira
@@ -259,8 +259,8 @@ function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(inicio.vista=()=>inicio
   const Q=[],haz=j=>{const n=caja(pon(pista,{x:cx,y:16,w:cw,h:ch}),'none',22,2);n.cara=tapa(n,O[j],{w:cw,h:ch},cerrado(j)||gana&&j===i);return Q[j]=n};
   const SP=cw+30;let pos=foco,vel=0,meta=foco,g=null,corre=0;
   const coloca=()=>{for(let j=Math.max(0,Math.floor(pos)-1);j<=Math.min(N-1,Math.ceil(pos)+1);j++)if(!Q[j])haz(j);Q.forEach((n,j)=>{const x=j-pos,v=Math.abs(x)<1.9;n.style.display=v?'':'none';if(!v)return;const q=Math.max(-1.2,Math.min(1.2,x));n._.dx=x*SP;n._.ry=-q*24;n.style.zIndex=10-Math.round(Math.abs(x)*4);n.style.transform=`perspective(1000px) translateX(${(x*SP).toFixed(2)}px) rotateY(${(-q*24).toFixed(2)}deg)`})};
-  let t0=0;const paso=t=>{if(!e.isConnected){corre=0;return}const dt=Math.min(.032,(t-t0)/1000||.016);t0=t;if(!g?.ya){vel+=((meta-pos)*200-vel*24)*dt;pos+=vel*dt}if(RED()){pos=meta;vel=0}if(!g&&Math.abs(meta-pos)<.0008&&Math.abs(vel)<.004){pos=meta;vel=0;corre=0;coloca();return}coloca();requestAnimationFrame(paso)};
-  const anda=()=>{if(corre)return;corre=1;t0=performance.now();requestAnimationFrame(paso)};
+  let t0=0;const paso=t=>{if(!e.isConnected){corre=0;return}const dt=t0?Math.max(0,Math.min(.032,(t-t0)/1000)):.016;t0=t;if(!g?.ya){vel+=((meta-pos)*200-vel*24)*dt;pos+=vel*dt}if(RED()){pos=meta;vel=0}if(!g&&Math.abs(meta-pos)<.0008&&Math.abs(vel)<.004){pos=meta;vel=0;corre=0;coloca();return}coloca();requestAnimationFrame(paso)};
+  const anda=()=>{if(corre)return;corre=1;t0=0;requestAnimationFrame(paso)};
   const va=j=>{j=Math.max(0,Math.min(N-1,j));if(j!==foco){son('vuela',0,.35);foco=j;textos()}meta=j;anda()};inicio.va=va;
   pista.onpointerdown=v=>{g={x:v.clientX,p:pos,id:v.pointerId,ux:v.clientX,ut:Date.now(),v:0}};
   pista.onpointermove=v=>{if(!g)return;const dx=(v.clientX-g.x)/k;if(!g.ya){if(Math.abs(dx)<8)return;g.ya=1;try{pista.setPointerCapture(g.id)}catch(x){}}const n=Date.now();if(n>g.ut){g.v=.6*g.v+.4*((v.clientX-g.ux)/k)/(n-g.ut);g.ux=v.clientX;g.ut=n}let p=g.p-dx/SP;if(p<0)p*=.3;if(p>N-1)p=N-1+(p-N+1)*.3;pos=p;const c=Math.max(0,Math.min(N-1,Math.round(pos)));if(c!==foco&&Math.abs(pos-c)<.42){foco=c;son('toca',0,.4);textos()}anda()};
