@@ -21,7 +21,7 @@ html{background:var(--sue,#17130F);overscroll-behavior:none}
 #st .n>svg{display:block;width:100%;height:100%;overflow:visible;pointer-events:none}
 #st button{cursor:pointer;touch-action:manipulation}#st button.stm{touch-action:none}
 #st button.n:focus{outline:none}#st button.n:focus-visible{outline:2px solid #FFF8E6;outline-offset:4px;border-radius:14px}
-#st .mudo{pointer-events:none}
+#st .mudo{pointer-events:none}#st .n:not(.mudo){pointer-events:auto}/* un botón se toca aunque su caja no */
 #st.paso{background:none;pointer-events:none}#st.paso .n:not(.mudo){pointer-events:auto}
 #st text{font-family:"Zen Maru Gothic","Hiragino Maru Gothic ProN",sans-serif;font-weight:700}
 #st text.po{font-family:"Potta One","Hiragino Maru Gothic ProN",sans-serif;font-weight:400}
