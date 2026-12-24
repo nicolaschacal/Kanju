@@ -3,7 +3,7 @@
 const CUENTOS={};let CU,NP,PARA,EXAMEN;
 CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',tierra:'#93BE42',kgc:'#C46A00',apag:['#E2B03A','#D3A02C'],
  kg:m=>m>=6?'森':m>=5?'林':'木',
- fig:(f,m)=>{if(m>=6)pone(f,'Y3',0,30,90,50);else if(m>=5)pone(f,'Y2',3,31,82,46);else pone(f,'Y1',4,32,76,46);if(S.aw.includes('ねこ'))pone(f,'CAT',61,29,34,15,4);if(S.aw.includes('あめ')&&m<5)pone(f,'AME',52,68,44,22)},
+ fig:(f,m)=>{if(m>=6)pone(f,'Y3',0,34,88,48);else if(m>=5)pone(f,'Y2',2,34,82,44);else pone(f,'Y1',4,34,76,44);if(S.aw.includes('ねこ'))pone(f,'CAT',62,36,33,15,4);if(S.aw.includes('あめ')&&m<5)pone(f,'AME',52,68,44,22)},
  mini:m=>m>=6?'Y3':m>=5?'Y2':'Y1',
  pw:['き','ねこ','あめ','にわ','はやし','もり'],sk:['#FFE08A','#F59A6C','#8FC0D6','#FFE08A','#CFE38A','#A9D3C0'],
  ar:[[['Y1',12,8,76,80]],[['CAT',13,8,74,72]],[['AME',38,32,58,64],['Y1',2,5,50,56]],[['NIWA',9,8,82,80]],[['Y2',9,6,82,84]],[['Y3',5,6,90,86]]],

@@ -4,7 +4,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
  llega:['¿Ves mi frasco? Vacío. La tinta se hace con hollín, y el hollín, con fuego. Pero esta noche algo ya está ardiendo por ahí. No sé dónde.','Escribe 火. Cuatro trazos. Si grita, es normal. Si se queda callado, apártate.'],
  trazos:['Una chispa.','Otra chispa. No la hiciste tú.','Ya mira para todos lados.',''],
  kg:m=>m>=7?'炎':'火',
- fig:(f,m)=>{if(m>=2)pone(f,'IE',47,38,52,32);pone(f,m>=7?'F2':'F1',m>=7?2:4,31,m>=7?80:72,m>=7?45:43);if(m>=8)pone(f,'CAT',62,29,33,15,4)},
+ fig:(f,m)=>{if(m>=2)pone(f,'IE',47,38,52,32);pone(f,m>=7?'F2':'F1',m>=7?2:4,33,m>=7?80:72,m>=7?45:43);if(m>=8)pone(f,'CAT',64,36,31,14,4)},
  mini:m=>m>=7?'F2':'F1',
  pw:['ひ','いえ','ごはん','おいしい','きのう','もり','ほのお','みんな'],sk:['#FFD27A','#BFD3E8','#FFE08A','#F9BFA0','#CDBFE0','#A9D3C0','#FFC65A','#8E87C2'],
  ar:[[['F1',12,8,76,82]],[['IE',10,8,80,80]],[['F1',2,8,58,64],['GOHAN',56,6,42,42]],[['GOHAN',14,8,72,74]],[['CAT',13,8,74,72]],[['Y3',4,8,74,74],['AME',58,46,42,48]],[['F2',8,6,84,86]],[['IE',30,12,68,76],['F2',2,5,48,54]]],

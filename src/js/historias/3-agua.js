@@ -5,7 +5,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
  trazos:['Una gota.','Dos gotas. Bosteza.','Ya mira la puerta.',''],
  ya:[['Fude','Mi tinta está seca. Anoche el frasco estaba lleno. Lo dejé tapado.'],['Fude','A Mizu ya lo conoces: lo pintaste tú. Llegó, se lo bebieron un poco y se fue. Siempre lo vemos irse.'],['Mizu','Ah. ¿Me buscaban? Qué lástima. Justo me iba.']],
  kg:()=>'水',
- fig:(f,m)=>{if(m>=8)pone(f,'IE',45,38,54,33);else if(m>=6)pone(f,'AME',52,66,44,22);pone(f,'A1',4,31,74,44);if(m>=4)pone(f,'CAT',63,34,32,14,4)},
+ fig:(f,m)=>{if(m>=8)pone(f,'IE',45,38,54,33);else if(m>=6)pone(f,'AME',52,66,44,22);pone(f,'A1',4,31,74,44);if(m>=4)pone(f,'CAT',66,37,30,13,4)},
  mini:()=>'A1',
  pw:['みず','でんしゃ','のぼる','はやく','あつい','あめ','きた','いえ'],sk:['#BFE3EA','#FFE08A','#CFE38A','#CDBFE0','#F9BFA0','#A9C4DC','#A9D3C0','#8E87C2'],
  ar:[[['A1',10,8,80,82]],[['DEN',6,10,88,76]],[['Y1',2,8,64,78],['A1',54,46,42,46]],[['CAT',4,8,62,66],['A1',56,10,42,44]],[['F1',2,8,60,68],['A1',54,34,44,50]],[['AME',42,34,56,60],['A1',2,6,50,54]],[['NIWA',9,8,82,80]],[['IE',30,12,68,76],['A1',1,6,48,52]]],
