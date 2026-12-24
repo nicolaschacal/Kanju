@@ -3,7 +3,7 @@ CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:
  llega:['¿Escuchas esas patas? Quedamos a las seis. Son las siete y media. Es él.','No es mala persona. No es persona. Es un perro, y sale siempre a tiempo: lo que falla es todo lo que pasa después.','Escribe 犬. Es 大, «grande», con un punto arriba. El punto es él, llegando.'],
  trazos:['Un hueso. Se distrajo.','Ya tiene patas. Ya se fue para otro lado.','Volvió. Falta algo.',''],
  kg:()=>'犬',
- fig:(f,m)=>{if(m>=7)pone(f,'IE',45,38,54,33);pone(f,'INU',4,31,70,43);if(m>=5&&m<7)pone(f,'TSUKI',62,66,32,18)},
+ fig:(f,m)=>{pone(f,'INU',6,31,82,43);if(m>=5)pone(f,'TSUKI',64,72,28,16)},
  mini:()=>'INU',
  pw:['いぬ','とけい','あるく','やすむ','まいにち','とまる','ばんごはん','みんな'],sk:['#C5CBE6','#FFE08A','#F9BFA0','#A9D3C0','#CDBFE0','#3F4A86','#FFD27A','#8E87C2'],
  ar:[[['INU',10,8,80,82]],[['INU',4,8,60,70],['KAWA',52,10,46,46]],[['F1',42,8,56,64],['INU',2,8,46,54]],[['Y3',22,8,76,78],['INU',2,6,42,48]],[['EKI',34,10,66,76],['HANA',2,6,38,48]],[['TSUKI',40,30,56,60],['INU',2,6,48,56]],[['GOHAN',14,8,72,74]],[['IE',30,12,68,76],['INU',1,6,46,52]]],
