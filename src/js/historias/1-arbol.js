@@ -13,7 +13,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',tierra:'#93BE42',
  pts:[
  {t:'Alguien despierta',
   pr:['木 が ある|Hay un árbol','木 が いる|Hay un árbol, y es alguien','木 は 、いつも ひとり だ|El árbol siempre está solo','木 は ねる|El árbol duerme']},
- {t:'Viene un gato',s:[['ねこ','さかな'],,['たべる','いく']],b:[
+ {t:'Viene un gato',s:[['ねこ','くる','さかな'],,['たべる','いく']],b:[
   {v:'くる',s:'ねこ',dice:['Ki','Un gato. Justo lo que no pedí. …¿Se queda?'],es:'El gato viene',n:0},
   {v:'ある',s:'さかな',dice:['Fude','El pescado va con «ある»: ya es cena. Una silla, una piedra y él, todos «ある». Ninguno te mira.'],es:'Hay un pescado',n:0},
   {v:'たべる',s:'ねこ',o:'さかな',dice:['Fude','Come rápido. Come mirando para atrás.'],es:'El gato se come el pescado',n:1},

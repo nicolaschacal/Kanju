@@ -27,3 +27,6 @@
 - Solo para leer, a propósito: ね, よ, そして, それから, という delante de un nombre, かな, どう y どんな.
 - Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.
+- Fuera de una partida manda `src/js/casa.js`: portada, comienzo, inicio (un recuadro por cuento, con el vecino asomando) y partes. Usa las tapas, los colores y los yokai del juego; no lleva dibujos propios. Sin menú fijo mientras se juega.
+- «Repaso» pide frases de todos los cuentos hasta donde llegó la persona; «Jugar libre», al final de las partes de un cuento, solo con lo suyo. Ninguno mueve el avance (`src/js/repaso.js`).
+- El comienzo termina con la parte 1 hecha y enseña 木, ある, いる y ねる. «くる» llega en el sobre del gato.

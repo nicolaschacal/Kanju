@@ -5,7 +5,7 @@ function pon(h){if(h===S.h)return;S.hs[S.h]={p:S.p,b:S.b,fb:S.fb,mx:S.mx,vi:S.vi
 const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat());
 // Lo que se lee en una parte, según lo que elegiste
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
-const parte=()=>CU.pts[S.p],enHilo=()=>S.p<NP&&(S.p>0||!!CU.muro);
+const parte=()=>CU.pts[S.p],enHilo=()=>!LIBRE&&S.p<NP&&(S.p>0||!!CU.muro);
 const EXT={ひとり:'solo',だ:'es, está',でも:'pero',もう:'ya',じゃない:'no es, no está',こない:'no viene',ちいさくない:'no es pequeño',そして:'y entonces',きのう:'ayer',みんな:'todos',また:'otra vez',よる:'de noche',あさ:'a la mañana',いつも:'siempre',そこ:'ahí',まだ:'todavía',おひさま:'el sol, con cariño',あります:'hay, con cortesía',じゃないです:'no es, no está, con cortesía'};
 Object.values(PAL).flat().forEach(q=>{if(q.c==='l')EXT[q.w]=q.es});Object.entries(FOR).forEach(([w,q])=>{if(!EXT[w]&&(!TAB[w]||TAB[w].c==='l'))EXT[w]=q.es});
 const indef={火:'un fuego',ほのお:'una llama',木:'un árbol',ねこ:'un gato',さかな:'un pescado',みず:'agua',あめ:'lluvia',ゆき:'nieve',ごはん:'comida',いえ:'una casa',にわ:'un jardín',でんしゃ:'un tren',はやし:'una arboleda',もり:'un bosque',やま:'una montaña',つき:'una luna',ひ:'un sol',あかり:'una luz'};
@@ -22,17 +22,16 @@ async function finParte(){busy=1;const p=S.p;S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S
   const L=()=>lector([p],()=>S.p===p+1&&p+1<NP?carta(p+1):p+1>=NP?lector([...CU.pts.keys()],inicio,{fin:1}):inicio(),{fin:1});PARA[p].length&&!S.vi.includes('L'+p)?openPack(PARA[p],()=>{S.vi.push('L'+p);save();L()}):L()}
 function carta(p){const id=scr('',`<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 24px"><p style="margin:0;font-weight:900">Parte ${p+1}</p><h1 class="po pop" style="margin:0;font-size:46px;line-height:1.12;font-weight:400">${CU.pts[p].t}</h1></div>`,'');color(KJ[S.k].bg,KJ[S.k].fg);
   btn(foot,'Empezar',()=>home(p===1&&!nPh()));if(S.nv===2||!p)btn(foot,'Saltar al cuento',saltar,'go cl');const v=btn(foot,'Ahora no',inicio,'link');v.style.color='inherit'}
-function jugar(p=S.p){if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();p===0&&!CU.muro?story():S.b||S.fb?home():carta(p)}
+function jugar(p=S.p){LIBRE='';CASA.juego();if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();p===0&&!CU.muro?CASA.comienzo():S.b||S.fb?home():carta(p)}
 // Un yokai que llega con su propia historia: primero lo escribes
-async function despierta(){const k=S.k,d=KJ[k];TALE=1;color('#17130F','#FFF8E6');const id=scr('',scene());world(k);const a=$('act');a.classList.add('w0');$('kj').style.opacity=0;
+async function despierta(){LIBRE='';CASA.juego();const k=S.k,d=KJ[k];TALE=1;color('#17130F','#FFF8E6');const id=scr('',scene());world(k);const a=$('act');a.classList.add('w0');$('kj').style.opacity=0;
   const kj=me().k;await dice('Fude',CU.llega||['¿Ves mi frasco? Vacío. Con el bosque se me fue toda la tinta.','La tinta se hace con hollín. Y el hollín, con fuego. Así que… respira hondo.',`Escribe ${k}. Cuatro trazos. Si grita, es normal.`]);if(id!==run)return;$('kj').style.opacity='';color(d.bg,d.fg);
   const pinta=n=>{a.classList.remove('w'+(n-1));if(n<4)a.classList.add('w'+n);$('kj').classList.remove('pop');void $('kj').offsetWidth;$('kj').classList.add('pop')},N=nst(kj);let q=0;
   if(kj.length>1)await wrall(kj,i=>{const n=i>=N?4:Math.floor(i*4/N);while(q<n){pinta(++q);if(CU.trazos[q-1])$('es').textContent=CU.trazos[q-1]}});else await write(kj,3,pinta,CU.trazos||['Una chispa.','Dos chispas. Ya se queja.','Tápate los oídos.','']);if(id!==run)return;
   [S.w,S.aw].forEach(L=>L.includes(k)||L.push(k));save();jin(523,659,784,1047);fx('hap',900);hop();speak(k);pf(d.r);await talk(d.n,[d.hi],a,d.v);if(id===run)carta(0)}
 // Si su protagonista ya estaba pintado, no se vuelve a escribir: solo se saludan
-async function saluda(){const d=KJ[S.k],id=scr('',wallScene(),'');color(d.bg,d.fg);mundo();S.vi.push('hola');save();for(const [q,t] of CU.ya){await dice(q,t);if(id!==run)return}carta(0)}
-const entra=h=>{pon(h);if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();S.aw.includes(S.k)||S.h==='arbol'?inicio():despierta()};
-function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.p=p;S.b=0;S.fb=0;save();jugar(p)}
+async function saluda(){LIBRE='';CASA.juego();const d=KJ[S.k],id=scr('',wallScene(),'');color(d.bg,d.fg);mundo();S.vi.push('hola');save();for(const [q,t] of CU.ya){await dice(q,t);if(id!==run)return}carta(0)}
+function repetir(p){if(S.h==='arbol'&&!p)return CASA.comienzo();if(S.p===S.mx)S.bk=[S.b,S.fb];S.p=p;S.b=0;S.fb=0;save();jugar(p)}
 
 // Fusión: un sticker encima de otro, sin pegamento
 function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)return awake(falta1);const [x,y,r]=b.fus,R=KIN[r],id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',`<div id="fz"></div>`,`<p class="ped">${b.pide}</p><div id="zona"><i class="a"></i><i class="b"></i></div><p id="es">${b.tx}</p>`);top_.firstChild.onclick=inicio;puntos();
@@ -41,7 +40,7 @@ function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)retur
   const une=async()=>{if(ok)return;ok=1;A.style.translate='50% 0';B.style.translate='-50% 0';son('vuela');await wait(330);if(id!==run)return;pegar();Z.classList.add('une');await wait(420);if(id!==run)return;mount($('fz'),R[1],16);$('fz').className='pop';jin(523,659,784,1047,1175);speak(R[2]);
     foot.innerHTML=`<div class="fr3"><b class="po" lang="ja">${R[0]}</b><span lang="ja">${R[2]}</span><strong>${WD[r][0]}</strong><small>${kj1(x)} + ${kj1(y)} = ${R[4]||R[0]}</small></div>`;
     if(!S.w.includes(r))S.w.push(r);if(!S.aw.includes(r))S.aw.push(r);S.u[r]=Math.max(3,S.u[r]||0);save();
-    btn(foot,'Seguir',async()=>{await avanza(b);})};
+    btn(foot,'Seguir',async()=>{if(ok>1)return;ok=2;await avanza(b);})};
   [A,B].forEach(e=>{e.onpointerdown=v=>{if(ok)return;g=e;dx=v.clientX;dy=v.clientY;e.style.zIndex=3;try{e.setPointerCapture(v.pointerId)}catch(q){}};e.onpointermove=v=>{if(g!==e||ok)return;e.style.transform=`translate(${v.clientX-dx}px,${v.clientY-dy}px) scale(1.08)`};
    e.onpointerup=e.onpointercancel=()=>{if(g!==e||ok)return;g=null;e.style.zIndex='';if(cerca()){e.style.transform='';une()}else{e.style.transform='';son('despega')}}})}
 const kj1=w=>w===S.k?S.k:KIN[w][0];
@@ -61,8 +60,10 @@ const leeK=w=>KJ[w]?.r||w,sigW=w=>EXT[w]||FOR[w]?.es||(w.endsWith('たいです'
 const limpia=w=>w.replace(/[、。「」？]/g,'');
 const vozO=t=>t.split(' ').map(limpia).map(w=>w==='は'?'わ':w==='へ'?'え':leeK(w)).join('');
 function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F');l.classList.add('lee');
-  l.innerHTML=`<header><button class="xx" aria-label="Cerrar">${EQ}</button><b>${o.antes?'Léelo primero':todo?'El cuento entero':'Parte '+(ps[0]+1)}</b><span></span></header><article lang="ja"></article><footer><div class="gl"><p></p></div></footer>`;
+  l.innerHTML=`<header><button class="xx" aria-label="Cerrar">${EQ}</button><b>${o.antes?'Léelo primero':todo?'El cuento entero':'Parte '+(ps[0]+1)}</b><div class="np" role="group" aria-label="Fondo"><button>Noche</button><button>Papel</button></div></header><article lang="ja"></article><footer><div class="gl"><p></p></div></footer>`;
   const A=l.querySelector('article'),gl=l.querySelector('.gl'),F=l.querySelector('footer');if(todo)A.insertAdjacentHTML('beforeend',`<h1 class="po" lang="es">${CU.t}</h1>`);let act=null;
+  // de noche o en papel: queda guardado con los demás ajustes. Quien no eligió, en papel
+  const NPB=[...l.querySelectorAll('.np button')],fondo=()=>{const n=!!S.off.pap;l.classList.toggle('noche',n);l.style.background=n?'#17130F':'#FFF1CF';l.style.color=n?'#FFF8E6':'#17130F';NPB.forEach((b,i)=>b.setAttribute('aria-pressed',i?!n:n))};NPB.forEach((b,i)=>b.onclick=()=>{S.off.pap=i?0:1;save();son('toca');fondo()});fondo();
   const nue=o.antes?[]:ps.length===1?PARA[ps[0]]:[];
   if(nue.length)A.insertAdjacentHTML('beforeend',`<div class="nue" lang="es">${nue.map(w=>`<span><b class="po" lang="ja">${w}</b>${S.nv===0?roma(w)+' · ':''}${EXT[w]}</span>`).join('')}</div>`);
   ps.forEach(p=>{const P=document.createElement('p');prs(p).forEach(q=>{const [t,es_]=q.split('|'),s=document.createElement('span');s.className='or';let u=null;t.split(' ').forEach(w=>{const c=w[0]==='、'||w[0]==='。'?w[0]:'',v=limpia(w),b=document.createElement('button');if(c&&u)u.append(c);if(!u||!G[v]&&v!=='だ'){u=document.createElement('span');u.className='jt';s.append(u)}b.textContent=(w.includes('「')?'「':'')+escr(v,o.antes)+(w.match(/[？」]+$/)?.[0]||'');if(nue.includes(v))b.className='nv';b.onclick=()=>toca1(v,b,s,t,es_);u.append(b)});if(t.startsWith('「'))s.classList.add('dial');if(!/[？」]$/.test(t))u.append('。');P.append(s);if(t.endsWith('」')&&!t.startsWith('「'))P.append(document.createElement('br'))});A.append(P)});
@@ -72,31 +73,19 @@ function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F')
   const oir=async()=>{const id=run;for(const s of A.querySelectorAll('.or')){if(!l.isConnected||id!==run)return;s.classList.add('on');const t=[...s.querySelectorAll('button')].map(b=>b.k).join('');speak(t);await wait(700+t.length*230);s.classList.remove('on')}};
   A.querySelectorAll('.or').forEach((s,i)=>{const all=ps.flatMap(prs);[...s.querySelectorAll('button')].forEach((b,j)=>b.k=vozO(all[i].split('|')[0].split(' ')[j]))});
   const r=document.createElement('div');r.className='row';F.append(r);const e=document.createElement('button');e.className='ear';e.setAttribute('aria-label','Escuchar todo');e.innerHTML=EAR;e.onclick=oir;r.append(e);
-  const fin=()=>{try{speechSynthesis.cancel()}catch(x){}l.remove();luego?.()};l.querySelector('.xx').onclick=o.antes?()=>{l.remove();o.no()}:fin;const g=btn(r,o.antes?'Lo entendí':luego===null?'Listo':'Seguir',fin);g.style.flex='1';if(o.antes)btn(F,'Me perdí. Quiero jugarlo',()=>{l.remove();o.no()},'link').style.color='inherit';return l}
+  const fin=()=>{try{speechSynthesis.cancel()}catch(x){}l.remove();luego?.()};l.querySelector('.xx').onclick=o.antes?()=>{l.remove();o.no()}:fin;const g=btn(r,o.antes?'Lo entendí':o.sig||(luego===null?'Listo':'Seguir'),fin);g.style.flex='1';if(o.antes)btn(F,'Me perdí. Quiero jugarlo',()=>{l.remove();o.no()},'link').style.color='inherit';return l}
 
 // ================= Pantallas =================
 const EQ='<svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 5L21 21M21 5L5 21"/></svg>';
 const LIB='<svg width="28" height="28" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 6.500C10 4.400 6.500 4 3 4.600V20.400c3.500-.6 7-.2 10 1.900 3-2.100 6.500-2.500 10-1.900V4.600C19.500 4 16 4.400 13 6.500ZM13 6.500V22"/></svg>';
 const CUA='<svg width="22" height="22" viewBox="0 0 22 22" fill="currentColor" aria-hidden="true"><rect x="1" y="1" width="8.500" height="8.500" rx="2.500"/><rect x="12.500" y="1" width="8.500" height="8.500" rx="2.500"/><rect x="1" y="12.500" width="8.500" height="8.500" rx="2.500"/><rect x="12.500" y="12.500" width="8.500" height="8.500" rx="2.500"/></svg>';
-function pan(bg,fg){const e=document.createElement('div');e.className='pan';e.style.background=bg;e.style.color=fg;document.body.append(e);return e}
-const pone=(e,a,l,b,w,h,r=0,c='')=>{const i=document.createElement('i');i.className=c;i.style.cssText=`left:${l}%;bottom:${b}%;width:${w}%;height:${h}%;transform:rotate(${r}deg)`;e.append(i);mount(i,a,BRD[a]||17);return i};
-const cierra=e=>{e.querySelectorAll('.xx').forEach(x=>x.onclick=()=>e.remove())};
-function inicio(){finPrueba();FOCO='';if(!S.k)return title();if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;save()}const d=KJ[S.k],fin=S.mx>=NP,sg=fin&&!TODO&&ORDEN.find(h=>h!==S.h&&!lista(h));scr();color(d.bg,d.fg);const e=pan(d.bg,d.fg);e.classList.add('ini');
-  e.innerHTML=`<div class="fig"><b class="kg po" lang="ja" style="color:${CU.kgc}">${CU.kg(S.mx)}</b><div class="col" style="background:${CU.tierra}"></div></div><header><button class="his">${CUA}Historias</button><button class="av" aria-label="Tu perfil y ajustes"></button></header><footer><h1 class="po">${CU.t}</h1><button class="pr2">${fin?'Cuento completo':`${S.mx} de ${NP} partes`}<svg width="14" height="14" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="4.500" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L18 13L9 22"/></svg></button><div class="row"><button class="go">${fin?(sg?'Siguiente historia':TODO?'Jugar desde el principio':'Leer el cuento'):S.mx||S.b?'Seguir':'Empezar'}</button><button class="lib" aria-label="Diario">${LIB}</button></div>${fin?`<div class="dos">${sg||TODO?'<button class="link lx">Leer el cuento</button>':''}<button class="link">Jugar libre</button></div>`:S.nv===2?'<button class="link">Saltar al cuento</button>':''}</footer>`;
-  CU.fig(e.querySelector('.fig'),S.mx);
-  const q=s=>e.querySelector(s);cara(q('.av'));q('.his').onclick=estante;q('.av').onclick=usuario;q('.pr2').onclick=partes;q('.lib').onclick=()=>diario();q('.go').onclick=()=>{jin(523,784);fin?sg?entra(sg):TODO?desdeCero():lector([...CU.pts.keys()],null):jugar()};if(q('.lx'))q('.lx').onclick=()=>lector([...CU.pts.keys()],null);const j=q('footer .link:not(.lx)');if(j)j.onclick=()=>fin?home():saltar()}
+function pan(bg,fg){const e=document.createElement('div');e.className='pan';e.style.background=bg;e.style.color=fg;JU.append(e);return e}
+const pone=(e,a,l,b,w,h,r=0,c='')=>{const i=document.createElement('i');i.className=c;i.tapa=[a,l,b,w,h,r];i.style.cssText=`left:${l}%;bottom:${b}%;width:${w}%;height:${h}%;transform:rotate(${r}deg)`;e.append(i);mount(i,a,BRD[a]||17);return i};
+const cierra=e=>{e.querySelectorAll('.xx').forEach(x=>x.onclick=()=>{e.remove();if(!JU.querySelector('.pan')&&!top_.innerHTML&&!stage.innerHTML)inicio()})};
+// Salir de cualquier pantalla del juego: vuelve a donde estabas
+function inicio(){finPrueba();FOCO='';if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;save()}CASA.salir()}
 const cara=h=>{const i=document.createElement('i');h.append(i);mount(i,KJ[S.k]?.a||'FU',0)};
-function partes(){const d=KJ[S.k],e=pan(d.bg,d.fg);e.innerHTML=`<header><button class="xx" aria-label="Volver">${EQ}</button><h1 class="po">${CU.t}</h1></header><main class="pg2"></main>`;cierra(e);const g=e.lastChild;
-  const {ar:AR,pw:PW,sk:SK,tierra,apag}=CU;
-  CU.pts.forEach((p,i)=>{const ok=i<S.mx,ac=i===S.mx,b=document.createElement('button');b.innerHTML=`<div class="c" style="background:${ok?SK[i]:apag[0]}"><u style="background:${ok?tierra:apag[1]}"></u></div><b>${p.t}</b>${ac?'<small>Sigue aquí</small>':''}`;if(!ok)b.className='nop'+(ac?' hoy':'');g.append(b);if(ok)AR[i].forEach(q=>pone(b.firstChild,...q));else b.firstChild.insertAdjacentHTML('beforeend',`<em class="po" lang="ja">${PW[i]}</em>`);
-    b.onclick=()=>{if(ok)hoja(p.t,[['Leer su párrafo',()=>lector([i],null)],['Volver a jugarla',()=>repetir(i)]]);else if(ac)jugar();else{again(b,'shk',500);son('mal')}}})}
-function hoja(t,L){const s=document.createElement('div');s.className='hoja';s.innerHTML='<div><h2></h2></div>';s.querySelector('h2').textContent=t;const c=s.firstChild;L.forEach(([n,f],i)=>btn(c,n,()=>{s.remove();f()},i?'go cl':'go'));btn(c,'Cerrar',()=>s.remove(),'link');s.onclick=e=>{if(e.target===s)s.remove()};document.body.append(s);return s}
-function estante(){const e=pan('#FFF1CF','#17130F');e.innerHTML=`<header><h1 class="po">Historias</h1><button class="xx" aria-label="Cerrar">${EQ}</button></header><main class="est"></main>`;cierra(e);const M=e.lastChild,G2=t=>{M.insertAdjacentHTML('beforeend',`<h2>${t}</h2><div class="hg"></div>`);return M.lastChild};
-  const c=(g,k,bg,t,s,f,...x)=>{const d=document.createElement('button');d.className=k==='big'?k:'';d.style.background=bg;d.innerHTML=`<p class="po">${t}${s?`<small>${s}</small>`:''}</p>`;g.append(d);x.forEach(q=>q.length?typeof q==='string'?d.insertAdjacentHTML('beforeend',`<em class="po" lang="ja">${q}</em>`):pone(d,...q,0,k==='una'?'una':''):0);d.onclick=f||(()=>{again(d,'shk',500);son('mal')})};
-  let ut='',ug;const f=h=>{const C=CUENTOS[h],m=prog(h),n=C.pts.length,t=m>=n?'Terminadas':m||h===S.h?'Sigue aquí':'Nueva';if(t!==ut)ug=G2(ut=t);return[ug,'big',KJ[C.k].bg,C.t,m>=n?'Completa':m?`${m} de ${n}`:`${n} partes`,()=>entra(h),[C.mini(m),50,5,46,90]]};
-  const L=ORDEN.filter(abierta);[...L.filter(h=>!lista(h)),...L.filter(lista)].forEach(h=>c(...f(h)));
-  const g=G2('Muy pronto');ORDEN.filter(h=>!abierta(h)).forEach((h,i)=>c(g,'una',CUENTOS[h].una,CUENTOS[h].t,i?'':'La siguiente',0,[CUENTOS[h].mini(0),17,40,66,56]));
-  S.aw.includes('ねこ')?c(g,'una','#A79BB5','El gato que no venía','',0,['CAT',20,40,60,54]):c(g,'','#D8CBE0','El gato que no venía','',0,'ねこ')}
+function hoja(t,L){const s=document.createElement('div');s.className='hoja';s.innerHTML='<div><h2></h2></div>';s.querySelector('h2').textContent=t;const c=s.firstChild;L.forEach(([n,f],i)=>btn(c,n,()=>{s.remove();f()},i?'go cl':'go'));btn(c,'Cerrar',()=>s.remove(),'link');s.onclick=e=>{if(e.target===s)s.remove()};(JU.classList.contains('fuera')?document.body:JU).append(s);return s}
 // ---------- Diario ----------
 const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)).map(q=>q.w);
 const ZK=[['Yokai',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n').filter(w=>KIN[w]),'すき']],['Verbos',['たべる','のむ','ねる','いく','つくる','みる',...deT('v').filter(w=>KIN[w])]]];
@@ -147,8 +136,6 @@ function usuario(){const d=KJ[S.k],e=pan(d.bg,d.fg);const n=S.w.length;
   f('Cuánto japonés sé',()=>hoja('¿Qué ayuda quieres en los stickers?',[['Cómo se lee, en letras nuestras',()=>{S.nv=0;save()}],['Solo el español',()=>{S.nv=1;save()}],['Ninguna. Ya leo frases',()=>{S.nv=2;save()}]]));
   f('Empezar de nuevo',()=>hoja(CT.token?'Se borra todo: yokai, palabras y frases. También lo guardado en tu cuenta.':'Se borra todo: yokai, palabras y frases. No hay copia.',[['Mejor no',()=>{}],['Sí, borrar todo',empiezaDeNuevo]]));
   f('Créditos',()=>{const s=hoja('Créditos',[]);s.querySelector('h2').insertAdjacentHTML('afterend','<p>Trazos de los kanji: KanjiVG, de Ulrich Apel, con licencia CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, licencia OFL.</p>')})}
-// ---------- Cuánto japonés sabes ----------
-function nivel(){return new Promise(r=>{foot.innerHTML='<h2>¿Cuánto japonés sabes?</h2>';foot.style.gap='10px';[['Nada',0],['Leo hiragana',1],['Ya leo algunas frases',2]].forEach(([t,n],i)=>btn(foot,t,()=>{S.nv=n;save();foot.style.gap='';r(n)},'go'+(i?' cl':'')))})}
 // Para saltar hay que mostrar que ya sabes: cinco frases del cuento, sin ayuda. Se permite un error.
 const palabrasCU=()=>[...new Set(CU.pts.flatMap(p=>(p.s||[]).flat()).concat(CU.base))].filter(Boolean);
 function saltar(){const h=hoja('¿Ya sabes todo esto?',[['Hacer la prueba',()=>{PRU={i:0,mal:0,S:JSON.stringify(S)};S.w=[...new Set([...palabrasCU(),...S.w])];S.mx=S.p=NP;S.nv=2;if(CU.pasado)S.fr=Math.max(CU.fila||2,S.fr);if(CU.ex.some(m=>m.une)){S.fr=5;S.te=1}S.ph={};home()}]]);h.querySelector('h2').insertAdjacentHTML('afterend','<p>Fude te pide cinco frases del cuento, sin ayuda. Puedes fallar una. Si te salen, vas directo a leerlo.</p>')}
@@ -161,7 +148,7 @@ function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h
 // Con todo abierto, un cuento se juega entero como si recién llegaras: sabes lo de los anteriores y nada del suyo
 function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>(p.s||[]).flat()).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
   Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:i>2?4:i>1?3:i+1,te:i>4?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;
-  if(!i)return story();carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
+  if(!i)return CASA.comienzo();carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
 if(TODO)abreTodo();carga();
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática

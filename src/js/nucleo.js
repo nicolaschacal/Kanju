@@ -2,7 +2,7 @@
 // Se dibuja dos veces: abajo una copia blanca y engordada que se mueve igual, así cada pieza lleva su borde.
 const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消着被履脱差渡曲探覚答借使習分咲住無働疲')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);
 const NS='http://www.w3.org/2000/svg';
-const cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
+const JU=document.getElementById('juego'),cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
 // lo que un dibujo no puede contar antes de tiempo
 const sinSorpresa=()=>{const p=prog('perro');return p<6||p===6&&!(S.h==='perro'&&S.p===6&&S.b>0)};
 function mount(host,key,border=17,m){if(key==='INU'&&sinSorpresa())key='INU0';const q=key+border;if(!cache[q]){build(lab,key,border);cache[q]=lab.innerHTML;lab.innerHTML=''}const x='_'+(++nu);host.innerHTML=cache[q].replace(/id="(\w+)"/g,(_,a)=>`id="${a+x}"`).replace(/url\((?:&quot;)?#(\w+)(?:&quot;)?\)/g,(_,a)=>`url(#${a+x})`);if(m)vestir(host.firstChild,key,m);return host.firstChild}

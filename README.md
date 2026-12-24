@@ -5,6 +5,7 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 ## Cómo está armado
 - `src/js/historias/`: un archivo por historia (textos, palabras, frases y párrafos). Para sumar una, crea el archivo y agrégala a `ORDEN` en `src/js/cuento.js`.
 - `src/js/motor.js`: el muro, la gramática y la escena. `src/js/cuento.js`: el hilo de las historias, el diario y las pantallas. `src/js/arte.js`: los yokai y los trazos de los kanji.
+- `src/js/casa.js` y `src/css/casa.css`: lo que se ve fuera de una partida: portada, comienzo, inicio con un recuadro por cuento y partes. `src/js/repaso.js`: «Repaso» y «Jugar libre».
 - `src/js/cuenta.js` y `api/`: guardar el avance con Google o Apple (opcional para quien juega).
 - `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
 - `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
