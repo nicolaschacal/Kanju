@@ -1771,3 +1771,267 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 それは誰のかな。  
 *¿De quién será eso?*
+
+## La montaña donde faltaba un plato
+Cuento 8 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+
+**1. Una luz en la montaña**
+
+春の夜、猫と犬は遠い山へ行く。  
+*Una noche de primavera, el gato y el perro van hacia una montaña lejana*
+
+風が吹いている。とても寒い。  
+*El viento está soplando. Hace mucho frío*
+
+犬が言う。「お腹がすいた」  
+*El perro dice: «Tengo hambre»*
+
+遠くに、明かりが一つある。  
+*A lo lejos hay una luz*
+
+それは古い食堂だ。  
+*Eso es un comedor viejo*
+
+ドアに紙がある。猫はそれを読む。  
+*En la puerta hay un papel. El gato lo lee*
+
+「ドアを開けてください。中に入ってください」  
+*«Abran la puerta, por favor. Entren, por favor»*
+
+犬が言う。「すみません。誰かいますか」  
+*El perro dice: «Disculpe. ¿Hay alguien?»*
+
+暗い奥で、誰かが言う。「いらっしゃいませ」  
+*En el fondo oscuro alguien dice: «Bienvenidos»*
+
+奥から、白い皿が来る。  
+*Del fondo viene un plato blanco*
+
+
+**2. Las manos, por favor**
+
+皿は白くて丸い。顔はない。  
+*El plato es blanco y redondo. No tiene cara*
+
+皿が言う。「どうぞ、そこに座ってください」  
+*El plato dice: «Adelante, siéntense ahí, por favor»*
+
+テーブルにも紙がある。「手を洗ってください」  
+*En la mesa también hay un papel: «Lávense las manos, por favor»*
+
+二人は手を洗って、座る。  
+*Los dos se lavan las manos y se sientan*
+
+皿が言う。「手を見せてください」  
+*El plato dice: «Muestren las manos, por favor»*
+
+猫が聞く。「魚はありますか」  
+*El gato pregunta: «¿Hay pescado?»*
+
+皿が言う。「いいえ。魚はもう帰りました」  
+*El plato dice: «No. El pescado ya se fue a su casa»*
+
+皿に目はない。  
+*El plato no tiene ojos*
+
+でも、いつも猫を見ている。  
+*Pero siempre está mirando al gato*
+
+
+**3. Buen provecho**
+
+皿が聞く。「肉は好きですか」  
+*El plato pregunta: «¿Les gusta la carne?»*
+
+猫が言う。「はい、好きです。お願いします」  
+*El gato dice: «Sí, me gusta. Por favor»*
+
+犬が言う。「野菜もお願いします」  
+*El perro dice: «Verdura también, por favor»*
+
+皿は肉と野菜を出す。  
+*El plato sirve carne y verdura*
+
+二人が言う。「いただきます」  
+*Los dos dicen: «Gracias por la comida»*
+
+· 猫は肉を全部食べる。  
+*El gato se come toda la carne*
+
+· 猫は野菜を全部食べる。  
+*El gato se come toda la verdura*
+
+お茶は熱くて、とても甘い。  
+*El té está caliente y es muy dulce*
+
+皿が言う。「塩も入れてください。白くなります」  
+*El plato dice: «Pónganle también sal, por favor. Se pone blanco»*
+
+二人が言う。「ごちそうさまでした」  
+*Los dos dicen: «Gracias, estuvo muy rico»*
+
+
+**4. Nueve**
+
+外は寒い。二人は食堂で寝る。  
+*Afuera hace frío. Los dos duermen en el comedor*
+
+夜、台所で音がする。  
+*De noche se oye un ruido en la cocina*
+
+皿が皿を洗っている。  
+*El plato está lavando los platos*
+
+そして、ゆっくり数える。「一つ、二つ、三つ」  
+*Y cuenta despacio: «Uno, dos, tres»*
+
+「四つ、五つ、六つ、七つ、八つ、九つ」  
+*«Cuatro, cinco, seis, siete, ocho, nueve»*
+
+猫が聞く。「すみません、皿はいくつありますか」  
+*El gato pregunta: «Disculpe, ¿cuántos platos hay?»*
+
+皿が言う。「九つです。昔は十ありました」  
+*El plato dice: «Nueve. Hace mucho había diez»*
+
+猫が聞く。「もう一つはどこですか」  
+*El gato pregunta: «¿Dónde está el otro?»*
+
+皿は何も言わない。  
+*El plato no dice nada*
+
+猫を見て、もう一度数える。  
+*Mira al gato y cuenta una vez más*
+
+
+**5. Coma un poco más**
+
+朝、猫の手はとても白い。  
+*A la mañana, las manos del gato son muy blancas*
+
+犬が言う。「手を見せて。お腹が丸い」  
+*El perro dice: «Muéstrame las manos. Tienes la barriga redonda»*
+
+猫が言う。「大丈夫。たくさん食べた」  
+*El gato dice: «No pasa nada. Comí mucho»*
+
+皿はパンと卵を出す。朝ご飯だ。  
+*El plato sirve pan y huevos. Es el desayuno*
+
+犬はテーブルにナイフを並べる。  
+*El perro pone los cuchillos en la mesa*
+
+皿が言う。「どうぞ、たくさん食べてください」  
+*El plato dice: «Adelante, coman mucho, por favor»*
+
+猫が言う。「もう食べたくない。家へ帰りたい」  
+*El gato dice: «Ya no quiero comer. Quiero volver a casa»*
+
+皿が言う。「はい。でも、このお茶を飲んでください。塩もどうぞ」  
+*El plato dice: «Sí. Pero tome este té, por favor. Sal también, adelante»*
+
+猫はお茶を飲んで、また寝る。  
+*El gato toma el té y se duerme otra vez*
+
+猫のしっぽはとても小さくなった。  
+*La cola del gato se volvió muy pequeña*
+
+
+**6. Mañana son diez**
+
+夜、犬は台所へ行く。皿が並んでいる。  
+*De noche, el perro va hacia la cocina. Los platos están en fila*
+
+犬は数える。「一つ、二つ、三つ、四つ、五つ、六つ、七つ、八つ、九つ」  
+*El perro cuenta: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve»*
+
+この皿にはしっぽがある。  
+*Este plato tiene cola*
+
+あの皿には魚の目がある。  
+*Aquel plato tiene ojos de pescado*
+
+後ろで、誰かが聞く。「いくつありますか」  
+*Atrás alguien pregunta: «¿Cuántos hay?»*
+
+犬が言う。「九つです。十はありません」  
+*El perro dice: «Nueve. Diez no hay»*
+
+皿が言う。「いいえ。明日は十です」  
+*El plato dice: «No. Mañana son diez»*
+
+犬は猫のそばへ走る。  
+*El perro corre hacia donde está el gato*
+
+猫は寝ている。白くて、丸くて、とても冷たい。  
+*El gato está durmiendo. Está blanco, redondo y muy frío*
+
+
+**7. Devuélvanlo, por favor**
+
+犬が言う。「猫、すぐ起きて」  
+*El perro dice: «Gato, despierta ya»*
+
+猫が言う。「帰りたくない。甘いお茶が飲みたい」  
+*El gato dice: «No quiero volver. Quiero tomar té dulce»*
+
+犬は電気を消して、猫を持つ。  
+*El perro apaga la luz y agarra al gato*
+
+そして、食堂から出る。  
+*Y sale del comedor*
+
+· 暗い森を走る。  
+*Corre por el bosque oscuro*
+
+· 暗い山を走る。  
+*Corre por la montaña oscura*
+
+風が吹いて、木がゆれている。  
+*El viento sopla y los árboles se sacuden*
+
+遠くで、誰かが言う。「すみません」  
+*A lo lejos alguien dice: «Disculpen»*
+
+「皿を一つ返してください」  
+*«Devuelvan un plato, por favor»*
+
+犬は止まらない。駅まで走る。  
+*El perro no se para. Corre hasta la estación*
+
+猫が言う。「ごちそうさまでした」  
+*El gato dice: «Gracias, estuvo muy rico»*
+
+
+**8. La mesa de casa**
+
+朝、二人は電車で家に帰る。  
+*A la mañana los dos vuelven a casa en tren*
+
+窓の外は春だ。とても明るい。  
+*Afuera de la ventana es primavera. Está muy claro*
+
+猫はもう白くない。でも、まだ少し丸い。  
+*El gato ya no está blanco. Pero todavía es un poco redondo*
+
+犬が言う。「もうあの食堂へ行きたくない」  
+*El perro dice: «Ya no quiero ir a aquel comedor»*
+
+· 家で、猫は朝ご飯の皿を並べる。  
+*En casa, el gato pone los platos del desayuno*
+
+· 家で、猫は朝ご飯の皿を洗う。  
+*En casa, el gato lava los platos del desayuno*
+
+そして、数える。「一つ、二つ、三つ、四つ」  
+*Y cuenta: «Uno, dos, tres, cuatro»*
+
+犬が言う。「皿は三つだった」  
+*El perro dice: «Los platos eran tres»*
+
+猫は少し待って、言う。「いただきます」  
+*El gato espera un poco y dice: «Gracias por la comida»*
+
+暗い台所で、誰かが言う。「いらっしゃいませ」  
+*En la cocina oscura alguien dice: «Bienvenidos»*

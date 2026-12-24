@@ -279,3 +279,58 @@ P = parte, L = línea del párrafo, M = momento del muro.
 ## Aceptado con duda
 - **Foto, P7 L2, おじいさんは そこに すわりました:** そこ («ahí») es el lugar de quien falta. Se entiende por la P4, donde alguien ocupa la silla vacía. その人の椅子に era más claro, pero その se enseña en el 7.
 - **Agua, P5 L3, たくさんの水に会う:** natural como imagen; es la única vez que sale たくさんの.
+# Revisión: cuento 8, «La montaña donde faltaba un plato» (plato2)
+
+**Veredicto: aprobado con cambios** (11 obligatorios). Los temas son los que tocan ahora. **Reparto 9–20: sirve, con ajustes.**
+P = parte, L = línea del párrafo, M = momento del muro.
+
+## Obligatorios
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 1 | P3 L2 | `ねこ が いう 。「はい 、おねがいします」` | `ねこ が いう 。「はい 、すきです 。おねがいします」｜El gato dice: «Sí, me gusta. Por favor»` | A 好きですか se contesta 好きです. お願いします solo contesta a un ofrecimiento |
+| 2 | P4 L8 | `「ひとつ は どこ ですか」` | `ねこ が きく 。「もうひとつ は どこ ですか」｜El gato pregunta: «¿Dónde está el otro?»` | El que falta es もう一つ; 一つは es «uno de ellos». Ampliar la glosa de もうひとつ (cuento 7): «una cosa más; el otro» |
+| 3 | P6 L2 | `いぬ は かぞえる 。「いつつ 、むっつ 、ななつ 、やっつ 、ここのつ」` | `いぬ は かぞえる 。「ひとつ 、ふたつ 、みっつ 、よっつ 、いつつ 、むっつ 、ななつ 、やっつ 、ここのつ」｜El perro cuenta: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve»` | Empieza a contar por el cinco, sin motivo. Entera se entiende y se practica la serie |
+| 4 | P8 M5 | `v` あたたかい, «Ese plato está tibio» | `{"v":"つめたい","s":"さら","con":"は","md":{"さら":{"a":"その"}},"es":"Ese plato está frío","dice":["Fude","Yo no lo contaría en voz alta."]}`. En `amplia`, cambiar あたたかい por つめたい, con `de` さら | El juego escribe 暖かい, que es del clima; un objeto es 温かい. Frío, además, repite lo que le pasó al gato (P6 L9) |
+| 5 | P1 M5 | sin `ini` | `"ini":["Para preguntar con cortesía basta un «か» al final: だれか いますか, ¿hay alguien?"]` | Este cuento tiene seis preguntas con か y nadie lo explicó en toda la serie. El reparto lo dejaba para el 12 |
+| 6 | P7 M1 → P5 M1 | `ini` «Entre amigos basta con て…» en la P7 | Quitarlo de la P7 y ponerlo en P5 M1: `"ini":["Entre amigos basta con て, sin ください: てを みせて, muéstrame las manos.","Ya lo conocías: まって, espera."]` | 「手を見せて」 sale en la P5: la explicación llegaba dos partes tarde |
+| 7 | P1 M4, `ini`, 3.ª línea | «En el muro, a quien se lo pides va con «は».» | «En el muro, a quien se lo pides va con «は». Al hablar, casi nunca se dice.» | 犬は入ってください, dicho a alguien, suena a contraste («el perro, que entre»). Es una regla del muro, no de la calle |
+| 8 | `trazos` | «El borde. Está frío.» / «Un lado, y el otro. Algo gotea.» / «Una raya adentro…» | `["Un lado. Está frío.","El borde, y el otro lado. Algo gotea.","Una raya adentro. Es una rajadura. ¿Se movió?",""]` | El primer trazo de 皿 es el lado izquierdo; el borde va en el segundo |
+| 9 | Traducciones de P3 L9 y P7 L10 | «Gracias, terminamos» / «Gracias, estuvo muy rico» | Las dos: «Gracias, estuvo muy rico». Glosa: «gracias, estuvo muy rico (al terminar de comer)» | La misma fórmula no puede tener tres traducciones |
+| 10 | P3 L8, traducción | «…Se ponen blancos» | «El plato dice: «Pónganle también sal, por favor. Se pone blanco»» | 白くなります no dice quién. «Blancos» lo cuenta antes de tiempo |
+| 11 | Glosas de みせて y おきて | «…; con ください, por favor hazlo» | みせて: «muestra y…; muéstrame (entre amigos)». おきて: «se despierta y…; despierta (entre amigos)» | En el texto aparecen sin ください |
+
+## Los temas: sí, son los que tocan
+- **てください:** el momento justo. ている (5) y まって / わらって ya dieron la forma. Es lo más útil que falta.
+- **て / くて:** misma pieza, segundo uso. Se leía desde el 2 sin explicación: cierra una deuda.
+- **Contar hasta diez:** continúa el 7, y aquí contar es la trama.
+- Con か (5) son cuatro ideas, pero か es una línea y ya estaba en uso.
+
+## La historia
+Intriga y se entiende. El orden de las pistas funciona: el pescado que «ya se fue a su casa», el plato con cola, «mañana son diez». El cierre con cuatro platos es excelente. 「皿を一つ返してください」 es la mejor línea de la serie.
+
+## Ambigüedad cultural
+- **Contar platos con つ:** la más importante. Un japonés cuenta platos con まい, y Okiku dice 一枚、二枚. 九つ se entiende y vale como voz de cuento, pero todo japonés lo notará. Acepto つ porque まい no se enseñó. Recomiendo adelantar まい al 9 y retomar allí los platos.
+- **Okiku (皿屋敷):** folclore de dominio público. Es la historia de una criada muerta por un plato. El guiño es respetuoso porque no la nombra ni usa el pozo; que siga así.
+- **Kenji Miyazawa («注文の多い料理店»):** murió en 1933 y su obra es de dominio público en Japón. Carteles, lavarse y sal vienen de ahí; que el comensal se vuelva vajilla es propio. Conviene mencionarlo como homenaje si hay créditos.
+- **お皿:** al hablar, casi siempre lleva お. Convendría en la glosa: «plato (al hablar, おさら)».
+- いただきます / ごちそうさまでした: bien usados. El いただきます final, tras una pausa, inquieta sin ofender.
+
+## Aprobado con dudas
+- **猫を持つ (P7 L3):** a un gato se lo 抱く; 持つ es para objetos. Aquí el gato ya es casi un plato y el chiste funciona. Se queda.
+- **二人 para gato y perro:** serían 二匹. Como personajes, 二人 es normal en un cuento.
+- **Quince palabras con dos encuentros:** el 9 debe repetir al menos いいえ, おねがいします, パン y ならべる.
+
+## Reparto 9–20
+**Sensato en el orden de los campos. Cambiaría esto:**
+1. **Son demasiadas palabras.** Del 9 al 20 hay 506, 42 de promedio, y once de los doce cuentos pasan de 40. Con **un cuento 21** quedan en 39. Es la salida que recomiendo; «unos 20» se cumple igual.
+2. **Contar como recuperación lo que ya se leyó con glosa:** だれ, ここ, わかる, しる, ちがう, おなじ, ほんとう. Aliviana el 10 y sobre todo el 12.
+3. **ね y よ, del 12 al 9.** Los diálogos sin ellas suenan cortantes, y la meta es el japonés de la calle.
+4. **か sale del 12** (se explica en el 8). El 12 queda con interrogativos, と いう y が (pero).
+5. **まい, del 17 al 9,** con la ropa.
+6. **ないで ください, del 14 al 11,** junto a てもいい; てはいけない pasa al 14.
+7. **ませんか, del 20 al 10,** con ましょう: son pareja.
+8. **Verbo delante del nombre (かう ひと), del 19 al 16.** Pesa mucho en la lectura del examen y necesita tiempo.
+9. **Falta 〜に いく** (かいに いく, ir a comprar). Es N5 básico: al 10 o al 17.
+10. **ながら** es más bien N4: puede salir. **ちゃいろ** no debería quedar en 0: va con los colores del 9.
+
+**Palabras que suenan igual:** el aviso es correcto; faltan あめ (lluvia / caramelo, 20), つく (llegar / prenderse, 15), ひく (14 / 16) y ご (11 / 12). Hay que resolverlo antes del 9.
