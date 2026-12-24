@@ -83,5 +83,6 @@ const RD={木:'き',火:'ひ',水:'みず',林:'はやし',森:'もり',炎:'ほ
 let TALE=0;/* en las historias el starter siempre va en su primera forma */const me=()=>{const d=KJ[S.k];return !TALE&&S.form===2&&S.sf!==1?{a:d.f2[0],k:d.f2[1],r:d.f2[2],m:d.f2[3]}:{a:d.a,k:d.kk||S.k,r:d.r,m:d.m}};
 // Dos palabras que suenan igual (ふく soplar, ふく ropa) son dos claves: la segunda lleva delante una marca invisible.
 // En los datos se escribe «ふく2»; el conversor pone la marca. No se ve ni se oye.
-const MARCA='\u2060',suena=t=>t.replaceAll(MARCA,'');
-const speak=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+// SEP separa las piezas de una frase para la voz. Tampoco se ve ni se oye.
+const MARCA='\u2060',SEP='\u200b',suena=t=>t.replaceAll(MARCA,'').replaceAll(SEP,'');
+const speakTel=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};

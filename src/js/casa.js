@@ -2,8 +2,8 @@
 // Dos piezas. JUEGO es lo que la casa le pide al juego; CASA es todo lo que se ve fuera de una partida.
 const JUEGO=(()=>{
   // el escenario queda vacío y nada de lo anterior sigue hablando
-  const limpia=()=>{++run;JU.querySelectorAll('.pan,.hoja,.sheet,.lay,.drag,.fly').forEach(e=>e.remove());top_.innerHTML=stage.innerHTML=foot.innerHTML='';try{speechSynthesis.cancel()}catch(e){}};
-  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l};
+  const limpia=()=>{++run;JU.querySelectorAll('.pan,.hoja,.sheet,.lay,.drag,.fly').forEach(e=>e.remove());top_.innerHTML=stage.innerHTML=foot.innerHTML='';vCalla()};
+  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l;if(h)vBaja(S.h)};
   return{limpia,
     // «Seguir» en un cuento: donde quedó. Si su protagonista ya estaba pintado, primero se saludan
     seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();jugar()},
