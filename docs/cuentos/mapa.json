@@ -1,0 +1,1538 @@
+{
+ "palabras": {
+  "mapa": [
+   {
+    "w": "ちず",
+    "kj": "地図",
+    "c": "n",
+    "es": "mapa",
+    "g": "m",
+    "ind": "un mapa",
+    "tipo": "cosa",
+    "sitio": [
+     "みち"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "かいもの",
+    "kj": "買い物",
+    "c": "n",
+    "es": "compras",
+    "g": "f",
+    "ind": "compras",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1,
+    "art": "las"
+   },
+   {
+    "w": "でかける",
+    "kj": "出かける",
+    "c": "v",
+    "grupo": 2,
+    "es": "salir (de casa)",
+    "pres": "sale",
+    "pas": "salió",
+    "ger": "saliendo",
+    "rige": "",
+    "sujetos": [
+     "あに",
+     "はは"
+    ],
+    "objetos": [],
+    "efecto": "mueve",
+    "parte": 1,
+    "est": "salió, está afuera"
+   },
+   {
+    "w": "はし",
+    "kj": "橋",
+    "c": "n",
+    "es": "puente",
+    "g": "m",
+    "ind": "un puente",
+    "tipo": "lugar",
+    "sitio": [
+     "かわ",
+     "まち"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "むこう",
+    "kj": "向こう",
+    "c": "n",
+    "es": "otro lado",
+    "g": "m",
+    "ind": "otro lado",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1,
+    "nm": "el otro lado, más allá"
+   },
+   {
+    "w": "まち",
+    "kj": "町",
+    "c": "n",
+    "es": "ciudad",
+    "g": "f",
+    "ind": "una ciudad",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 2,
+    "nm": "ciudad, barrio"
+   },
+   {
+    "w": "わたる",
+    "kj": "渡る",
+    "c": "v",
+    "grupo": 1,
+    "es": "cruzar",
+    "pres": "cruza",
+    "pas": "cruzó",
+    "ger": "cruzando",
+    "rige": "を",
+    "sujetos": [
+     "あに",
+     "いもうと"
+    ],
+    "objetos": [
+     "はし",
+     "こうさてん"
+    ],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "たてもの",
+    "kj": "建物",
+    "c": "n",
+    "es": "edificio",
+    "g": "m",
+    "ind": "un edificio",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "ちかい",
+    "kj": "近い",
+    "c": "a",
+    "na": 0,
+    "es_m": "cercano",
+    "es_f": "cercana",
+    "ser": "está",
+    "de": [
+     "みせ",
+     "えき"
+    ],
+    "parte": 2,
+    "nm": "cercano, cerca"
+   },
+   {
+    "w": "ぎんこう",
+    "kj": "銀行",
+    "c": "n",
+    "es": "banco",
+    "g": "m",
+    "ind": "un banco",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 2,
+    "nm": "banco (de dinero)"
+   },
+   {
+    "w": "よこ",
+    "kj": "横",
+    "c": "n",
+    "es": "costado",
+    "g": "m",
+    "ind": "un costado",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 2,
+    "nm": "el costado, al lado"
+   },
+   {
+    "w": "ところ",
+    "kj": "所",
+    "c": "l",
+    "es": "lugar",
+    "parte": 2
+   },
+   {
+    "w": "にし",
+    "kj": "西",
+    "c": "l",
+    "es": "oeste",
+    "parte": 2
+   },
+   {
+    "w": "かど",
+    "kj": "角",
+    "c": "n",
+    "es": "esquina",
+    "g": "f",
+    "ind": "una esquina",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "まがる",
+    "kj": "曲がる",
+    "c": "v",
+    "grupo": 1,
+    "es": "doblar",
+    "pres": "dobla",
+    "pas": "dobló",
+    "ger": "doblando",
+    "rige": "を",
+    "sujetos": [
+     "あに",
+     "ちず"
+    ],
+    "objetos": [
+     "かど"
+    ],
+    "efecto": "mueve",
+    "parte": 3
+   },
+   {
+    "w": "まっすぐ",
+    "kj": "",
+    "c": "d",
+    "es": "derecho",
+    "parte": 3
+   },
+   {
+    "w": "こうえん",
+    "kj": "公園",
+    "c": "n",
+    "es": "parque",
+    "g": "m",
+    "ind": "un parque",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "こっち",
+    "kj": "",
+    "c": "l",
+    "es": "por aquí (entre amigos o familia)",
+    "parte": 3
+   },
+   {
+    "w": "あっち",
+    "kj": "",
+    "c": "l",
+    "es": "por allá (entre amigos o familia)",
+    "parte": 3
+   },
+   {
+    "w": "みなみ",
+    "kj": "南",
+    "c": "l",
+    "es": "sur",
+    "parte": 3
+   },
+   {
+    "w": "きた2",
+    "kj": "北",
+    "c": "l",
+    "es": "norte",
+    "parte": 3
+   },
+   {
+    "w": "どの",
+    "kj": "",
+    "c": "l",
+    "es": "qué, cuál; どの…も, todos",
+    "parte": 3
+   },
+   {
+    "w": "あそぶ",
+    "kj": "遊ぶ",
+    "c": "v",
+    "grupo": 1,
+    "es": "jugar",
+    "pres": "juega",
+    "pas": "jugó",
+    "ger": "jugando",
+    "rige": "",
+    "sujetos": [
+     "こ"
+    ],
+    "objetos": [],
+    "efecto": "baila",
+    "parte": 4
+   },
+   {
+    "w": "さがす",
+    "kj": "探す",
+    "c": "v",
+    "grupo": 1,
+    "es": "buscar",
+    "pres": "busca",
+    "pas": "buscó",
+    "ger": "buscando",
+    "rige": "を",
+    "sujetos": [
+     "あに",
+     "おまわりさん"
+    ],
+    "objetos": [
+     "みせ",
+     "いえ"
+    ],
+    "efecto": "mira",
+    "parte": 4
+   },
+   {
+    "w": "あそこ",
+    "kj": "",
+    "c": "l",
+    "es": "allá, aquel lugar",
+    "parte": 4
+   },
+   {
+    "w": "こうさてん",
+    "kj": "交差点",
+    "c": "n",
+    "es": "intersección",
+    "g": "f",
+    "ind": "una intersección",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 5,
+    "nm": "intersección, cruce de calles"
+   },
+   {
+    "w": "こうばん",
+    "kj": "交番",
+    "c": "n",
+    "es": "puesto de policía",
+    "g": "m",
+    "ind": "un puesto de policía",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "おまわりさん",
+    "kj": "",
+    "c": "n",
+    "es": "policía",
+    "g": "m",
+    "ind": "un policía",
+    "tipo": "ser",
+    "sitio": [
+     "こうばん"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "ひがし",
+    "kj": "東",
+    "c": "l",
+    "es": "este (donde sale el sol)",
+    "parte": 5
+   },
+   {
+    "w": "どちら",
+    "kj": "",
+    "c": "l",
+    "es": "por dónde; cuál de los dos (con cortesía)",
+    "parte": 5
+   },
+   {
+    "w": "こちら",
+    "kj": "",
+    "c": "l",
+    "es": "por aquí (con cortesía)",
+    "parte": 5
+   },
+   {
+    "w": "としょかん",
+    "kj": "図書館",
+    "c": "n",
+    "es": "biblioteca",
+    "g": "f",
+    "ind": "una biblioteca",
+    "tipo": "lugar",
+    "sitio": [
+     "まち"
+    ],
+    "parte": 6
+   },
+   {
+    "w": "へん",
+    "kj": "辺",
+    "c": "l",
+    "es": "zona",
+    "parte": 6
+   }
+  ]
+ },
+ "cuentos": {
+  "mapa": {
+   "t": "El mapa que invitaba",
+   "k": "ちず",
+   "llega": [
+    "En el suelo hay un papel doblado en ocho. Cuando lo abres, ya está marcado dónde estás. Nadie lo marcó.",
+    "Es un mapa muy educado. Primero pregunta adónde vas. Después pregunta si quieres compañía. Después ya no pregunta.",
+    "Escribe 地図. A la izquierda, la tierra. A la derecha, un marco con algo adentro que quiere salir. Trece trazos. No te salgas del camino."
+   ],
+   "trazos": [
+    "La tierra. Pisa firme.",
+    "Ahora el marco. Fíjate bien por dónde entras.",
+    "Algo se movió adentro del marco. Era una calle.",
+    ""
+   ],
+   "vida": {
+    "ちず": "Lo dibujó un viajero que no volvió. Desde entonces corrige los caminos solo. Nunca reconoció un error: mueve la calle.",
+    "まち": "Es una almeja muy grande que duerme en el fondo de la niebla. Cuando bosteza, le sale una ciudad. Las luces de las ventanas son dientes.",
+    "はし": "Se acostó boca arriba entre dos orillas para que alguien cruzara. Fue hace cuatrocientos años. Pregunta si ya pasaron todos.",
+    "かど": "Una pared que se dobló para ver qué había del otro lado. Había otra pared.",
+    "こうえん": "De día es un columpio. De noche también, y se mueve. El que se columpia tiene sombra. Lo que no tiene es lo demás.",
+    "ぎんこう": "Abre a las nueve y sonríe todo el día. Las monedas suben solas por la alfombra. Para devolverlas tiene que toser, y no le gusta toser.",
+    "こうばん": "Una garita que nunca tuvo a quién cuidar. Se puso la gorra ella sola. Tiene ojos hasta en los brazos, y todos te vieron a ti.",
+    "わたる": "Una barca que cruza sola. Lleva un cucharón colgado y pide que nadie se lo preste al agua.",
+    "まがる": "El espejo de una curva. Avisa quién viene del otro lado. A veces no viene nadie y avisa igual.",
+    "さがす": "Era la lupa de alguien que perdió algo. El dueño se cansó. Ella sigue, de noche, con el farol. Ya no se acuerda qué era, pero lo va a reconocer."
+   },
+   "ex": [
+    {
+     "v": "いく",
+     "s": "はは",
+     "con": "も",
+     "d": "かいもの",
+     "f": 6,
+     "es": "Mi mamá también va de compras, con cortesía"
+    },
+    {
+     "v": "ある",
+     "s": "としょかん",
+     "d": "むこう",
+     "poss": {
+      "むこう": "こうえん"
+     },
+     "f": 6,
+     "es": "La biblioteca está del otro lado del parque, con cortesía"
+    },
+    {
+     "v": "わたる",
+     "s": "いもうと",
+     "o": "こうさてん",
+     "f": 6,
+     "es": "Mi hermanita cruza la intersección, con cortesía"
+    },
+    {
+     "v": "さがす",
+     "s": "おまわりさん",
+     "con": "は",
+     "o": "いえ",
+     "f": 12,
+     "es": "El policía está buscando la casa, con cortesía"
+    },
+    {
+     "v": "ちかい",
+     "s": "えき",
+     "con": "は",
+     "f": 7,
+     "es": "La estación no está cerca, con cortesía"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Un mapa en el suelo",
+     "sobres": {
+      "0": [
+       "かいもの",
+       "でかける"
+      ],
+      "3": [
+       "はし",
+       "むこう"
+      ]
+     },
+     "b": [
+      {
+       "v": "いく",
+       "s": "あに",
+       "d": "かいもの",
+       "f": 6,
+       "ini": [
+        "Con «に いく» dices a qué vas: かいものに いく, ir de compras.",
+        "Con una acción, quita «ます» y pon «に»: かいます, かいに いく, ir a comprar."
+       ],
+       "es": "Mi hermano mayor va de compras, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Tres manzanas. Vamos y volvemos. ¿Qué puede pasar en tres manzanas?"
+       ]
+      },
+      {
+       "v": "でかける",
+       "s": "あに",
+       "f": 6,
+       "es": "Mi hermano mayor sale de casa, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Yo voy adelante. Soy el mayor. Yo sé dónde queda todo."
+       ]
+      },
+      {
+       "v": "ふるい",
+       "s": "ちず",
+       "con": "は",
+       "f": 6,
+       "es": "El mapa es viejo, con cortesía",
+       "dice": [
+        "El mapa",
+        "Antiguo. Se dice antiguo. Buenos días."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "みせ",
+       "con": "は",
+       "d": "むこう",
+       "poss": {
+        "むこう": "はし"
+       },
+       "f": 6,
+       "ini": [
+        "Para decir dónde está algo: primero la referencia, después «の» y la posición. はしの むこう, del otro lado del puente.",
+        "Es lo mismo que hacías con «うえ» y con «そば»."
+       ],
+       "es": "La tienda está del otro lado del puente, con cortesía",
+       "dice": [
+        "El mapa",
+        "Está aquí nomás. Del otro lado. Todo lo bueno está del otro lado."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "あに",
+       "o": "ちず",
+       "f": 12,
+       "ini": [
+        "«ませんか» tiene forma de «no», pero muchas veces invita: いきませんか, ¿no quieren ir?",
+        "Como pregunta, se puede contestar que no. Recuérdalo."
+       ],
+       "es": "Mi hermano mayor está mirando el mapa, con cortesía",
+       "dice": [
+        "El mapa",
+        "¿No quieren que vayamos juntos? Pregunto. Todavía pregunto."
+       ]
+      }
+     ],
+     "pr": [
+      "きょう は いい てんき です|Hoy hace buen tiempo",
+      "あさ 、あに と わたし は かいもの に でかけます|A la mañana, mi hermano mayor y yo salimos de compras",
+      "はは が いいます 。「りんご を みっつ 、おねがい」|Mi mamá dice: «Tres manzanas, por favor»",
+      "ふたり で りんご を かい に いきます|Vamos los dos a comprar manzanas",
+      "みち に 、ふるい ちず が おちています|En el camino hay un mapa viejo tirado",
+      "ちず が いいます 。「すみません 。どこ へ いきますか」|El mapa dice: «Disculpen. ¿Adónde van?»",
+      "あに が いいます 。「みせ へ いきます」|Mi hermano mayor dice: «Vamos a la tienda»",
+      "ちず が いいます 。「みせ は はし の むこう です」|El mapa dice: «La tienda está del otro lado del puente»",
+      "「いっしょに いきませんか」|«¿No quieren ir juntos?»",
+      "あに が いいます 。「いいですね 。おねがいします」|Mi hermano mayor dice: «Qué buena idea. Por favor»"
+     ]
+    },
+    {
+     "t": "Ya no pregunta",
+     "sobres": {
+      "0": [
+       "わたる",
+       "まち",
+       "よこ"
+      ],
+      "2": [
+       "たてもの",
+       "ちかい",
+       "ぎんこう"
+      ]
+     },
+     "b": [
+      {
+       "v": "わたる",
+       "s": "あに",
+       "o": "はし",
+       "f": 6,
+       "ini": [
+        "«ましょう» es «hagámoslo»: わたりましょう, crucemos. Quita «ます» y pon «ましょう».",
+        "Suena amable, y muchas veces no espera respuesta: da por hecho que quieres."
+       ],
+       "es": "Mi hermano mayor cruza el puente, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Nunca había visto este puente. Pero tampoco había mirado."
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "まち",
+       "con": "は",
+       "f": 6,
+       "es": "La ciudad está en silencio, con cortesía",
+       "dice": [
+        "Fude",
+        "Ni un perro. Ni una radio. Alguien barrió hace muy poco."
+       ]
+      },
+      {
+       "v": "おおきい",
+       "s": "たてもの",
+       "con": "は",
+       "f": 6,
+       "es": "El edificio es grande, con cortesía",
+       "dice": [
+        "El mapa",
+        "Precioso, ¿verdad? Lo dibujé esta mañana. Digo: lo hicieron esta mañana."
+       ]
+      },
+      {
+       "v": "ちかい",
+       "s": "みせ",
+       "con": "は",
+       "f": 6,
+       "es": "La tienda está cerca, con cortesía",
+       "dice": [
+        "El mapa",
+        "Muy cerca. Ahora mismo está muy cerca. No pestañeen."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "みせ",
+       "con": "は",
+       "d": "よこ",
+       "poss": {
+        "よこ": "ぎんこう"
+       },
+       "f": 6,
+       "ini": [
+        "«よこ» es el costado de cualquier cosa. «となり», lo vecino: la casa o la silla de al lado."
+       ],
+       "es": "La tienda está al lado del banco, con cortesía",
+       "dice": [
+        "El mapa",
+        "Al lado del banco. De este lado. O del otro. Avancemos."
+       ]
+      }
+     ],
+     "pr": [
+      "ちず が いいます 。「はし を わたりましょう」|El mapa dice: «Crucemos el puente»",
+      "はし の むこう に 、しらない まち が あります|Del otro lado del puente hay una ciudad que no conozco",
+      "たてもの は おおきくて 、ふるいです|Los edificios son grandes y viejos",
+      "とても しずかな ところ です 。だれも いません|Es un lugar muy silencioso. No hay nadie",
+      "あに が ききます 。「みせ は ちかいですか」|Mi hermano mayor pregunta: «¿La tienda está cerca?»",
+      "ちず が いいます 。「はい 、ちかいです 。はし の にし です」|El mapa dice: «Sí, está cerca. Está al oeste del puente»",
+      "「ぎんこう の よこ です 。いきましょう」|«Está al lado del banco. Vamos»",
+      "ちず は 、もう ききません|El mapa ya no pregunta"
+     ]
+    },
+    {
+     "t": "La misma esquina",
+     "sobres": {
+      "0": [
+       "こうえん"
+      ],
+      "1": [
+       "かど",
+       "まがる",
+       "まっすぐ"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "こうえん",
+       "con": "は",
+       "d": "よこ",
+       "poss": {
+        "よこ": "ぎんこう"
+       },
+       "f": 6,
+       "es": "El parque está al lado del banco, con cortesía",
+       "dice": [
+        "El mapa",
+        "El parque, sí. ¿Dije tienda? El parque está al lado del banco."
+       ]
+      },
+      {
+       "k": "esquina",
+       "op": [
+        {
+         "v": "まがる",
+         "s": "あに",
+         "con": "は",
+         "o": "かど",
+         "f": 6,
+         "es": "Mi hermano mayor dobla la esquina, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "Por aquí. Confía en mí. Tengo un presentimiento y un mapa."
+         ]
+        },
+        {
+         "v": "いく",
+         "s": "あに",
+         "con": "は",
+         "a": "まっすぐ",
+         "f": 6,
+         "es": "Mi hermano mayor va derecho, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "Derecho. Nadie se pierde yendo derecho. Es geometría."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "ぎんこう",
+       "d": "かど",
+       "f": 6,
+       "es": "En la esquina hay un banco, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Otro banco. Igual al de antes. Con la misma paloma."
+       ]
+      },
+      {
+       "v": "まがる",
+       "s": "ちず",
+       "con": "は",
+       "o": "かど",
+       "f": 4,
+       "es": "El mapa quiere doblar la esquina",
+       "dice": [
+        "El mapa",
+        "Una más. Es la última esquina. Siempre es la última esquina."
+       ]
+      },
+      {
+       "v": "ちかい",
+       "s": "みせ",
+       "con": "は",
+       "f": 7,
+       "es": "La tienda no está cerca, con cortesía",
+       "dice": [
+        "Fude",
+        "Mira el papel. Cada vez que avanzan, la dibuja un poquito más allá."
+       ]
+      }
+     ],
+     "pr": [
+      "ぎんこう の よこ に 、みせ は ありません|Al lado del banco no está la tienda",
+      "ちず が いいます 。「みせ は みなみ です 。こうえん の よこ です」|El mapa dice: «La tienda está al sur. Está al lado del parque»",
+      "「かど を まがりましょう」|«Doblemos la esquina»",
+      "あに が いいます 。「こっち だ よ」|Mi hermano mayor dice: «¡Es por aquí!»",
+      {
+       "k": "esquina",
+       "o": [
+        "あに は かど を まがります|Mi hermano mayor dobla la esquina",
+        "あに は まっすぐ いきます|Mi hermano mayor va derecho"
+       ]
+      },
+      "でも 、また おなじ ぎんこう が あります|Pero otra vez está el mismo banco",
+      "わたし が いいます 。「あっち かな」|Yo digo: «¿Será por allá?»",
+      "どの みち も 、おなじ ぎんこう に つきます|Todos los caminos llegan al mismo banco",
+      "ちず が いいます 。「みせ は きた2 です 。ちかいです」|El mapa dice: «La tienda está al norte. Está cerca»",
+      "みせ は いつも むこう です|La tienda está siempre del otro lado"
+     ]
+    },
+    {
+     "t": "Los que vinieron antes",
+     "sobres": {
+      "0": [
+       "あそぶ"
+      ],
+      "2": [
+       "さがす"
+      ]
+     },
+     "b": [
+      {
+       "v": "あそぶ",
+       "s": "こ",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "p": "こうえん",
+       "f": 12,
+       "es": "Un niño pequeño está jugando en el parque, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Mira, gente. Por fin gente. …¿A qué están jugando?"
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "こ",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "con": "は",
+       "f": 14,
+       "es": "El niño pequeño no se está riendo, con cortesía",
+       "dice": [
+        "Fude",
+        "Se columpian muy derechos. Nadie los empuja."
+       ]
+      },
+      {
+       "v": "さがす",
+       "s": "あに",
+       "o": "みせ",
+       "f": 12,
+       "es": "Mi hermano mayor está buscando la tienda, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Ya no quiero manzanas. Pero si dejo de buscar la tienda, tengo que buscar otra cosa."
+       ]
+      },
+      {
+       "v": "かえる",
+       "s": "あに",
+       "con": "は",
+       "d": "いえ",
+       "he": 1,
+       "f": 4,
+       "es": "Mi hermano mayor quiere volver a casa",
+       "dice": [
+        "Mi hermano mayor",
+        "Se terminó el paseo. Quiero volver. Quiero volver para allá. ¿Para allá?"
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "みせ",
+       "con": "は",
+       "d": "むこう",
+       "poss": {
+        "むこう": "こうえん"
+       },
+       "f": 6,
+       "es": "La tienda está del otro lado del parque, con cortesía",
+       "dice": [
+        "El mapa",
+        "¿Volver? Pero si falta tan poquito."
+       ]
+      }
+     ],
+     "pr": [
+      "あそこ は こうえん です 。こども が ふたり います|Aquello es un parque. Hay dos niños",
+      "ふたり は あそんでいます 。でも 、わらっていません|Los dos están jugando. Pero no se están riendo",
+      "わたし が ききます 。「みせ を さがしています 。どこ ですか」|Yo pregunto: «Estamos buscando la tienda. ¿Dónde está?»",
+      "ひとり が いいます 。「こっち」|Uno dice: «Por aquí»",
+      "もうひとり が いいます 。「あっち」|El otro dice: «Por allá»",
+      "あに が ききます 。「いえ は どこ？」|Mi hermano mayor pregunta: «¿Dónde está su casa?»",
+      "ひとり が いいます 。「わからない 。ちず と いっしょに きた」|Uno dice: «No sé. Vinimos con el mapa»",
+      "あに が いいます 。「もう かえりたい」|Mi hermano mayor dice: «Ya quiero volver»",
+      "ちず が いいます 。「まだ りんご が ありません 。いきましょう」|El mapa dice: «Todavía no hay manzanas. Vamos»"
+     ]
+    },
+    {
+     "t": "El policía",
+     "sobres": {
+      "0": [
+       "こうさてん",
+       "こうばん"
+      ],
+      "1": [
+       "おまわりさん"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "こうばん",
+       "d": "むこう",
+       "poss": {
+        "むこう": "こうさてん"
+       },
+       "f": 6,
+       "ini": [
+        "«こちら» y «こっち» son «por aquí». Con extraños, el primero; en familia o entre amigos, el segundo.",
+        "«どちら» es «por dónde», con cortesía. También es «cuál de los dos»."
+       ],
+       "es": "El puesto de policía está del otro lado de la intersección, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "¡Una luz roja! ¡Un policía! Los policías saben dónde queda todo."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "おまわりさん",
+       "d": "こうばん",
+       "f": 6,
+       "es": "En el puesto de policía hay un policía, con cortesía",
+       "dice": [
+        "El policía",
+        "Pasen, pasen. Siéntense. ¿También los trajo el mapa?"
+       ]
+      },
+      {
+       "v": "わたる",
+       "s": "あに",
+       "o": "こうさてん",
+       "f": 8,
+       "es": "Mi hermano mayor cruzó la intersección, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Miré a los dos lados. No viene nadie. Nunca viene nadie."
+       ]
+      },
+      {
+       "v": "さがす",
+       "s": "おまわりさん",
+       "con": "も",
+       "o": "いえ",
+       "f": 12,
+       "es": "El policía también está buscando la casa, con cortesía",
+       "dice": [
+        "El policía",
+        "Hace un tiempo. El café ya se enfrió. Se enfrió varias veces."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "おまわりさん",
+       "o": "ちず",
+       "f": 12,
+       "es": "El policía está mirando el mapa, con cortesía",
+       "dice": [
+        "El policía",
+        "Este puente lo conozco. Y este. Y este. Son el mismo."
+       ]
+      }
+     ],
+     "pr": [
+      "こうさてん の むこう に 、こうばん が あります|Del otro lado de la intersección hay un puesto de policía",
+      "おまわりさん が いいます 。「こちら へ どうぞ」|El policía dice: «Pasen por aquí»",
+      "あに が いいます 。「すみません 。いえ へ かえりたいです」|Mi hermano mayor dice: «Disculpe. Queremos volver a casa»",
+      "おまわりさん が ききます 。「おうち は どちら ですか」|El policía pregunta: «¿Por dónde queda su casa?»",
+      "あに が いいます 。「はし の ひがし です」|Mi hermano mayor dice: «Está al este del puente»",
+      "おまわりさん は くろい ぼうし を かぶって 、ちず を みます|El policía se pone un sombrero negro y mira el mapa",
+      "「はし は ひがし に も 、にし に も あります」|«El puente está al este, y también al oeste»",
+      "「みなみ に も 、きた2 に も あります」|«Y al sur, y también al norte»",
+      "わたし が ききます 。「おまわりさん の おうち は どちら ですか」|Yo pregunto: «¿Por dónde queda su casa, señor policía?»",
+      "おまわりさん が いいます 。「わかりません 。さがしています」|El policía dice: «No sé. La estoy buscando»"
+     ]
+    },
+    {
+     "t": "No, gracias",
+     "sobres": {
+      "0": [
+       "としょかん"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "としょかん",
+       "d": "まち",
+       "f": 6,
+       "es": "En la ciudad hay una biblioteca, con cortesía",
+       "dice": [
+        "El mapa",
+        "Tiene camas. ¿Dije camas? Tiene libros. Muchos se quedaron a leer."
+       ]
+      },
+      {
+       "v": "やすむ",
+       "s": "あに",
+       "con": "は",
+       "f": 7,
+       "ini": [
+        "A «ませんか» y a «ましょう» se les puede decir que no: いいえ、やすみません.",
+        "Suena cortante. A una persona se le dice すみません、ちょっと…, y se deja sin terminar. A un mapa, no."
+       ],
+       "es": "Mi hermano mayor no descansa, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "No me siento. Aquí el que se sienta se queda. Mira a los del parque."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "あに",
+       "con": "は",
+       "d": "としょかん",
+       "f": 7,
+       "es": "Mi hermano mayor no va a la biblioteca, con cortesía",
+       "dice": [
+        "El mapa",
+        "Qué pena. Ya les había dibujado las sillas."
+       ]
+      },
+      {
+       "v": "ちいさい",
+       "s": "まち",
+       "con": "は",
+       "f": 6,
+       "es": "La ciudad es pequeña, con cortesía",
+       "dice": [
+        "Fude",
+        "Hace un rato era más grande. Dijeron que no dos veces. Cuenta las calles."
+       ]
+      },
+      {
+       "v": "かえる",
+       "s": "ちず",
+       "con": "は",
+       "d": "いえ",
+       "f": 5,
+       "es": "El mapa no quiere volver a casa",
+       "dice": [
+        "El mapa",
+        "¿Yo? ¿A casa? …A mí nunca me invitaron a ninguna parte."
+       ]
+      }
+     ],
+     "pr": [
+      "よる です 。ちず が いいます 。「この へん に としょかん が あります 。いい ところ です」|Es de noche. El mapa dice: «En esta zona hay una biblioteca. Es un buen lugar»",
+      "ちず が また ききます 。「やすみませんか」|El mapa pregunta otra vez: «¿No quieren descansar?»",
+      "わたし が いいます 。「いいえ 、やすみません」|Yo digo: «No, no descansamos»",
+      "ちず が いいます 。「いきましょう」|El mapa dice: «Vamos»",
+      "わたし が いいます 。「いいえ 、いきません」|Yo digo: «No, no vamos»",
+      "ちず の まち が すこし ちいさく なります|La ciudad del mapa se vuelve un poco más pequeña",
+      "ちず に 、もう としょかん は ありません|En el mapa ya no está la biblioteca",
+      "わたし が いいます 。「いえ へ かえりましょう」|Yo digo: «Volvamos a casa»",
+      "ちず は なにも いいません|El mapa no dice nada"
+     ]
+    },
+    {
+     "t": "Una tienda con luz",
+     "sobres": {},
+     "b": [
+      {
+       "v": "いく",
+       "s": "あに",
+       "con": "は",
+       "d": "はし",
+       "he": 1,
+       "a": "まっすぐ",
+       "f": 6,
+       "es": "Mi hermano mayor va derecho hacia el puente, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "No doblo. No miro. No contesto."
+       ]
+      },
+      {
+       "v": "あかるい",
+       "s": "みせ",
+       "con": "は",
+       "f": 6,
+       "es": "La tienda está iluminada, con cortesía",
+       "dice": [
+        "El mapa",
+        "¿Ven? Existía. Nunca dije que no existiera."
+       ]
+      },
+      {
+       "k": "compra",
+       "op": [
+        {
+         "v": "かう",
+         "s": "あに",
+         "con": "は",
+         "o": "りんご",
+         "a": "みっつ",
+         "f": 6,
+         "es": "Mi hermano mayor compra tres manzanas, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "Tres. Pagué. Nadie me cobró, pero pagué."
+         ]
+        },
+        {
+         "v": "かう",
+         "s": "あに",
+         "con": "は",
+         "o": "りんご",
+         "f": 7,
+         "es": "Mi hermano mayor no compra manzanas, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "No tengo hambre. No tengo hambre de ESAS manzanas."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "かえす",
+       "s": "あに",
+       "d": "みせ",
+       "o": "ちず",
+       "f": 6,
+       "es": "Mi hermano mayor devuelve el mapa a la tienda, con cortesía",
+       "dice": [
+        "El mapa",
+        "Me dejan aquí. Está bien. Yo sé llegar solo."
+       ]
+      },
+      {
+       "v": "わたる",
+       "s": "あに",
+       "o": "はし",
+       "f": 8,
+       "es": "Mi hermano mayor cruzó el puente, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Lo crucé con los ojos cerrados. No se lo cuentes a mamá."
+       ]
+      }
+     ],
+     "pr": [
+      "どの みち も 、おなじ はし へ いきます|Todos los caminos van al mismo puente",
+      "あに が いいます 。「あそこ に みせ が ある よ」|Mi hermano mayor dice: «¡Allá hay una tienda!»",
+      "はし の よこ に 、あかるい みせ が あります|Al lado del puente hay una tienda iluminada",
+      "ちず が いいます 。「こちら です 。りんご を かいませんか」|El mapa dice: «Es por aquí. ¿No quieren comprar manzanas?»",
+      {
+       "k": "compra",
+       "o": [
+        "あに は りんご を みっつ かいます|Mi hermano mayor compra tres manzanas",
+        "あに は りんご を かいません|Mi hermano mayor no compra manzanas"
+       ]
+      },
+      "あに は みせ に ちず を かえします|Mi hermano mayor devuelve el mapa a la tienda",
+      "ふたり で まっすぐ はし を わたります|Los dos cruzamos derecho el puente",
+      "とおく で 、ちず が いいます|A lo lejos, el mapa dice:",
+      "「また いっしょに でかけましょう」|«Salgamos juntos otra vez»"
+     ]
+    },
+    {
+     "t": "Del otro lado",
+     "sobres": {},
+     "b": [
+      {
+       "v": "ある",
+       "s": "いえ",
+       "con": "は",
+       "d": "むこう",
+       "poss": {
+        "むこう": "はし"
+       },
+       "f": 6,
+       "es": "La casa está del otro lado del puente, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Es esta. Tiene que ser esta. Tiene nuestra puerta."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "はは",
+       "con": "は",
+       "d": "かいもの",
+       "f": 4,
+       "es": "Mi mamá quiere ir de compras",
+       "dice": [
+        "Fude",
+        "Dijo «vayamos». No preguntó. ¿Siempre habló así?"
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "はし",
+       "d": "よこ",
+       "poss": {
+        "よこ": "いえ"
+       },
+       "f": 6,
+       "es": "Al lado de la casa hay un puente, con cortesía",
+       "dice": [
+        "Mi hermano mayor",
+        "Siempre estuvo. ¿No? Dime que siempre estuvo."
+       ]
+      },
+      {
+       "k": "ventana",
+       "op": [
+        {
+         "v": "しめる",
+         "s": "あに",
+         "con": "は",
+         "o": "まど",
+         "f": 6,
+         "es": "Mi hermano mayor cierra la ventana, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "Cerrada. Con las dos manos. No fui yo el que la abrió."
+         ]
+        },
+        {
+         "v": "しめる",
+         "s": "あに",
+         "con": "は",
+         "o": "まど",
+         "f": 7,
+         "es": "Mi hermano mayor no cierra la ventana, con cortesía",
+         "dice": [
+          "Mi hermano mayor",
+          "No la cierro. Quiero ver si se mueve. El puente, digo."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "あそぶ",
+       "s": "こ",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "con": "は",
+       "f": 4,
+       "es": "Un niño pequeño quiere jugar",
+       "dice": [
+        "Fude",
+        "Lo preguntó con mucha educación. ¿Cómo se decía que no?"
+       ]
+      }
+     ],
+     "pr": [
+      "はし の むこう に 、いえ が あります|Del otro lado del puente está nuestra casa",
+      "はは が いいます 。「おそかった ね」|Mi mamá dice: «Llegaron tarde, ¿no?»",
+      "「また いっしょに かい に いきましょう」|«Vayamos a comprar juntos otra vez»",
+      "よる 、わたし は まど から そと を みます|De noche, miro afuera desde la ventana",
+      "いえ の よこ に 、はし が あります|Al lado de la casa hay un puente",
+      "きのう 、この へん に はし は ありませんでした|Ayer, en esta zona, no había un puente",
+      "はし の むこう で 、だれか が いいます 。「あそびませんか」|Del otro lado del puente alguien dice: «¿No quieres jugar?»",
+      {
+       "k": "ventana",
+       "o": [
+        "あに は まど を しめます|Mi hermano mayor cierra la ventana",
+        "あに は まど を しめません|Mi hermano mayor no cierra la ventana"
+       ]
+      },
+      "どちら が わたし の まち かな|¿Cuál de las dos será mi ciudad?"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "ありませんでした": {
+   "kj": "ありませんでした",
+   "es": "no hubo, con cortesía"
+  },
+  "いきません": {
+   "kj": "行きません",
+   "es": "no va, con cortesía"
+  },
+  "おちています": {
+   "kj": "落ちています",
+   "es": "está tirado, en el suelo, con cortesía"
+  },
+  "かえりたいです": {
+   "kj": "帰りたいです",
+   "es": "quiere volver, con cortesía"
+  },
+  "ききません": {
+   "kj": "聞きません",
+   "es": "no pregunta, con cortesía"
+  },
+  "やすみません": {
+   "kj": "休みません",
+   "es": "no descansa, con cortesía"
+  },
+  "つきます": {
+   "kj": "着きます",
+   "es": "llega, con cortesía"
+  },
+  "わらっていません": {
+   "kj": "笑っていません",
+   "es": "no se está riendo, con cortesía"
+  },
+  "かいます": {
+   "kj": "買います",
+   "es": "compra, con cortesía"
+  },
+  "かいません": {
+   "kj": "買いません",
+   "es": "no compra, con cortesía"
+  },
+  "しめます": {
+   "kj": "閉めます",
+   "es": "cierra, con cortesía"
+  },
+  "しめません": {
+   "kj": "閉めません",
+   "es": "no cierra, con cortesía"
+  },
+  "かえします": {
+   "kj": "返します",
+   "es": "devuelve, con cortesía"
+  },
+  "でかけます": {
+   "kj": "出かけます",
+   "es": "sale, con cortesía"
+  },
+  "わたります": {
+   "kj": "渡ります",
+   "es": "cruza, con cortesía"
+  },
+  "まがります": {
+   "kj": "曲がります",
+   "es": "dobla, con cortesía"
+  },
+  "あそんでいます": {
+   "kj": "遊んでいます",
+   "es": "está jugando, con cortesía"
+  },
+  "さがしています": {
+   "kj": "探しています",
+   "es": "está buscando, con cortesía"
+  },
+  "おおきくて": {
+   "kj": "大きくて",
+   "es": "grande y…"
+  },
+  "ふるいです": {
+   "kj": "古いです",
+   "es": "viejo, con cortesía"
+  },
+  "しずかな": {
+   "kj": "静かな",
+   "es": "tranquilo"
+  },
+  "おそかった": {
+   "kj": "遅かった",
+   "es": "era tarde, tardó; era lento"
+  },
+  "ちかいです": {
+   "kj": "近いです",
+   "es": "cercano, con cortesía"
+  },
+  "いきませんか": {
+   "kj": "行きませんか",
+   "es": "¿no quieren ir?, una invitación"
+  },
+  "やすみませんか": {
+   "kj": "休みませんか",
+   "es": "¿no quieren descansar?, una invitación"
+  },
+  "かいませんか": {
+   "kj": "買いませんか",
+   "es": "¿no quieren comprar?, una invitación"
+  },
+  "あそびませんか": {
+   "kj": "遊びませんか",
+   "es": "¿no quieres jugar?, una invitación"
+  },
+  "わたりましょう": {
+   "kj": "渡りましょう",
+   "es": "crucemos"
+  },
+  "いきましょう": {
+   "kj": "行きましょう",
+   "es": "vamos"
+  },
+  "まがりましょう": {
+   "kj": "曲がりましょう",
+   "es": "doblemos"
+  },
+  "かえりましょう": {
+   "kj": "帰りましょう",
+   "es": "volvamos"
+  },
+  "でかけましょう": {
+   "kj": "出かけましょう",
+   "es": "salgamos"
+  },
+  "かい": {
+   "kj": "買い",
+   "es": "a comprar (delante de に いく)"
+  },
+  "おねがい": {
+   "kj": "お願い",
+   "es": "por favor, en familia"
+  },
+  "わかりません": {
+   "kj": "分かりません",
+   "es": "no sé, no entiendo, con cortesía"
+  },
+  "ちかいですか": {
+   "kj": "近いですか",
+   "es": "¿está cerca?, con cortesía"
+  },
+  "いきますか": {
+   "kj": "行きますか",
+   "es": "¿va?, con cortesía"
+  },
+  "いいですね": {
+   "kj": "いいですね",
+   "es": "qué buena idea (para aceptar)"
+  },
+  "おうち": {
+   "kj": "お家",
+   "es": "casa (la de otro, con cortesía)"
+  },
+  "かぶって": {
+   "kj": "かぶって",
+   "es": "se pone y…; con ください, por favor hazlo"
+  },
+  "しらない": {
+   "kj": "知らない",
+   "es": "no sé; no conozco; desconocido (delante de un nombre)"
+  }
+ },
+ "amplia": [
+  {
+   "w": "いく",
+   "objetos": [
+    "かいもの",
+    "としょかん",
+    "はし"
+   ],
+   "sujetos": [
+    "あに",
+    "はは"
+   ]
+  },
+  {
+   "w": "ふるい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "ちず"
+   ]
+  },
+  {
+   "w": "ある",
+   "objetos": [
+    "むこう",
+    "よこ",
+    "かど",
+    "まち"
+   ],
+   "sujetos": [
+    "みせ",
+    "こうえん",
+    "ぎんこう",
+    "こうばん",
+    "としょかん",
+    "いえ",
+    "はし"
+   ]
+  },
+  {
+   "w": "みる",
+   "objetos": [
+    "ちず"
+   ],
+   "sujetos": [
+    "あに",
+    "おまわりさん"
+   ]
+  },
+  {
+   "w": "しずか",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "まち"
+   ]
+  },
+  {
+   "w": "おおきい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "たてもの"
+   ]
+  },
+  {
+   "w": "かえる",
+   "objetos": [],
+   "sujetos": [
+    "あに",
+    "ちず"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "こうばん"
+   ],
+   "sujetos": [
+    "おまわりさん"
+   ]
+  },
+  {
+   "w": "やすむ",
+   "objetos": [],
+   "sujetos": [
+    "あに"
+   ]
+  },
+  {
+   "w": "ちいさい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "まち"
+   ]
+  },
+  {
+   "w": "あかるい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "みせ"
+   ]
+  },
+  {
+   "w": "かう",
+   "objetos": [],
+   "sujetos": [
+    "あに"
+   ]
+  },
+  {
+   "w": "かえす",
+   "objetos": [
+    "ちず"
+   ],
+   "sujetos": [
+    "あに"
+   ]
+  },
+  {
+   "w": "しめる",
+   "objetos": [
+    "まど"
+   ],
+   "sujetos": [
+    "あに"
+   ]
+  }
+ ]
+}

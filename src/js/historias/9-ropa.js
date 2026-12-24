@@ -1,9 +1,9 @@
 // ================= Noveno cuento: la ropa =================
-CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,pasado:0,fila:5,tierra:'#8C6A78',kgc:'#2A1620',apag:['#A08A94','#8A727E'],una:'#BBA6AF',
+CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,pasado:0,fila:5,tierra:'#B58A9B',kgc:'#2A1620',apag:['#A08A94','#8A727E'],una:'#BBA6AF',
  llega:['Alguien está parado en el jardín, con la espalda muy derecha. No te acerques por atrás. No tiene atrás. Tampoco tiene adelante.','Es ropa. Está vacía, está de pie y espera. Donde va la cabeza hay un gancho, y los botones están abrochados desde adentro.','Escribe 服. Imagina a alguien que levanta un brazo para probarse una manga. Ocho trazos. No preguntes de quién es la manga.'],
  trazos:['Un lado, de arriba abajo. Cuelga bien.','Se mueve una manga. Te está midiendo los hombros.','Ya casi. No te la pruebes.',''],
  kg:()=>'服',
- fig:(f,m)=>{pone(f,'FUKU',8,31,72,44);if(m>=3)pone(f,'KUTSU',62,28,36,14);if(m>=5)pone(f,'KASA',70,60,26,20)},
+ fig:(f,m)=>{pone(f,'FUKU',4,40,68,40);if(m>=3)pone(f,'KUTSU',64,40,34,13);if(m>=5)pone(f,'KASA',72,60,25,19)},
  mini:()=>'FUKU',
  pw:['\u2060ふく','ぼうし','くつ','かさ','ポケット','シャツ','木','ボタン'],sk:['#D9B7A0','#CDBFE0','#FFE08A','#BFE3F5','#3F4A86','#F6C9E8','#FFD27A','#C9D6F2'],
  ar:[[['FUKU',8,8,84,82]],[['Y1',2,8,50,64],['FUKU',46,8,54,66]],[['BOUSHI',4,34,58,56],['KUTSU',44,6,54,40]],[['Y1',18,8,66,82]],[['KASA',52,24,46,70],['KUTSU',2,8,60,42]],[['FUKU',24,10,74,78],['F1',2,6,34,46]],[['HI2',46,42,50,50],['FUKU',4,8,60,62]],[['IE',28,12,70,76],['FUKU',2,6,40,44]]],

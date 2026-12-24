@@ -1,0 +1,1624 @@
+{
+ "palabras": {
+  "libro": [
+   {
+    "w": "がっこう",
+    "kj": "学校",
+    "c": "n",
+    "es": "escuela",
+    "g": "f",
+    "ind": "una escuela",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 1
+   },
+   {
+    "w": "きょうしつ",
+    "kj": "教室",
+    "c": "n",
+    "es": "aula",
+    "g": "f",
+    "ind": "un aula",
+    "tipo": "lugar",
+    "sitio": [
+     "がっこう"
+    ],
+    "parte": 1,
+    "art": "el"
+   },
+   {
+    "w": "つくえ",
+    "kj": "机",
+    "c": "n",
+    "es": "escritorio",
+    "g": "m",
+    "ind": "un escritorio",
+    "tipo": "cosa",
+    "sitio": [
+     "きょうしつ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ほん",
+    "kj": "本",
+    "c": "n",
+    "es": "libro",
+    "g": "m",
+    "ind": "un libro",
+    "tipo": "ser",
+    "sitio": [
+     "つくえ",
+     "きょうしつ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "せんせい",
+    "kj": "先生",
+    "c": "n",
+    "es": "profesor",
+    "g": "m",
+    "ind": "un profesor",
+    "tipo": "ser",
+    "sitio": [
+     "きょうしつ",
+     "がっこう"
+    ],
+    "parte": 1,
+    "nm": "profesor, profesora"
+   },
+   {
+    "w": "もいい",
+    "kj": "",
+    "c": "l",
+    "es": "se puede, está permitido (detrás de て, siempre junto: ～もいい)",
+    "parte": 1
+   },
+   {
+    "w": "べんきょう",
+    "kj": "勉強",
+    "c": "l",
+    "es": "estudio; べんきょう する, estudiar",
+    "parte": 1
+   },
+   {
+    "w": "がくせい",
+    "kj": "学生",
+    "c": "n",
+    "es": "estudiante",
+    "g": "m",
+    "ind": "un estudiante",
+    "tipo": "ser",
+    "sitio": [
+     "きょうしつ",
+     "がっこう"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "から2",
+    "kj": "",
+    "c": "l",
+    "es": "porque (detrás de la razón)",
+    "parte": 2
+   },
+   {
+    "w": "じゅぎょう",
+    "kj": "授業",
+    "c": "l",
+    "es": "clase, lección",
+    "parte": 2
+   },
+   {
+    "w": "ページ",
+    "kj": "",
+    "c": "n",
+    "es": "página",
+    "g": "f",
+    "ind": "una página",
+    "tipo": "cosa",
+    "sitio": [
+     "ほん"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "いち",
+    "kj": "一",
+    "c": "r",
+    "es": "uno",
+    "es_m": "uno",
+    "es_f": "uno",
+    "parte": 3
+   },
+   {
+    "w": "に2",
+    "kj": "二",
+    "c": "r",
+    "es": "dos",
+    "es_m": "dos",
+    "es_f": "dos",
+    "parte": 3
+   },
+   {
+    "w": "さん",
+    "kj": "三",
+    "c": "r",
+    "es": "tres",
+    "es_m": "tres",
+    "es_f": "tres",
+    "parte": 3
+   },
+   {
+    "w": "えんぴつ",
+    "kj": "鉛筆",
+    "c": "n",
+    "es": "lápiz",
+    "g": "m",
+    "ind": "un lápiz",
+    "tipo": "cosa",
+    "sitio": [
+     "つくえ",
+     "きょうしつ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "つかう",
+    "kj": "使う",
+    "c": "v",
+    "grupo": 1,
+    "es": "usar",
+    "pres": "usa",
+    "pas": "usó",
+    "ger": "usando",
+    "rige": "を",
+    "sujetos": [
+     "がくせい",
+     "ゆき",
+     "ねこ"
+    ],
+    "objetos": [
+     "えんぴつ"
+    ],
+    "efecto": "usa",
+    "parte": 3
+   },
+   {
+    "w": "きゅう",
+    "kj": "九",
+    "c": "r",
+    "es": "nueve",
+    "es_m": "nueve",
+    "es_f": "nueve",
+    "parte": 4
+   },
+   {
+    "w": "おぼえる",
+    "kj": "覚える",
+    "c": "v",
+    "grupo": 2,
+    "es": "memorizar",
+    "pres": "memoriza",
+    "pas": "memorizó",
+    "ger": "memorizando",
+    "rige": "を",
+    "sujetos": [
+     "ゆき",
+     "がくせい"
+    ],
+    "objetos": [
+     "ページ",
+     "ゆき"
+    ],
+    "efecto": "memoriza",
+    "parte": 4,
+    "est": "recuerda",
+    "nm": "memorizar, aprender de memoria"
+   },
+   {
+    "w": "よん",
+    "kj": "四",
+    "c": "l",
+    "es": "cuatro",
+    "parte": 4
+   },
+   {
+    "w": "ご",
+    "kj": "五",
+    "c": "l",
+    "es": "cinco",
+    "parte": 4
+   },
+   {
+    "w": "ろく",
+    "kj": "六",
+    "c": "l",
+    "es": "seis",
+    "parte": 4
+   },
+   {
+    "w": "なな",
+    "kj": "七",
+    "c": "l",
+    "es": "siete",
+    "parte": 4
+   },
+   {
+    "w": "はち",
+    "kj": "八",
+    "c": "l",
+    "es": "ocho",
+    "parte": 4
+   },
+   {
+    "w": "ペン",
+    "kj": "",
+    "c": "l",
+    "es": "bolígrafo",
+    "parte": 3
+   },
+   {
+    "w": "しつもん",
+    "kj": "質問",
+    "c": "l",
+    "es": "pregunta",
+    "parte": 4
+   },
+   {
+    "w": "ノート",
+    "kj": "",
+    "c": "n",
+    "es": "cuaderno",
+    "g": "m",
+    "ind": "un cuaderno",
+    "tipo": "cosa",
+    "sitio": [
+     "つくえ",
+     "きょうしつ"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "おしえる",
+    "kj": "教える",
+    "c": "v",
+    "grupo": 2,
+    "es": "enseñar",
+    "pres": "enseña",
+    "pas": "enseñó",
+    "ger": "enseñando",
+    "rige": "を",
+    "sujetos": [
+     "ほん",
+     "はは"
+    ],
+    "objetos": [
+     "なまえ"
+    ],
+    "efecto": "enseña",
+    "parte": 5,
+    "nm": "enseñar; decir (un dato)"
+   },
+   {
+    "w": "こたえる",
+    "kj": "答える",
+    "c": "v",
+    "grupo": 2,
+    "es": "responder",
+    "pres": "responde",
+    "pas": "respondió",
+    "ger": "respondiendo",
+    "rige": "に",
+    "sujetos": [
+     "がくせい",
+     "ゆき"
+    ],
+    "objetos": [
+     "せんせい"
+    ],
+    "efecto": "responde",
+    "parte": 5
+   },
+   {
+    "w": "し",
+    "kj": "四",
+    "c": "l",
+    "es": "cuatro (el otro nombre)",
+    "parte": 5
+   },
+   {
+    "w": "しち",
+    "kj": "七",
+    "c": "l",
+    "es": "siete (el otro nombre)",
+    "parte": 5
+   },
+   {
+    "w": "く",
+    "kj": "九",
+    "c": "l",
+    "es": "nueve (el otro nombre)",
+    "parte": 5
+   },
+   {
+    "w": "じゅう",
+    "kj": "十",
+    "c": "l",
+    "es": "diez",
+    "parte": 5
+   },
+   {
+    "w": "れんしゅう",
+    "kj": "練習",
+    "c": "l",
+    "es": "práctica; れんしゅう する, practicar",
+    "parte": 5
+   },
+   {
+    "w": "テスト",
+    "kj": "",
+    "c": "l",
+    "es": "examen",
+    "parte": 5
+   },
+   {
+    "w": "しゅくだい",
+    "kj": "宿題",
+    "c": "n",
+    "es": "tarea",
+    "g": "f",
+    "ind": "una tarea",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ"
+    ],
+    "parte": 6,
+    "nm": "tarea (de la escuela)"
+   },
+   {
+    "w": "なまえ",
+    "kj": "名前",
+    "c": "n",
+    "es": "nombre",
+    "g": "m",
+    "ind": "un nombre",
+    "tipo": "cosa",
+    "sitio": [
+     "ノート"
+    ],
+    "parte": 6,
+    "sube": 1
+   },
+   {
+    "w": "かりる",
+    "kj": "借りる",
+    "c": "v",
+    "grupo": 2,
+    "es": "tomar prestado",
+    "pres": "toma prestado",
+    "pas": "tomó prestado",
+    "ger": "tomando prestado",
+    "rige": "を",
+    "sujetos": [
+     "がくせい",
+     "ひと"
+    ],
+    "objetos": [
+     "なまえ",
+     "ほん"
+    ],
+    "efecto": "otro: se queda un rato con lo que era de alguien",
+    "parte": 6
+   },
+   {
+    "w": "ひだり",
+    "kj": "左",
+    "c": "n",
+    "es": "izquierda",
+    "g": "f",
+    "ind": "izquierda",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 7,
+    "sube": 1
+   },
+   {
+    "w": "みぎ",
+    "kj": "右",
+    "c": "n",
+    "es": "derecha",
+    "g": "f",
+    "ind": "derecha",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 7,
+    "sube": 1
+   },
+   {
+    "w": "もんだい",
+    "kj": "問題",
+    "c": "l",
+    "es": "problema, ejercicio",
+    "parte": 7
+   }
+  ]
+ },
+ "cuentos": {
+  "libro": {
+   "t": "El libro que siempre decía por qué",
+   "k": "ほん",
+   "llega": [
+    "Hay un libro abierto en un aula sin luz. Las hojas se mueven un poco, como si respirara. No soples: cree que lo estás dando vuelta.",
+    "Lo que se lee en la primera página acaba de pasar. Lo que se lee en la segunda, también. En la última, la tinta todavía está mojada.",
+    "Escribe 本. Es un 木 con una raya al pie, donde empieza la raíz. Cinco trazos. No te apures: él tampoco terminó."
+   ],
+   "trazos": [
+    "Una rama. Hasta aquí es un árbol.",
+    "El tronco. Sigue siendo un árbol.",
+    "Falta la raya de abajo. El árbol todavía no lo sabe.",
+    ""
+   ],
+   "vida": {
+    "ほん": "Era árbol y no se acuerda. Escribe de noche, cuando nadie lo lee. Se come una letra por página, para que tengas que volver.",
+    "がっこう": "Tiene las costillas llenas de ventanas. De día finge que es un edificio. De noche se estira y le crujen los pasillos.",
+    "つくえ": "Rumia todo lo que guardas en el cajón. Si tiras de la argolla, resopla. Las gomas de borrar no vuelven.",
+    "せんせい": "Señala con la nariz. Conoce todas las respuestas, y cuando te equivocas se pone contento: así tiene algo que decir.",
+    "がくせい": "Hace todo lo que haces tú, medio segundo después. Cada día tarda un poco menos.",
+    "えんぴつ": "Vive en un tubo y escribe con la cola. Cuando le sacas punta, chilla. Por eso siempre queda corto.",
+    "おぼえる": "Aspira lo que oye y lo guarda en la panza. Si lo sacudes, suena un cumpleaños tuyo de hace años.",
+    "こたえる": "Cuelga sin viento y espera una pregunta. Contesta siempre. A veces, antes.",
+    "かりる": "Firma un papel y se lleva lo que sea: un vaso, una silla, tu cara de los domingos. Mañana lo devuelve. Pregunta qué día es mañana.",
+    "つかう": "Un muñeco de hilos que se maneja solo. Los hilos suben y no llegan a ninguna mano. Prefiere no mirar."
+   },
+   "ex": [
+    {
+     "v": "つかう",
+     "s": "ねこ",
+     "con": "は",
+     "o": "えんぴつ",
+     "f": 11,
+     "es": "El gato no está usando el lápiz"
+    },
+    {
+     "v": "よむ",
+     "s": "いぬ",
+     "con": "は",
+     "o": "ページ",
+     "md": {
+      "ページ": {
+       "a": "に2"
+      }
+     },
+     "f": 13,
+     "es": "Perro, lee la página dos, por favor"
+    },
+    {
+     "v": "おしえる",
+     "s": "はは",
+     "d": "いもうと",
+     "o": "なまえ",
+     "es": "Mi mamá le dice el nombre a mi hermanita"
+    },
+    {
+     "v": "かりる",
+     "s": "ひと",
+     "poss": {
+      "ひと": "おんな"
+     },
+     "o": "ほん",
+     "f": 2,
+     "es": "La mujer tomó prestado un libro"
+    },
+    {
+     "v": "くらい",
+     "s": "がっこう",
+     "con": "は",
+     "f": 1,
+     "es": "La escuela no está oscura"
+    }
+   ],
+   "partes": [
+    {
+     "t": "¿Se puede?",
+     "sobres": {
+      "0": [
+       "がっこう",
+       "きょうしつ"
+      ],
+      "3": [
+       "つくえ",
+       "せんせい"
+      ]
+     },
+     "b": [
+      {
+       "v": "いく",
+       "s": "ゆき",
+       "d": "がっこう",
+       "he": 1,
+       "es": "La nieve va hacia la escuela",
+       "dice": [
+        "Yuki",
+        "De día no voy. De día me derrito. Me dijeron que de noche también hay clases. No recuerdo quién me lo dijo."
+       ]
+      },
+      {
+       "v": "くらい",
+       "s": "きょうしつ",
+       "con": "は",
+       "es": "El aula está oscura",
+       "dice": [
+        "Yuki",
+        "Qué bien. Así no molesto a nadie."
+       ]
+      },
+      {
+       "v": "はいる",
+       "s": "ゆき",
+       "con": "は",
+       "d": "きょうしつ",
+       "ini": [
+        "Con «て» y «もいい» das permiso: はいって もいい, se puede entrar. Es permiso, no capacidad.",
+        "Con «ですか» pides permiso: はいって もいいですか, ¿puedo entrar?",
+        "Para decir que sí, muchas veces alcanza con «どうぞ»: adelante."
+       ],
+       "nuevo": "ゆきは きょうしつに はいって もいい = La nieve puede entrar al aula",
+       "es": "La nieve entra al aula",
+       "dice": [
+        "Yuki",
+        "Permiso. ¿Me limpio los pies? No tengo pies. Permiso igual."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "つくえ",
+       "d": "きょうしつ",
+       "es": "En el aula hay un escritorio",
+       "dice": [
+        "Yuki",
+        "Está muy ordenado. Como la casa de alguien que espera visitas."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "ほん",
+       "d": "つくえ",
+       "es": "En el escritorio hay un libro",
+       "dice": [
+        "Fude",
+        "Dije «ある», que es para las cosas. Lo dije bajito, por si acaso."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "せんせい",
+       "con": "は",
+       "d": "きょうしつ",
+       "f": 1,
+       "es": "El profesor no está en el aula",
+       "dice": [
+        "Yuki",
+        "Llegué temprano. O llegué tarde. En los dos casos, disculpen."
+       ]
+      }
+     ],
+     "pr": [
+      "ふゆ の よる だ 。ゆき は まち の がっこう へ いく|Es una noche de invierno. La nieve va hacia la escuela de la ciudad",
+      "がっこう は としょかん の よこ に ある 。ふるい たてもの だ|La escuela está al lado de la biblioteca. Es un edificio viejo",
+      "ゆき は べんきょう したい 。でも 、がっこう は くらい|La nieve quiere estudiar. Pero la escuela está oscura",
+      "きょうしつ の まえ で 、ゆき が きく 。「すみません 。はいって もいい ですか」|Delante del aula, la nieve pregunta: «Disculpe. ¿Puedo entrar?»",
+      "なか で だれか が いう 。「はい 、こちら へ どうぞ」|Adentro alguien dice: «Sí, pase por aquí»",
+      "ゆき は きょうしつ に はいる 。でも 、だれも いない|La nieve entra al aula. Pero no hay nadie",
+      "ゆき が きく 。「せんせい は どこ ですか」|La nieve pregunta: «¿Dónde está el profesor?»",
+      "だれか が いう 。「つくえ の うえ です」|Alguien dice: «Sobre el escritorio»",
+      "つくえ の うえ に 、ふるい ほん が ある|Sobre el escritorio hay un libro viejo"
+     ]
+    },
+    {
+     "t": "No prendas la luz",
+     "sobres": {
+      "3": [
+       "がくせい"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "ほん",
+       "d": "つくえ",
+       "es": "En el escritorio hay un libro, y es alguien",
+       "dice": [
+        "Fude",
+        "Lo dicho: «いる». Perdone, profesor."
+       ]
+      },
+      {
+       "v": "すわる",
+       "s": "ゆき",
+       "con": "は",
+       "d": "いす",
+       "nuevo": "ゆきは いすに すわって もいい = La nieve puede sentarse en la silla",
+       "es": "La nieve se sienta en la silla",
+       "dice": [
+        "Yuki",
+        "Primera fila. La silla estaba tibia. A mí no me gusta lo tibio."
+       ]
+      },
+      {
+       "v": "つける",
+       "s": "ゆき",
+       "con": "は",
+       "o": "でんき",
+       "f": 1,
+       "ini": [
+        "Para pedir que algo no se haga: la acción con ない, después で, y al final «ください».",
+        "つけないで ください: no la prenda, por favor. En el muro no va."
+       ],
+       "es": "La nieve no prende la luz",
+       "dice": [
+        "Yuki",
+        "Pregunté primero. Siempre pregunto primero. Esta vez me alegro."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "がくせい",
+       "f": 10,
+       "ini": [
+        "Detrás de una razón, «から» es «porque»: ねて いますから, porque están durmiendo. En español va delante.",
+        "Suena igual que «desde». Detrás de un lugar o una hora suele ser «desde»; detrás de una frase entera, «porque».",
+        "Si va todo en una frase, la razón va primero: さむいですから、かえります. Tengo frío, por eso me voy."
+       ],
+       "es": "El estudiante está durmiendo",
+       "dice": [
+        "El libro",
+        "No haga ruido. Anoche estudiaron mucho. Anoche, y las otras noches."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "いす",
+       "d": "きょうしつ",
+       "es": "En el aula hay sillas",
+       "dice": [
+        "Yuki",
+        "Muchas. Todas vacías. Todas un poco corridas, como cuando alguien está sentado."
+       ]
+      }
+     ],
+     "pr": [
+      "つくえ の うえ で 、ほん が め を あける 。「わたし が せんせい です」|Sobre el escritorio, el libro abre los ojos: «El profesor soy yo»",
+      "「どうぞ 、すわって ください」|«Adelante, siéntese, por favor»",
+      "ゆき は いす に すわる 。そして 、きく 。「でんき を つけて もいい ですか」|La nieve se sienta en la silla. Y pregunta: «¿Puedo prender la luz?»",
+      "ほん が いう 。「いいえ 、つけないで ください」|El libro dice: «No, no la prenda, por favor»",
+      "ゆき が きく 。「どうして ですか」|La nieve pregunta: «¿Por qué?»",
+      "ほん が いう 。「がくせい が ねています から2」|El libro dice: «Porque los estudiantes están durmiendo»",
+      "ゆき は うしろ を みる 。いす が たくさん ある|La nieve mira atrás. Hay muchas sillas",
+      "でも 、がくせい は ひとり も いない|Pero no hay ni un estudiante",
+      "ほん が いう 。「しずかに して ください 。じゅぎょう が はじまります」|El libro dice: «Silencio, por favor. Empieza la clase»"
+     ]
+    },
+    {
+     "t": "Página tres",
+     "sobres": {
+      "0": [
+       "ページ",
+       "いち",
+       "に2"
+      ],
+      "2": [
+       "さん",
+       "えんぴつ",
+       "つかう"
+      ]
+     },
+     "b": [
+      {
+       "v": "よむ",
+       "s": "ゆき",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "いち"
+        }
+       },
+       "ini": [
+        "Los números solos: いち, に, さん. Van delante de «ページ», sin pegamento: いちページ, la página uno.",
+        "Ojo: este «に» es dos. El pegamento «に» va detrás de otra palabra.",
+        "Con «を», いちページを よむ suele ser leer la página uno. Sin «を», leer una página."
+       ],
+       "es": "La nieve lee la página uno",
+       "dice": [
+        "Yuki",
+        "Es una historia de invierno. La protagonista es muy educada. Me cae bien."
+       ]
+      },
+      {
+       "v": "よむ",
+       "s": "ゆき",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "に2"
+        }
+       },
+       "es": "La nieve lee la página dos",
+       "dice": [
+        "Yuki",
+        "Aquí se sienta en una silla tibia. …No le cuenten el final."
+       ]
+      },
+      {
+       "v": "よむ",
+       "s": "ゆき",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "さん"
+        }
+       },
+       "es": "La nieve lee la página tres",
+       "dice": [
+        "Yuki",
+        "Es corta. Una sola línea. Fue suficiente."
+       ]
+      },
+      {
+       "v": "おちる",
+       "s": "えんぴつ",
+       "f": 10,
+       "es": "El lápiz está caído",
+       "dice": [
+        "Fude",
+        "Primero se leyó. Después sonó. Fíjate bien en el orden."
+       ]
+      },
+      {
+       "v": "つかう",
+       "s": "がくせい",
+       "o": "えんぴつ",
+       "f": 10,
+       "es": "El estudiante está usando el lápiz",
+       "dice": [
+        "El libro",
+        "Escribe muy lindo. Hace años que escribe la misma palabra. Hoy le salió."
+       ]
+      },
+      {
+       "v": "つかう",
+       "s": "ゆき",
+       "con": "は",
+       "o": "えんぴつ",
+       "f": 1,
+       "es": "La nieve no usa el lápiz",
+       "dice": [
+        "Yuki",
+        "Lo dejé donde estaba. Estaba escribiendo solo. No quise interrumpir."
+       ]
+      }
+     ],
+     "pr": [
+      "ほん が いう 。「いち ページ を よんで ください」|El libro dice: «Lea la página uno, por favor»",
+      "ゆき は よむ 。「ふゆ の よる だ 。ゆき は がっこう へ いく」|La nieve lee: «Es una noche de invierno. La nieve va hacia la escuela»",
+      "に2 ページ も よむ 。「ゆき は いす に すわる 。とても くらい」|También lee la página dos: «La nieve se sienta en la silla. Está muy oscuro»",
+      "ゆき が いう 。「これ は わたし です」|La nieve dice: «Esta soy yo»",
+      "ほん が いう 。「はい 。さん ページ も どうぞ」|El libro dice: «Sí. Adelante con la página tres»",
+      "ゆき は よむ 。「うしろ で えんぴつ が おちる」|La nieve lee: «Atrás se cae un lápiz»",
+      "そのとき 、うしろ で おと が する 。いす の した に 、えんぴつ が おちている|En ese momento, atrás se oye un ruido. Debajo de una silla hay un lápiz caído",
+      "ゆき が きく 。「この えんぴつ を つかって もいい ですか」|La nieve pregunta: «¿Puedo usar este lápiz?»",
+      "ほん が いう 。「いいえ 、つかわないで ください 。がくせい が つかっています から2」|El libro dice: «No, no lo use, por favor. Porque lo está usando un estudiante»",
+      "「ペン は つかって もいい です」|«El bolígrafo sí puede usarlo»"
+     ]
+    },
+    {
+     "t": "La página que falta",
+     "sobres": {
+      "0": [
+       "おぼえる"
+      ],
+      "1": [
+       "きゅう"
+      ]
+     },
+     "b": [
+      {
+       "v": "おぼえる",
+       "s": "ゆき",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "さん"
+        }
+       },
+       "ini": [
+        "おぼえる es aprender algo de memoria. Ya aprendido, おぼえて いる: tenerlo en la memoria, recordarlo."
+       ],
+       "es": "La nieve memoriza la página tres",
+       "dice": [
+        "Yuki",
+        "No fue difícil. Todavía me suena en los oídos."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "ほん",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "きゅう"
+        }
+       },
+       "f": 10,
+       "es": "El libro está escribiendo la página nueve",
+       "dice": [
+        "El libro",
+        "No mire, por favor. Estoy en una parte delicada. Usted sale muy bien."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ほん",
+       "o": "ゆき",
+       "f": 10,
+       "es": "El libro está mirando a la nieve",
+       "dice": [
+        "El libro",
+        "Quédese quieta. Un segundo. …¿Cómo se escribe «copo»?"
+       ]
+      },
+      {
+       "k": "nueve",
+       "op": [
+        {
+         "v": "みる",
+         "s": "ゆき",
+         "con": "は",
+         "o": "ページ",
+         "md": {
+          "ページ": {
+           "a": "きゅう"
+          }
+         },
+         "es": "La nieve mira la página nueve",
+         "dice": [
+          "Yuki",
+          "Solo un poquito. Lo que mide un copo. …Ya estaba escrito que iba a mirar."
+         ]
+        },
+        {
+         "v": "みる",
+         "s": "ゆき",
+         "con": "は",
+         "o": "ページ",
+         "md": {
+          "ページ": {
+           "a": "きゅう"
+          }
+         },
+         "f": 1,
+         "es": "La nieve no mira la página nueve",
+         "dice": [
+          "Yuki",
+          "Soy educada. No miro. …Ya estaba escrito que no iba a mirar."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "きょうしつ",
+       "con": "は",
+       "es": "El aula está tranquila",
+       "dice": [
+        "Fude",
+        "Se oye una pluma sobre papel. No es la mía. La mía es un pincel."
+       ]
+      }
+     ],
+     "pr": [
+      "ゆき は よん ページ を よむ 。「ゆき は うしろ を みたい」|La nieve lee la página cuatro: «La nieve quiere mirar atrás»",
+      "ゆき が いう 。「いいえ 、みたくないです」|La nieve dice: «No, no quiero mirar»",
+      "ご ページ を よむ 。「でも 、ゆき は とても みたい」|Lee la página cinco: «Pero la nieve tiene muchas ganas de mirar»",
+      "ゆき が きく 。「ろく ページ も 、なな ページ も よんで もいい ですか」|La nieve pregunta: «¿Puedo leer también la página seis y la siete?»",
+      "ほん が いう 。「はい 。はち ページ まで よんで もいい です」|El libro dice: «Sí. Puede leer hasta la página ocho»",
+      "「でも 、きゅう ページ は よまないで ください」|«Pero no lea la página nueve, por favor»",
+      "ゆき が いう 。「しつもん が あります 。どうして ですか」|La nieve dice: «Tengo una pregunta. ¿Por qué?»",
+      "ほん が いう 。「いま 、かいています から2」|El libro dice: «Porque la estoy escribiendo ahora»",
+      {
+       "k": "nueve",
+       "o": [
+        "ゆき は きゅう ページ を すこし みる 。「ゆき は きゅう ページ を みる」|La nieve mira un poco la página nueve: «La nieve mira la página nueve»",
+        "ゆき は はち ページ を よむ 。「ゆき は きゅう ページ を みない」|La nieve lee la página ocho: «La nieve no mira la página nueve»"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "La práctica",
+     "sobres": {
+      "0": [
+       "おしえる",
+       "ノート"
+      ],
+      "2": [
+       "こたえる"
+      ]
+     },
+     "b": [
+      {
+       "v": "おしえる",
+       "s": "ほん",
+       "d": "がくせい",
+       "es": "El libro le enseña al estudiante",
+       "dice": [
+        "El libro",
+        "Aprenden rápido. Les das una mañana y ya saben ser una silla."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "ゆき",
+       "d": "ノート",
+       "ini": [
+        "Cuatro, siete y nueve tienen dos nombres: よん y し, なな y しち, きゅう y く. Al contar seguido se oyen los dos.",
+        "«し» suena igual que «muerte». Por eso mucha gente prefiere «よん»."
+       ],
+       "es": "La nieve escribe en el cuaderno",
+       "dice": [
+        "Yuki",
+        "Cuatro, siete, nueve. Las letras me salen temblando. Es por el frío. El frío soy yo."
+       ]
+      },
+      {
+       "v": "こたえる",
+       "s": "がくせい",
+       "d": "せんせい",
+       "es": "El estudiante le responde al profesor",
+       "dice": [
+        "Yuki",
+        "Contestaron todos juntos. Yo conté las voces. Después conté las sillas. Prefiero las sillas."
+       ]
+      },
+      {
+       "v": "おぼえる",
+       "s": "がくせい",
+       "o": "ゆき",
+       "f": 10,
+       "es": "El estudiante recuerda a la nieve",
+       "dice": [
+        "El libro",
+        "Le falta el parpadeo. El resto está muy bien."
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "ゆき",
+       "con": "は",
+       "f": 11,
+       "es": "La nieve no está hablando",
+       "dice": [
+        "Yuki",
+        "Esa voz era la mía. Yo tenía la boca cerrada."
+       ]
+      }
+     ],
+     "pr": [
+      "ほん が いう 。「おぼえて ください 。もう すぐ テスト です から2」|El libro dice: «Memorice, por favor. Porque pronto hay examen»",
+      "そして 、ゆっくり おしえる 。「いち 、に2 、さん 、し 、ご 、ろく 、しち 、はち 、く 、じゅう」|Y enseña despacio: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez»",
+      "ゆき は ペン を つかって 、ノート に かく 。「よん 、なな 、きゅう」|La nieve usa el bolígrafo y escribe en el cuaderno: «Cuatro, siete, nueve»",
+      "うしろ で 、みんな が こたえる 。「いち 、に2 、さん 、し 、ご 、ろく 、しち 、はち 、く 、じゅう」|Atrás responden todos: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez»",
+      "ゆき が きく 。「うしろ を みて もいい ですか」|La nieve pregunta: «¿Puedo mirar atrás?»",
+      "ほん が いう 。「いいえ 、みないで ください 。れんしゅう しています から2」|El libro dice: «No, no mire, por favor. Porque están practicando»",
+      "ゆき が きく 。「なん の れんしゅう ですか」|La nieve pregunta: «¿De qué es la práctica?»",
+      "ほん が いう 。「ゆき の れんしゅう です」|El libro dice: «Es la práctica de la nieve»",
+      "うしろ で 、だれか が いう 。「すみません 。はいって もいい ですか」|Atrás alguien dice: «Disculpe. ¿Puedo entrar?»",
+      "でも 、ゆき は なにも いっていない2|Pero la nieve no dijo nada"
+     ]
+    },
+    {
+     "t": "Mañana lo devuelvo",
+     "sobres": {
+      "0": [
+       "しゅくだい"
+      ],
+      "3": [
+       "なまえ",
+       "かりる"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "しゅくだい",
+       "es": "Hay tarea",
+       "dice": [
+        "El libro",
+        "Poca. Una sola cosa. Pero hay que hacerla entera."
+       ]
+      },
+      {
+       "v": "かえる",
+       "s": "ゆき",
+       "con": "は",
+       "d": "いえ",
+       "f": 4,
+       "es": "La nieve quiere volver a casa",
+       "dice": [
+        "Yuki",
+        "Es tarde y en el refrigerador se preocupan."
+       ]
+      },
+      {
+       "v": "たつ",
+       "s": "がくせい",
+       "es": "El estudiante se pone de pie",
+       "dice": [
+        "Fude",
+        "Se levantó como se levanta ella. Hasta pidió permiso a la silla."
+       ]
+      },
+      {
+       "v": "かりる",
+       "s": "がくせい",
+       "o": "なまえ",
+       "ini": [
+        "かりる es tomar algo prestado. かす, del otro lado, es prestar.",
+        "De quién lo tomas va con «に»: ゆきに かりる, tomarlo prestado de la nieve."
+       ],
+       "es": "El estudiante toma prestado el nombre",
+       "dice": [
+        "El estudiante",
+        "Es solo por una noche. Lo cuido. No lo doblo."
+       ]
+      },
+      {
+       "v": "かす",
+       "s": "ゆき",
+       "con": "は",
+       "o": "なまえ",
+       "es": "La nieve presta el nombre",
+       "dice": [
+        "Yuki",
+        "Me lo pidió con tanta cortesía. ¿Cómo se dice que no, con tanta cortesía?"
+       ]
+      }
+     ],
+     "pr": [
+      "ゆき が いう 。「しつもん が あります 。もう かえって もいい ですか」|La nieve dice: «Tengo una pregunta. ¿Ya puedo irme a casa?»",
+      "ほん が いう 。「いいえ 、まだ かえらないで ください」|El libro dice: «No, no se vaya todavía, por favor»",
+      "「きょう の しゅくだい は ゆき です から2」|«Porque la tarea de hoy es la nieve»",
+      "くらい きょうしつ で 、だれか が ゆっくり たつ|En el aula oscura, alguien se pone de pie despacio",
+      "だれか が きく 。「すみません 。おなまえ を かりて もいい ですか」|Alguien pregunta: «Disculpe. ¿Puedo tomar prestado su nombre?»",
+      "ゆき は うしろ を みない 。すこし まって 、いう 。「はい 、どうぞ」|La nieve no mira atrás. Espera un poco y dice: «Sí, adelante»",
+      "だれか が いう 。「ありがとうございます 。あした かえします」|Alguien dice: «Muchas gracias. Mañana lo devuelvo»",
+      "そのとき 、くらい まど の なか に 、ゆき が ふたり いる|En ese momento, adentro de la ventana oscura hay dos nieves"
+     ]
+    },
+    {
+     "t": "El examen",
+     "sobres": {
+      "1": [
+       "ひだり",
+       "みぎ"
+      ]
+     },
+     "b": [
+      {
+       "v": "よむ",
+       "s": "ゆき",
+       "con": "は",
+       "o": "ページ",
+       "md": {
+        "ページ": {
+         "a": "きゅう"
+        }
+       },
+       "es": "La nieve lee la página nueve",
+       "dice": [
+        "Yuki",
+        "Dos líneas. En una me va muy bien."
+       ]
+      },
+      {
+       "v": "すわる",
+       "s": "ゆき",
+       "poss": {
+        "ゆき": "ひだり"
+       },
+       "d": "いす",
+       "f": 10,
+       "es": "La nieve de la izquierda está sentada en la silla",
+       "dice": [
+        "La de la izquierda",
+        "Yo soy la de verdad. Disculpe la molestia."
+       ]
+      },
+      {
+       "v": "すわる",
+       "s": "ゆき",
+       "poss": {
+        "ゆき": "みぎ"
+       },
+       "d": "いす",
+       "f": 10,
+       "es": "La nieve de la derecha está sentada en la silla",
+       "dice": [
+        "La de la derecha",
+        "Yo soy la de verdad. Disculpe la molestia."
+       ]
+      },
+      {
+       "k": "responde",
+       "op": [
+        {
+         "v": "こたえる",
+         "s": "ゆき",
+         "poss": {
+          "ゆき": "ひだり"
+         },
+         "d": "せんせい",
+         "es": "La nieve de la izquierda le responde al profesor",
+         "dice": [
+          "La de la derecha",
+          "Yo también lo sabía. Lo estaba pensando con educación."
+         ]
+        },
+        {
+         "v": "こたえる",
+         "s": "ゆき",
+         "poss": {
+          "ゆき": "みぎ"
+         },
+         "d": "せんせい",
+         "es": "La nieve de la derecha le responde al profesor",
+         "dice": [
+          "La de la izquierda",
+          "Yo también lo sabía. Lo estaba pensando con educación."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "でる",
+       "s": "ゆき",
+       "de": "がっこう",
+       "nuevo": "ゆきは いえに かえって もいい = La nieve puede volver a casa",
+       "es": "La nieve sale de la escuela",
+       "dice": [
+        "Fude",
+        "Una nieve sale de la escuela. Es todo lo que puedo decir sin mentir."
+       ]
+      }
+     ],
+     "pr": [
+      "ほん が いう 。「もう きゅう ページ を よんで もいい です」|El libro dice: «Ya puede leer la página nueve»",
+      "ゆき は よむ 。「ゆき は いえ へ かえる 。ゆき は がっこう に いる」|La nieve lee: «La nieve vuelve a casa. La nieve está en la escuela»",
+      "ひだり の ゆき も 、みぎ の ゆき も きく 。「わたし は どちら ですか」|La nieve de la izquierda y la nieve de la derecha preguntan: «¿Cuál de las dos soy yo?»",
+      "ほん が いう 。「では 、テスト です 。もんだい は ひとつ だけ です」|El libro dice: «Entonces, examen. Hay un solo problema»",
+      "「ゆき は いつも どこ で ねますか」|«¿Dónde duerme siempre la nieve?»",
+      {
+       "k": "responde",
+       "o": [
+        "ひだり の ゆき が すぐ こたえる 。「れいぞうこ です」|La nieve de la izquierda responde enseguida: «En el refrigerador»",
+        "みぎ の ゆき が すぐ こたえる 。「れいぞうこ です」|La nieve de la derecha responde enseguida: «En el refrigerador»"
+       ]
+      },
+      "もうひとり は 、まだ もんだい を よんでいる|La otra todavía está leyendo el problema",
+      "ほん が いう 。「はい 。じゅぎょう は おわりました 。かえって もいい です」|El libro dice: «Sí. La clase terminó. Puede irse a casa»",
+      "ひとり は がっこう を でて 、まっすぐ いえ へ かえる|Una sale de la escuela y vuelve derecho a casa",
+      "もうひとり は いす に すわって 、また べんきょう する|La otra se sienta en la silla y vuelve a estudiar"
+     ]
+    },
+    {
+     "t": "Todavía no",
+     "sobres": {},
+     "b": [
+      {
+       "v": "かえる",
+       "s": "ゆき",
+       "d": "いえ",
+       "es": "La nieve vuelve a casa",
+       "dice": [
+        "Hi",
+        "¡POR FIN! ¡¿QUÉ HORAS SON ESTAS?! …¿Tienes frío? Bien. Eso está bien."
+       ]
+      },
+      {
+       "v": "さがす",
+       "s": "火",
+       "con": "は",
+       "o": "ゆき",
+       "f": 2,
+       "es": "El fuego buscó a la nieve",
+       "dice": [
+        "Hi",
+        "¡POR TODA LA CIUDAD! ¡DESPACIO, PARA NO DERRETIRLA!"
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "ゆき",
+       "p": "れいぞうこ",
+       "f": 10,
+       "es": "La nieve está durmiendo en el refrigerador",
+       "dice": [
+        "Hi",
+        "Me dio las buenas noches. Muy educada. Me preguntó cómo me llamo."
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "ゆき",
+       "p": "れいぞうこ",
+       "f": 10,
+       "es": "La nieve está hablando en el refrigerador",
+       "dice": [
+        "Hi",
+        "¡¿CON QUIÉN HABLA?! ¡AHÍ ADENTRO SOLO HAY ELLA Y UN PESCADO!"
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "火",
+       "con": "は",
+       "o": "れいぞうこ",
+       "f": 4,
+       "es": "El fuego quiere abrir el refrigerador",
+       "dice": [
+        "Hi",
+        "Un poquito. No. Mejor pregunto. YO NUNCA PREGUNTO."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ゆき",
+       "con": "は",
+       "d": "きょうしつ",
+       "es": "La nieve está en el aula",
+       "dice": [
+        "Yuki",
+        "Disculpen que pregunte. ¿Ya es mañana?"
+       ]
+      }
+     ],
+     "pr": [
+      "よる おそく 、ゆき は いえ に かえる 。いえ は あかるい|Tarde de noche, la nieve vuelve a casa. La casa está iluminada",
+      "ゆき が きく 。「すみません 。はいって もいい ですか」|La nieve pregunta: «Disculpe. ¿Puedo entrar?»",
+      "火 が いう 。「うん 。おそかった ね 。まち まで さがし に いった よ」|El fuego dice: «Sí. Llegaste tarde, ¿no? ¡Fui a buscarte hasta la ciudad!»",
+      "ゆき が いう 。「すみません 。もう ねて もいい ですか 。しゅくだい が あります から2」|La nieve dice: «Disculpe. ¿Ya puedo dormir? Porque tengo tarea»",
+      "ゆき は れいぞうこ に はいる|La nieve entra al refrigerador",
+      "それから 、なか で だれか が ちいさく いう 。「すみません 。はいって もいい ですか」|Después, adentro alguien dice bajito: «Disculpe. ¿Puedo entrar?»",
+      "火 が きく 。「ゆき？ あけて もいい？」|El fuego pregunta: «¿Nieve? ¿Puedo abrir?»",
+      "れいぞうこ の なか で 、ゆき が いう 。「いいえ 、まだ あけないで ください」|Adentro del refrigerador, la nieve dice: «No, no abra todavía, por favor»",
+      "「れんしゅう しています から2」|«Porque estoy practicando»"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "ねています": {
+   "kj": "寝ています",
+   "es": "está durmiendo, con cortesía"
+  },
+  "ねて": {
+   "kj": "寝て",
+   "es": "duerme y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "つけて": {
+   "kj": "つけて",
+   "es": "prende y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "つけないで": {
+   "kj": "つけないで",
+   "es": "no prende; con ください, por favor no lo hagas"
+  },
+  "あけないで": {
+   "kj": "開けないで",
+   "es": "no abre; con ください, por favor no lo hagas"
+  },
+  "でて": {
+   "kj": "出て",
+   "es": "sale y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "おちている": {
+   "kj": "落ちている",
+   "es": "está caído"
+  },
+  "かえって": {
+   "kj": "帰って",
+   "es": "vuelve y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "かえらないで": {
+   "kj": "帰らないで",
+   "es": "no vuelve; con ください, por favor no lo hagas"
+  },
+  "みたい": {
+   "kj": "見たい",
+   "es": "quiere mirar"
+  },
+  "みないで": {
+   "kj": "見ないで",
+   "es": "no mira; con ください, por favor no lo hagas"
+  },
+  "かいています": {
+   "kj": "書いています",
+   "es": "está escribiendo, con cortesía"
+  },
+  "よんでいる": {
+   "kj": "読んでいる",
+   "es": "está leyendo"
+  },
+  "よんで": {
+   "kj": "読んで",
+   "es": "lee y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "よまないで": {
+   "kj": "読まないで",
+   "es": "no lee; con ください, por favor no lo hagas"
+  },
+  "はじまります": {
+   "kj": "始まります",
+   "es": "empieza, con cortesía"
+  },
+  "おわりました": {
+   "kj": "終わりました",
+   "es": "terminó, con cortesía"
+  },
+  "つかっています": {
+   "kj": "使っています",
+   "es": "está usando, con cortesía"
+  },
+  "つかって": {
+   "kj": "使って",
+   "es": "usa y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "つかわないで": {
+   "kj": "使わないで",
+   "es": "no usa; con ください, por favor no lo hagas"
+  },
+  "おぼえて": {
+   "kj": "覚えて",
+   "es": "memoriza y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "かりて": {
+   "kj": "借りて",
+   "es": "toma prestado y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "なん": {
+   "kj": "何",
+   "es": "qué"
+  },
+  "したい": {
+   "kj": "したい",
+   "es": "quiere hacer (べんきょう したい: quiere estudiar)"
+  },
+  "しています": {
+   "kj": "しています",
+   "es": "está haciendo, con cortesía"
+  },
+  "ありがとうございます": {
+   "kj": "ありがとうございます",
+   "es": "muchas gracias"
+  },
+  "みたくないです": {
+   "kj": "見たくないです",
+   "es": "no quiere ver, con cortesía"
+  },
+  "ねますか": {
+   "kj": "寝ますか",
+   "es": "¿duerme?, con cortesía"
+  },
+  "いっていない2": {
+   "kj": "言っていない",
+   "es": "no está diciendo; no dijo (hasta ahora)"
+  },
+  "では": {
+   "kj": "では",
+   "es": "entonces, bien"
+  },
+  "しずかに": {
+   "kj": "静かに",
+   "es": "en silencio"
+  },
+  "して": {
+   "kj": "して",
+   "es": "haz; hace y…; con ください, por favor hazlo"
+  },
+  "おなまえ": {
+   "kj": "お名前",
+   "es": "nombre (el de otro, con cortesía)"
+  },
+  "さがし": {
+   "kj": "探し",
+   "es": "a buscar (delante de に いく)"
+  },
+  "はいって": {
+   "kj": "入って",
+   "es": "entra y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "すわって": {
+   "kj": "座って",
+   "es": "se sienta y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "みて": {
+   "kj": "見て",
+   "es": "mira y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "あけて": {
+   "kj": "開けて",
+   "es": "abre y…; con ください, por favor hazlo; con もいい, se puede"
+  },
+  "する": {
+   "kj": "する",
+   "es": "hace (おとがする: se oye un ruido; べんきょう する: estudiar)"
+  }
+ },
+ "amplia": [
+  {
+   "w": "いく",
+   "objetos": [
+    "がっこう"
+   ],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "くらい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "きょうしつ",
+    "がっこう"
+   ]
+  },
+  {
+   "w": "はいる",
+   "objetos": [
+    "きょうしつ"
+   ],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "ある",
+   "objetos": [
+    "きょうしつ",
+    "つくえ"
+   ],
+   "sujetos": [
+    "つくえ",
+    "ほん",
+    "いす",
+    "しゅくだい"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "きょうしつ",
+    "つくえ"
+   ],
+   "sujetos": [
+    "せんせい",
+    "ほん",
+    "ゆき"
+   ]
+  },
+  {
+   "w": "すわる",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "つける",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "がくせい",
+    "ゆき"
+   ]
+  },
+  {
+   "w": "よむ",
+   "objetos": [
+    "ページ"
+   ],
+   "sujetos": [
+    "いぬ"
+   ]
+  },
+  {
+   "w": "おちる",
+   "objetos": [],
+   "sujetos": [
+    "えんぴつ"
+   ],
+   "est": "está caído"
+  },
+  {
+   "w": "かく",
+   "objetos": [
+    "ページ"
+   ],
+   "sujetos": [
+    "ほん"
+   ]
+  },
+  {
+   "w": "みる",
+   "objetos": [
+    "ページ"
+   ],
+   "sujetos": [
+    "ほん"
+   ]
+  },
+  {
+   "w": "しずか",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "きょうしつ"
+   ]
+  },
+  {
+   "w": "かえる",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "たつ",
+   "objetos": [],
+   "sujetos": [
+    "がくせい"
+   ]
+  },
+  {
+   "w": "かす",
+   "objetos": [
+    "なまえ"
+   ],
+   "sujetos": []
+  },
+  {
+   "w": "でる",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "さがす",
+   "objetos": [
+    "ゆき"
+   ],
+   "sujetos": [
+    "火"
+   ]
+  },
+  {
+   "w": "あける",
+   "objetos": [
+    "れいぞうこ"
+   ],
+   "sujetos": [
+    "火"
+   ]
+  }
+ ]
+}

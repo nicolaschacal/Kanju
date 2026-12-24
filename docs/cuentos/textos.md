@@ -2300,3 +2300,518 @@ Cuento 9 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
 
 でも、ポケットが少しゆれている。  
 *Pero el bolsillo se está sacudiendo un poco*
+
+## El mapa que invitaba
+
+Cuento 10 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+
+**1. Un mapa en el suelo**
+
+今日はいい天気です。  
+*Hoy hace buen tiempo*
+
+朝、兄と私は買い物に出かけます。  
+*A la mañana, mi hermano mayor y yo salimos de compras*
+
+母が言います。「りんごを三つ、お願い」  
+*Mi mamá dice: «Tres manzanas, por favor»*
+
+二人でりんごを買いに行きます。  
+*Vamos los dos a comprar manzanas*
+
+道に、古い地図が落ちています。  
+*En el camino hay un mapa viejo tirado*
+
+地図が言います。「すみません。どこへ行きますか」  
+*El mapa dice: «Disculpen. ¿Adónde van?»*
+
+兄が言います。「店へ行きます」  
+*Mi hermano mayor dice: «Vamos a la tienda»*
+
+地図が言います。「店は橋の向こうです」  
+*El mapa dice: «La tienda está del otro lado del puente»*
+
+「一緒に行きませんか」  
+*«¿No quieren ir juntos?»*
+
+兄が言います。「いいですね。お願いします」  
+*Mi hermano mayor dice: «Qué buena idea. Por favor»*
+
+
+**2. Ya no pregunta**
+
+地図が言います。「橋を渡りましょう」  
+*El mapa dice: «Crucemos el puente»*
+
+橋の向こうに、知らない町があります。  
+*Del otro lado del puente hay una ciudad que no conozco*
+
+建物は大きくて、古いです。  
+*Los edificios son grandes y viejos*
+
+とても静かな所です。誰もいません。  
+*Es un lugar muy silencioso. No hay nadie*
+
+兄が聞きます。「店は近いですか」  
+*Mi hermano mayor pregunta: «¿La tienda está cerca?»*
+
+地図が言います。「はい、近いです。橋の西です」  
+*El mapa dice: «Sí, está cerca. Está al oeste del puente»*
+
+「銀行の横です。行きましょう」  
+*«Está al lado del banco. Vamos»*
+
+地図は、もう聞きません。  
+*El mapa ya no pregunta*
+
+
+**3. La misma esquina**
+
+銀行の横に、店はありません。  
+*Al lado del banco no está la tienda*
+
+地図が言います。「店は南です。公園の横です」  
+*El mapa dice: «La tienda está al sur. Está al lado del parque»*
+
+「角を曲がりましょう」  
+*«Doblemos la esquina»*
+
+兄が言います。「こっちだよ」  
+*Mi hermano mayor dice: «¡Es por aquí!»*
+
+· 兄は角を曲がります。  
+*Mi hermano mayor dobla la esquina*
+
+· 兄はまっすぐ行きます。  
+*Mi hermano mayor va derecho*
+
+でも、また同じ銀行があります。  
+*Pero otra vez está el mismo banco*
+
+私が言います。「あっちかな」  
+*Yo digo: «¿Será por allá?»*
+
+どの道も、同じ銀行に着きます。  
+*Todos los caminos llegan al mismo banco*
+
+地図が言います。「店は北です。近いです」  
+*El mapa dice: «La tienda está al norte. Está cerca»*
+
+店はいつも向こうです。  
+*La tienda está siempre del otro lado*
+
+
+**4. Los que vinieron antes**
+
+あそこは公園です。子どもが二人います。  
+*Aquello es un parque. Hay dos niños*
+
+二人は遊んでいます。でも、笑っていません。  
+*Los dos están jugando. Pero no se están riendo*
+
+私が聞きます。「店を探しています。どこですか」  
+*Yo pregunto: «Estamos buscando la tienda. ¿Dónde está?»*
+
+一人が言います。「こっち」  
+*Uno dice: «Por aquí»*
+
+もう一人が言います。「あっち」  
+*El otro dice: «Por allá»*
+
+兄が聞きます。「家はどこ？」  
+*Mi hermano mayor pregunta: «¿Dónde está su casa?»*
+
+一人が言います。「分からない。地図と一緒に来た」  
+*Uno dice: «No sé. Vinimos con el mapa»*
+
+兄が言います。「もう帰りたい」  
+*Mi hermano mayor dice: «Ya quiero volver»*
+
+地図が言います。「まだりんごがありません。行きましょう」  
+*El mapa dice: «Todavía no hay manzanas. Vamos»*
+
+
+**5. El policía**
+
+交差点の向こうに、交番があります。  
+*Del otro lado de la intersección hay un puesto de policía*
+
+おまわりさんが言います。「こちらへどうぞ」  
+*El policía dice: «Pasen por aquí»*
+
+兄が言います。「すみません。家へ帰りたいです」  
+*Mi hermano mayor dice: «Disculpe. Queremos volver a casa»*
+
+おまわりさんが聞きます。「お家はどちらですか」  
+*El policía pregunta: «¿Por dónde queda su casa?»*
+
+兄が言います。「橋の東です」  
+*Mi hermano mayor dice: «Está al este del puente»*
+
+おまわりさんは黒い帽子をかぶって、地図を見ます。  
+*El policía se pone un sombrero negro y mira el mapa*
+
+「橋は東にも、西にもあります」  
+*«El puente está al este, y también al oeste»*
+
+「南にも、北にもあります」  
+*«Y al sur, y también al norte»*
+
+私が聞きます。「おまわりさんのお家はどちらですか」  
+*Yo pregunto: «¿Por dónde queda su casa, señor policía?»*
+
+おまわりさんが言います。「分かりません。探しています」  
+*El policía dice: «No sé. La estoy buscando»*
+
+
+**6. No, gracias**
+
+夜です。地図が言います。「この辺に図書館があります。いい所です」  
+*Es de noche. El mapa dice: «En esta zona hay una biblioteca. Es un buen lugar»*
+
+地図がまた聞きます。「休みませんか」  
+*El mapa pregunta otra vez: «¿No quieren descansar?»*
+
+私が言います。「いいえ、休みません」  
+*Yo digo: «No, no descansamos»*
+
+地図が言います。「行きましょう」  
+*El mapa dice: «Vamos»*
+
+私が言います。「いいえ、行きません」  
+*Yo digo: «No, no vamos»*
+
+地図の町が少し小さくなります。  
+*La ciudad del mapa se vuelve un poco más pequeña*
+
+地図に、もう図書館はありません。  
+*En el mapa ya no está la biblioteca*
+
+私が言います。「家へ帰りましょう」  
+*Yo digo: «Volvamos a casa»*
+
+地図は何も言いません。  
+*El mapa no dice nada*
+
+
+**7. Una tienda con luz**
+
+どの道も、同じ橋へ行きます。  
+*Todos los caminos van al mismo puente*
+
+兄が言います。「あそこに店があるよ」  
+*Mi hermano mayor dice: «¡Allá hay una tienda!»*
+
+橋の横に、明るい店があります。  
+*Al lado del puente hay una tienda iluminada*
+
+地図が言います。「こちらです。りんごを買いませんか」  
+*El mapa dice: «Es por aquí. ¿No quieren comprar manzanas?»*
+
+· 兄はりんごを三つ買います。  
+*Mi hermano mayor compra tres manzanas*
+
+· 兄はりんごを買いません。  
+*Mi hermano mayor no compra manzanas*
+
+兄は店に地図を返します。  
+*Mi hermano mayor devuelve el mapa a la tienda*
+
+二人でまっすぐ橋を渡ります。  
+*Los dos cruzamos derecho el puente*
+
+遠くで、地図が言います。  
+*A lo lejos, el mapa dice:*
+
+「また一緒に出かけましょう」  
+*«Salgamos juntos otra vez»*
+
+
+**8. Del otro lado**
+
+橋の向こうに、家があります。  
+*Del otro lado del puente está nuestra casa*
+
+母が言います。「遅かったね」  
+*Mi mamá dice: «Llegaron tarde, ¿no?»*
+
+「また一緒に買いに行きましょう」  
+*«Vayamos a comprar juntos otra vez»*
+
+夜、私は窓から外を見ます。  
+*De noche, miro afuera desde la ventana*
+
+家の横に、橋があります。  
+*Al lado de la casa hay un puente*
+
+昨日、この辺に橋はありませんでした。  
+*Ayer, en esta zona, no había un puente*
+
+橋の向こうで、誰かが言います。「遊びませんか」  
+*Del otro lado del puente alguien dice: «¿No quieres jugar?»*
+
+· 兄は窓を閉めます。  
+*Mi hermano mayor cierra la ventana*
+
+· 兄は窓を閉めません。  
+*Mi hermano mayor no cierra la ventana*
+
+どちらが私の町かな。  
+*¿Cuál de las dos será mi ciudad?*
+
+## El libro que siempre decía por qué
+
+Cuento 11 de Kanju. Las líneas con · cambian según lo que se elija en el muro.
+
+
+**1. ¿Se puede?**
+
+冬の夜だ。雪は町の学校へ行く。  
+*Es una noche de invierno. La nieve va hacia la escuela de la ciudad*
+
+学校は図書館の横にある。古い建物だ。  
+*La escuela está al lado de la biblioteca. Es un edificio viejo*
+
+雪は勉強したい。でも、学校は暗い。  
+*La nieve quiere estudiar. Pero la escuela está oscura*
+
+教室の前で、雪が聞く。「すみません。入ってもいいですか」  
+*Delante del aula, la nieve pregunta: «Disculpe. ¿Puedo entrar?»*
+
+中で誰かが言う。「はい、こちらへどうぞ」  
+*Adentro alguien dice: «Sí, pase por aquí»*
+
+雪は教室に入る。でも、誰もいない。  
+*La nieve entra al aula. Pero no hay nadie*
+
+雪が聞く。「先生はどこですか」  
+*La nieve pregunta: «¿Dónde está el profesor?»*
+
+誰かが言う。「机の上です」  
+*Alguien dice: «Sobre el escritorio»*
+
+机の上に、古い本がある。  
+*Sobre el escritorio hay un libro viejo*
+
+
+**2. No prendas la luz**
+
+机の上で、本が目を開ける。「私が先生です」  
+*Sobre el escritorio, el libro abre los ojos: «El profesor soy yo»*
+
+「どうぞ、座ってください」  
+*«Adelante, siéntese, por favor»*
+
+雪は椅子に座る。そして、聞く。「電気をつけてもいいですか」  
+*La nieve se sienta en la silla. Y pregunta: «¿Puedo prender la luz?»*
+
+本が言う。「いいえ、つけないでください」  
+*El libro dice: «No, no la prenda, por favor»*
+
+雪が聞く。「どうしてですか」  
+*La nieve pregunta: «¿Por qué?»*
+
+本が言う。「学生が寝ていますから」  
+*El libro dice: «Porque los estudiantes están durmiendo»*
+
+雪は後ろを見る。椅子がたくさんある。  
+*La nieve mira atrás. Hay muchas sillas*
+
+でも、学生は一人もいない。  
+*Pero no hay ni un estudiante*
+
+本が言う。「静かにしてください。授業が始まります」  
+*El libro dice: «Silencio, por favor. Empieza la clase»*
+
+
+**3. Página tres**
+
+本が言う。「一ページを読んでください」  
+*El libro dice: «Lea la página uno, por favor»*
+
+雪は読む。「冬の夜だ。雪は学校へ行く」  
+*La nieve lee: «Es una noche de invierno. La nieve va hacia la escuela»*
+
+二ページも読む。「雪は椅子に座る。とても暗い」  
+*También lee la página dos: «La nieve se sienta en la silla. Está muy oscuro»*
+
+雪が言う。「これは私です」  
+*La nieve dice: «Esta soy yo»*
+
+本が言う。「はい。三ページもどうぞ」  
+*El libro dice: «Sí. Adelante con la página tres»*
+
+雪は読む。「後ろで鉛筆が落ちる」  
+*La nieve lee: «Atrás se cae un lápiz»*
+
+その時、後ろで音がする。椅子の下に、鉛筆が落ちている。  
+*En ese momento, atrás se oye un ruido. Debajo de una silla hay un lápiz caído*
+
+雪が聞く。「この鉛筆を使ってもいいですか」  
+*La nieve pregunta: «¿Puedo usar este lápiz?»*
+
+本が言う。「いいえ、使わないでください。学生が使っていますから」  
+*El libro dice: «No, no lo use, por favor. Porque lo está usando un estudiante»*
+
+「ペンは使ってもいいです」  
+*«El bolígrafo sí puede usarlo»*
+
+
+**4. La página que falta**
+
+雪は四ページを読む。「雪は後ろを見たい」  
+*La nieve lee la página cuatro: «La nieve quiere mirar atrás»*
+
+雪が言う。「いいえ、見たくないです」  
+*La nieve dice: «No, no quiero mirar»*
+
+五ページを読む。「でも、雪はとても見たい」  
+*Lee la página cinco: «Pero la nieve tiene muchas ganas de mirar»*
+
+雪が聞く。「六ページも、七ページも読んでもいいですか」  
+*La nieve pregunta: «¿Puedo leer también la página seis y la siete?»*
+
+本が言う。「はい。八ページまで読んでもいいです」  
+*El libro dice: «Sí. Puede leer hasta la página ocho»*
+
+「でも、九ページは読まないでください」  
+*«Pero no lea la página nueve, por favor»*
+
+雪が言う。「質問があります。どうしてですか」  
+*La nieve dice: «Tengo una pregunta. ¿Por qué?»*
+
+本が言う。「今、書いていますから」  
+*El libro dice: «Porque la estoy escribiendo ahora»*
+
+· 雪は九ページを少し見る。「雪は九ページを見る」  
+*La nieve mira un poco la página nueve: «La nieve mira la página nueve»*
+
+· 雪は八ページを読む。「雪は九ページを見ない」  
+*La nieve lee la página ocho: «La nieve no mira la página nueve»*
+
+
+**5. La práctica**
+
+本が言う。「覚えてください。もうすぐテストですから」  
+*El libro dice: «Memorice, por favor. Porque pronto hay examen»*
+
+そして、ゆっくり教える。「一、二、三、四、五、六、七、八、九、十」  
+*Y enseña despacio: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez»*
+
+雪はペンを使って、ノートに書く。「四、七、九」  
+*La nieve usa el bolígrafo y escribe en el cuaderno: «Cuatro, siete, nueve»*
+
+後ろで、みんなが答える。「一、二、三、四、五、六、七、八、九、十」  
+*Atrás responden todos: «Uno, dos, tres, cuatro, cinco, seis, siete, ocho, nueve, diez»*
+
+雪が聞く。「後ろを見てもいいですか」  
+*La nieve pregunta: «¿Puedo mirar atrás?»*
+
+本が言う。「いいえ、見ないでください。練習していますから」  
+*El libro dice: «No, no mire, por favor. Porque están practicando»*
+
+雪が聞く。「何の練習ですか」  
+*La nieve pregunta: «¿De qué es la práctica?»*
+
+本が言う。「雪の練習です」  
+*El libro dice: «Es la práctica de la nieve»*
+
+後ろで、誰かが言う。「すみません。入ってもいいですか」  
+*Atrás alguien dice: «Disculpe. ¿Puedo entrar?»*
+
+でも、雪は何も言っていない。  
+*Pero la nieve no dijo nada*
+
+
+**6. Mañana lo devuelvo**
+
+雪が言う。「質問があります。もう帰ってもいいですか」  
+*La nieve dice: «Tengo una pregunta. ¿Ya puedo irme a casa?»*
+
+本が言う。「いいえ、まだ帰らないでください」  
+*El libro dice: «No, no se vaya todavía, por favor»*
+
+「今日の宿題は雪ですから」  
+*«Porque la tarea de hoy es la nieve»*
+
+暗い教室で、誰かがゆっくり立つ。  
+*En el aula oscura, alguien se pone de pie despacio*
+
+誰かが聞く。「すみません。お名前を借りてもいいですか」  
+*Alguien pregunta: «Disculpe. ¿Puedo tomar prestado su nombre?»*
+
+雪は後ろを見ない。少し待って、言う。「はい、どうぞ」  
+*La nieve no mira atrás. Espera un poco y dice: «Sí, adelante»*
+
+誰かが言う。「ありがとうございます。明日返します」  
+*Alguien dice: «Muchas gracias. Mañana lo devuelvo»*
+
+その時、暗い窓の中に、雪が二人いる。  
+*En ese momento, adentro de la ventana oscura hay dos nieves*
+
+
+**7. El examen**
+
+本が言う。「もう九ページを読んでもいいです」  
+*El libro dice: «Ya puede leer la página nueve»*
+
+雪は読む。「雪は家へ帰る。雪は学校にいる」  
+*La nieve lee: «La nieve vuelve a casa. La nieve está en la escuela»*
+
+左の雪も、右の雪も聞く。「私はどちらですか」  
+*La nieve de la izquierda y la nieve de la derecha preguntan: «¿Cuál de las dos soy yo?»*
+
+本が言う。「では、テストです。問題は一つだけです」  
+*El libro dice: «Entonces, examen. Hay un solo problema»*
+
+「雪はいつもどこで寝ますか」  
+*«¿Dónde duerme siempre la nieve?»*
+
+· 左の雪がすぐ答える。「冷蔵庫です」  
+*La nieve de la izquierda responde enseguida: «En el refrigerador»*
+
+· 右の雪がすぐ答える。「冷蔵庫です」  
+*La nieve de la derecha responde enseguida: «En el refrigerador»*
+
+もう一人は、まだ問題を読んでいる。  
+*La otra todavía está leyendo el problema*
+
+本が言う。「はい。授業は終わりました。帰ってもいいです」  
+*El libro dice: «Sí. La clase terminó. Puede irse a casa»*
+
+一人は学校を出て、まっすぐ家へ帰る。  
+*Una sale de la escuela y vuelve derecho a casa*
+
+もう一人は椅子に座って、また勉強する。  
+*La otra se sienta en la silla y vuelve a estudiar*
+
+
+**8. Todavía no**
+
+夜遅く、雪は家に帰る。家は明るい。  
+*Tarde de noche, la nieve vuelve a casa. La casa está iluminada*
+
+雪が聞く。「すみません。入ってもいいですか」  
+*La nieve pregunta: «Disculpe. ¿Puedo entrar?»*
+
+火が言う。「うん。遅かったね。町まで探しに行ったよ」  
+*El fuego dice: «Sí. Llegaste tarde, ¿no? ¡Fui a buscarte hasta la ciudad!»*
+
+雪が言う。「すみません。もう寝てもいいですか。宿題がありますから」  
+*La nieve dice: «Disculpe. ¿Ya puedo dormir? Porque tengo tarea»*
+
+雪は冷蔵庫に入る。  
+*La nieve entra al refrigerador*
+
+それから、中で誰かが小さく言う。「すみません。入ってもいいですか」  
+*Después, adentro alguien dice bajito: «Disculpe. ¿Puedo entrar?»*
+
+火が聞く。「雪？開けてもいい？」  
+*El fuego pregunta: «¿Nieve? ¿Puedo abrir?»*
+
+冷蔵庫の中で、雪が言う。「いいえ、まだ開けないでください」  
+*Adentro del refrigerador, la nieve dice: «No, no abra todavía, por favor»*
+
+「練習していますから」  
+*«Porque estoy practicando»*
