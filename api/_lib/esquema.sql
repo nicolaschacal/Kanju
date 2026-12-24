@@ -16,3 +16,15 @@ CREATE TABLE IF NOT EXISTS sesiones (
 );
 CREATE INDEX IF NOT EXISTS sesiones_cuenta ON sesiones (cuenta_id);
 CREATE TABLE IF NOT EXISTS limites (clave text PRIMARY KEY, ventana timestamptz NOT NULL, cuenta integer NOT NULL);
+-- Quién tiene Kanju completo. Una fila por origen: devolver una compra de la web no quita la de una app
+CREATE TABLE IF NOT EXISTS pases (
+  cuenta_id uuid NOT NULL REFERENCES cuentas(id) ON DELETE CASCADE,
+  origen text NOT NULL CHECK (origen IN ('web', 'apple', 'google', 'regalo')),
+  hasta timestamptz,                         -- vacío: para siempre; con fecha: suscripción paga hasta ese día
+  cliente text,                              -- ids de Paddle, para el recibo y las devoluciones. No se guarda tarjeta ni correo
+  compra text,
+  creado timestamptz NOT NULL DEFAULT now(),
+  actualizado timestamptz NOT NULL DEFAULT now(),
+  PRIMARY KEY (cuenta_id, origen)
+);
+ALTER TABLE cuentas ADD COLUMN IF NOT EXISTS compra text;  -- la última compra empezada: con ella «Restaurar» la encuentra aunque se pierda un aviso

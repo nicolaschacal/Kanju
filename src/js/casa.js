@@ -21,7 +21,7 @@ const JUEGO=(()=>{
       if(S.mx<1)Object.assign(S,{mx:1,p:1,b:0,fb:0,bk:null});S.done=1;HAND=[];FR=[];MI=null;save()},
     // Dónde sigue: el cuento que tienes entre manos o, si ya está completo, el primero sin terminar
     actual(){const h=lista(S.h)?ORDEN.find(h=>!lista(h)):S.h,i=ORDEN.indexOf(h);return i<0?ORDEN.length-1:i},
-    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
+    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,ab:abierta(h),pago:debe(h)&&abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
     hayRepaso,
     // Quién sale en la tapa, y dónde, según lo que ya jugaste
     tapa(h){const f=document.createElement('div');CUENTOS[h].fig(f,prog(h));return[...f.children].map(i=>i.tapa)},
@@ -249,11 +249,11 @@ function escenaDe(p,o,j,{x=0,y=0,w,h},r=22,apagada){const q=o.partes[j],e=caja(p
 
 // ---------- El inicio ----------
 let foco=0,partida=0;
-function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papelDe(e);const O=LISTA(),N=O.length,ac=ACT(),cerrado=j=>!O[j].ab;partida=O[ac].mx<O[ac].n?ac:-1;cuento.v=null;if(gana&&!i)gana=0;foco=gana&&!RED()?i-1:i;atras=()=>vuelve_();
+function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(inicio.vista=()=>inicio(foco));papelDe(e);const O=LISTA(),N=O.length,ac=ACT(),cerrado=j=>!O[j].ab;partida=O[ac].mx<O[ac].n?ac:-1;cuento.v=null;if(gana&&!i)gana=0;foco=gana&&!RED()?i-1:i;atras=()=>vuelve_();
   const D=58,yb=H-Math.max(sB+4,14)-20-D,ys=yb-54,yt=ys-62,ct=sT+74,ch=Math.min(yt-18-ct,400),cw=ch*.664,cy=ct+(yt-14-ct-ch)/2,cx=(W-cw)/2;inicio.carta={x:cx,y:cy,w:cw,h:ch,r:22};
   // arriba: dónde vas y quién eres
   const pu=pon(e,{x:95,y:sT+22,w:200,h:20}),puntos=()=>{const p=9,x0=100-(N-1)*p/2;pu.innerHTML=`<svg viewBox="0 0 200 20" aria-hidden="true">${O.map((_,j)=>j===foco?`<rect x="${x0+j*p-5}" y="7.500" width="10" height="5" rx="2.500" fill="${NO}"/>`:`<circle cx="${x0+j*p+(j<foco?-3:3)}" cy="10" r="2" fill="${NO}" opacity=".25"/>`).join('')}</svg>`};
-  const av=pon(e,{x:W-66,y:sT+10,w:44,h:44,btn:'Tu perfil y ajustes',cls:'pre',z:4,fn:()=>{son('toca');aparece(()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.usuario();modo('juego')})}});caja(av,AMA,22,1);const am=caja(pon(av,{x:0,y:0,w:44,h:44}),'none',22);am.style.overflow='hidden';yokai(am,'Y1',-3,2,50,50);
+  const av=pon(e,{x:W-66,y:sT+10,w:44,h:44,btn:'Tu perfil y ajustes',cls:'pre',z:4,fn:()=>{son('toca');aparece(perfil)}});caja(av,AMA,22,1);const am=caja(pon(av,{x:0,y:0,w:44,h:44}),'none',22);am.style.overflow='hidden';yokai(am,'Y1',-3,2,50,50);
   // los recuadros: uno de frente y los vecinos asomando, inclinados
   const pista=pon(e,{x:0,y:cy-16,w:W,h:ch+32,z:2});pista.classList.remove('mudo');pista.classList.add('pista');
   const Q=[],haz=j=>{const n=caja(pon(pista,{x:cx,y:16,w:cw,h:ch}),'none',22,2);n.cara=tapa(n,O[j],{w:cw,h:ch},cerrado(j)||gana&&j===i);return Q[j]=n};
@@ -266,12 +266,12 @@ function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papel
   pista.onpointermove=v=>{if(!g)return;const dx=(v.clientX-g.x)/k;if(!g.ya){if(Math.abs(dx)<8)return;g.ya=1;try{pista.setPointerCapture(g.id)}catch(x){}}const n=Date.now();if(n>g.ut){g.v=.6*g.v+.4*((v.clientX-g.ux)/k)/(n-g.ut);g.ux=v.clientX;g.ut=n}let p=g.p-dx/SP;if(p<0)p*=.3;if(p>N-1)p=N-1+(p-N+1)*.3;pos=p;const c=Math.max(0,Math.min(N-1,Math.round(pos)));if(c!==foco&&Math.abs(pos-c)<.42){foco=c;son('toca',0,.4);textos()}anda()};
   pista.onpointerup=pista.onpointercancel=v=>{if(!g)return;const q=g;g=null;if(!q.ya){if(v.type==='pointerup')toco(v);return}if(v.type==='pointercancel'){va(Math.round(q.p));return}vel=-q.v*1000/SP*.6;const b=Math.round(q.p);va(Math.max(b-1,Math.min(b+1,Math.round(pos-q.v*190/SP))))};
   const niega=()=>{son('mal',0,.5);const n=Q[foco],a=bl.aviso;if(a){a.innerHTML=a.fuerte;if(!RED()&&a.animate)a.animate([{transform:'scale(1)'},{transform:'scale(1.05)'},{transform:'scale(1)'}],{duration:340});di('Se abre al terminar '+O[foco-1].t)}if(!RED()&&n.cara.animate)n.cara.animate([0,-7,6,-4,0].map(x=>({transform:`translateX(${x}px)`})),{duration:320})};
-  const abre=()=>{son('trazo');const f=foco;crece(()=>cuento(f),inicio.carta)},toco=v=>{const x=(v.clientX-innerWidth/2)/k;if(Math.abs(x)>cw/2+4)return va(foco+(x>0?1:-1));cerrado(foco)?niega():abre()};
+  const abre=()=>{son('trazo');const f=foco;if(O[f].pago)return aparece(()=>muralla());crece(()=>cuento(f),inicio.carta)},toco=v=>{const x=(v.clientX-innerWidth/2)/k;if(Math.abs(x)>cw/2+4)return va(foco+(x>0?1:-1));cerrado(foco)?niega():abre()};
   // debajo: el título, cuánto va, y el botón que sigue derecho con la próxima parte
   const cap=pon(e,{x:0,y:0,w:W,h:H,z:3});let bl;const suave=x=>{if(bl.ot&&!RED()&&x.animate)x.animate([{opacity:0},{opacity:1}],{duration:170,easing:'ease'});return x};const xg=22+D+10,wg=W-2*xg;
   const textos=()=>{const ot=!!bl;bl?.remove();bl=pon(cap,{x:0,y:0,w:W,h:H});bl.ot=ot;puntos();const o=O[foco],fin=o.mx>=o.n,ce=cerrado(foco),L=o.t.length<19?[o.t]:parejo(o.t,18),z=cabe(L,26,19);suave(letras(bl,{x:24,y:yt+60-z*L.length*1.14,w:342},L.map(t=>[t,z,{po:1,a:'start',c:NO,i:1.14}])));
-    const s=ce?'Se abre al terminar el anterior':fin?'Cuento completo':o.mx?`${o.mx} de ${o.n} partes hechas`:`${o.n} partes`;const an=[...s].reduce((q,x)=>q+(' il1'.includes(x)?4.500:'rtfj'.includes(x)?6.200:9),0);const su=pon(bl,{x:20,y:ys-1,w:ce?300:an+34,h:44,...(ce?{}:{btn:s+'. Ver las partes',cls:'pre',fn:abre})},tx(s,4,26,16,{a:'start',c:GR})+(ce?'':galon(an+15,21,GR)));suave(su);if(ce){bl.aviso=su;su.fuerte=`<svg viewBox="0 0 300 44" aria-hidden="true">${tx(s,4,26,16,{a:'start',c:NO,w:900})}</svg>`}
-    const a=O[ac],t=ce?'Ir a mi cuento':fin?'Leer el cuento':o.mx||o.b?'Seguir':'Empezar',f=()=>{son('toca');if(ce)return va(ac);if(fin)return aparece(()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.lee(o.h,()=>atras());modo('juego')});atras=()=>vuelve_();crece(()=>JUEGO.seguir(o.h),{x:xg,y:yb,w:wg,h:D,r:29})},q=ce?a:o,j=Math.min(q.mx,q.n-1);
+    const s=ce?'Se abre al terminar el anterior':o.pago?'Con Kanju completo':fin?'Cuento completo':o.mx?`${o.mx} de ${o.n} partes hechas`:`${o.n} partes`;const an=[...s].reduce((q,x)=>q+(' il1'.includes(x)?4.500:'rtfj'.includes(x)?6.200:9),0);const su=pon(bl,{x:20,y:ys-1,w:ce?300:an+34,h:44,...(ce?{}:{btn:s+'. Ver las partes',cls:'pre',fn:abre})},tx(s,4,26,16,{a:'start',c:GR})+(ce?'':galon(an+15,21,GR)));suave(su);if(ce){bl.aviso=su;su.fuerte=`<svg viewBox="0 0 300 44" aria-hidden="true">${tx(s,4,26,16,{a:'start',c:NO,w:900})}</svg>`}
+    const a=O[ac],t=ce?'Ir a mi cuento':o.pago?'Abrir':fin?'Leer el cuento':o.mx||o.b?'Seguir':'Empezar',f=()=>{son('toca');if(ce)return va(ac);if(o.pago)return aparece(()=>muralla());if(fin)return aparece(()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.lee(o.h,()=>atras());modo('juego')});atras=()=>vuelve_();crece(()=>JUEGO.seguir(o.h),{x:xg,y:yb,w:wg,h:D,r:29})},q=ce?a:o,j=Math.min(q.mx,q.n-1);
     const b=caja(pon(bl,{x:xg,y:yb,w:wg,h:D,btn:t+(ce||fin?'':': '+o.parte),cls:'pre',fn:f},tx(t,wg/2+(ce||fin?20:10),D/2+6.500,ce||fin?17.500:18.500,{c:CR,w:900})+(ce||fin?'':`<path d="M${wg-34},${D/2}h13m-6-6l6,6l-6,6" fill="none" stroke="${CR}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>`)),NO,D/2,1);escenaDe(b,q,j,{x:9,y:9,w:40,h:40},20);di(o.t+'. '+s)};
   // repaso: frases de todos los cuentos, hasta donde llegaste
   const rep=JUEGO.hayRepaso();if(rep)redondo(cap,{x:22,y:yb,d:D,t:'Repaso',ic:IC.repaso,fn:()=>{const c={x:22+D/2,y:yb+D/2};atras=()=>encoge(()=>inicio(foco),c);crece(()=>{JUEGO.repaso();modo('juego')},c)}});
@@ -284,7 +284,7 @@ function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papel
 const vuelve_=()=>encoge(()=>inicio(foco),inicio.carta);
 
 // ---------- El cuento por dentro: sus partes, colgadas como escenas ----------
-function cuento(i){const{e}=escena(()=>cuento(i)),O=LISTA(),o=O[i],antes=cuento.v?.i===i&&cuento.v.mx===o.mx?cuento.v.y:-1,ac=ACT(),C=o.bg,F=o.fg;papelDe(e,C);foco=i;partida=O[ac].mx<O[ac].n?ac:-1;atras=()=>cuento(i);const r=document.createElement('div');r.className='rueda';r._rueda=1;e.append(r);let y=sT+84,ys=0;
+function cuento(i){if(LISTA()[i].pago)return muralla();const{e}=escena(cuento.vista=()=>cuento(i)),O=LISTA(),o=O[i],antes=cuento.v?.i===i&&cuento.v.mx===o.mx?cuento.v.y:-1,ac=ACT(),C=o.bg,F=o.fg;papelDe(e,C);foco=i;partida=O[ac].mx<O[ac].n?ac:-1;atras=()=>cuento(i);const r=document.createElement('div');r.className='rueda';r._rueda=1;e.append(r);let y=sT+84,ys=0;
   const L=[];for(let j=0,g=1;j<o.n;g=!g){if(g||o.n-j===1){L.push([j]);j++}else{L.push([j,j+1]);j+=2}}
   L.forEach(f=>{const g=f.length===1,w=g?252:163,h=Math.round(w*1.03),R=f.map(j=>parejo(o.partes[j].t,g?30:19)),alto=Math.max(...f.map((j,n)=>R[n].length*19+(j===o.mx&&o.ab?18:0)));f.forEach((j,n)=>{const q=o.partes[j],hecha=j<o.mx,ya=j===o.mx&&o.ab,x=g?(W-w)/2:24+n*179,y0=y,b=pon(r,{x,y,w,h:h+10+alto,btn:q.t+(hecha?', hecha':ya?', sigue aquí':', cerrada'),cls:'pre',fn:()=>{if(hecha){son('toca');otraVez(i,j)}else if(ya){son('trazo');const c={x,y:y0-(r.scrollTop||0),w,h,r:24};atras=()=>encoge(()=>cuento(i),c);crece(()=>JUEGO.seguir(o.h),c)}else{son('mal',0,.5);pie(1);di('Se abre al terminar '+o.partes[j-1].t);clearTimeout(b.tm);b.tm=setTimeout(()=>pie(0),2200);if(!RED()&&b.animate)b.animate([0,-6,5,-3,0].map(x=>({translate:x+'px'})),{duration:300})}}});
       if(ya)caja(pon(b,{x:-4,y:-4,w:w+8,h:h+8}),NO,28);caja(pon(b,{x:0,y:0,w,h}),'#FFFFFF',24,ya?0:1);escenaDe(b,o,j,{x:5,y:5,w:w-10,h:h-10},19,!hecha);
@@ -303,6 +303,30 @@ function otraVez(i,j){const o=LISTA()[i],q=o.partes[j],h=266+sB,v=pon(esc,{x:0,y
   const b=(t,y,f,c,fg)=>caja(pon(p,{x:24,y,w:342,h:58,btn:t,cls:'pre',fn:()=>{son('toca');f()}},tx(t,171,36,18.500,{c:fg,w:900})),c,29);b('Leer su párrafo',74,()=>{cierra();aparece(()=>{atras=()=>aparece(()=>cuento(i),-1);JUEGO.parrafo(o.h,j,()=>atras());modo('juego')})},NO,CR);b('Volver a jugarla',142,()=>{cierra();atras=()=>encoge(()=>cuento(i),{x:W/2,y:H/2});i||j?crece(()=>JUEGO.repite(o.h,j),{x:W/2,y:H-sB-95}):muro()},'#F0E2BF',NO);
   pon(p,{x:95,y:208,w:200,h:44,btn:'Cerrar',fn:cierra},tx('Cerrar',100,27,16,{c:NO}));mueve(p,{dy:0},380,'cubic-bezier(.2,1.08,.3,1)');son('vuela',0,.4)}
 
+// ---------- 8. Kanju completo: después del primer cuento ----------
+const perfil=()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.usuario();modo('juego')};
+// Las tapas que siguen, lo que ya hiciste, qué incluye y un botón. «vuelve» es a dónde lleva la ×
+function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuelve));papelDe(e);const O=LISTA(),L=O.filter(o=>o.h!==ORDEN[0]&&debe(o.h)),n=L.length,he=O.filter(o=>o.mx>=o.n),nP=L.reduce((s,o)=>s+o.n,0);
+  const yb=H-sB-104,yc=yb-128,ti=[`Abre los ${n} cuentos`,'que siguen'],yt=yc-34-ti.length*36-28,a0=sT+72,hc=Math.min(yt-a0-26,340),w=hc*.664,y=a0+(yt-a0-26-hc)*.45,paso=w+20;
+  // tres tapas a la vista; cada tanto pasa una
+  const pi=pon(e,{x:0,y:y-14,w:W,h:hc+28});let c=0;const T=new Map(),lugar=(i,ani)=>{for(let j=-2;j<=2;j++){const z=i+j;if(!T.has(z)){const t=pon(pi,{x:(W-w)/2,y:14,w,h:hc,dx:(z-c)*paso,r:Math.sign(z-c)*3});caja(t,'none',20,2);const q=tapa(t,L[(z%n+n)%n],{w,h:hc});q.caja.r=20;q.style.borderRadius='20px';T.set(z,t)}}
+    c=i;T.forEach((t,z)=>{const d={dx:(z-c)*paso,r:Math.sign(z-c)*3};if(Math.abs(z-c)>2){t.remove();T.delete(z)}else if(ani)mueve(t,d,900,'cubic-bezier(.5,0,.15,1)');else{Object.assign(t._,d);pinta(t)}})};
+  if(n){lugar(0);if(!RED()&&n>3){const gira=()=>setTimeout(()=>{if(!sigue()||!e.isConnected)return;if(!document.hidden)lugar(c+1,1);gira()},2800);gira()}}
+  const hizo=he.length>1?`Terminaste ${he.length} cuentos`:he.length?`Terminaste «${he[0].t}»`:'El primer cuento es gratis';
+  letras(e,{x:0,y:yt,w:W},[[hizo,cabe([hizo],15.500,42),{c:'#A3441F',w:900}],...ti.map((t,i)=>[t,30,{po:1,c:NO,i:i?1.18:1.32}]),[`${nP} partes, y cada cuento nuevo`,16.500,{c:GR,i:1.75}]]);
+  const cu=caja(pon(e,{x:24,y:yc,w:342,h:112}),CR,24,1);let bo;
+  const fila=(y,t,d,der,abajo,c=NO)=>tx(t,20,y,17,{a:'start',c:NO,w:900})+(d?tx(d,20,y+20,cabe([d],14,abajo?26:33),{a:'start',c:GR}):'')+tx(der,322,y,17,{a:'end',c,w:900})+(abajo?tx(abajo,322,y+20,13,{a:'end',c:GR}):'');
+  // el precio llega del servidor: mientras tanto no se puede tocar nada que cobre
+  const dibuja_=()=>{if(!sigue())return;const p=PRE.precio,gr=PRE.regalo&&veterano(),k=p&&cadaCuanto(p);
+    cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${fila(30,'Kanju completo',gr?'Ya jugabas antes de que se cobrara':!p?'':k?'Se renueva hasta que canceles':'Un solo pago, sin suscripción',gr?'Gratis':p?plata(p):'',gr||!p?'':p.incluyeImpuestos?(k||''):(k?k+' + impuestos':'más impuestos'))}<path d="M20,68H322" stroke="#EFE3C4" stroke-width="2"/>${fila(95,'Cada cuento nuevo','','Incluido','','#4F7F2F')}</svg>`;
+    const t=PRE.pide?'Un momento…':gr?'Seguir gratis':p?`Desbloquear · ${plata(p)}${k?' '+k:''}`:'Probar de nuevo';bo?.remove();bo=boton(e,t,yb,()=>PRE.pide?0:gr?restaura():p?compra(dibuja_):cargaPrecio().then(dibuja_),{c:NO,f:CR});bo.classList.add('pre');bo.style.opacity=PRE.pide?.55:1;
+    if(!p&&!gr&&!PRE.pide)cu.innerHTML=`<svg viewBox="0 0 342 112" aria-hidden="true">${tx('No pudimos cargar el precio.',171,50,17,{c:NO,w:900})+tx('Revisa tu conexión.',171,74,15,{c:GR})}</svg>`;
+    di(`${hizo}. ${ti.join(' ')}. ${nP} partes, y cada cuento nuevo. ${gr?'Gratis para ti':p?plata(p)+(k?' '+k:', un solo pago'):''}`)};
+  [['Términos y devoluciones','/terminos.html',55,172,'end'],['Privacidad','/privacidad.html',247,90,'start']].forEach(([t,u,x,w,a])=>pon(e,{x,y:H-sB-44,w,h:44,btn:t,cls:'pre',fn:()=>open(u,'_blank','noopener')},tx(t,a==='end'?w:0,25,14,{c:GR,a})));pon(e,{x:232,y:H-sB-44,w:10,h:44},tx('·',5,25,14,{c:GR}));
+  pon(e,{x:16,y:sT+10,w:112,h:48,btn:'Restaurar mi compra',cls:'pre',fn:()=>{son('toca');restaura()}},tx('Restaurar',8,30,16.500,{a:'start',c:GR}));
+  redondo(e,{x:W-66,y:sT+10,d:46,ic:c=>`<path d="M-6,-6L6,6M6,-6L-6,6" fill="none" stroke="${c}" stroke-width="2.900" stroke-linecap="round"/>`,t:'Cerrar',fn:()=>aparece(vuelve,-1)});
+  if(!PRE.precio&&!PRE.pide)cargaPrecio().then(dibuja_);dibuja_()}
+
 // ---------- Pantallas del juego real ----------
 // juego: a pantalla entera, con una sola salida; hoja: el diario o el perfil suben sobre el inicio
 const velo=document.createElement('div');velo.id='velo';document.body.append(velo);velo.onclick=()=>cierraHoja();
@@ -312,7 +336,7 @@ function hoja(q){escudo()();JUEGO[q]();modo('hoja');son('vuela',0,.5);JU.style.t
 async function cierraHoja(desde=0){if(!enHoja)return;enHoja=false;velo.className='';son('baja',0,.4);if(!RED()&&JU.animate)await JU.animate([{transform:`translateY(${desde}px)`},{transform:'translateY(106%)'}],{duration:260,easing:'cubic-bezier(.5,0,.8,.5)'}).finished.catch(()=>{});JU.style.transform='';if(!JU.classList.contains('enHoja'))return;JUEGO.limpia();modo('solo')}
 // la hoja también baja con el dedo, desde arriba
 {let g=null;JU?.addEventListener('pointerdown',v=>{if(!enHoja)return;const r=JU.getBoundingClientRect();if(v.clientY-r.top<74&&!v.target.closest('button'))g={y:v.clientY}});addEventListener('pointermove',v=>{if(g)JU.style.transform=`translateY(${Math.max(0,v.clientY-g.y)}px)`},{passive:true});const f=v=>{if(!g)return;const d=v.clientY-g.y;g=null;if(d>90)cierraHoja(d);else{JU.style.transition='transform .3s cubic-bezier(.2,1.1,.3,1)';JU.style.transform='';setTimeout(()=>JU.style.transition='',320)}};addEventListener('pointerup',f);addEventListener('pointercancel',f)}
-function salir(){if(enHoja)return cierraHoja();son('baja',0,.5);const h=S.h,O=LISTA(),j=O.findIndex(o=>o.h===h),a=ACT();if(j===partida&&O[j].mx>=O[j].n){const g=a>partida;partida=-1;return aparece(()=>inicio(g?a:j,{gana:g}))}atras()}
+function salir(){if(enHoja)return cierraHoja();son('baja',0,.5);const h=S.h,O=LISTA(),j=O.findIndex(o=>o.h===h),a=ACT();if(j===partida&&O[j].mx>=O[j].n){const g=a>partida;partida=-1;return aparece(()=>g&&O[a].pago?muralla(()=>inicio(a,{gana:1})):inicio(g?a:j,{gana:g}))}atras()}
 
 // ---------- Transiciones ----------
 // lo que se ve ahora, aparte, para animarlo mientras lo nuevo queda debajo o encima
@@ -340,5 +364,5 @@ const comienzo=()=>S.k&&(S.done||S.mx)?muro():nombre();
 
 mide();
 const abre=()=>Promise.race([Promise.all(['Kanju','あるいるねるくるねこがき木火水雪犬写店皿服図本声週'].map(t=>document.fonts?.load('40px "Potta One"',t))).catch(()=>{}),espera(1600)]).then(portada);
-return{abre,salir,juego,comienzo,ofrece};
+return{abre,salir,juego,comienzo,ofrece,muralla:()=>aparece(()=>muralla(()=>perfil())),abierto:()=>parpadeo(()=>inicio(ACT(),{gana:1})),refresca:()=>{if([inicio.vista,cuento.vista].includes(actual))actual()}};
 })();

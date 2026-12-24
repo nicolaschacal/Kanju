@@ -2,6 +2,9 @@
 const ORDEN=['arbol','fuego','agua','nieve','perro','foto','tienda','plato','ropa','mapa','libro','voz','semana'],prog=h=>h===S.h?Math.max(S.mx,0):S.hs[h]?.mx||0,lista=h=>prog(h)>=CUENTOS[h].pts.length,abierta=h=>{const i=ORDEN.indexOf(h);return i<1||lista(ORDEN[i-1])||prog(h)>0};
 const carga=()=>{if(!CUENTOS[S.h])S.h='arbol';CU=CUENTOS[S.h];NP=CU.pts.length;PARA=CU.para;EXAMEN=CU.ex;if(S.h!=='arbol'){S.k=CU.k;['木'].forEach(w=>{if(!S.aw.includes(w))S.aw.push(w)})}};
 function pon(h){if(h===S.h)return;S.hs[S.h]={p:S.p,b:S.b,fb:S.fb,mx:S.mx,vi:S.vi,bk:S.bk,el:S.el};const q=S.hs[h]||{};Object.assign(S,{p:q.p|0,b:q.b|0,fb:q.fb|0,mx:q.mx|0,vi:q.vi||[],bk:q.bk||null,el:q.el||{}});delete S.hs[h];if(S.h==='arbol'&&!S.aw.includes(S.k))S.aw.push(S.k);S.h=h;S.k=CUENTOS[h].k;S.ld='';MI=null;FOCO='';HAND=[];carga();save()}
+// Con el pago encendido (COBRA), los cuentos de pago llegan sin lo de adentro y aquí se completan con lo que el servidor le dio a esta cuenta (pase.js)
+const debe=h=>!!CUENTOS[h].falta,llena=c=>Object.entries(c).forEach(([h,{pts,...q}])=>{const C=CUENTOS[h];if(!C)return;Object.assign(C,q);pts.forEach((p,i)=>C.pts[i]&&Object.assign(C.pts[i],p));delete C.falta});
+let HV='';if(COBRA)try{const g=JSON.parse(localStorage.getItem(LLAVE_H));if(g){llena(g.c);HV=g.v}}catch(e){}
 const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat());
 // Lo que se lee en una parte, según lo que elegiste
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
@@ -131,7 +134,7 @@ function usuario(){const d=KJ[S.k],e=pan(d.bg,d.fg);const n=S.w.length;
   e.innerHTML=`<header><span></span><button class="xx" aria-label="Cerrar">${EQ}</button></header><main class="usu"><span class="av"></span><h1 class="po" lang="ja"></h1><p>${n} palabras en tu diario</p><div class="op"></div><div class="op"></div></main>`;cierra(e);cara(e.querySelector('.av'));e.querySelector('h1').textContent=S.nom||S.kana;const [O,P]=e.querySelectorAll('.op');
   [['snd','Sonidos'],['voz','Voz en japonés'],...(navigator.vibrate?[['vib','Vibración']]:[])].forEach(([k,t])=>{const b=document.createElement('button');b.setAttribute('role','switch');b.innerHTML=`${t}<i class="sw"></i>`;const p=()=>b.setAttribute('aria-checked',!S.off[k]);p();b.onclick=()=>{S.off[k]=S.off[k]?0:1;save();p();son('toca');if(k==='voz'&&!S.off.voz)speak('はい')};O.append(b)});
   const f=(t,g)=>{const b=document.createElement('button');b.innerHTML=`<span>${t}</span><svg width="18" height="18" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4L18 13L9 22"/></svg>`;b.onclick=g;P.append(b)};
-  filaCuenta(f);
+  filaPase(f);filaCuenta(f);
   f('Cambiar nombre',()=>{const s=hoja('¿Cómo te llamas?',[]),c=s.firstChild;c.querySelector('.link').remove();c.insertAdjacentHTML('beforeend','<input maxlength="14" autocomplete="off" aria-label="Tu nombre">');const i=c.querySelector('input');i.value=S.nom||'';btn(c,'Guardar',()=>{const k=kana(i.value);if(!k)return i.focus();S.nom=i.value.trim();S.kana=k;save();s.remove();e.remove();usuario()});btn(c,'Cerrar',()=>s.remove(),'link')});
   f('Cuánto japonés sé',()=>hoja('¿Qué ayuda quieres en los stickers?',[['Cómo se lee, en letras nuestras',()=>{S.nv=0;save()}],['Solo el español',()=>{S.nv=1;save()}],['Ninguna. Ya leo frases',()=>{S.nv=2;save()}]]));
   f('Empezar de nuevo',()=>hoja(CT.token?'Se borra todo: yokai, palabras y frases. También lo guardado en tu cuenta.':'Se borra todo: yokai, palabras y frases. No hay copia.',[['Mejor no',()=>{}],['Sí, borrar todo',empiezaDeNuevo]]));
@@ -152,6 +155,6 @@ function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORD
 if(TODO)abreTodo();carga();
 
 // La traducción que escribió quien hizo el cuento manda sobre la automática
-Object.values(CUENTOS).forEach(c=>[...c.pts,{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
+const traduce=()=>Object.values(CUENTOS).forEach(c=>[...c.pts,{b:c.ex}].forEach(p=>p.b?.forEach(b=>[b,...(b.op||[])].forEach(m=>{if(m.es)ESK[key(m)]=m.es}))));traduce();NUEVAS.forEach(m=>ESK[key(m)]??=m.es);
 // Pedidos que ya no están en los cuentos, pero siguen en el diario de quien los armó
 Object.entries({'いる|こ||しゃしん|6||こ:ちいさい':'En la foto hay un niño pequeño, con cortesía','くる|ひと|||3':'La gente no vino','あらう|ねこ|て|':'El gato se lava las manos','かぞえる|さら|コップ||10':'El plato está contando los vasos','でる|いぬ||||||||k=しょくどう':'El perro sale del comedor','あたたかい|セーター||':'El suéter es abrigado',['でる|'+MARCA+'ふく||||||||k=にわ']:'La ropa sale del jardín','かく|はな|さくぶん||10':'La flor está escribiendo una redacción','つくる|はな|しつもん|':'La flor prepara una pregunta'}).forEach(([k,t])=>{ESK[k]??=t});

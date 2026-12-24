@@ -29,5 +29,25 @@ Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igua
 1. Apple Developer → Identifiers: un App ID con «Sign in with Apple» y un Services ID asociado a ese App ID.
 2. En el Services ID, configurar «Sign in with Apple»: el dominio del juego y, como Return URL, la dirección completa con barra final.
 
+## Kanju completo (el pago)
+`src/js/pase.js` y la sección 8 de `src/js/casa.js` son lo que se ve. `api/_lib/pases.js` dice quién lo tiene y `api/_lib/cobro.js` habla con Paddle.
+
+| Variable | Qué es |
+|---|---|
+| `PAGO` | `1` enciende el muro. Se lee al armar el juego: después de cambiarla hay que volver a publicar. |
+| `PADDLE_API_KEY`, `PADDLE_CLIENT_TOKEN` | Claves de Paddle. Con las de prueba (`_sdbx_`, `test_`) no se cobra de verdad. |
+| `PADDLE_PRICE_ID` | El precio que se vende. Si cambia, el nuevo va primero y el anterior después, separado por coma. |
+| `PADDLE_WEBHOOK_SECRET` | Firma de los avisos. |
+| `REGALO_HASTA` | Opcional, una fecha (`2027-01-31`). Hasta ese día, quien ya iba por el segundo cuento lo recibe gratis al entrar con su cuenta. |
+
+Para encenderlo, en este orden:
+1. `GOOGLE_CLIENT_ID` o `APPLE_CLIENT_ID` puestos: la compra queda en una cuenta.
+2. Correr `api/_lib/esquema.sql` en la base. Solo agrega; no cambia nada de lo guardado.
+3. En Paddle: un producto con su precio (con los impuestos incluidos, así se cobra lo mismo que se ve) y un aviso a `/api/v1/aviso` con `transaction.completed`, `transaction.paid`, `adjustment.created`, `adjustment.updated` y todos los `subscription.*`.
+4. Primero con el Paddle de prueba en una versión aparte, con su propia base. Después, las claves reales.
+5. Fecha nueva en `privacidad.html` y `terminos.html`, y `PAGO=1`.
+
+El repo no puede ser público con el pago encendido: los cuentos están aquí.
+
 ## Créditos
 Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, OFL.

@@ -196,3 +196,4 @@ h2{margin:0;font-size:22px;line-height:1.25;font-weight:900}
 .cu .g3>*{--r:-6deg}.cu .g3>:nth-child(7n+2){--r:5deg}.cu .g3>:nth-child(7n+3){--r:-5deg}.cu .g3>:nth-child(7n+4){--r:7deg}.cu .g3>:nth-child(7n+5){--r:4deg}.cu .g3>:nth-child(7n+6){--r:-7deg}.cu .g3>:nth-child(7n){--r:5.5deg}
 .cu .pl>*{--r:-4deg}.cu .pl>:nth-child(7n+2){--r:3deg}.cu .pl>:nth-child(7n+3){--r:-3deg}.cu .pl>:nth-child(7n+4){--r:4.5deg}.cu .pl>:nth-child(7n+5){--r:2.5deg}.cu .pl>:nth-child(7n+6){--r:-4.5deg}.cu .pl>:nth-child(7n){--r:3.5deg}
 .cu .g3>:not(.no)>i{transform:rotate(var(--r))}.cu .pl>.stk{--q:var(--r)}.cu .pl>.pap{--q:0deg}.cu .pl>.pap b{transform:rotate(var(--r))}
+.op button b{font-weight:900}.op button small{display:block;font-size:14px;font-weight:700;opacity:.72;line-height:1.25;margin-top:-1px}

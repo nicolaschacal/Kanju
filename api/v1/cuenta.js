@@ -1,8 +1,9 @@
 // POST { proveedor, idToken, progreso } → entra o crea la cuenta. Si había dos avances, queda el que llegó más lejos.
 //   → { token, version, gana: 'dispositivo' } o { token, version, gana: 'cuenta', progreso }
-// DELETE (Bearer) → elimina la cuenta, su avance y todas sus sesiones.
+// DELETE (Bearer) → elimina la cuenta, su avance, su pase y todas sus sesiones. Si paga una suscripción, primero se cancela.
 import { endpoint, sql, autenticar, limitar, ipDe, nuevoToken, hashToken, limpiarProgreso, avance } from '../_lib/comun.js';
 import { verificar } from '../_lib/proveedores.js';
+import { cancela, mira } from '../_lib/cobro.js';
 
 export default endpoint({
   POST: async (req, { proveedor, idToken, progreso }) => {
@@ -19,5 +20,9 @@ export default endpoint({
     await sql`INSERT INTO sesiones (token_hash, cuenta_id) VALUES (${hashToken(token)}, ${c.id})`;
     return { token, version: c.version, gana, ...(gana === 'cuenta' ? { progreso: c.progreso } : {}) };
   },
-  DELETE: async req => { const c = await autenticar(req); await sql`DELETE FROM cuentas WHERE id = ${c.id}`; return {}; }
+  DELETE: async req => {
+    const c = await autenticar(req);
+    for (const p of await sql`SELECT compra FROM pases WHERE cuenta_id = ${c.id} AND compra LIKE 'sub_%'`) if ((await mira(p.compra))?.vale) await cancela(p.compra);
+    await sql`DELETE FROM cuentas WHERE id = ${c.id}`; return {};
+  }
 });

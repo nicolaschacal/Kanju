@@ -74,7 +74,8 @@ const ST={
 
 // ================= Guardado y sonido =================
 // ?todo en la dirección: partida con todo abierto, para mirar. No lee ni guarda el avance de nadie
-const TODO=/[?&]todo\b/.test(location.search);
+// Con el pago encendido, ?todo abre todo solo donde ya entró una cuenta que lo tiene: sin los cuentos no hay nada que mirar
+const LLAVE_H='kanjuu-cuentos',TODO=/[?&]todo\b/.test(location.search)&&(!COBRA||(()=>{try{return!!localStorage.getItem(LLAVE_H)}catch(e){return false}})());
 let PRU=null;const LLAVE=TODO?'kanjuu-todo':'kanjuu-cuento';
 let S={h:'arbol',hs:{},el:{},kana:'',nom:'',k:'',p:0,b:0,fb:0,mx:0,vi:[],off:{},done:0,w:[],u:{},ph:{},aw:[],form:1,pk:0,fr:1,ins:0,ld:'',sf:0,les:[],lt:0,lp:0};try{const v=JSON.parse(localStorage.getItem(LLAVE));if(v)S={...S,kana:String(v.kana||''),k:KJ[v.k]?v.k:'',done:v.done?1:0,w:Array.isArray(v.w)?v.w:[],u:v.u||{},ph:v.ph||{},aw:Array.isArray(v.aw)?v.aw:[],form:1,pk:v.pk|0,fr:Math.min(5,v.fr||1),ins:v.ins?1:0,ld:String(v.ld||''),sf:0,les:Array.isArray(v.les)?v.les:v.ins?['nai']:[],lt:v.lt|0,lp:v.lp|0,nom:String(v.nom||''),p:v.p|0,b:v.b|0,fb:v.fb|0,mx:v.mx|0,vi:Array.isArray(v.vi)?v.vi:[],off:v.off||{},h:String(v.h||'arbol'),hs:v.hs||{},el:v.el||{},...(v.nv===undefined?{}:{nv:v.nv|0}),tot:v.tot|0,te:v.te?1:0,ul:v.ul|0,bk:Array.isArray(v.bk)?v.bk:null}}catch(e){}
 let alGuardar=null;const save=()=>{if(PRU||TODO)return;try{localStorage.setItem(LLAVE,JSON.stringify(S))}catch(e){}alGuardar?.()};
