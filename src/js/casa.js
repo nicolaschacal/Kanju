@@ -309,7 +309,7 @@ const perfil=()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.usuario();modo('j
 function muralla(vuelve=()=>inicio(foco)){const{e,sigue}=escena(()=>muralla(vuelve));papelDe(e);const O=LISTA(),F=O.filter(o=>o.h!==ORDEN[0]&&debe(o.h)),q0=Math.max(0,F.findIndex(o=>o.pago&&o.mx<o.n)),L=[...F.slice(q0),...F.slice(0,q0)],n=L.length,he=O.filter(o=>o.mx>=o.n).length; // al centro, el que le toca
   // sin cantidades: se siguen sumando cuentos
 
-  const yb=H-sB-104,yc=yb-128,ti=['Alguien te espera','en el próximo'],gan=['Desbloquea los cuentos que vienen','y sigue aprendiendo japonés.'],yt=yc-34-ti.length*36-52,a0=sT+72,hc=Math.min(yt-a0-26,340),w=hc*.664,y=a0+(yt-a0-26-hc)*.45,paso=w+20;
+  const yb=H-sB-104,yc=yb-128,ti=['Desbloquea','todos los cuentos'],gan=['Sigue aprendiendo japonés con cada historia.'],yt=yc-34-ti.length*36-30,a0=sT+72,hc=Math.min(yt-a0-26,340),w=hc*.664,y=a0+(yt-a0-26-hc)*.45,paso=w+20;
   // tres tapas a la vista; cada tanto pasa una
   const pi=pon(e,{x:0,y:y-14,w:W,h:hc+28});let c=0;const T=new Map(),lugar=(i,ani)=>{for(let j=-2;j<=2;j++){const z=i+j;if(!T.has(z)){const t=pon(pi,{x:(W-w)/2,y:14,w,h:hc,dx:(z-c)*paso,r:Math.sign(z-c)*3});caja(t,'none',20,2);const q=tapa(t,L[(z%n+n)%n],{w,h:hc});q.caja.r=20;q.style.borderRadius='20px';T.set(z,t)}}
     c=i;T.forEach((t,z)=>{const d={dx:(z-c)*paso,r:Math.sign(z-c)*3};if(Math.abs(z-c)>2){t.remove();T.delete(z)}else if(ani)mueve(t,d,900,'cubic-bezier(.5,0,.15,1)');else{Object.assign(t._,d);pinta(t)}})};
