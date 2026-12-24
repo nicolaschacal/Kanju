@@ -33,11 +33,11 @@ CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:
   {k:'queda',op:[{v:'やすむ',s:'いぬ',p:'かわ',dice:['El río','Se escondió a mi lado, bajito. Le habría dicho que en el agua se refleja todo.'],es:'El perro descansa en el río'},{v:'やすむ',s:'いぬ',p:'もり',dice:['Mori','Se escondió entre nosotros. Nos contamos, para estar seguros. Sobraba uno.'],es:'El perro descansa en el bosque'}],n:0},
   {v:'まつ',s:'だれか',f:10,te:1,dice:['Fude','No se acerca. No se va. Espera. Es lo peor que puede hacer.'],es:'Alguien está esperando',n:1}],
   pr:['ろくじ はん ごろ 、火 は ばんごはん を つくっている|A eso de las seis y media, el fuego está preparando la cena','ねこ は まど の まえ で みち を みている|Delante de la ventana, el gato está mirando el camino','そと で おと が する|Afuera se oye un ruido','火 が きく 。「いぬ？」|El fuego pregunta: «¿El perro?»','ねこ が いう 。「ちがう」|El gato dice: «No»','火 が いう 。「こわい」|El fuego dice: «Tengo miedo»','いぬ は まだ いえ に かえらない|El perro todavía no vuelve a la casa',{k:'queda',o:['いぬ は かわ の そば で やすんでいる|El perro está descansando al lado del río','いぬ は もり で やすんでいる|El perro está descansando en el bosque']},'いぬ の うしろ で 、だれか も やすんでいる|Detrás del perro, alguien también está descansando','どうして いぬ は かえらない のかな|¿Por qué no volverá el perro?']},
- {t:'Las siete, siempre',s:[['とけい','しちじ','まいにち'],,['おそい','はじまる']],b:[
+ {t:'Las siete, siempre',s:[['とけい','しちじ','まいにち'],,['おそい','はじまる'],['まだ']],b:[
   {v:'とまる',s:'とけい',h:'しちじ',a:'まいにち',ini:['La hora lleva «に». Pero «まいにち» e «いま» van solas, sin pegamento.'],dice:['El reloj','No estoy roto. A esta hora escucho, y no puedo hacer las dos cosas.'],es:'Todos los días el reloj se para a las siete',n:0},
   {v:'みる',s:'ねこ',o:'とけい',f:10,te:1,dice:['Neko','Se paró. Ayer también. No me gusta que él oiga algo que yo no oigo.'],es:'El gato está mirando el reloj',n:0},
   {v:'おそい',s:'いぬ',con:'は',ini:['«おそい» es lento, y también que llega tarde.'],dice:['La casa','Sale a las seis. El camino es corto. Era corto, la última vez que lo miré.'],es:'El perro es lento',n:1},
-  {v:'はじまる',s:'ばんごはん',f:1,con:'は',dice:['La casa','Está servida. Nadie se sienta. Nadie dice por qué.'],es:'La cena no empieza',n:0},
+  {v:'はじまる',s:'ばんごはん',a:'まだ',f:1,con:'は',ini:['«まだ» es «todavía». Va sin pegamento, como «まいにち».'],dice:['La casa','Está servida. Nadie se sienta. Nadie dice por qué.'],es:'La cena todavía no empieza',n:0},
   {v:'つける',s:'いえ',o:'でんき',dice:['La casa','Las prendo todas. También la del pasillo. Nunca me gustó el pasillo.'],es:'La casa prende la luz',n:1}],
   pr:['とけい は まいにち しちじ に とまる|El reloj se para todos los días a las siete','ばんごはん は しちじ に はじまる|La cena empieza a las siete','どうして いぬ は おそい のかな|¿Por qué tardará el perro?','火 が いう 。「おなか が すいた」|El fuego dice: «Tengo hambre»','いえ が いう 。「だいじょうぶ 、いぬ は もう すぐ くる」|La casa dice: «No pasa nada, el perro viene pronto»','いま 、しちじ じゅっぷん だ|Ahora son las siete y diez','いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」|Delante de la casa se oye un ruido: «Paf, paf, paf»','ねこ は まど から みち を みる|El gato mira el camino desde la ventana','でも 、そと に だれも いない|Pero afuera no hay nadie','おと は まだ とまらない|El ruido todavía no se para']},
  {t:'El camino de diez minutos',s:[,,,,['はちじ','おわる']],b:[
@@ -63,10 +63,10 @@ CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:
   {v:'はじまる',s:'ばんごはん',dice:['La casa','¡Dos platos! Uno alto y uno bajito. Y que alguien me explique lo del pasillo.'],es:'La cena empieza',n:1},
   {v:'たべる',s:'しっぽ',o:'ばんごはん',dice:['Hi','¡COME MÁS QUE ÉL! ¡Y VA TODO A LA MISMA PANZA!'],es:'La cola se come la cena',n:0}],
   pr:['いぬ は ゆっくり うしろ を みる|El perro mira despacio atrás','うしろ に 、ながい しっぽ が いる|Atrás está la cola larga','しっぽ に 、め と くち が ある|La cola tiene un ojo y una boca','うしろ の だれか は 、いぬ の しっぽ だった|El alguien de atrás era la cola del perro','いぬ が きく 。「どうして？」|El perro pregunta: «¿Por qué?»','しっぽ が いう 。「ひとり は こわい」|La cola dice: «Estar sola da miedo»','いぬ が きく 。「だいじょうぶ 、いっしょに たべる？」|El perro pregunta: «No pasa nada, ¿comemos juntos?»','しっぽ が いう 。「うん 、ちょっと おなか が すいた」|La cola dice: «Sí, tengo un poco de hambre»','しっぽ も いえ に ついた|La cola también llegó a la casa','はちじ じゅっぷん ごろ 、ばんごはん が はじまる|A eso de las ocho y diez empieza la cena']},
- {t:'Todos adentro',b:[
+ {t:'Todos adentro',s:[,,['もう']],b:[
   {v:'おわる',s:'ばんごはん',f:2,fr:2,dice:['La casa','Dos platos limpios. Uno, lamido dos veces.'],es:'La cena terminó',n:0},
   {v:'やすむ',s:'しっぽ',f:10,te:1,dice:['La cola','Una noche entera sin correr. No sabía que existían.'],es:'La cola está descansando',n:0},
-  {v:'とまる',s:'とけい',f:11,con:'は',te:1,dice:['El reloj','Tic. Tac. Ya no hay nada que escuchar. Qué alivio.'],es:'El reloj no está parado',n:1},
+  {v:'とまる',s:'とけい',a:'もう',f:11,con:'は',te:1,ini:['«もう» es «ya». Con un «no», «ya no»: もう いない, ya no está.'],dice:['El reloj','Tic. Tac. Ya no hay nada que escuchar. Qué alivio.'],es:'El reloj ya no está parado',n:1},
   {v:'ねる',s:'ねこ',f:10,te:1,dice:['Neko','Cuatro patas y una cola. Está todo contado. Ahora sí.'],es:'El gato está durmiendo',n:0},
   {k:'fin',op:[{v:'ねる',s:'いぬ',q:'しっぽ',dice:['La cola','Hoy llegamos al mismo tiempo.'],es:'El perro duerme con la cola'},{v:'みる',s:'いぬ',o:'うしろ',dice:['Inu, el perro','Es para darle las buenas noches. Ahora me gusta mirar.'],es:'El perro mira atrás'}],n:0},
   {v:'あるく',s:'だれか',f:10,te:1,dice:['Fude','…Paf. …No. No oíste nada. Están todos adentro. Apaga la luz. O no la apagues.'],es:'Alguien está caminando',n:0}],

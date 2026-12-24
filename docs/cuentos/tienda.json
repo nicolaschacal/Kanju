@@ -1052,6 +1052,9 @@
     {
      "t": "El truco",
      "sobres": {
+      "1": [
+       "だれも"
+      ],
       "2": [
        "かえす"
       ]
@@ -1070,13 +1073,15 @@
       },
       {
        "v": "くる",
-       "s": "ひと",
-       "con": "は",
+       "s": "だれも",
        "f": 3,
-       "es": "La gente no vino",
+       "ini": [
+        "«だれも», nadie, pide un «no»: だれも いない, no hay nadie. Va sin pegamento."
+       ],
+       "es": "No vino nadie",
        "dice": [
         "La tienda",
-        "Al otro día no tenía nada para vender. No vino nadie. Ni al otro. Conté veinte años de otros."
+        "Al otro día no tenía nada para vender. Abrí de todos modos. Ese día, nadie. Al otro, tampoco. Conté veinte años de otros."
        ]
       },
       {
@@ -1132,7 +1137,11 @@
     },
     {
      "t": "Una más",
-     "sobres": {},
+     "sobres": {
+      "2": [
+       "なにも"
+      ]
+     },
      "b": [
       {
        "v": "かう",
@@ -1160,12 +1169,15 @@
        "v": "わすれる",
        "s": "いぬ",
        "con": "は",
-       "o": "さいふ",
+       "o": "なにも",
        "f": 1,
-       "es": "El perro no se olvida la billetera",
+       "ini": [
+        "«なにも», nada, también pide un «no». Va donde iría la cosa, pero sin «を»."
+       ],
+       "es": "El perro no se olvida nada",
        "dice": [
         "Inu, el perro",
-        "Aquí está. Me la olvidé solamente en casa."
+        "Billetera, sí. Cola, sí. …La cola dice que también me contó a mí."
        ]
       },
       {

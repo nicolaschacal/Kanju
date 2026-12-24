@@ -28,8 +28,8 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {v:'おりる',s:'みず',o:'でんしゃ',dice:['El tren','Subió pesada y bajó pesada. Las dos últimas veces no fue así. Yo no pregunto.'],es:'El agua se baja del tren',n:1},
   {v:'のむ',s:'木',o:'みず',dice:['Ki','Solo un sorbo. Bueno, dos. …No me mires así. Estaba ahí.'],es:'El árbol bebe agua',n:0}],
   pr:['ときどき 、えき に でんしゃ が くる|A veces viene un tren a la estación','みず は でんしゃ に のる|El agua se sube al tren','みず は でんしゃ が すき だ|Al agua le gusta el tren',{k:'baja',o:['みず は でんしゃ で もり へ いく|El agua va en tren hacia el bosque','みず は でんしゃ で にわ へ いく|El agua va en tren hacia el jardín']},'みず は でんしゃ を おりる|El agua se baja del tren','そこ に 木 が いる|Ahí está el árbol','木 は つめたい みず を のむ|El árbol bebe agua fría','木 が いう 。「おいしい 。あした も くる？」|El árbol dice: «Qué rica. ¿Mañana también vienes?»','みず は ちいさく なる|El agua se vuelve pequeña','どこ に いく のかな|¿Adónde irá?']},
- {t:'Arriba no llegan',s:[,['のぼる','おちる','ゆれる'],,,['はな','あう']],b:[
-  {v:'ちいさい',s:'みず',con:'は',dice:['Mizu','Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto.'],es:'El agua es pequeña',n:0},
+ {t:'Arriba no llegan',s:[['なる'],['のぼる','おちる','ゆれる'],,,['はな','あう']],b:[
+  {v:'なる',s:'みず',cu:'ちいさい',con:'は',ini:['Hoy «なる», volverse, llega al muro. Ponlo detrás de la cualidad: ella sola cambia su final.'],dice:['Mizu','Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto.'],es:'El agua se vuelve pequeña',n:0},
   {v:'のぼる',s:'みず',d:'木',dice:['Ki','¿Qué haces ahí arriba? Baja. …No te voy a hacer nada. Baja.'],es:'El agua se sube al árbol',n:0},
   {v:'ゆれる',s:'木',dice:['Ki','Yo no fui. Fue el viento. Yo solo lo aproveché.'],es:'El árbol se sacude',n:1},
   {v:'おちる',s:'みず',dice:['Mizu','Caerse es irse, pero hacia abajo. Y abajo siempre hay alguien.'],es:'El agua se cae',n:0},
@@ -61,7 +61,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   pr:['そら で 、みず は くも に なる|En el cielo, el agua se vuelve nube','くも は かぜ と いっしょに ゆっくり いく|La nube va despacio junto con el viento','うえ に は だれも いない|Arriba no hay nadie','みず は ねたい|El agua quiere dormir','でも 、した で だれか が いう|Pero abajo alguien dice','「みず が のみたい」|«Quiero beber agua»','みず は 、した に いきたくない|El agua no quiere ir abajo','でも 、いえ に かえりたい|Pero quiere volver a la casa','かぜ が ふいて 、くも が ゆれる 。あめ が ふる|Sopla el viento y la nube se sacude. Llueve',{k:'cae',o:['そして 、みず は いえ に おちる|Y el agua se cae sobre la casa','そして 、みず は にわ に おちる|Y el agua se cae sobre el jardín']}]},
  {t:'La cuenta de la casa',b:[
   {v:'いく',s:'みず',p:'でんしゃ',f:2,con:'は',fr:2,dice:['La casa','Siete veces se fue. Y las siete, más chica que cuando llegó.'],es:'El agua se fue en tren',n:0},
-  {v:'くる',s:'みず',f:2,con:'は',fr:2,dice:['La casa','Ocho veces vino. ¿Quieren saber por qué se va? Mírense la boca.'],es:'El agua vino',n:0},
+  {v:'ちいさい',s:'みず',a:'とても',f:2,con:'は',fr:2,ini:['Las cualidades en い también tienen pasado: cambian い por かった. つめたい, つめたかった.'],dice:['La casa','Ocho veces vino. La última, por debajo de la puerta. ¿Quieren saber por qué se va? Mírense la boca.'],es:'El agua era muy pequeña',n:0},
   {v:'のむ',s:'木',o:'みず',f:1,con:'は',dice:['Ki','¿Era eso? ¿Era por mí? …Ya no tengo sed. Mentira. Pero me aguanto.'],es:'El árbol no bebe agua',n:1},
   {v:'あう',s:'みず',d:'火',f:4,con:'は',fr:3,dice:['Hi','¡¿CONMIGO?! ¡¿PARA QUÉ?! …Pónganle una silla. Lejos. Pero que me vea.'],es:'El agua quiere encontrarse con el fuego',n:0},
   {v:'のる',s:'みず',d:'でんしゃ',f:5,con:'は',fr:3,dice:['El tren','La esperé tres minutos. Para un tren, eso es una vida.'],es:'El agua no quiere subirse al tren',n:1},
