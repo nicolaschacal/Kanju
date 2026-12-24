@@ -1,5 +1,5 @@
 // ================= Quinto cuento: el perro =================
-CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:'#39406A',kgc:'#1D2345',apag:['#7E88B4','#6B75A2'],una:'#A7AECF',
+CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:'#8791C6',kgc:'#1D2345',apag:['#7E88B4','#6B75A2'],una:'#A7AECF',
  llega:['¿Escuchas esas patas? Quedamos a las seis. Son las siete y media. Es él.','No es mala persona. No es persona. Es un perro, y sale siempre a tiempo: lo que falla es todo lo que pasa después.','Escribe 犬. Es 大, «grande», con un punto arriba. El punto es él, llegando.'],
  trazos:['Un hueso. Se distrajo.','Ya tiene patas. Ya se fue para otro lado.','Volvió. Falta algo.',''],
  kg:()=>'犬',

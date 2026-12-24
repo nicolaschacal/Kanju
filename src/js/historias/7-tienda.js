@@ -1,5 +1,5 @@
 // ================= Séptimo cuento: la tienda =================
-CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fila:2,tierra:'#6B3E18',kgc:'#40260F',apag:['#B9A48A','#A48D70'],una:'#CDBBA2',
+CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fila:2,tierra:'#BE8D52',kgc:'#40260F',apag:['#B9A48A','#A48D70'],una:'#CDBBA2',
  llega:['En la curva del camino hay una puerta que mastica. No te asustes: es una tienda vieja, y las cosas muy viejas se despiertan.','Te espía por debajo de la cortina, y el mostrador es la mandíbula. Vende una sola cosa por día, y no le ha dicho a nadie por qué.','Escribe 店. Es un techo con alguien adentro, esperando. Ocho trazos. Límpiate los pies.'],
  trazos:['Un techo. Ya cruje.','Se movió la cortina. Te está mirando.','Sacó la lengua. Eso es «pase».',''],
  kg:()=>'店',

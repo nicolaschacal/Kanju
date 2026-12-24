@@ -1,5 +1,5 @@
 // ================= Sexto cuento: la foto =================
-CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pasado:0,fila:5,tierra:'#8A5B38',kgc:'#4F2F1B',apag:['#CBB08A','#B99B72'],una:'#D8C6A4',
+CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pasado:0,fila:5,tierra:'#BF9563',kgc:'#4F2F1B',apag:['#CBB08A','#B99B72'],una:'#D8C6A4',
  llega:['En la casa vieja hay una pared con un cuadrado más claro. Ahí colgaba alguien.','Está boca abajo en un cajón. Dice que la última vez que la miraron, alguien lloró, y prefirió no insistir.','Escribe 写真. «Copiar» y «verdad». Quince trazos. Quédate quieto y no parpadees.'],
  trazos:['Un marco. Todavía no hay nadie.','Que se acomoden los de atrás.','Digan «queso». En Japón dicen «チーズ», que es lo mismo.',''],
  kg:m=>m>=6?'好':'写',
