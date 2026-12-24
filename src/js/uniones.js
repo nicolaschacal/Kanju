@@ -81,4 +81,4 @@ const AYUDA=[0,['Esta frase une dos acciones. La primera ya está pegada y termi
 function unida(){const n=nUn(),t=unidas().length,hay=w=>S.w.includes(w),dic=Object.keys(S.ph).filter(k=>k.includes(COMA)).slice(-4).map(k=>k.split(COMA).map(q=>q.split('|'))),P=palabrasCU(),x=Math.random(),f=n<4||x<.5?6:x<.75?8:x<.9?0:2,pg=saltos?1:t===0?1:t===1?2:0,L=[];
   UNIR.forEach(({a,b,q})=>{const ws=[...Object.values(a),...Object.values(b)];if(!ws.every(hay)||n<6&&a.h&&b.h)return;q.filter(hay).forEach(s=>{const m={une:[{...a,s,f:TE,...(pg===1?{con:'は'}:{})},{...b,s,f}],...(pg?{pegada:pg}:{})};let z=Math.random()*3-ws.concat(s).filter(w=>P.includes(w)).length*.4;
     dic.forEach(([c,d])=>{if(c[0]===a.v&&d[0]===b.v)z+=4;else if([c[0],d[0]].some(v=>v===a.v||v===b.v))z+=1;if(c[1]===s)z+=.6});if(S.ph[key(m)]){z+=50;m.re=1}L.push([z,m])})});
-  const m=L.sort((a,b)=>a[0]-b[0])[0]?.[1];if(m&&!saltos&&AYUDA[t]&&pg&&!S.vi.includes('une'+pg))m.ayuda=pg;return m||null}
+  const m=L.sort((a,b)=>a[0]-b[0])[0]?.[1];if(m&&!saltos&&pg&&!S.vi.includes('une'+pg))m.ayuda=pg;return m||null}
