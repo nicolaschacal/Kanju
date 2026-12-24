@@ -5,15 +5,17 @@ const TAB={},TIPO={火:'ser',木:'ser',ほのお:'ser',ねこ:'ser',さかな:'c
 const COL=['#A3487A','#2F7D6B','#8A5A2B','#4A62A8','#B4531F','#5E7F2B','#7A4FA0','#2C7A96','#A63C3C','#6B6A2A'],PAPEL=['#FFD9A0','#C6E79C','#BFE3F5','#F6C9E8','#D8BBFF','#FFC9B0','#A6E3C6'];
 const FILA={う:'わいおっ',く:'かきこい',ぐ:'がぎごい',す:'さしそし',つ:'たちとっ',ぬ:'なにのん',ぶ:'ばびぼん',む:'まみもん',る:'らりろっ'};
 // 0-9: las terminaciones, en pares sí/no · 20: て, una pieza que pide otra detrás · 10-19: て con esa otra pieza ya pegada (いる en sus formas, ください, もいい)
-const TRAS=['いる','いない','います','ください','いません','いた','いなかった','いました','いませんでした','もいい'],conTe=(e,t)=>{TRAS.forEach((x,i)=>e[10+i]=t+x);e[20]=t;return e};
+const TRAS=['いる','いない','います','ください','いません','いた','いなかった','いました','いませんでした','もいい'],conTe=(e,t)=>{TRAS.forEach((x,i)=>e[10+i]=t+x);e[20]=t;e[21]=e[1]+'で';e[22]=e[1]+'でください';e[23]=t+'もいいです';e[24]=e[6].slice(0,-2)+'ましょう';return e};
 const colas=(w,g)=>{if(g===2)return conTe([...RU],'て');const z=w.slice(-1),[a,i,,t]=[...FILA[z]],d='ぐぬぶむ'.includes(z),q=w==='いく'?'っ':t,ta=q+(d?'だ':'た'),te=q+(d?'で':'て');return conTe([z,a+'ない',ta,a+'なかった',i+'たい',i+'たくない',i+'ます',i+'ません',i+'ました',i+'ませんでした'],te)};
 const GOD=['いく','のむ','つくる','ふる','のぼる'];
 VERB.push('ゆれる');VS.ゆれる={st:'ゆれ',ka:'ゆれ',tail:'',c:'#8E4A12'};CJ.ゆれる=['se sacude','se sacudió','sacudirse'];GE.ゆれる='sacudiéndose';
-VS.いる.e[20]='て';VERB.push('おちる');VS.おちる={st:'おち',ka:'落ち',tail:'',c:'#5B6B7A'};CJ.おちる=['se cae','se cayó','caerse'];GE.おちる='cayéndose';
+VS.いる.e=conTe([...RU],'て');VERB.push('おちる');VS.おちる={st:'おち',ka:'落ち',tail:'',c:'#5B6B7A'};CJ.おちる=['se cae','se cayó','caerse'];GE.おちる='cayéndose';
 ['たべる','ねる','みる','とける','くる','ゆれる','おちる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
 // «No hay» es ない, entero: no queda nada de あ
 VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る','ない','った','なかった',,,'ります','りません','りました','りませんでした']};
 const AJ={};
+// くて y で: una cualidad que se une con otra
+[...new Set(AA.map(a=>VS[a].e))].forEach(e=>e[20]=e[0]==='だ'?'で':'くて');
 Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sube)return;TAB[w]=q;if(q.c==='l')return;const col=COL[i%COL.length];WD[w]=[q.nm||q.es,col];
   if(q.c==='n'){TIPO[w]=q.tipo;NN.push(w);if(q.tipo==='lugar')PL.push(w);const a=q.art??(q.g==='f'?'la':'el');ES[w]=()=>[`${a} ${q.es}`.trim(),q.g]}
   if(q.c==='v'){VV.push(w);VERB.push(w);const s=q.grupo===3&&w.endsWith('する')?2:1;VS[w]={st:w.slice(0,-s),ka:(q.kj||w).slice(0,-s),tail:'',c:col,e:q.grupo===3?conTe(['する','しない','した','しなかった','したい','したくない','します','しません','しました','しませんでした'],'して'):colas(w,q.grupo)};CJ[w]=[q.pres,q.pas,q.es.replace(/ \(.*\)/,''),q.ger];if(KIN[w]){VS[w].k=KIN[w][0];VERBK.push(w)}}

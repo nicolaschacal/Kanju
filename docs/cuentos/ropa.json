@@ -743,15 +743,21 @@
        ]
       },
       {
-       "v": "はく",
-       "s": "木",
-       "o": "くつ",
-       "md": {
-        "くつ": {
-         "a": "きいろい"
+       "une": [
+        {
+         "v": "かぶる",
+         "s": "木",
+         "con": "は",
+         "o": "ぼうし",
+         "f": 20
+        },
+        {
+         "v": "はく",
+         "s": "木",
+         "o": "くつ"
         }
-       },
-       "es": "El árbol se pone los zapatos amarillos",
+       ],
+       "es": "El árbol se pone el sombrero y se pone los zapatos",
        "dice": [
         "Ki",
         "Nunca tuve zapatos. Nunca fui a ningún lado. …¿Para qué son, entonces?"
@@ -828,22 +834,44 @@
        ]
       },
       {
-       "v": "はく",
-       "s": "木",
-       "con": "は",
-       "o": "ズボン",
-       "f": 10,
-       "es": "El árbol lleva puesto el pantalón",
+       "une": [
+        {
+         "v": "きる",
+         "s": "木",
+         "con": "は",
+         "o": "シャツ",
+         "f": 20
+        },
+        {
+         "v": "はく",
+         "s": "木",
+         "o": "ズボン"
+        }
+       ],
+       "es": "El árbol se pone la camisa y se pone el pantalón",
        "dice": [
         "Hi",
         "¡¿DE DÓNDE SACASTE PIERNAS?!"
        ]
       },
       {
-       "v": "あたたかい",
-       "s": "セーター",
-       "con": "は",
-       "es": "El suéter es abrigado",
+       "une": [
+        {
+         "v": "くろい",
+         "s": "セーター",
+         "con": "は",
+         "f": 20
+        },
+        {
+         "v": "あたたかい",
+         "s": "セーター"
+        }
+       ],
+       "pegada": 2,
+       "ini": [
+        "Hoy unes dos cualidades. La segunda ya está puesta: a la primera, tócale la terminación y déjala en «くて»."
+       ],
+       "es": "El suéter es negro y abrigado",
        "dice": [
         "Ki",
         "Pica un poco. Como si tuviera uñas."
@@ -1107,10 +1135,22 @@
        ]
       },
       {
-       "v": "でる",
-       "s": "ふく2",
-       "de": "にわ",
-       "es": "La ropa sale del jardín",
+       "une": [
+        {
+         "v": "ぬぐ",
+         "s": "ふく2",
+         "con": "は",
+         "o": "木",
+         "f": 20
+        },
+        {
+         "v": "でる",
+         "s": "ふく2",
+         "de": "にわ",
+         "f": 2
+        }
+       ],
+       "es": "La ropa se quitó el árbol y salió del jardín",
        "dice": [
         "La ropa",
         "Gracias. Era muy abrigado."

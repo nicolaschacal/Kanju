@@ -361,8 +361,7 @@
        ],
        "pegada": 1,
        "ini": [
-        "Hoy la frase tiene dos mitades. La primera ya está pegada y termina en «て»: falta lo que viene después.",
-        "A papá ya lo nombraste. En la segunda mitad no hace falta repetirlo."
+        "Esta vez la que ya está pegada es la primera mitad. Arma la segunda."
        ],
        "es": "Mi papá se despierta a las siete y va al trabajo, con cortesía",
        "dice": [
@@ -579,8 +578,7 @@
        ],
        "pegada": 2,
        "ini": [
-        "Cada mitad puede llevar su propio día o su propia hora.",
-        "El «ます» va una sola vez, al final: ねて、おきます."
+        "Cada mitad puede llevar su propio día o su propia hora."
        ],
        "es": "Mi hermanita se duerme el sábado y se despierta el lunes, con cortesía",
        "dice": [
@@ -667,7 +665,7 @@
         }
        ],
        "ini": [
-        "Ahora armas tú las dos mitades. Si las inviertes, primero lee y después vuelve."
+        "Cuidado con el orden: si inviertes las mitades, primero lee y después vuelve."
        ],
        "es": "Mi hermano mayor vuelve a casa y lee un libro, con cortesía",
        "dice": [

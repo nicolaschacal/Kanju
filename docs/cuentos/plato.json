@@ -613,15 +613,26 @@
        ]
       },
       {
-       "v": "あらう",
-       "s": "ねこ",
-       "o": "て",
-       "ini": [
-        "«て» también une dos acciones, en orden: てを あらって、すわる. Se lava las manos y se sienta.",
-        "El tiempo lo pone la última: あらって、すわった, se lavó y se sentó. Y la て de «mano» es otra palabra.",
-        "Las cualidades en い cambian い por くて: しろくて まるい, blanco y redondo."
+       "une": [
+        {
+         "v": "あらう",
+         "s": "ねこ",
+         "con": "は",
+         "o": "て",
+         "f": 20
+        },
+        {
+         "v": "すわる",
+         "s": "ねこ"
+        }
        ],
-       "es": "El gato se lava las manos",
+       "pegada": 2,
+       "ini": [
+        "«て» también une dos acciones, en orden: みずを のんで、ねる. Bebe agua y se duerme. El tiempo lo pone la última: のんで、ねた, bebió y se durmió.",
+        "Las cualidades en い cambian い por くて: しろくて まるい, blanco y redondo.",
+        "Hoy la segunda acción ya está puesta. Arma la primera y toca su terminación: «て», en la fila «Y sigue…». La て de «mano» es otra palabra."
+       ],
+       "es": "El gato se lava las manos y se sienta",
        "dice": [
         "Neko",
         "Se dice «patas». Pero lo pidió con tanta educación."
@@ -703,8 +714,13 @@
       {
        "v": "ある",
        "s": "やさい",
-       "d": "テーブル",
-       "es": "Hay verdura en la mesa",
+       "con": "は",
+       "f": 6,
+       "ka": 1,
+       "ini": [
+        "Hoy preguntas tú. Pon la acción en «ます» y pega «か» al final de todo. Detrás de «です» va igual."
+       ],
+       "es": "¿Hay verdura?",
        "dice": [
         "Inu, el perro",
         "La pedí para quedar bien. …Está buenísima. ¿Qué verdura es esta?"
@@ -817,11 +833,24 @@
        ]
       },
       {
-       "v": "かぞえる",
-       "s": "さら",
-       "o": "コップ",
-       "f": 10,
-       "es": "El plato está contando los vasos",
+       "une": [
+        {
+         "v": "みる",
+         "s": "さら",
+         "con": "は",
+         "o": "ねこ",
+         "f": 20
+        },
+        {
+         "v": "かぞえる",
+         "s": "さら",
+         "a": "もういちど"
+        }
+       ],
+       "ini": [
+        "Ahora armas las dos mitades. La primera termina en «て»; detrás va la coma. Al plato lo nombras una sola vez, al principio."
+       ],
+       "es": "El plato mira al gato y cuenta una vez más",
        "dice": [
         "El plato",
         "Uno, dos, tres. Perdón, ¿los desperté? Es que si no cuento, no duermo. Y si cuento, tampoco."
@@ -929,10 +958,20 @@
        ]
       },
       {
-       "v": "まるい",
-       "s": "ねこ",
-       "con": "は",
-       "es": "El gato es redondo",
+       "une": [
+        {
+         "v": "のむ",
+         "s": "ねこ",
+         "con": "は",
+         "o": "おちゃ",
+         "f": 20
+        },
+        {
+         "v": "ねる",
+         "s": "ねこ"
+        }
+       ],
+       "es": "El gato toma el té y se duerme",
        "dice": [
         "Fude",
         "Redondo. Blanco. Muy quieto. No digo nada. Solo miro."
@@ -1047,10 +1086,21 @@
        ]
       },
       {
-       "v": "でる",
-       "s": "いぬ",
-       "de": "しょくどう",
-       "es": "El perro sale del comedor",
+       "une": [
+        {
+         "v": "けす",
+         "s": "いぬ",
+         "con": "は",
+         "o": "でんき",
+         "f": 20
+        },
+        {
+         "v": "でる",
+         "s": "いぬ",
+         "de": "しょくどう"
+        }
+       ],
+       "es": "El perro apaga la luz y sale del comedor",
        "dice": [
         "Inu, el perro",
         "¡Gracias por todo! ¡Muy amable! ¡No nos acompañe!"

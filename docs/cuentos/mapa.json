@@ -527,15 +527,18 @@
        ]
       },
       {
-       "v": "みる",
-       "s": "あに",
-       "o": "ちず",
-       "f": 12,
+       "v": "いく",
+       "d": "みせ",
+       "he": 1,
+       "sin": 1,
+       "f": 7,
+       "ka": 1,
        "ini": [
-        "«ませんか» tiene forma de «no», pero muchas veces invita: いきませんか, ¿no quieren ir?",
+        "«ませんか» tiene forma de «no», pero muchas veces invita: かいませんか, ¿no quieren comprar?",
+        "Al invitar no hace falta nombrar a nadie: el lugar con «へ», la acción en «ません» y, al final, «か».",
         "Como pregunta, se puede contestar que no. Recuérdalo."
        ],
-       "es": "Mi hermano mayor está mirando el mapa, con cortesía",
+       "es": "¿No quieren ir a la tienda?",
        "dice": [
         "El mapa",
         "¿No quieren que vayamos juntos? Pregunto. Todavía pregunto."
@@ -560,6 +563,7 @@
      "sobres": {
       "0": [
        "わたる",
+       "ましょう",
        "まち",
        "よこ"
       ],
@@ -572,14 +576,14 @@
      "b": [
       {
        "v": "わたる",
-       "s": "あに",
        "o": "はし",
-       "f": 6,
+       "sin": 1,
+       "f": 24,
        "ini": [
-        "«ましょう» es «hagámoslo»: わたりましょう, crucemos. Quita «ます» y pon «ましょう».",
+        "«ましょう» es «hagámoslo»: いきましょう, vamos. Ocupa el lugar de «ます». Pégalo detrás de la acción: ella cambia sola. Tampoco se nombra a nadie.",
         "Suena amable, y muchas veces no espera respuesta: da por hecho que quieres."
        ],
-       "es": "Mi hermano mayor cruza el puente, con cortesía",
+       "es": "Crucemos el puente",
        "dice": [
         "Mi hermano mayor",
         "Nunca había visto este puente. Pero tampoco había mirado."
@@ -919,14 +923,28 @@
        ]
       },
       {
-       "v": "みる",
-       "s": "おまわりさん",
-       "o": "ちず",
-       "f": 12,
-       "es": "El policía está mirando el mapa, con cortesía",
+       "une": [
+        {
+         "v": "かぶる",
+         "s": "おまわりさん",
+         "con": "は",
+         "o": "ぼうし",
+         "f": 20
+        },
+        {
+         "v": "みる",
+         "s": "おまわりさん",
+         "o": "ちず",
+         "f": 6
+        }
+       ],
+       "es": "El policía se pone el sombrero y mira el mapa, con cortesía",
        "dice": [
         "El policía",
         "Este puente lo conozco. Y este. Y este. Son el mismo."
+       ],
+       "ini": [
+        "Con dos mitades, el «ます» va una sola vez, al final: ねて、おきます."
        ]
       }
      ],
@@ -1097,11 +1115,22 @@
        ]
       },
       {
-       "v": "わたる",
-       "s": "あに",
-       "o": "はし",
-       "f": 8,
-       "es": "Mi hermano mayor cruzó el puente, con cortesía",
+       "une": [
+        {
+         "v": "かえす",
+         "s": "あに",
+         "con": "は",
+         "o": "ちず",
+         "f": 20
+        },
+        {
+         "v": "わたる",
+         "s": "あに",
+         "o": "はし",
+         "f": 8
+        }
+       ],
+       "es": "Mi hermano mayor devolvió el mapa y cruzó el puente, con cortesía",
        "dice": [
         "Mi hermano mayor",
         "Lo crucé con los ojos cerrados. No se lo cuentes a mamá."
