@@ -30,7 +30,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   qs:[
   {q:'¿De quién es la casa?',r:['おじいさん の いえ です','ちち の いえ です','ともだち の いえ です'],l:0,si:'Él no salió a recibirlos.'},
   {q:'¿Qué dice la hermanita al mirar la foto?',r:['「よにん いる」','「さんにん いる」','「だれも いない」'],l:5,si:'Los niños cuentan sin saltearse a nadie.'},
-  {q:'¿De qué color es lo de atrás?',r:['しろいです','あかいです','あかるいです'],l:7,si:'Mamá dice que es una mancha.'}]},
+  {q:'¿Cómo es lo de atrás?',r:['しろいです','あかいです','おおきいです'],l:7,si:'Mamá dice que es una mancha.'}]},
  {t:'El que no tiene cara',s:[['おんな','こ'],,['わらう','かわいい']],re:[
   {v:'くる',s:'おかあさん',po:{おかあさん:'ともだち'},f:6,fr:4,es:'Viene la mamá de un amigo, con cortesía',ini:['La mamá de otro no es «はは»: es «おかあさん». A la tuya, si la llamas, le dices igual.']},
   {sal:['そと','に','もうひとり','いる'],f:6,es:'Afuera hay una persona más, con cortesía',fr:4,ini:['«もう» delante de una cuenta es «más»: もうひとり, una persona más, la otra.']},
@@ -39,7 +39,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {v:'だ',s:'こ',nb:'ちち',f:6,con:'は',md:{こ:{a:'ちいさい'}},fr:4,dice:['El papá','Ese soy yo. El que está por estornudar.'],es:'El niño pequeño es mi papá, con cortesía',n:0},
   {v:'わらう',s:'こども',f:12,te:1,fr:4,a:'ふたり',es:'Dos niños se están riendo, con cortesía',dice:['La foto','Se ríen de alguien que está de este lado. Yo no digo de quién.'],n:1,ini:['«ふたり» es dos personas. «ひとり», una: no siempre es estar solo.']},
   {v:'かわいい',s:'こ',f:6,con:'は',fr:4,po:{こ:'みぎ'},es:'El niño pequeño de la derecha es tierno, con cortesía',md:{こ:{a:'ちいさい'}},dice:['La mamá','¡Qué cachetes! …Oye. ¿Y ese de atrás? —¿Cuál de atrás?'],n:0},
-  {v:'ある',s:'かお',d:'しゃしん',f:7,fr:4,po:{かお:'ひと'},con:'は',es:'La cara de la persona no está en la foto, con cortesía',dice:['Sensei','Queda justo fuera del borde. Ayer quedaba más lejos.'],n:1}],
+  {v:'ある',s:'かお',d:'しゃしん',f:7,fr:4,po:{かお:'ひと',ひと:'うしろ'},con:'は',es:'La cara de la persona de atrás no está en la foto, con cortesía',dice:['Sensei','Queda justo fuera del borde. Ayer quedaba más lejos.'],n:1}],
   pr:['ひだり に 、おんな の ひと が います|A la izquierda hay una mujer','ちち の おかあさん です|Es la mamá de mi papá','みぎ に 、こども が ふたり います|A la derecha hay dos niños','ひとり は ちち です 。とても かわいいです|Uno es mi papá. Es muy tierno','もうひとり は ちち の いもうと です|La otra es la hermana menor de mi papá','ふたり は わらっています|Los dos se están riendo','でも 、うしろ の ひと は 、かお が ありません|Pero la persona de atrás no tiene cara','おおきい め が あります|Tiene un ojo grande','ちち は なにも いいません|Mi papá no dice nada'],
   qs:[
   {q:'¿Quién es la mujer?',r:['ちち の おかあさん です','はは の おかあさん です','ちち の いもうと です'],l:1,si:'Mira a quien saca la foto.'},
@@ -56,7 +56,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {v:'いる',s:'ひと',f:6,fr:4,d:'しゃしん',a:'ごにん',es:'En la foto hay cinco personas, con cortesía',dice:['La mamá','Nadie se mueva. …No, no me den la mano. ¿De quién es esta mano?'],n:1}],
   pr:['わたし の かぞく も しゃしん を とります|Mi familia también se saca una foto','ちち が カメラ を もちます|Mi papá toma la cámara','みんな は いえ の まえ に ならびます|Todos se ponen en fila delante de la casa','いもうと が いいます 。「おかあさん 、まって」|Mi hermanita dice: «¡Mamá, espera!»','わたし は あに の となり に います|Yo estoy al lado de mi hermano','ちち が いいます 。「わらって」|Mi papá dice: «¡Sonrían!»','ちち が とりました 。だから 、ちち は しゃしん に いません|La sacó mi papá. Por eso mi papá no está en la foto','はは 、あに 、いもうと 、わたし 。よにん です|Mi mamá, mi hermano, mi hermanita, yo. Somos cuatro','でも 、しゃしん に ひと が ごにん います|Pero en la foto hay cinco personas','うしろ の ひと は だれ ですか|¿Quién es la persona de atrás?'],
   qs:[
-  {q:'¿Dónde está la niña que cuenta?',r:['あに の となり に','いもうと の となり に','はは の となり に'],l:4,si:'Alguien le pisa el pie.'},
+  {q:'¿Dónde estoy yo?',r:['あに の となり に','いもうと の となり に','はは の となり に'],l:4,si:'Alguien me pisa el pie.'},
   {q:'¿Quién no está en la foto?',r:['ちち は いません','はは は いません','あに は いません'],l:6,si:'Alguien tiene que estar del otro lado.'},
   {q:'¿Cuántas personas hay en la foto?',r:['ごにん います','よにん います','さんにん います'],l:8,si:'Sobra una mano.'}]},
  {t:'La silla ocupada',s:[['いす','すわる'],,['もういちど']],re:[
@@ -71,7 +71,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   pr:['しちじ に 、もういちど しゃしん を とります|A las siete sacamos una foto una vez más','ちち は ひだり の いす に すわります|Mi papá se sienta en la silla de la izquierda','いもうと は みぎ の いす に すわります|Mi hermanita se sienta en la silla de la derecha','わたし も じぶん の いす に すわります|Yo también me siento en mi propia silla',{k:'toma',o:['あに が とります 。だから 、よにん です|La saca mi hermano. Por eso somos cuatro','はは が とります 。だから 、よにん です|La saca mi mamá. Por eso somos cuatro']},'でも 、しゃしん に ひと が ごにん います|Pero en la foto hay cinco personas',{k:'toma',o:['だれか が あに の いす に すわっています|Alguien está sentado en la silla de mi hermano','だれか が はは の いす に すわっています|Alguien está sentado en la silla de mi mamá']},'わたし の となり の いす です|Es la silla que está a mi lado','いもうと が いいます 。「おかあさん 、また いる」|Mi hermanita dice: «Mamá, otra vez está»'],
   qs:[
   {q:'¿Dónde se sienta mi papá?',r:['ひだり の いす に','みぎ の いす に','いもうと の いす に'],l:1,si:'Esta vez quiso salir.'},
-  {q:'¿Cuál es la silla ocupada?',r:['わたし の となり の いす です','ちち の となり の いす です','いもうと の いす です'],l:7,si:'Se sentó sin hacer ruido.'},
+  {q:'¿Cuál es la silla ocupada?',r:['わたし の となり の いす です','ちち の いす です','いもうと の いす です'],l:7,si:'Se sentó sin hacer ruido.'},
   {q:'¿Qué dice la hermanita?',r:['「また いる」','「もう いない」','「だれも いない」'],l:8,si:'Lo dice como quien saluda.'}]},
  {t:'Una sola cara',s:[['たつ','よぶ']],re:[
   {v:'わらう',s:'おとうさん',po:{おとうさん:'ともだち'},f:12,te:1,fr:4,es:'El papá de un amigo se está riendo, con cortesía',ini:['Lo mismo pasa con «ちち»: el papá de otro es «おとうさん».']},
@@ -95,7 +95,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {v:'もつ',s:'ちち',o:'カメラ',f:12,md:{カメラ:{a:'ふるい'}},te:1,fr:4,dice:['El papá','Estaba en el cajón, con la foto. Todavía tiene la marca de su dedo.'],es:'Mi papá tiene la cámara vieja en la mano, con cortesía',n:0},
   {v:'みる',s:'だれか',o:'ちち',f:12,te:1,fr:4,dice:['Sensei','Tiene un solo ojo, redondo, de vidrio. Como el de una cámara. Mira el ojo. …Ya no me da miedo.'],es:'Alguien está mirando a mi papá, con cortesía',n:1},
   {fus:['おんな','こ','すき'],n:1,pide:'Pega al niño sobre la mujer',tx:'',dice:['La foto','Una mujer y su criatura, bien juntas: así se escribe «querer». Desde donde él estaba, se veía justo así.']},
-  {v:'すき',s:'しゃしん',f:8,fr:5,es:'Le gustaba la foto, con cortesía',dice:['El papá','La guardó boca abajo para que no le diera el sol. Yo pensé que era por no mirarla.'],ini:['A quién le gusta no hace falta decirlo, si se entiende.','«でした» es el pasado de «です»: すきでした, le gustaba.'],n:1},
+  {v:'すき',s:'しゃしん',f:8,fr:5,es:'Le gustaba la foto, con cortesía',dice:['El papá','La guardó boca abajo para que no le diera el sol. Yo pensé que era por no mirarla.'],ini:['«でした» es el pasado de «です»: すきでした, le gustaba.'],n:1},
   {v:'わらう',s:'ちち',f:12,con:'は',te:1,fr:4,dice:['La hermanita','Papá, te sale agua. —Es risa. —Ah.'],es:'Mi papá se está riendo, con cortesía',n:0}],
   pr:['うしろ の ひと は おじいさん です 。ちち の おとうさん です|La persona de atrás es mi abuelo. Es el papá de mi papá','ちち は おじいさん の カメラ を もっています|Mi papá tiene en la mano la cámara de mi abuelo','ふるい しゃしん は 、おじいさん が とりました|La foto vieja la sacó mi abuelo','おじいさん は いつも カメラ の うしろ に いました|Mi abuelo siempre estaba detrás de la cámara','おじいさん は いつも こども の なまえ を よびました|Mi abuelo llamaba siempre a sus hijos por su nombre','ふたり の こども の かお が すきでした|Le gustaban las caras de sus dos hijos','でも 、じぶん の かお は とりませんでした|Pero no fotografiaba su propia cara','だから 、しゃしん に いませんでした|Por eso no estaba en la foto','でも 、いま 、おじいさん は しゃしん に います|Pero ahora mi abuelo está en la foto','どうして ですか|¿Por qué?'],
   qs:[
@@ -103,7 +103,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {q:'¿Dónde estaba siempre mi abuelo?',r:['カメラ の うしろ に','カメラ の まえ に','こども の となり に'],l:3,si:'Nadie le preguntó si quería salir.'},
   {q:'¿Qué no fotografiaba mi abuelo?',r:['じぶん の かお','こども の かお','いえ の まえ'],l:6,si:'Pensaba que se daba por hecho.'}]},
  {t:'El lugar de cada uno',re:[
-  {sal:['ちち','の','カメラ','も','おなじ','です'],es:'La cámara de mi papá también es igual, con cortesía'},
+  {sal:['ちち','の','カメラ','も','おなじ','です'],es:'La cámara de mi papá también es igual, con cortesía',ini:['«おなじ» es «igual». Delante de un nombre va sin nada en medio: おなじ カメラ, la misma cámara.']},
   {v:'すき',s:'はな',md:{はな:{a:'しろい'}},f:8,fr:5,es:'Le gustaban las flores blancas, con cortesía'},
   {v:'まつ',s:'おじいさん',o:'いもうと',con:'は',f:8,fr:5,es:'Mi abuelo esperó a mi hermanita, con cortesía'}],b:[
   {v:'すわる',s:'木',d:'いす',f:6,fr:4,dice:['Ki','Nunca me había sentado en uno de los míos. Es raro. Es cómodo. Es muy raro.'],es:'El árbol se sienta en la silla, con cortesía',n:0},
@@ -127,6 +127,6 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {v:'みる',s:'はは',o:'しゃしん',a:'もういちど',f:6,fr:4,dice:['La mamá','Uno, dos, tres, cuatro, cinco, seis. …Siete.'],es:'Mi mamá mira la foto una vez más, con cortesía',n:1}],
   pr:['ひだり は ふるい しゃしん です 。よにん います|La de la izquierda es la foto vieja. Hay cuatro personas','おんな の ひと と こども は わらっています|La mujer y los niños se están riendo','みぎ は あたらしい しゃしん です 。わたし の かお も あります|La de la derecha es la foto nueva. También está mi cara','ちち は じぶん の おとうさん の となり に います|Mi papá está al lado de su propio papá','わたし は あたらしい しゃしん が いちばん すきです|La foto nueva es la que más me gusta',{k:'fin',o:['きょう は 、おじいさん の いえ で ねます|Hoy dormimos en la casa de mi abuelo','きょう 、わたし の かぞく は でんしゃ で いえ へ かえります|Hoy mi familia vuelve a casa en tren']},'よる 、もういちど しゃしん を みます|De noche miro la foto una vez más','しゃしん の した に なまえ が あります|Debajo de la foto están los nombres','ろくにん の なまえ です|Son los nombres de seis personas','でも 、しゃしん に ひと が ななにん います|Pero en la foto hay siete personas'],
   qs:[
-  {q:'¿Cuál es la foto de la izquierda?',r:['ふるい しゃしん です','あたらしい しゃしん です','ちち の しゃしん です'],l:0,si:'Ahora le cuentan bien.'},
-  {q:'¿Qué foto me gusta más?',r:['あたらしい しゃしん','ふるい しゃしん','おじいさん の しゃしん'],l:4,si:'En la otra faltaba yo.'},
+  {q:'¿Cuál es la foto de la izquierda?',r:['ふるい しゃしん です','あたらしい しゃしん です','いもうと の しゃしん です'],l:0,si:'Ahora le cuentan bien.'},
+  {q:'¿Qué foto me gusta más?',r:['あたらしい しゃしん','ふるい しゃしん','いもうと の しゃしん'],l:4,si:'En la otra faltaba yo.'},
   {q:'¿Dónde están los nombres?',r:['しゃしん の した に','しゃしん の うえ に','しゃしん の うしろ に'],l:7,si:'Escritos a mano. Falta uno.'}]}]};

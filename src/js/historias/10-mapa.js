@@ -56,7 +56,7 @@ CUENTOS.mapa={t:'El mapa que invitaba',k:'ちず',muro:1,cortes:1,pasado:0,fila:
   {v:'ある',s:'みせ',d:'\u2060きた',f:6,con:'は',fr:4,es:'La tienda está al norte, con cortesía',dice:['Sensei','Mira el papel. Cada vez que avanzan, la dibuja un poquito más allá.'],n:1}],
   pr:['ぎんこう の よこ に 、みせ は ありません|Al lado del banco no está la tienda','ちず が いいます 。「みせ は みなみ です 。こうえん の よこ です」|El mapa dice: «La tienda está al sur. Está al lado del parque»','「かど を まがりましょう」|«Doblemos la esquina»','あに が いいます 。「こっち だ よ」|Mi hermano mayor dice: «¡Es por aquí!»',{k:'esquina',o:['あに は かど を まがります|Mi hermano mayor dobla la esquina','あに は まっすぐ いきます|Mi hermano mayor va derecho']},'でも 、また おなじ ぎんこう が あります|Pero otra vez está el mismo banco','わたし が いいます 。「あっち かな」|Yo digo: «¿Será por allá?»','どの みち も 、おなじ ぎんこう に つきます|Todos los caminos llegan al mismo banco','ちず が いいます 。「みせ は \u2060きた です 。ちかいです」|El mapa dice: «La tienda está al norte. Está cerca»','みせ は いつも むこう です|La tienda está siempre del otro lado'],
   qs:[
-  {q:'Según el mapa, ¿hacia dónde queda la tienda?',r:['みなみ です','\u2060きた です','にし です'],l:1,si:'Por ahora.'},
+  {q:'Antes de doblar la esquina, ¿dónde dice el mapa que está la tienda?',r:['みなみ です','\u2060きた です','はし の した です'],l:1,si:'Por ahora.'},
   {q:'¿Qué encuentran otra vez?',r:['おなじ ぎんこう','おなじ こうえん','おなじ はし'],l:5,si:'El banco los reconoce.'},
   {q:'¿Dónde está siempre la tienda?',r:['むこう です','ここ です','ちかく です'],l:9,si:'Nunca de este lado.'}]},
  {t:'Los que vinieron antes',s:[['あそぶ'],,['さがす']],re:[
@@ -71,7 +71,7 @@ CUENTOS.mapa={t:'El mapa que invitaba',k:'ちず',muro:1,cortes:1,pasado:0,fila:
   pr:['あそこ は こうえん です 。こども が ふたり います|Aquello es un parque. Hay dos niños','ふたり は あそんでいます 。でも 、わらっていません|Los dos están jugando. Pero no se están riendo','わたし が ききます 。「みせ を さがしています 。どこ ですか」|Yo pregunto: «Estamos buscando la tienda. ¿Dónde está?»','ひとり が いいます 。「こっち」|Uno dice: «Por aquí»','もうひとり が いいます 。「あっち」|El otro dice: «Por allá»','あに が ききます 。「いえ は どこ？」|Mi hermano mayor pregunta: «¿Dónde está su casa?»','ひとり が いいます 。「わからない 。ちず と いっしょに きた」|Uno dice: «No sé. Vinimos con el mapa»','あに が いいます 。「もう かえりたい」|Mi hermano mayor dice: «Ya quiero volver»','ちず が いいます 。「まだ りんご が ありません 。いきましょう」|El mapa dice: «Todavía no hay manzanas. Vamos»'],
   qs:[
   {q:'¿Cuántos niños hay en el parque?',r:['ふたり います','ひとり います','よにん います'],l:0,si:'Los columpios son dos.'},
-  {q:'Los niños juegan. ¿Qué no hacen?',r:['わらっていません','あるいていません','はなしていません'],l:1,si:'Hace mucho que juegan.'},
+  {q:'¿Cómo están los niños del parque?',r:['わらっていません','わらっています','もう あそんでいません'],l:1,si:'Hace mucho que juegan.'},
   {q:'¿Con quién llegaron los niños?',r:['ちず と','はは と','あに と'],l:6,si:'También iban a la tienda.'}]},
  {t:'El policía',s:[['こうさてん','こうばん'],['おまわりさん']],re:[
   {v:'さがす',s:'いもうと',o:'ねこ',p:'あそこ',f:12,fr:4,te:1,es:'Mi hermanita está buscando al gato allá, con cortesía'},
@@ -86,7 +86,7 @@ CUENTOS.mapa={t:'El mapa que invitaba',k:'ちず',muro:1,cortes:1,pasado:0,fila:
   qs:[
   {q:'¿Qué quiere el hermano mayor?',r:['いえ へ かえりたいです','みせ へ いきたいです','こうばん で やすみたいです'],l:2,si:'Las manzanas ya no importan.'},
   {q:'Según el hermano, ¿dónde queda la casa?',r:['はし の ひがし です','はし の にし です','はし の みなみ です'],l:4,si:'Falta saber cuál puente.'},
-  {q:'Le preguntan al policía por su casa. ¿Qué dice?',r:['「わかりません」','「はし の ひがし です」','「とても ちかいです」'],l:9,si:'Él también traía un mapa.'}]},
+  {q:'Le preguntan al policía dónde vive él. ¿Qué dice?',r:['「わかりません」','「はし の ひがし です」','「とても ちかいです」'],l:9,si:'Él también traía un mapa.'}]},
  {t:'No, gracias',s:[['としょかん']],re:[
   {v:'わたる',s:'こども',o:'こうさてん',f:8,fr:5,es:'Un niño cruzó la intersección, con cortesía'},
   {v:'いる',s:'おまわりさん',d:'どこ',con:'は',ka:1,f:6,fr:4,es:'¿Dónde está el policía?, con cortesía'},
@@ -127,5 +127,5 @@ CUENTOS.mapa={t:'El mapa que invitaba',k:'ちず',muro:1,cortes:1,pasado:0,fila:
   pr:['はし の むこう に 、いえ が あります|Del otro lado del puente está nuestra casa','はは が いいます 。「おそかった ね」|Mi mamá dice: «Llegaron tarde, ¿no?»','「また いっしょに かい に いきましょう」|«Vayamos a comprar juntos otra vez»','よる 、わたし は まど から そと を みます|De noche, miro afuera desde la ventana','いえ の よこ に 、はし が あります|Al lado de la casa hay un puente','きのう 、この へん に はし は ありませんでした|Ayer, en esta zona, no había un puente','はし の むこう で 、だれか が いいます 。「あそびませんか」|Del otro lado del puente alguien dice: «¿No quieres jugar?»',{k:'ventana',o:['あに は まど を しめます|Mi hermano mayor cierra la ventana','あに は まど を しめません|Mi hermano mayor no cierra la ventana']},'どちら が わたし の まち かな|¿Cuál de las dos será mi ciudad?'],
   qs:[
   {q:'¿Qué dice la mamá?',r:['「おそかった ね」','「さむかった ね」','「ちかかった ね」'],l:1,si:'No preguntó por las manzanas.'},
-  {q:'Ayer, ¿qué había en esta zona?',r:['はし は ありませんでした','はし が ありました','みせ が ありました'],l:5,si:'Los puentes no llegan solos.'},
+  {q:'Ayer, ¿había un puente en esta zona?',r:['はし は ありませんでした','はし が ひとつ ありました','はし が ふたつ ありました'],l:5,si:'Los puentes no llegan solos.'},
   {q:'¿Qué dice alguien del otro lado?',r:['「あそびませんか」','「やすみませんか」','「かえりませんか」'],l:6,si:'Todavía pregunta.'}]}]};

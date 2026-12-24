@@ -36,7 +36,7 @@ CUENTOS.voz={t:'La voz que contestaba primero',k:'こえ',muro:1,pasado:0,fila:5
   {v:'はなす',s:'はな',con:'は',p:'にほんご',es:'La flor habla en japonés',ini:['El idioma en que hablas o escribes lleva «で»: にほんごで, en japonés.']},
   {sal:['ええ','そう','です'],es:'Sí, así es',ini:['«そうです» es «así es». Con «か», そうですか, es «¿ah, sí?».']},
   {sal:['ゆき','という','がくせい','が','くに','へ','かえる'],es:'Una estudiante que se llama Yuki vuelve a su país',ini:['«という» es «que se llama» o «que dice». Va entre el nombre y quien lo lleva: ゆきという がくせい.']}],b:[
-  {v:'わかる',s:'ことば',f:1,ini:['Lo que se entiende lleva «が», no «を»: ことばが わかる, la palabra se entiende.','Si dices quién entiende, va con «は»: はなは ことばが わかる, la flor entiende la palabra.','Sirve también para saber algo: わからない, no sé.'],dice:['La flor','Sé decirla en mi idioma. Aquí la digo y todos miran para otro lado.'],es:'La palabra no se entiende',n:0},
+  {v:'わかる',s:'ことば',f:1,ini:['Si dices quién entiende, va con «は»: はなは ことばが わかる, la flor entiende la palabra.'],dice:['La flor','Sé decirla en mi idioma. Aquí la digo y todos miran para otro lado.'],es:'La palabra no se entiende',n:0},
   {v:'おしえる',s:'こえ',o:'ことば',d:'はな',dice:['La voz','Ventana. …Ah, ¿todavía no llegaste a esa parte? Espero.'],es:'La voz le enseña una palabra a la flor',n:0},
   {v:'いう',s:'こえ',con:'は',q:'まど',es:'La voz dice «ventana»',dice:['La flor','¡Ventana! Hace un mes que vivo al lado de una y no sabía con quién vivía.'],n:1,ini:['«と» también cierra lo que alguien dice: まどと いう, dice «ventana».','Para saber cómo se llama algo: なんと いいますか, ¿cómo se dice?']},
   {une:[{v:'おぼえる',s:'はな',con:'は',o:'ひらがな',f:20},{v:'かく',s:'はな',o:'かたかな'}],te:1,es:'La flor memoriza el hiragana y escribe katakana',dice:['La flor','Los primeros son redonditos. Los segundos pinchan. Me salen todos con pétalos.'],n:0},
@@ -58,7 +58,7 @@ CUENTOS.voz={t:'La voz que contestaba primero',k:'こえ',muro:1,pasado:0,fila:5
   pr:['よる 、がくせい は みんな かえる 。がいこくじん も みんな かえる|De noche todos los estudiantes se van a casa. Los extranjeros también se van todos','こえ は こたえる \u2060が 、しつもん を またない|La voz responde, pero no espera la pregunta','はな は 「だれ 、どう 、どうして」 という ことば を ならう|La flor aprende las palabras «quién, cómo, por qué»','こえ が いう 。「とても \u2060あつい です」|La voz dice: «Hace mucho calor»','はな が きく 。「にほん の なつ は どう ですか」|La flor pregunta: «¿Qué tal es el verano en Japón?»','そして 、また きく 。「すみません \u2060が 、どなた ですか 。どうして わたし の しつもん が わかりますか」|Y vuelve a preguntar: «Disculpe, pero ¿quién es usted? ¿Por qué sabe mis preguntas?»','こえ は なにも いわない|La voz no dice nada','それから 、ゆっくり いう 。「きょう の よる です」|Después dice despacio: «Es esta noche»','はな は 、その しつもん が わからない|La flor no sabe cuál es esa pregunta'],
   qs:[
   {q:'¿Quiénes se van a casa de noche?',r:['がくせい も がいこくじん も','がくせい だけ','がいこくじん だけ'],l:0,si:'Todos. La voz no es todos.'},
-  {q:'La voz responde. ¿Qué no hace?',r:['しつもん を またない','なにも おしえない','はな を みない'],l:1,si:'Tiene prisa. No dice por qué.'},
+  {q:'¿Qué hace la voz con la pregunta?',r:['しつもん を またない','しつもん を まつ','しつもん を かく'],l:1,si:'Tiene prisa. No dice por qué.'},
   {q:'La voz habla despacio. ¿Cuándo dice que es?',r:['きょう の よる です','あした の よる です','きょう の あさ です'],l:7,si:'No dijo qué.'}]},
  {t:'Cuatro respuestas',s:[['さくぶん','ぶんしょう'],['じしょ'],['こたえ']],re:[
   {v:'つかう',s:'りゅうがくせい',con:'は',o:'ことば',po:{ことば:'ほか'},es:'El estudiante extranjero usa otra palabra',ini:['«ほか» es «otro». Se une con «の»: ほかの ことば, otra palabra.']},
@@ -89,18 +89,18 @@ CUENTOS.voz={t:'La voz que contestaba primero',k:'こえ',muro:1,pasado:0,fila:5
   {q:'La flor entiende las respuestas. ¿Y entonces?',r:['もう かきたくない','もう よみたくない','もう ききたくない'],l:4,si:'El lápiz sigue solo.'},
   {q:'¿Qué se oye a lo lejos?',r:['おおきい おと','ちいさい おと','ちいさい こえ'],l:7,si:'Cada vez menos lejos.'}]},
  {t:'Otra pregunta',s:[,,,['さく']],re:[
-  {sal:['じゃあ','なに','が','ある','か'],f:6,es:'Entonces, ¿qué hay?, con cortesía',fr:4,ini:['«なに» tampoco lleva «は»: なにが ありますか, ¿qué hay?']},
+  {sal:['じゃあ','なに','が','ある','か'],f:6,es:'Entonces, ¿qué hay?, con cortesía',fr:4,ini:['Como «だれ», «なに» va con «が», no con «は»: なにが ありますか, ¿qué hay?']},
   {sal:['わたし','の','ノート','は','どれ','です','か'],es:'¿Cuál es mi cuaderno?',ini:['«どれ» es «cuál», entre tres o más.']},
   {v:'わかる',s:'いみ',po:{いみ:'ぶんしょう'},f:1,es:'El significado del texto no se entiende'}],b:[
   {une:[{v:'しめる',s:'はな',con:'は',o:'まど',f:20},{v:'みる',s:'はな',o:'ノート'}],te:1,dice:['La flor','Tengo dos hojas. Con una cierro. Con la otra paso las del cuaderno.'],es:'La flor cierra la ventana y mira el cuaderno',n:0},
   {v:'よぶ',s:'こえ',o:'はな',dice:['La voz','Es una flor. Es una flor. Pregunta, por favor. Está en la puerta.'],es:'La voz llama a la flor',n:0},
   {v:'まつ',s:'こえ',o:'しつもん',f:10,con:'は',te:1,dice:['La voz','Es la primera vez que espero. No me gusta. ¿Ustedes viven así?'],es:'La voz está esperando la pregunta',n:1},
-  {k:'salva',op:[{v:'きれい',s:'はな',dice:['La flor','No es vanidad. Es una emergencia.'],es:'La flor es bonita'},{v:'さく',s:'はな',dice:['La flor','De golpe, entera, a las tres de la mañana. Que se note que estoy ocupada.'],es:'La flor florece'}],n:0,ini:['La respuesta a «なにが» también lleva «が». ¿Qué florece? はなが さきます: florece la flor.']},
+  {k:'salva',op:[{v:'きれい',s:'はな',dice:['La flor','No es vanidad. Es una emergencia.'],es:'La flor es bonita'},{v:'さく',s:'はな',dice:['La flor','De golpe, entera, a las tres de la mañana. Que se note que estoy ocupada.'],es:'La flor florece'}],n:0,ini:['La respuesta a «なにが» también lleva «が»: はなが きれいです, はなが さきます.']},
   {v:'さく',s:'はな',f:10,con:'は',te:1,dice:['Sensei','El ruido se quedó un rato en la puerta. Después se fue. Creo que dijo «permiso».'],es:'La flor está en flor',n:1}],
   pr:['おと は まっすぐ としょかん へ くる|El ruido viene derecho hacia la biblioteca','ドア の まえ で 、おと が とまる|Delante de la puerta, el ruido se para','こえ が いう 。「はな です」|La voz dice: «Es una flor»','はな は ノート を みる|La flor mira el cuaderno','こたえ は ひとつ だ \u2060が 、しつもん は ひとつ じゃない|La respuesta es una, pero la pregunta no es una sola','はな は すぐ ほか の しつもん を つくる|La flor arma enseguida otra pregunta',{k:'salva',o:['はな が きく 。「じゃあ 、ここ で 、なに が いちばん きれい ですか」|La flor pregunta: «Entonces, ¿qué es lo más bonito de aquí?»','はな が きく 。「じゃあ 、はる に 、なに が さきますか」|La flor pregunta: «Entonces, ¿qué florece en primavera?»']},'こえ が もういちど いう 。「はな です」|La voz dice una vez más: «Es una flor»','おと は ゆっくり とおく なる 。としょかん は また しずか だ|El ruido se aleja despacio. La biblioteca está tranquila otra vez'],
   qs:[
   {q:'¿Dónde se para el ruido?',r:['ドア の まえ で','まど の まえ で','はな の うしろ で'],l:1,si:'No golpea.'},
-  {q:'¿De qué hay una sola?',r:['こたえ','しつもん','ノート'],l:4,si:'Por esa diferencia sigue viva.'},
+  {q:'¿De qué hay una sola?',r:['こたえ','しつもん','ことば'],l:4,si:'Por esa diferencia sigue viva.'},
   {q:'El ruido se aleja. ¿Cómo queda la biblioteca?',r:['また しずか だ','まだ しずか じゃない','とても くらい'],l:8,si:'Demasiado.'}]},
  {t:'Lo que perdió la voz',s:[['すむ'],,['なくす']],re:[
   {sal:['しつれい','です','\u2060が','どなた','です','か'],es:'Disculpe la pregunta, pero ¿quién es usted?',ini:['«しつれいですが» abre una pregunta delicada. «しつれい» es una falta de respeto: te disculpas antes de cometerla.']},
@@ -114,7 +114,7 @@ CUENTOS.voz={t:'La voz que contestaba primero',k:'こえ',muro:1,pasado:0,fila:5
   pr:['あさ 、こえ が いう 。「じしょ の なか です」|A la mañana la voz dice: «Adentro del diccionario»','はな が きく 。「あのう 、しつれい です \u2060が 、どこ に すんでいますか」|La flor pregunta: «Este… disculpe, pero ¿dónde vive?»','はな は じしょ を あける 。「しつもん の ことば は どれ ですか」|La flor abre el diccionario: «¿Cuáles son las palabras para preguntar?»','こえ が いう 。「こたえ は あります \u2060が 、しつもん が ありません」|La voz dice: «Hay respuestas, pero no hay preguntas»','「むかし 、ぜんぶ なくしました」|«Hace mucho las perdí todas»','はな が いう 。「そう ですか 。じゃあ 、わたし が おしえます」|La flor dice: «¿Ah, sí? Entonces le enseño yo»','はな は 「いつ 、なぜ 、どんな」 という ことば を おしえる|La flor le enseña las palabras «cuándo, por qué, qué clase de»','こえ が はじめて きく 。「おくに は 、どんな くに ですか」|La voz pregunta por primera vez: «¿Cómo es su país?»','はな が こたえる 。「とおいです \u2060が 、きれいな ところ です」|La flor responde: «Está lejos, pero es un lugar bonito»','こえ が いう 。「どうも ありがとうございます」|La voz dice: «Muchísimas gracias»'],
   qs:[
   {q:'¿Dónde vive la voz?',r:['じしょ の なか に','ノート の なか に','まど の そば に'],l:0,si:'Entre dos palabras. Es angosto.'},
-  {q:'¿Qué le falta a la voz?',r:['しつもん','こたえ','なまえ'],l:3,si:'Respuestas le sobran.'},
+  {q:'¿Qué le falta a la voz?',r:['しつもん','こたえ','ことば'],l:3,si:'Respuestas le sobran.'},
   {q:'¿Cómo es el país de la flor?',r:['きれいな ところ です','しずかな ところ です','あたたかい ところ です'],l:8,si:'No dijo si piensa volver.'}]},
  {t:'Sí',s:[['えいご'],,['はなし']],re:[
   {sal:['その','こたえ','は','ほんとう','です','か'],es:'¿Esa respuesta es verdad?'},

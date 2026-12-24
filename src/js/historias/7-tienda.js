@@ -12,7 +12,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
  base:['みせ'],
  fin:[
   {q:'¿Dónde se olvidaron todos sus cosas?',r:['この みせ に','でんしゃ に','あの えき に'],p:3,l:5,si:'Qué casualidad.'},
-  {q:'Hace mucho tiempo, ¿cómo le iba a la tienda?',r:['おきゃくさん が たくさん きた','だれも こなかった','おきゃくさん が ひとり だけ きた'],p:6,l:0,si:'Un día vendió todo. Ese fue el problema.'},
+  {q:'Antes de vender todas las manzanas, ¿quién venía a la tienda?',r:['おきゃくさん が たくさん きた','だれも こなかった','おきゃくさん が ひとり だけ きた'],p:6,l:0,si:'Un día vendió todo. Ese fue el problema.'},
   {q:'¿Qué les pasa a todos la última noche?',r:['まだ かえりたくない','もう かえりたい','もう みせ に いない'],p:7,l:6,si:'La puerta está abierta. Se quedan igual.'},
   {jp:'あの みせ は 、この さいふ を うらない',r:['Aquella tienda no vende esta billetera','Esta tienda no vende aquella billetera','Aquella tienda vende esta billetera'],pi:'«あの» señala lo que está lejos de los dos. Y mira el final.',si:'Tampoco dice de quién es.'},
   {jp:'火 は たまご が ふたつ だけ ほしい',r:['El fuego quiere solo dos huevos','El fuego no quiere los dos huevos','Solo el fuego quiere dos huevos'],pi:'Mira qué palabra está justo delante de «だけ».',si:'Para empezar.'}],
@@ -29,7 +29,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
   pr:['みち の そば に 、ふるい みせ が ある|Al lado del camino hay una tienda vieja','りんご が ひとつ だけ ある|Hay solo una manzana','おきゃくさん が くる 。いぬ と ねこ だ|Vienen clientes. Son el perro y el gato','いぬ が きく 。「いくら？」|El perro pregunta: «¿Cuánto cuesta?»','みせ が いう 。「ひゃく えん」|La tienda dice: «Cien yenes»','いぬ は りんご を かう|El perro compra la manzana','みせ は 、もう なにも うらない|La tienda ya no vende nada','ねこ が きく 。「どうして ひとつ だけ？」|El gato pregunta: «¿Por qué solo una?»','みせ は なにも いわない|La tienda no dice nada'],
   qs:[
   {q:'¿Cuántas manzanas hay?',r:['ひとつ だけ ある','たくさん ある','もう ない'],l:1,si:'Está sobre la lengua.'},
-  {q:'¿Quién compra la manzana?',r:['いぬ が かう','ねこ が かう','木 が かう'],l:5,si:'El gato llegó tarde.'},
+  {q:'¿Quién compra la manzana?',r:['いぬ が かう','ねこ が かう','木 が かう'],l:5,si:'Al gato no le quedó ninguna.'},
   {q:'El gato pregunta por qué solo una. ¿Qué dice la tienda?',r:['なにも いわない','「もう ない」','「ひゃく えん」'],l:8,si:'La cortina se movió un poco.'}]},
  {t:'Aquello',s:[['これ','それ','あれ']],re:[
   {v:'かう',s:'おきゃくさん',con:'は',o:'なに',f:6,ka:1,fr:4,es:'¿Qué compra el cliente?, con cortesía',ini:['«なに» es «qué». Va donde iría la respuesta.']},
@@ -48,7 +48,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
  {t:'Ayer estaba',s:[['この','その','あの'],['かばん','おもい']],re:[
   {v:'ある',s:'それ',con:'は',d:'おく',po:{おく:'いえ'},es:'Eso está en el fondo de la casa'},
   {sal:['りんご','を','ひとつ','ください'],es:'Deme una manzana, por favor',ini:['Para pedir una cosa: la cosa con «を», cuántas, y «ください».']},
-  {sal:['これ','は','だれ','の','コップ','かな'],es:'Esto, ¿de quién será el vaso?'}],b:[
+  {sal:['これ','は','だれ','の','コップ','かな'],es:'¿De quién será este vaso?',ini:['Detrás de un nombre, «かな» va sin «の»: コップ かな, ¿será un vaso?']}],b:[
   {v:'あかい',s:'りんご',con:'は',md:{りんご:{a:'この'}},ini:['Si dices qué cosa es, cambia la palabra y se pega delante: このりんご, esta manzana.','その es ese o esa; あの, aquel o aquella. Nunca van solas y no llevan pegamento.'],dice:['La tienda','Roja, sí. Se pone así cuando la miran mucho.'],es:'Esta manzana es roja',n:0},
   {v:'おもい',s:'かばん',con:'は',md:{かばん:{a:'その'}},dice:['La tienda','Está vacío. —Pesa. —Está vacío.'],es:'Ese bolso es pesado',n:0},
   {k:'bolso',op:[{v:'かう',s:'木',o:'かばん',md:{かばん:{a:'この'}},dice:['Ki','Para las hojas. Se me caen todas juntas y no sé dónde ponerlas. …¿Alguien me tocó una rama?'],es:'El árbol compra este bolso'},{v:'かう',s:'火',o:'かばん',md:{かばん:{a:'この'}},dice:['Hi','¡ME ENCANTA! ¡¿CÓMO QUE SE QUEMA?! …¿Y quién me está soplando la nuca?'],es:'El fuego compra este bolso'}],n:0},
@@ -75,7 +75,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
   {q:'¿Qué le pasa a la caja cada día?',r:['すこし おもく なる','すこし おおきく なる','すこし ちいさく なる'],l:7,si:'Nadie la ve comer.'}]},
  {t:'Lo que vio la luna',s:[['ドア','しめる'],,,['いれる']],re:[
   {v:'わすれる',s:'いもうと',o:'かばん',a:'ふたつ',f:2,fr:2,es:'Mi hermanita se olvidó dos bolsos'},
-  {v:'ほしい',s:'りんご',md:{りんご:{a:'この'}},f:1,es:'No quiero esta manzana'},
+  {v:'ほしい',s:'りんご',con:'は',md:{りんご:{a:'この'}},f:1,es:'No quiero esta manzana'},
   {sal:['どうして','あの','はこ','は','おもい','のかな'],es:'¿Por qué será pesada aquella caja?'}],b:[
   {v:'しめる',s:'みせ',o:'ドア',h:'しちじ',dice:['La tienda','Por hoy, cerramos. ¿Se fueron todos? ¿Seguro?'],es:'La tienda cierra la puerta a las siete',n:0},
   {v:'みる',s:'つき',o:'みせ',f:10,te:1,dice:['Tsuki, la luna','Hay una rendija en la cortina. Yo no quería mirar. Yo no puedo no mirar.'],es:'La luna está mirando la tienda',n:0},
@@ -86,7 +86,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
   qs:[
   {q:'¿Desde dónde mira la luna?',r:['まど から','ドア から','みせ の おく から'],l:1,si:'La luna no sabe no mirar.'},
   {q:'¿Qué mete la tienda en la caja esa noche?',r:['いぬ の さいふ','いぬ の りんご','ねこ の たまご'],l:3,si:'Con muchísimo cuidado.'},
-  {q:'¿Qué no quiere la tienda?',r:['おかね が ほしくない','コップ が ほしくない','てがみ が ほしくない'],l:7,si:'Entonces, ¿qué quiere?'}]},
+  {q:'En la billetera hay dinero. ¿Y la tienda?',r:['おかね が ほしくない','おかね が ほしい','おかね を わすれた'],l:7,si:'Entonces, ¿qué quiere?'}]},
  {t:'No se vayan',re:[
   {v:'いれる',s:'はは',o:'たまご',d:'はこ',a:'みっつ',es:'Mi mamá mete tres huevos en la caja'},
   {v:'ある',s:'ドア',con:'は',d:'どこ',f:6,ka:1,fr:4,es:'¿Dónde está la puerta?, con cortesía',ini:['«どこ» es «dónde». Lleva «に», como cualquier lugar.']},
@@ -104,9 +104,9 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
  {t:'El truco',s:[,['だれも'],['かえす']],re:[
   {v:'たべる',s:'ねこ',con:'は',o:'さかな',a:'ぜんぶ',f:2,fr:2,es:'El gato se comió todo el pescado'},
   {sal:['ごめん','もう','する'],f:1,es:'Perdón. No lo hago más'},
-  {sal:['りんご','を','ありがとう'],es:'Gracias por la manzana',ini:['Lo que agradeces también puede llevar «を», y la frase acaba ahí.']}],b:[
-  {v:'かう',s:'ひと',o:'りんご',a:'むかし',f:2,fr:2,es:'Hace mucho tiempo, la gente compró las manzanas',dice:['La tienda','Fue un día de fiesta. Se llevaron las manzanas, las cajas, los clavos. Yo estaba feliz.'],n:0},
-  {v:'くる',s:'だれも',f:3,fr:2,dice:['La tienda','Al otro día no tenía nada para vender. Abrí de todos modos. Ese día, nadie. Al otro, tampoco. Conté veinte años de otros.'],es:'No vino nadie',n:0},
+  {sal:['りんご','を','ありがとう'],es:'Gracias por la manzana',ini:['Lo que agradeces lleva «を», y la frase puede acabar en «ありがとう».']}],b:[
+  {v:'かう',s:'おきゃくさん',o:'りんご',a:'むかし',f:2,fr:2,es:'Hace mucho tiempo, los clientes compraron manzanas',dice:['La tienda','Fue un día de fiesta. Se llevaron las manzanas, las cajas, los clavos. Yo estaba feliz.'],n:0},
+  {v:'くる',s:'だれも',f:3,fr:2,dice:['La tienda','Al otro día no tenía nada para vender. Abrí de todos modos. Ese día, nadie. Al otro, tampoco. Conté veinte años de otros.'],es:'No vino nadie',n:0,ini:['Si no pasó, ない se vuelve なかった: こない, no viene; こなかった, no vino.']},
   {v:'かえす',s:'みせ',o:'さいふ',d:'いぬ',ini:['«かえす» es devolver una cosa. «かえる», volver uno mismo.'],dice:['La tienda','No falta nada. La contaba todas las noches. Si algo tuyo estaba aquí, tú volvías.'],es:'La tienda le devuelve la billetera al perro',n:1},
   {v:'つくる',s:'火',o:'ごはん',p:'みせ',dice:['Hi','¡NOS HUBIERAS DICHO! ¡ABRE ESA BOCA! ¡ES PARA QUE COMAS TÚ!'],es:'El fuego prepara la comida en la tienda',n:0},
   {v:'しめる',s:'みせ',o:'ドア',f:1,con:'は',dice:['La tienda','Son más de las siete. Nunca estuve abierta a esta hora. Se ve la luna. …Ah. Hola.'],es:'La tienda no cierra la puerta',n:1}],
@@ -117,7 +117,7 @@ CUENTOS.tienda={t:'La tienda que vendía de a uno',k:'みせ',muro:1,pasado:0,fi
   {q:'¿Cuándo viene otra vez el perro?',r:['あした くる','まいばん くる','もう こない'],l:7,si:'Esta vez, sin olvidarse nada.'}]},
  {t:'Una más',s:[,,['なにも']],re:[
   {v:'かえす',s:'木',con:'は',o:'おかね',d:'ゆき',f:2,fr:2,es:'El árbol le devolvió el dinero a la nieve'},
-  {v:'かう',s:'いぬ',con:'は',o:'たまご',a:'もうひとつ',f:4,fr:3,es:'El perro quiere comprar un huevo más',ini:['«もうひとつ», todo junto, es una más. Aquí «もう» no es «ya».']},
+  {v:'かう',s:'いぬ',con:'は',o:'たまご',a:'もうひとつ',f:4,fr:3,es:'El perro quiere comprar un huevo más'},
   {sal:['コップ','は','ひとつ','ひゃく','えん','だ'],es:'Los vasos cuestan cien yenes cada uno',ini:['Delante de un precio, «ひとつ» es «cada uno».']}],b:[
   {v:'かう',s:'ねこ',o:'りんご',a:'ひとつ',f:2,fr:2,dice:['Neko','No como manzanas. Es para tener una.'],es:'El gato compró una manzana',n:0},
   {v:'わらう',s:'みせ',f:10,te:1,dice:['Sensei','Se oyó desde la estación. Tiene dientes hasta para reírse.'],es:'La tienda se está riendo',n:0},

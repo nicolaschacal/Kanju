@@ -36,7 +36,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
  {t:'Un boleto de ida',s:[['でんしゃ','えき'],['のる','おりる']],re:[
   {v:'いう',s:'だれも',f:1,ab:'でも',antes:'だれか が いる|Hay alguien',es:'Pero nadie lo dice'},
   {v:'くる',s:'ねこ',d:'いえ',a:'あした',es:'Mañana el gato viene a casa'},
-  {v:'すき',s:'いえ',md:{いえ:{a:'くらい'}},es:'Me gusta la casa oscura',ini:['«すき» es «gustar». Lo que gusta lleva «が»; a quién le gusta, «は».']}],b:[
+  {v:'すき',s:'いえ',md:{いえ:{a:'くらい'}},es:'Me gusta la casa oscura',ini:['«すき» es «gustar». Lo que gusta lleva «が»; a quién le gusta, «は».','Si se entiende quién es, no hace falta decirlo.']}],b:[
   {v:'くる',s:'でんしゃ',d:'えき',a:'ときどき',es:'A veces el tren viene a la estación',dice:['El tren','Suban. El último vagón va vacío. Siempre. No miren el último vagón.'],n:0},
   {v:'のる',s:'みず',d:'でんしゃ',dice:['Mizu','¿A dónde va? Me da igual. Con que me aleje.'],es:'El agua se sube al tren',n:0},
   {v:'いく',s:'みず',p:'でんしゃ',ini:['El «で» que ya conoces tiene otro trabajo: también dice en qué viajas. En tren: でんしゃで.'],dice:['El tren','Ocupó un asiento. Y el de al lado. Y el piso. Miraba para atrás.'],es:'El agua va en tren',n:1},
@@ -82,7 +82,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {v:'くらい',s:'なか',po:{なか:'かわ'},con:'は',es:'Adentro del río está oscuro'},
   {v:'ねる',s:'ねこ',md:{ねこ:{a:'しずか'}},p:'うえ',es:'Un gato tranquilo duerme arriba'}],b:[
   {v:'とおい',s:'うみ',con:'は',dice:['Sensei','El río tarda tres días en llegar. Se queja todo el camino.'],es:'El mar está lejos',n:0},
-  {v:'いく',s:'みず',d:'うみ',he:1,con:'は',dice:['Mizu','Llegué. Era todo agua. Levanté la mano, y nadie supo cuál era yo. Yo tampoco.'],es:'El agua va hacia el mar',n:0},
+  {v:'いく',s:'みず',d:'うみ',he:1,con:'は',dice:['Mizu','Llegué. Era todo agua. Levanté la mano, y nadie supo cuál era yo. Yo tampoco.'],es:'El agua va hacia el mar',n:0,ini:['Delante de un nombre, «たくさん» lleva «の»: たくさんの みず, mucha agua.']},
   {v:'かえる',s:'みず',d:'いえ',p:'でんしゃ',dice:['La casa','Volviste. …Estás más flaca. ¿Quién te hizo eso?'],es:'El agua vuelve a casa en tren',n:1},
   {v:'あつい',s:'火',con:'は',dice:['Hi','¡NO LA TOQUÉ! ¡SOLO LE DIJE BUENAS TARDES! …De cerca.'],es:'El fuego está caliente',n:0},
   {v:'のぼる',s:'みず',d:'そら',es:'El agua sube al cielo',dice:['Sensei','Se hizo vapor. Míralo. Ni para irse usa la puerta.'],n:1},

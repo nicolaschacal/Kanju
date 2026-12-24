@@ -12,8 +12,8 @@ CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,p
  base:['\u2060ふく'],
  fin:[
   {q:'Según el fuego, ¿quién lleva puesto a quién?',r:['\u2060ふく が 木 を \u2060きている','木 が \u2060ふく を \u2060きている','\u2060ふく が 火 を \u2060きている'],p:5,l:8,si:'El árbol le queda muy bien.'},
-  {q:'Según el fuego, ¿qué hacía el árbol anoche?',r:['にわ を あるいていた','にわ で ねていた','かさ を さしていた'],p:4,l:7,si:'El árbol dice que no.'},
-  {q:'¿Qué dice la ropa del árbol?',r:['「あたたかかったです」','「さむかったです」','「おもかったです」'],p:6,l:8,si:'Ella también tenía frío.'},
+  {q:'Según el fuego, ¿qué hacía el árbol anoche?',r:['にわ を あるいていた','にわ で ねていた','まど を あけていた'],p:4,l:7,si:'El árbol dice que no.'},
+  {q:'Al irse, ¿qué dice la ropa sobre el árbol?',r:['「あたたかかったです」','「さむかったです」','「おもかったです」'],p:6,l:8,si:'Ella también tenía frío.'},
   {jp:'ぼうし が ねこ を かぶっている',r:['El sombrero lleva puesto al gato','El gato lleva puesto el sombrero','El sombrero no lleva puesto al gato'],pi:'Mira los pegamentos: quién va con «が» y quién con «を».',si:'El gato todavía no lo sabe.'},
   {jp:'くろい くつ が 、にわ を あるいていた よ',r:['¡Unos zapatos negros estaban caminando por el jardín!','¡Unos zapatos negros están caminando por el jardín!','¡Unos zapatos negros no estaban caminando por el jardín!'],pi:'Mira lo que sigue a «て»: dice si pasa ahora o si ya pasó.',si:'Anoche. Las huellas van y no vuelven.'}],
  pts:[
@@ -34,7 +34,7 @@ CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,p
  {t:'Le queda muy bien',s:[['きる'],,['ボタン']],re:[
   {v:'すき',s:'くろ',a:'いちばん',es:'El negro es el que más me gusta',ini:['«くろい» dice cómo es algo. «くろ», sin い, es el color mismo: el negro.']},
   {sal:['もり','は','すずしい','よ'],es:'¡El bosque está fresco!'},
-  {sal:['かわ','の','みず','は','つめたい','ね'],es:'El agua del río está fría, ¿no?'}],b:[
+  {sal:['かわ','の','みず','は','つめたい','ね'],es:'El agua del río está fría, ¿no?',ini:['Si lo último es un nombre, «だ» se queda antes de «ね» y «よ»: くろ だ ね.']}],b:[
   {v:'きる',s:'木',o:'\u2060ふく',dice:['Ki','Solo un ratito. Hasta que venga el dueño. ¿Un dueño viene, no?'],es:'El árbol se pone la ropa',n:0},
   {v:'きる',s:'木',o:'\u2060ふく',f:10,con:'は',te:1,ini:['Con la ropa, «きて いる» casi nunca es «se está poniendo». Es que ya se la puso y la lleva.','Casi igual suena «vino y está aquí», de «くる». Si hay ropa con «を», es llevar.'],dice:['Ki','Me abrazó. Digo: me abrigó. Me abrigó.'],es:'El árbol lleva puesta la ropa',n:0},
   {v:'ある',s:'ボタン',d:'\u2060ふく',dice:['Ki','Uno se abrochó solo. Qué práctico.'],es:'En la ropa hay botones',n:1},
@@ -66,7 +66,7 @@ CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,p
   {v:'ある',s:'シャツ',d:'木',a:'いちまい',ini:['Las cosas planas se cuentan con «まい»: いちまい, にまい, さんまい. Camisas, papeles y también platos.','Va en el mismo lugar que ひとつ.'],dice:['Ki','No es mía. Tiene mi nombre bordado. No es mía.'],es:'En el árbol hay una camisa',n:0},
   {v:'くる',s:'シャツ',d:'にわ',a:'にまい',dice:['Ki','Juntas. De la manga. Si me pongo una sola, la otra se queda mirando.'],es:'Vienen dos camisas al jardín',n:0},
   {une:[{v:'きる',s:'木',con:'は',o:'シャツ',f:20},{v:'はく',s:'木',o:'ズボン'}],te:1,dice:['Hi','¡¿DE DÓNDE SACASTE PIERNAS?!'],es:'El árbol se pone la camisa y se pone el pantalón',n:1},
-  {une:[{v:'くろい',s:'セーター',con:'は',f:20},{v:'あたたかい',s:'セーター'}],pegada:2,te:1,ini:['Hoy unes dos cualidades. La segunda ya está puesta: a la primera, tócale la terminación y déjala en «くて».'],dice:['Ki','Pica un poco. Como si tuviera uñas.'],es:'El suéter es negro y abrigado',n:0},
+  {une:[{v:'くろい',s:'セーター',con:'は',f:20},{v:'あたたかい',s:'セーター'}],pegada:2,te:1,ini:['Para unir dos cualidades, la primera cambia い por くて: くろくて あたたかい, negro y abrigado. La segunda ya está puesta.'],dice:['Ki','Pica un poco. Como si tuviera uñas.'],es:'El suéter es negro y abrigado',n:0},
   {v:'くる',s:'うわぎ',d:'にわ',a:'さんまい',es:'Vienen tres chaquetas al jardín',dice:['Hi','¡NO HAY VIENTO! ¡NO HAY VIENTO Y SIGUE VINIENDO!'],n:1}],
   pr:['きょう は くもり じゃない 。いい てんき だ|Hoy no está nublado. Hace buen tiempo','木 の うえ に 、あおい シャツ が いちまい ある|Sobre el árbol hay una camisa azul','それから 、また にまい くる|Después vienen dos más','木 は シャツ を さんまい \u2060きて 、ズボン を はく|El árbol se pone tres camisas y se pone un pantalón','セーター も 、くろい うわぎ も きる|También se pone un suéter y una chaqueta negra','火 が いう 。「\u2060ふく を たくさん \u2060きている ね」|El fuego dice: «Llevas mucha ropa puesta, ¿no?»','木 が いう 。「いい てんき だ ね 。もう さむくない よ」|El árbol dice: «Hace buen tiempo, ¿no? ¡Ya no tengo frío!»','そら は あおい 。かぜ は ふいていない|El cielo está azul. No está soplando el viento','でも 、うわぎ が また さんまい くる|Pero vienen tres chaquetas más'],
   qs:[
@@ -113,7 +113,7 @@ CUENTOS.ropa={t:'La ropa que buscaba a quién ponerse',k:'\u2060ふく',muro:1,p
   pr:['火 が おひさま を よぶ 。「おねがいします」|El fuego llama al sol: «Por favor»','そら が はれて 、にわ が \u2060あつく なる|El cielo se despeja y el jardín se pone caluroso','木 が いう 。「あき じゃないです 。なつ です ね」|El árbol dice: «No es otoño. Es verano, ¿no?»','\u2060ふく が いう 。「はい 。なつ は とても \u2060あつい です」|La ropa dice: «Sí. En verano hace mucho calor»',{k:'primero',o:['\u2060ふく は ぼうし を ぬぐ|La ropa se quita el sombrero','\u2060ふく は くつ を ぬぐ|La ropa se quita los zapatos']},'そして 、ゆっくり 木 を ぬぐ|Y despacio se quita el árbol','\u2060ふく は また ひとり で たっている|La ropa está otra vez de pie, sola','なか に は だれも いない|Adentro no hay nadie','\u2060ふく が いう 。「ありがとうございました 。あたたかかったです」|La ropa dice: «Muchas gracias. Era abrigado»','そして 、みち を あるいて 、とおく へ いく|Y caminando por el camino se va lejos'],
   qs:[
   {q:'Según el árbol, ¿en qué estación están?',r:['なつ です','あき です','ふゆ です'],l:2,si:'Las hojas ya no entienden nada.'},
-  {q:'¿Cómo se quita la ropa al árbol?',r:['ゆっくり ぬぐ','すぐ ぬぐ','まいにち ぬぐ'],l:5,si:'Primero una rama. Después, la otra.'},
+  {q:'La ropa se quita el árbol. ¿Cómo lo hace?',r:['ゆっくり ぬぐ','すぐ ぬぐ','まいにち ぬぐ'],l:5,si:'Primero una rama. Después, la otra.'},
   {q:'¿Adónde se va la ropa?',r:['とおく へ','もり へ','うみ へ'],l:9,si:'Alguien más tendrá frío.'}]},
  {t:'Talla pequeña',re:[
   {sal:['うん','もう','だいじょうぶ'],es:'Sí, ya estoy bien (entre amigos)'},

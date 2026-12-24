@@ -13,7 +13,7 @@ CUENTOS.semana={t:'La semana sin domingo',k:'にちようび',muro:1,pasado:0,fi
  base:['にちようび'],
  fin:[
   {q:'¿En qué estación llueve?',r:['すいようび の えき','かようび の えき','きんようび の えき'],p:4,l:3,si:'Nadie llevaba paraguas.'},
-  {q:'Todos descansan el domingo. ¿Qué hizo él?',r:['はたらきました','やすみました','あそびました'],p:5,l:4,si:'Alguien tenía que sostenerlo.'},
+  {q:'Todos descansan el domingo. ¿Qué hacía él?',r:['まいしゅう はたらきました','まいしゅう やすみました','まいしゅう あそびました'],p:5,l:4,si:'Alguien tenía que sostenerlo.'},
   {q:'Alguien pregunta por la cena. ¿Qué dice?',r:['「しちじ から ですか」','「はちじ から ですか」','「しちじ まで ですか」'],p:7,l:8,si:'Trajo su propio plato.'},
   {jp:'あに は きんようび に つかれて 、にちようび まで ねました',r:['Mi hermano mayor se cansó el viernes y durmió hasta el domingo','Mi hermano mayor durmió hasta el viernes y se cansó el domingo','Mi hermano mayor se cansó el viernes y duerme desde el domingo'],pi:'Lee las mitades en orden. «まで» es «hasta».',si:'Del sábado no se acuerda.'},
   {jp:'はは は こんしゅう 、どようび も はたらきます',r:['Esta semana mi mamá trabaja también el sábado','La semana que viene mi mamá trabaja también el sábado','Esta semana mi mamá no trabaja el sábado'],pi:'Mira qué semana es y qué se suma con «も».',si:'El lunes no notó la diferencia.'}],
@@ -85,7 +85,7 @@ CUENTOS.semana={t:'La semana sin domingo',k:'にちようび',muro:1,pasado:0,fi
   {v:'\u2060あつい',s:'えき',con:'は',f:6,es:'En la estación del martes hace calor, con cortesía',dice:['Hi','¡BIENVENIDOS AL MARTES! ¡NO SE APOYEN EN NADA!'],po:{えき:'かようび'},n:0},
   {v:'ふる',s:'あめ',d:'えき',f:6,es:'Llueve en la estación del miércoles, con cortesía',dice:['Mizu','Aquí llueve siempre. Nadie se queja. Bueno, sí. Pero mojados.'],po:{えき:'すいようび'},n:1},
   {v:'いる',s:'木',d:'えき',f:6,es:'En la estación del jueves está el árbol, con cortesía',dice:['Ki','Hoy soy el jefe de estación. Me pusieron una gorra. No la pedí. Me queda bien.'],po:{えき:'もくようび'},n:0},
-  {v:'とまる',s:'でんしゃ',con:'は',p:'えき',wa:'では',f:7,po:{えき:'にちようび'},es:'En la estación del domingo el tren no para, con cortesía',fr:4,dice:['El tren','Hace tres semanas que ahí no baja nadie. Tampoco sube nadie. …Miren. En la silla.'],n:1,ini:['«では» es a «で» lo que «には» es a «に»: destaca el lugar. Las demás estaciones, quizá. En esa, no.']}],
+  {v:'おりる',s:'だれも',p:'えき',wa:'では',f:7,fr:4,po:{えき:'にちようび'},es:'En la estación del domingo no se baja nadie, con cortesía',dice:['El tren','Hace tres semanas que ahí no baja nadie. Tampoco sube nadie. …Miren. En la silla.'],n:1,ini:['«では» destaca el lugar, igual que «には»: en esa estación, nadie. En otras, quizá sí.']}],
   pr:['あに と いもうと と わたし は 、にちようび を さがし に いきます|Mi hermano mayor, mi hermanita y yo vamos a buscar el domingo','えき へ いって 、でんしゃ に のります|Vamos hacia la estación y nos subimos al tren','かようび の えき は とても \u2060あついです|En la estación del martes hace mucho calor','すいようび の えき で は 、あめ が ふっています|En la estación del miércoles está lloviendo','もくようび の えき に は 、木 が たくさん あります|En la estación del jueves hay muchos árboles','きんようび の えき で は 、みんな が おかね を かぞえています|En la estación del viernes todos están contando dinero','どようび の えき は くらくて 、だれも いません|La estación del sábado está oscura y no hay nadie','でんしゃ は にちようび の えき に とまりません|El tren no para en la estación del domingo','でも 、まど から えき を みます 。だれか が いす に すわっています|Pero miramos la estación desde la ventana. Alguien está sentado en una silla','げつようび の えき で おりて 、にちようび の えき まで あるきます|Nos bajamos en la estación del lunes y caminamos hasta la estación del domingo'],
   qs:[
   {q:'¿Qué buscamos?',r:['にちようび','どようび','カレンダー'],l:0,si:'Nadie sabe qué cara tiene.'},
@@ -103,7 +103,7 @@ CUENTOS.semana={t:'La semana sin domingo',k:'にちようび',muro:1,pasado:0,fi
   pr:['にちようび の えき は とても しずか です|La estación del domingo está muy tranquila','いす の ひと は おおきくて 、まるいです 。あかい ぼうし を かぶっています|La persona de la silla es grande y redonda. Lleva puesto un sombrero rojo','わたし が ききます 。「あのう 、おなまえ は にちようび ですか」|Yo pregunto: «Este… ¿se llama usted Domingo?»','「はい 、にちようび です 。せんしゅう も やすみました 。でも 、まだ つかれています」|«Sí, soy el domingo. La semana pasada también descansé. Pero todavía estoy cansado»','「にちようび は 、みんな やすみます 。でも 、わたし は まいしゅう はたらきました」|«El domingo todos descansan. Pero yo trabajé todas las semanas»','「よる 、ひとり で かえって 、ひとり で たべます」|«De noche vuelvo solo y como solo»','いもうと が ききます 。「ひる も ひとり ？」|Mi hermanita pregunta: «¿Al mediodía también estás solo?»','「はい 、ひる も ひとり です」|«Sí, al mediodía también estoy solo»',{k:'invita',o:['いもうと が にちようび を よびます 。「いっしょに たべましょう」|Mi hermanita llama al domingo: «Comamos juntos»','あに が にちようび の かばん を もちます 。「いっしょに たべましょう」|Mi hermano mayor agarra el bolso del domingo: «Comamos juntos»']},'にちようび は すこし まって 、ゆっくり たちます|El domingo espera un poco y se pone de pie despacio'],
   qs:[
   {q:'¿Qué lleva puesto la persona de la silla?',r:['あかい ぼうし','くろい ぼうし','あかい くつ'],l:1,si:'Rojo, como en los calendarios.'},
-  {q:'¿Qué hizo el domingo la semana pasada?',r:['やすみました','はたらきました','たくさん たべました'],l:3,si:'No le alcanzó.'},
+  {q:'¿Qué hizo la semana pasada la persona de la silla?',r:['やすみました','でかけました','たくさん たべました'],l:3,si:'No le alcanzó.'},
   {q:'¿Con quién come al mediodía?',r:['ひとり で','みんな で','ともだち と'],l:7,si:'Pone dos platos igual.'}]},
  {t:'No hacer nada',re:[
   {v:'やすむ',s:'せんせい',con:'は',a:'らいしゅう',f:6,fr:4,es:'El profesor descansa la semana que viene, con cortesía'},

@@ -19,7 +19,7 @@ CUENTOS.plato={t:'La montaña donde faltaba un plato',k:'さら',muro:1,pasado:0
  pts:[
  {t:'Una luz en la montaña',s:[,['しょくどう','かみ'],,['ください']],re:[
   {v:'わすれる',s:'いぬ',con:'は',o:'さいふ',d:'みせ',f:1,es:'El perro no se olvida la billetera en la tienda'},
-  {sal:['すみません','みち','は','どこ','です','か'],es:'Disculpe, ¿dónde está el camino?'},
+  {sal:['すみません','みち','は','どこ','です','か'],es:'Disculpe, ¿dónde está el camino?',ini:['Delante de «です», «どこ» va sin «に»: どこですか, ¿dónde está?']},
   {sal:['いらっしゃいませ','みせ','は','ここ','です'],es:'Bienvenidos. La tienda está aquí'}],b:[
   {v:'いく',s:'ねこ',d:'やま',he:1,dice:['Neko','No estoy perdido. La montaña está en otro lado, nada más.'],es:'El gato va hacia la montaña',n:0},
   {v:'ふるい',s:'しょくどう',con:'は',dice:['Inu, el perro','¡Huele a comida! …Y a nadie. Huele a comida y a nadie.'],es:'El comedor es viejo',n:0},

@@ -26,7 +26,7 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
   {v:'つめたい',s:'みず',po:{みず:'コップ'},con:'は',es:'El agua del vaso está fría'},
   {v:'ゆれる',s:'はな',p:'にわ',es:'La flor se sacude en el jardín'},
   {v:'おりる',s:'ねこ',o:'でんしゃ',con:'は',f:5,fr:3,es:'El gato no quiere bajarse del tren'}],b:[
-  {v:'ふる',s:'ゆき',h:'ふゆ',es:'En invierno nieva',dice:['Ame, la lluvia','A mí no me miren. Yo estoy aquí sentada. Eso no lo mandé yo.'],n:0,ini:['«に» también dice cuándo: ふゆに, en invierno. «よる» y «きょう» suelen ir solas.']},
+  {v:'ふる',s:'ゆき',h:'ふゆ',es:'En invierno nieva',dice:['Ame, la lluvia','A mí no me miren. Yo estoy aquí sentada. Eso no lo mandé yo.'],n:0,ini:['«に» también dice cuándo: ふゆに, en invierno. «よる» suele ir sola.']},
   {v:'いる',s:'ゆき',f:6,fr:4,d:'ちかく',po:{ちかく:'いえ'},es:'Cerca de la casa hay nieve, y es alguien, con cortesía',dice:['Yuki','Buenas noches. Perdón por la hora. ¿Podría pasar? Hace mucho que golpeo.'],ini:['¿Oyes cómo habla? Yuki es muy educada. Pide permiso hasta para caer.','Para hablar así, cambia el final: acciones en ます, cualidades en です. El no: ません. Lo que ya pasó: ました.','No cambia lo que pasa, sino cómo tratas a quien te escucha. Desde aquí, todo el cuento va así.'],n:0},
   {v:'しろい',s:'ゆき',f:6,con:'は',fr:4,dice:['Yuki','Es lo único que tenía limpio.'],es:'La nieve es blanca, con cortesía',n:1},
   {v:'さむい',s:'ゆき',f:6,con:'は',fr:4,ini:['«さむい» es el frío que alguien siente, o el del tiempo.','No es «つめたい», como el agua: ese es el frío de lo que tocas.'],dice:['Yuki','Un poquito. Desde que nací. No se preocupen. No cierren con llave, por favor.'],es:'La nieve tiene frío, con cortesía',n:0},
@@ -72,7 +72,7 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
   {v:'きれい',s:'ひかり',f:6,con:'は',fr:4,po:{ひかり:'つき'},es:'La luz de la luna es bonita, con cortesía',dice:['Tsuki, la luna','Gracias. Pero la luz no es mía. …No dije nada. Olvídenlo.'],ini:['Cuidado: «きれい» parece de la familia de おおきい, porque termina en い. No es.','Es de la familia de しずか: para pegarse a alguien pide un «な».'],n:0},
   {v:'みる',s:'つき',o:'ゆき',f:6,con:'は',fr:4,ka:1,es:'¿La luna mira la nieve?, con cortesía',dice:['Yuki','Disculpe la hora. Usted ve todo desde ahí. ¿No me ha visto antes?'],n:1},
   {v:'はなす',s:'ゆき',q:'つき',f:6,con:'は',fr:4,dice:['Tsuki, la luna','Todos los inviernos, querida. Todos los inviernos me preguntas lo mismo.'],es:'La nieve habla con la luna, con cortesía',n:0},
-  {v:'きく',s:'ゆき',d:'つき',f:6,con:'は',fr:4,dice:['Yuki','La luz. ¿De quién es la luz?'],es:'La nieve le pregunta a la luna, con cortesía',n:1},
+  {v:'きく',s:'ゆき',d:'つき',f:6,con:'は',fr:4,dice:['Yuki','La luz. ¿De quién es la luz?'],es:'La nieve le pregunta a la luna, con cortesía',n:1,ini:['«に» también dice a quién: つきに きく, preguntarle a la luna.']},
   {v:'しずか',s:'つき',f:6,con:'は',fr:4,dice:['Sensei','No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir.'],es:'La luna está tranquila, con cortesía',n:0}],
   pr:['よる 、つき が たかい やま の うえ に のぼります|De noche, la luna sube por encima de la montaña alta','つき は そら で いちばん あかるいです|La luna es la más luminosa del cielo','そして 、とても きれいです|Y es muy bonita','ゆき は はじめて つき と はなします|La nieve habla con la luna por primera vez','ゆき が ききます 。「だれ の ひかり ですか」|La nieve pregunta: «¿De quién es la luz?»','つき は なにも いいません|La luna no dice nada','それから 、とおく に いきます|Después se va lejos','よる の そら は くらいです|El cielo de noche está oscuro','ゆき は また いいます 。「あいたい」|La nieve vuelve a decir: «Quiero verlo»'],
   qs:[

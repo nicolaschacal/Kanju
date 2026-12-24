@@ -120,7 +120,7 @@ const teDe=w=>sF(w,TE)+VS[w].e[TE],fija=i=>!!(MI?.une&&MI.pegada&&iC()>=0)&&(MI.
 const mete=(at,w)=>{if(JUNTA.includes(w)){const p=pred(),i=p?FR.lastIndexOf(p):-1;if(i>=0&&i<at){V1=VF;VF=AF=0}else V1=0}FR.splice(at,0,w)},quita=i=>{const [w]=FR.splice(i,1);if(JUNTA.includes(w)){if(!VF)VF=V1;V1=0}};
 const CABEN=()=>iC()>=0?11:9;
 // La mitad que ya viene pegada
-const arma=m=>{const n=(w,p)=>w?[m.po?.[w],m.po?.[w]&&'の',m.md?.[w]?.m&&'とても',m.md?.[w]?.a,w,p]:[];return[...(m.con?n(m.s,m.con):[]),...n(m.h,'に'),...n(m.de,'から'),...n(m.a_,'まで'),...n(m.q,'と'),...n(m.p,'で'),...n(m.d,m.he?'へ':'に'),...n(m.o,NADA.includes(m.o)?'':'を'),m.a,m.cu,m.v].filter(Boolean)};
+const arma=m=>{const de=w=>m.po?.[w]?[...de(m.po[w]),m.po[w],'の']:[],n=(w,p)=>w?[...de(w),m.md?.[w]?.m&&'とても',m.md?.[w]?.a,w,p]:[];return[...(m.con?n(m.s,m.con):[]),...n(m.h,'に'),...n(m.de,'から'),...n(m.a_,'まで'),...n(m.q,'と'),...n(m.p,'で'),...n(m.d,m.he?'へ':'に'),...n(m.o,NADA.includes(m.o)?'':'を'),m.a,m.cu,m.v].filter(Boolean)};
 const pegaMitad=()=>{const [a,b]=MI.une,J=juntaDe(MI);if(MI.pegada===1){FR=[...arma(a),J];V1=a.f||0;VF=AF=0}else{FR=[J,...arma({...b,con:''})];V1=0;VF=b.f||0}};
 // て + sticker. VF es la forma de la acción; AF, la de «いる» cuando va detrás
 const TE=20,NAI=21,AX=['いる','ください','もいい','ましょう'],AUXF={0:10,1:11,6:12,7:14,2:15,3:16,8:17,9:18},NEGF=[11,14,16,18,22],PASF=[15,16,17,18],CORF=[12,14,17,18];let AF=0;
@@ -469,7 +469,7 @@ function parse1(T){const e=m=>({err:m}),last=T[T.length-1],lab=w=>`«${w===S.k?m
   if(d&&!TAB[v]&&!['のぼる','くる','おちる','いく','いる','ある','ふる'].includes(v))return e(`«に» marca a dónde. Con ${lab(v)} nadie va a ningún lado.`);
   s=s||front();if(!SINS&&(s===o||s===d))return e('¿A sí mismo? Qué fuerte. Cambia uno de los dos.');
   return{v,s,o,d,p,...(he?{he:1}:{}),...X}}
-const key=m=>{if(m.sal)return'~'+m.sal.join(' ')+(m.f||'');if(m.une)return m.une.map(key).join(COMA);const q=[m.v,m.sin?'':m.s,m.o||'',m.d||'',m.f||'',m.a||'',m.md?Object.keys(m.md).sort().map(w=>w+':'+m.md[w].a+(m.md[w].m?'+':'')).join(','):'',m.p||'',m.he?'e':'',[m.q&&'q='+m.q,m.de&&'k='+m.de,m.a_&&'z='+m.a_,m.tb&&'t=1',m.h&&'h='+m.h,m.nb&&'b='+m.nb,m.cu&&'c='+m.cu,m.ab&&'u='+m.ab,m.ka&&'i=1',m.kara&&'r=1',m.sin&&'y=1',m.wa&&'w='+m.wa,...Object.entries(m.po||{}).map(([a,b])=>'n='+a+'='+b)].filter(Boolean).join(',')];while(q.length>4&&!q[q.length-1])q.pop();return q.join('|')};
+const key=m=>{if(m.sal)return'~'+m.sal.join(' ')+(m.f||'');if(m.une)return m.une.map(key).join(COMA);const q=[m.v,m.sin?'':m.s,m.o||'',m.d||'',m.f||'',m.a||'',m.md?Object.keys(m.md).sort().map(w=>w+':'+m.md[w].a+(m.md[w].m?'+':'')).join(','):'',m.p||'',m.he?'e':'',[m.q&&'q='+m.q,m.de&&'k='+m.de,m.a_&&'z='+m.a_,m.tb&&'t=1',m.h&&'h='+m.h,m.nb&&'b='+m.nb,m.cu&&'c='+m.cu,m.ab&&'u='+m.ab,m.ka&&'i=1',m.kara&&'r=1',m.sin&&'y=1',m.wa&&'w='+m.wa,...Object.entries(m.po||{}).map(([a,b])=>'n='+a+'='+b).sort()].filter(Boolean).join(',')];while(q.length>4&&!q[q.length-1])q.pop();return q.join('|')};
 const unmd=t=>t?Object.fromEntries(t.split(',').map(x=>{const [w,a]=x.split(':');return[w,{a:a.replace('+',''),...(a.endsWith('+')?{m:1}:{})}]})):undefined;
 // ================= 7. El muro =================
 let FR=[],MI=null,HAND=[];

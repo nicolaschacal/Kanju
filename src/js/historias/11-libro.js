@@ -19,7 +19,7 @@ CUENTOS.libro={t:'El libro que siempre decía por qué',k:'ほん',muro:1,pasado
  pts:[
  {t:'¿Se puede?',s:[['がっこう','きょうしつ'],,['もいい'],['つくえ','せんせい']],re:[
   {v:'いる',s:'おまわりさん',con:'は',d:'へん',md:{へん:{a:'この'}},es:'El policía está en esta zona'},
-  {sal:['みんな','は','でんしゃ','で','しずかに','する'],es:'Todos hacen silencio en el tren',ini:['«する» es «hacer». «しずかに» dice cómo se hace: しずかに する, hacer silencio.']},
+  {sal:['みんな','は','でんしゃ','で','しずかに','する'],es:'Todos hacen silencio en el tren',ini:['Con «に», «しずか» dice cómo se hace algo: しずかに する, hacer silencio.']},
   {sal:['こうえん','に','こども','は','ひとり','も','いる'],f:1,es:'En el parque no hay ni un niño',ini:['«ひとりも» con un «no» es «ni una persona».']}],b:[
   {v:'する',s:'ゆき',p:'がっこう',o:'べんきょう',f:4,con:'は',fr:3,es:'La nieve quiere estudiar en la escuela',dice:['Yuki','De día no voy. De día me derrito. Me dijeron que de noche también hay clases. No recuerdo quién me lo dijo.'],n:0,ini:['Con «する», un estudio se vuelve estudiar: べんきょうを する. El «を» se puede callar: べんきょう する.','«する» cambia así: して, した, したい.']},
   {v:'くらい',s:'きょうしつ',con:'は',dice:['Yuki','Qué bien. Así no molesto a nadie.'],es:'El aula está oscura',n:0},
@@ -74,7 +74,7 @@ CUENTOS.libro={t:'El libro que siempre decía por qué',k:'ほん',muro:1,pasado
   qs:[
   {q:'La nieve dice que no quiere mirar. ¿Qué dice la página cinco?',r:['とても みたい','みたくない','もう みた'],l:2,si:'El libro la conoce mejor.'},
   {q:'¿Hasta dónde puede leer la nieve?',r:['はち ページ まで','ろく ページ まで','きゅう ページ まで'],l:4,si:'Después, el papel está mojado.'},
-  {q:'¿Por qué no puede leer la página nueve?',r:['ほん が かいています \u2060から','がくせい が よんでいます \u2060から','ゆき が かいています \u2060から'],l:7,si:'Todavía está pasando.'}]},
+  {q:'¿Por qué no puede leer la página nueve?',r:['いま 、かいています \u2060から','がくせい が よんでいます \u2060から','もう おわりました \u2060から'],l:7,si:'Todavía está pasando.'}]},
  {t:'La práctica',s:[['おしえる','ノート'],,['こたえる']],re:[
   {v:'さがす',s:'はは',con:'は',o:'ページ',md:{ページ:{a:'なな'}},es:'Mi mamá busca la página siete'},
   {sal:['し','ご','ろく','しち','はち','く','じゅう'],es:'Cuenta del cuatro al diez',ini:['Cuatro, siete y nueve tienen dos nombres: よん y し, なな y しち, きゅう y く. Al contar seguido se oyen los dos.','«し» suena igual que «muerte». Por eso mucha gente prefiere «よん».']},
@@ -92,7 +92,7 @@ CUENTOS.libro={t:'El libro que siempre decía por qué',k:'ほん',muro:1,pasado
  {t:'Mañana lo devuelvo',s:[['しゅくだい'],,,['なまえ','かりる']],re:[
   {v:'かぞえる',s:'いもうと',con:'は',a_:'じゅう',es:'Mi hermanita cuenta hasta diez'},
   {sal:['おなまえ','は','なん','です','か'],es:'¿Cuál es su nombre?, con cortesía',ini:['El «お» de «おなまえ» es respeto: es el nombre del otro, nunca el tuyo.']},
-  {sal:['ノート','を','ありがとうございます'],es:'Muchas gracias por el cuaderno',ini:['Lo que agradeces lleva «を».']}],b:[
+  {sal:['ノート','を','ありがとうございます'],es:'Muchas gracias por el cuaderno'}],b:[
   {v:'ある',s:'しゅくだい',dice:['El libro','Poca. Una sola cosa. Pero hay que hacerla entera.'],es:'Hay tarea',n:0},
   {v:'かえる',s:'ゆき',d:'いえ',f:4,con:'は',fr:3,dice:['Yuki','Es tarde y en el refrigerador se preocupan.'],es:'La nieve quiere volver a casa',n:0},
   {v:'たつ',s:'がくせい',dice:['Sensei','Se levantó como se levanta ella. Hasta pidió permiso a la silla.'],es:'El estudiante se pone de pie',n:1},
@@ -110,7 +110,7 @@ CUENTOS.libro={t:'El libro que siempre decía por qué',k:'ほん',muro:1,pasado
   {v:'よむ',s:'ゆき',o:'ページ',con:'は',md:{ページ:{a:'きゅう'}},dice:['Yuki','Dos líneas. En una me va muy bien.'],es:'La nieve lee la página nueve',n:0},
   {v:'すわる',s:'ゆき',d:'いす',f:10,po:{ゆき:'ひだり'},te:1,dice:['La de la izquierda','Yo soy la de verdad. Disculpe la molestia.'],es:'La nieve de la izquierda está sentada en la silla',n:0},
   {v:'すわる',s:'ゆき',d:'いす',f:10,po:{ゆき:'みぎ'},te:1,dice:['La de la derecha','Yo soy la de verdad. Disculpe la molestia.'],es:'La nieve de la derecha está sentada en la silla',n:1},
-  {k:'responde',op:[{v:'こたえる',s:'ゆき',d:'もんだい',po:{ゆき:'ひだり'},es:'La nieve de la izquierda responde el problema',dice:['La de la derecha','Yo también lo sabía. Lo estaba pensando con educación.']},{v:'こたえる',s:'ゆき',d:'もんだい',po:{ゆき:'みぎ'},es:'La nieve de la derecha responde el problema',dice:['La de la izquierda','Yo también lo sabía. Lo estaba pensando con educación.']}],n:0},
+  {k:'responde',op:[{v:'こたえる',s:'ゆき',d:'もんだい',po:{ゆき:'ひだり'},es:'La nieve de la izquierda responde el problema',dice:['La de la derecha','Yo también lo sabía. Lo estaba pensando con educación.']},{v:'こたえる',s:'ゆき',d:'もんだい',po:{ゆき:'みぎ'},es:'La nieve de la derecha responde el problema',dice:['La de la izquierda','Yo también lo sabía. Lo estaba pensando con educación.']}],n:0,ini:['Lo que respondes lleva «に», no «を»: もんだいに こたえる.']},
   {v:'かえる',d:'いえ',sin:1,f:23,ka:1,te:1,ini:['Ahora el permiso lo pides tú. Pega «もいい», toca su ＋ para que diga «です» y cierra con «か». Quién lo pide no se dice.'],dice:['Sensei','Una de las dos puede volver. El libro no dijo cuál.'],es:'¿Puedo volver a casa?',n:1}],
   pr:['ほん が いう 。「もう きゅう ページ を よんで もいい です」|El libro dice: «Ya puede leer la página nueve»','ゆき は よむ 。「ゆき は いえ へ かえる 。ゆき は がっこう に いる」|La nieve lee: «La nieve vuelve a casa. La nieve está en la escuela»','ひだり の ゆき も 、みぎ の ゆき も きく 。「わたし は どちら ですか」|La nieve de la izquierda y la nieve de la derecha preguntan: «¿Cuál de las dos soy yo?»','ほん が いう 。「では 、テスト です 。もんだい は ひとつ だけ です」|El libro dice: «Entonces, examen. Hay un solo problema»','「ゆき は いつも どこ で ねますか」|«¿Dónde duerme siempre la nieve?»',{k:'responde',o:['ひだり の ゆき が すぐ こたえる 。「れいぞうこ です」|La nieve de la izquierda responde enseguida: «En el refrigerador»','みぎ の ゆき が すぐ こたえる 。「れいぞうこ です」|La nieve de la derecha responde enseguida: «En el refrigerador»']},'もうひとり は 、まだ もんだい を よんでいる|La otra todavía está leyendo el problema','ほん が いう 。「はい 。じゅぎょう は おわりました 。かえって もいい です」|El libro dice: «Sí. La clase terminó. Puede irse a casa»','ひとり は がっこう を でて 、まっすぐ いえ へ かえる|Una sale de la escuela y vuelve derecho a casa','もうひとり は いす に すわって 、また べんきょう する|La otra se sienta en la silla y vuelve a estudiar'],
   qs:[
