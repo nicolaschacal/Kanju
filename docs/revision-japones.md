@@ -468,3 +468,12 @@ Aprobado por los tres revisores (IA) después de los cambios. Falta una persona 
 Aprobados por los tres revisores (IA) después de los cambios. Falta una persona nativa.
 
 En el 13 revisaron también los avisos del muro para la frase unida. Simplifican a propósito: el muro pide la misma persona en las dos mitades y siempre pone la coma, aunque el japonés no obliga a ninguna de las dos cosas.
+
+
+## Lección inicial: Ki explica «ある» e «いる» (24-dic-2026)
+
+En `src/js/casa.js`, de `muro()` a `cierre()`. Autora, revisora y lingüista: **aprobado**.
+- **La regla:** «ある», cosas y plantas; «いる», personas y animales. Lo que decide es moverse porque uno quiere. No decir «vivo» (una planta vive) ni «se mueve solo» (el fuego también).
+- **木がいる** vale porque Ki es un personaje, y se dice: «Soy un árbol. Y me muevo.» Un árbol de la calle va con «ある».
+- **Se comprueba** tres veces: un árbol cualquiera, Ki y quien juega.
+- **«が» señala quién o qué.** El orden de la frase no se explica aquí: ya está en el diario.
