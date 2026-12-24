@@ -76,17 +76,17 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 人男女子父母名
 - Palabras: もう一度 · 人 · 女 · 男の子 · 子供 · 父 · 母 · お父さん · お母さん · 兄 · 妹 · お祖父さん · 私 · 写真 · カメラ · 撮る · 若い · かわいい · 二人 · 自分 · 名前 · 右 · 左 · 後ろ · 隣 · 椅子 · 座る · 立つ · 誰か · 呼ぶ · 顔 · 持つ · 見せる · 並ぶ
 
-**7. La tienda que vendía de a uno (貝)** (41 palabras). El tendero solo vende una cosa por día, y no dice cuál.
+**7. La tienda que vendía de a uno (店)** (36 palabras). Una tienda yokai vende una sola cosa por día para que mañana vuelva alguien.
 - Campos: compras, precios, contadores, これ/それ/あれ
-- Gramática: これ/この, ください, いくら, がほしい
-- Kanji N5: 百千万円買安店
-- Palabras: 零 · ゼロ · 店 · 買う · 売る · 買い物 · お金 · 円 · 財布 · いくら · いくつ · これ · それ · あれ · どれ · この · その · あの · どの · 百 · 千 · 万 · 一つ · 二つ · 三つ · 四つ · 五つ · 六つ · 七つ · 八つ · 九つ · 十 · 安い · デパート · 鞄 · 欲しい · ください · りんご · 果物 · 八百屋 · 全部
+- Gramática: これ/この, contadores ひとつ a みっつ; solo leer: ください, いくら, がほしい
+- Kanji N5: 百円買安店
+- Palabras: 店 · 買う · 売る · 買い物 · お金 · 円 · 財布 · いくら · これ · それ · あれ · どれ · この · その · あの · どの · 百 · 一つ · 二つ · 三つ · 安い · 鞄 · 欲しい · ください · りんご · 果物 · 全部 · 並べる · ドア · 箱 · 閉める · 入れる · 重い · だけ · あげる · 客
 
-**8. La mesa demasiado larga (口)** (41 palabras). Para pasar la sal hay que viajar.
+**8. La mesa demasiado larga (口)** (48 palabras). Para pasar la sal hay que viajar.
 - Campos: comida, bebida, sabores, cubiertos
 - Gramática: Nをください, や/など, ませんか
 - Kanji N5: 少多魚
-- Palabras: 食べ物 · 飲み物 · パン · 肉 · 牛肉 · 豚肉 · 鶏肉 · 野菜 · 牛乳 · お茶 · 紅茶 · コーヒー · お酒 · ビール · 塩 · 砂糖 · 醤油 · バター · カレー · お菓子 · 飴 · 箸 · スプーン · フォーク · ナイフ · 皿 · 茶碗 · カップ · テーブル · 甘い · 辛い · まずい · 丸い · 切る · 並べる · レストラン · 食堂 · 喫茶店 · 料理 · いただきます · ごちそうさまでした
+- Palabras: いくつ · 四つ · 五つ · 六つ · 七つ · 八つ · 九つ · 十 · 食べ物 · 飲み物 · パン · 肉 · 牛肉 · 豚肉 · 鶏肉 · 野菜 · 牛乳 · お茶 · 紅茶 · コーヒー · お酒 · ビール · 塩 · 砂糖 · 醤油 · バター · カレー · お菓子 · 飴 · 箸 · スプーン · フォーク · ナイフ · 皿 · 茶碗 · カップ · テーブル · 甘い · 辛い · まずい · 丸い · 切る · レストラン · 食堂 · 喫茶店 · 料理 · いただきます · ごちそうさまでした
 
 **9. El paraguas que odiaba mojarse (傘)** (43 palabras). Un paraguas yokai solo sale cuando hay sol.
 - Campos: clima, ropa, colores
@@ -124,11 +124,11 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 目耳口手足
 - Palabras: 浴びる · シャワー · 体 · 頭 · 目 · 耳 · 鼻 · 口 · 歯 · 手 · 足 · 背 · 背 · 病気 · 風邪 · 薬 · 医者 · 痛い · 引く · 丈夫 · 強い · 弱い · 太い · 細い · 疲れる · 死ぬ · 生まれる · 吸う · 煙草 · 洗う · 風呂 · お風呂 · 石鹸 · 灰皿 · 磨く · 暇 · 嫌
 
-**15. La casa que se mudó sola (家)** (42 palabras). La casa del cuento 2 busca un cuarto que no tiene.
+**15. La casa que se mudó sola (家)** (38 palabras). La casa del cuento 2 busca un cuarto que no tiene.
 - Campos: habitaciones, objetos, abrir y cerrar
 - Gramática: pares 開く/開ける, てある (solo leer), まだ/もう
 - Kanji N5: 新長
-- Palabras: 部屋 · 家 · アパート · 門 · 玄関 · ドア · 戸 · 階段 · エレベーター · トイレ · お手洗い · ベッド · 布団 · 箱 · 鍵 · テレビ · ラジオ · ストーブ · 花瓶 · 階 · 台 · 閉める · 閉まる · 開く · 消える · 点く · 置く · 入れる · 出す · 掃除 · 掃除する · 汚い · 広い · 狭い · 新しい · 外 · 入口 · 出口 · 物 · 枚 · 池 · プール
+- Palabras: 部屋 · 家 · アパート · 門 · 玄関 · 戸 · 階段 · エレベーター · トイレ · お手洗い · ベッド · 布団 · 鍵 · テレビ · ラジオ · ストーブ · 花瓶 · 階 · 台 · 閉まる · 開く · 消える · 点く · 置く · 出す · 掃除 · 掃除する · 汚い · 広い · 狭い · 新しい · 外 · 入口 · 出口 · 物 · 枚 · 池 · プール
 
 **16. La canción del río (音)** (38 palabras). Un río desafina y el pueblo no sabe cómo decírselo.
 - Campos: música, gustos, animales, tiempo libre
@@ -136,29 +136,29 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 鳥
 - Palabras: 眼鏡 · 歌 · 歌う · 音楽 · ギター · ピアノ · 弾く · レコード · テープ · テープレコーダー · ラジカセ · 映画 · 絵 · 面白い · つまらない · 楽しい · 嬉しい · 大好き · 嫌い · 上手 · 下手 · 煩い · 賑やか · スポーツ · 泳ぐ · 飛ぶ · 鳥 · 遊ぶ · ボール · 投げる · グループ · 出来る · よく · あまり · 動物 · 散歩 · 散歩する · 咲く
 
-**17. La valija que viajó sin nadie (車)** (30 palabras). Una valija llega antes que su dueño a todas partes.
+**17. La valija que viajó sin nadie (車)** (33 palabras). Una valija llega antes que su dueño a todas partes.
 - Campos: viajes, transporte, correo
 - Gramática: に行く (ir a hacer), どのくらい, つもり
-- Kanji N5: 着
-- Palabras: 車 · 自動車 · 自転車 · バス · タクシー · 地下鉄 · 飛行機 · 船 · 切符 · 旅行 · 旅行する · ホテル · 荷物 · 葉書 · 切手 · 封筒 · ポスト · 貼る · 送る · 出掛ける · 掛かる · どのくらい · どれくらい · ずつ · 過ぎ · キロ · メートル · 大使館 · 案内 · 半分
+- Kanji N5: 着千万
+- Palabras: 千 · 万 · デパート · 車 · 自動車 · 自転車 · バス · タクシー · 地下鉄 · 飛行機 · 船 · 切符 · 旅行 · 旅行する · ホテル · 荷物 · 葉書 · 切手 · 封筒 · ポスト · 貼る · 送る · 出掛ける · 掛かる · どのくらい · どれくらい · ずつ · 過ぎ · キロ · メートル · 大使館 · 案内 · 半分
 
 **18. Los gemelos distintos (大/小)** (37 palabras). Dos piedras iguales discuten cuál es más grande.
 - Campos: adjetivos opuestos, cantidad, forma
 - Gramática: より, ほうが, 一番
 - Kanji N5: repaso
-- Palabras: 多い · 少ない · 長い · 短い · 重い · 軽い · 厚い · 薄い · 低い · 難しい · 易しい · いい · 良い · 悪い · 立派 · 有名 · 便利 · 危ない · 温い · 大勢 · もっと · 方 · より · 丁度 · 多分 · 色々 · 色 · 茶色 · 緑 · ぐらい · だけ · など · 大きな · 小さな · 縦 · 時 · 頃
+- Palabras: 零 · ゼロ · 多い · 少ない · 長い · 短い · 軽い · 厚い · 薄い · 低い · 難しい · 易しい · いい · 良い · 悪い · 立派 · 有名 · 便利 · 危ない · 温い · 大勢 · もっと · 方 · より · 丁度 · 多分 · 色々 · 色 · 茶色 · 緑 · ぐらい · など · 大きな · 小さな · 縦 · 時 · 頃
 
-**19. La oficina de las cosas perdidas (手)** (45 palabras). Un funcionario devuelve cosas que nadie perdió.
+**19. La oficina de las cosas perdidas (手)** (43 palabras). Un funcionario devuelve cosas que nadie perdió.
 - Campos: trabajo, teléfono, dar y recibir
 - Gramática: あげる/もらう/くれる, 前に
 - Kanji N5: 社
-- Palabras: 大人 · お兄さん · お姉さん · お祖母さん · 伯父さん · 伯母さん · 奥さん · 僕 · あなた · 結婚 · 住む · 歳 · 二十歳 · 皆さん · 仕事 · 会社 · 働く · 勤める · 電話 · 電話する · 番号 · コピー · コピーする · 使う · やる · する · 渡す · もらう · あげる · くれる · 客 · 新聞 · 雑誌 · ニュース · 警官 · 押す · 取る · 無くす · 困る · 頼む · 要る · 先 · 次 · マッチ · 方
+- Palabras: 大人 · お兄さん · お姉さん · お祖母さん · 伯父さん · 伯母さん · 奥さん · 僕 · あなた · 結婚 · 住む · 歳 · 二十歳 · 皆さん · 仕事 · 会社 · 働く · 勤める · 電話 · 電話する · 番号 · コピー · コピーする · 使う · やる · する · 渡す · もらう · くれる · 新聞 · 雑誌 · ニュース · 警官 · 押す · 取る · 無くす · 困る · 頼む · 要る · 先 · 次 · マッチ · 方
 
-**20. La fiesta del bosque (森)** (39 palabras). Vuelven todos: hay que saludarlos y despedirlos.
+**20. La fiesta del bosque (森)** (40 palabras). Vuelven todos: hay que saludarlos y despedirlos.
 - Campos: saludos, conectores, repaso general
 - Gramática: から/ので, ましょう, repaso y examen de práctica
 - Kanji N5: repaso
-- Palabras: 男 · 女の子 · 姉 · 弟 · 兄弟 · 両親 · パーティー · おはようございます · こんにちは · こんばんは · お休みなさい · さようなら · ありがとうございます · どういたしまして · すみません · ごめんなさい · ご免ください · 初めまして · どうぞよろしく · いらっしゃいませ · 行ってきます · 行ってらっしゃい · ただいま · お帰りなさい · おめでとうございます · お願いします · 結構 · しかし · では · それでは · それじゃ · が · から · ので · ながら · 本当に · 家庭 · たち · そうして
+- Palabras: 八百屋 · 男 · 女の子 · 姉 · 弟 · 兄弟 · 両親 · パーティー · おはようございます · こんにちは · こんばんは · お休みなさい · さようなら · ありがとうございます · どういたしまして · すみません · ごめんなさい · ご免ください · 初めまして · どうぞよろしく · いらっしゃいませ · 行ってきます · 行ってらっしゃい · ただいま · お帰りなさい · おめでとうございます · お願いします · 結構 · しかし · では · それでは · それじゃ · が · から · ので · ながら · 本当に · 家庭 · たち · そうして
 
 Suman 105 kanji de los que suelen pedirse en N5 (alrededor de cien). Los temas y premisas del 5 al 20 son propuestas.
 

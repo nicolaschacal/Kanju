@@ -190,8 +190,6 @@ kana,kanji,español,cuento
 もつ,持つ,"sostener, tener",6
 みせる,見せる,mostrar,6
 ならぶ,並ぶ,hacer fila,6
-れい,零,cero,7
-ゼロ,,cero,7
 みせ,店,tienda,7
 かう,買う,comprar,7
 うる,売る,vender,7
@@ -200,7 +198,6 @@ kana,kanji,español,cuento
 えん,円,yen,7
 さいふ,財布,billetera,7
 いくら,,cuánto cuesta,7
-いくつ,,cuántos,7
 これ,,esto,7
 それ,,eso,7
 あれ,,aquello,7
@@ -210,27 +207,33 @@ kana,kanji,español,cuento
 あの,,aquel,7
 どの,,"qué, cuál",7
 ひゃく,百,cien,7
-せん,千,mil,7
-まん,万,diez mil,7
 ひとつ,一つ,uno (cosas),7
 ふたつ,二つ,dos (cosas),7
 みっつ,三つ,tres (cosas),7
-よっつ,四つ,cuatro (cosas),7
-いつつ,五つ,cinco (cosas),7
-むっつ,六つ,seis (cosas),7
-ななつ,七つ,siete (cosas),7
-やっつ,八つ,ocho (cosas),7
-ここのつ,九つ,nueve (cosas),7
-とお,十,diez (cosas),7
 やすい,安い,barato,7
-デパート,,gran tienda,7
 かばん,鞄,bolso,7
 ほしい,欲しい,querer (algo),7
 ください,,"por favor, deme",7
 りんご,,manzana,7
 くだもの,果物,fruta,7
-やおや,八百屋,verdulería,7
 ぜんぶ,全部,todo,7
+ならべる,並べる,poner en fila,7
+ドア,,puerta,7
+はこ,箱,caja,7
+しめる,閉める,cerrar,7
+いれる,入れる,meter,7
+おもい,重い,pesado,7
+だけ,,"solo, solamente",7
+あげる,,dar,7
+きゃく,客,"cliente, visita",7
+いくつ,,cuántos,8
+よっつ,四つ,cuatro (cosas),8
+いつつ,五つ,cinco (cosas),8
+むっつ,六つ,seis (cosas),8
+ななつ,七つ,siete (cosas),8
+やっつ,八つ,ocho (cosas),8
+ここのつ,九つ,nueve (cosas),8
+とお,十,diez (cosas),8
 たべもの,食べ物,comida,8
 のみもの,飲み物,bebida,8
 パン,,pan,8
@@ -265,7 +268,6 @@ kana,kanji,español,cuento
 まずい,,feo de sabor,8
 まるい,丸い,redondo,8
 きる,切る,cortar,8
-ならべる,並べる,poner en fila,8
 レストラン,,restaurante,8
 しょくどう,食堂,comedor,8
 きっさてん,喫茶店,cafetería,8
@@ -529,7 +531,6 @@ kana,kanji,español,cuento
 アパート,,apartamento,15
 もん,門,portón,15
 げんかん,玄関,entrada,15
-ドア,,puerta,15
 と,戸,puerta corrediza,15
 かいだん,階段,escalera,15
 エレベーター,,ascensor,15
@@ -537,7 +538,6 @@ kana,kanji,español,cuento
 おてあらい,お手洗い,baño (cortés),15
 ベッド,,cama,15
 ふとん,布団,futón,15
-はこ,箱,caja,15
 かぎ,鍵,llave,15
 テレビ,,televisor,15
 ラジオ,,radio,15
@@ -545,13 +545,11 @@ kana,kanji,español,cuento
 かびん,花瓶,florero,15
 かい,階,piso,15
 だい,台,(máquinas),15
-しめる,閉める,cerrar,15
 しまる,閉まる,cerrarse,15
 あく,開く,abrirse,15
 きえる,消える,apagarse,15
 つく,点く,encenderse,15
 おく,置く,"poner, dejar",15
-いれる,入れる,meter,15
 だす,出す,sacar,15
 そうじ,掃除,limpieza,15
 そうじする,掃除する,limpiar,15
@@ -604,6 +602,9 @@ kana,kanji,español,cuento
 さんぽ,散歩,paseo,16
 さんぽする,散歩する,pasear,16
 さく,咲く,florecer,16
+せん,千,mil,17
+まん,万,diez mil,17
+デパート,,gran tienda,17
 くるま,車,auto,17
 じどうしゃ,自動車,automóvil,17
 じてんしゃ,自転車,bicicleta,17
@@ -634,11 +635,12 @@ kana,kanji,español,cuento
 たいしかん,大使館,embajada,17
 あんない,案内,guía,17
 はんぶん,半分,mitad,17
+れい,零,cero,18
+ゼロ,,cero,18
 おおい,多い,mucho,18
 すくない,少ない,poco,18
 ながい,長い,largo,18
 みじかい,短い,corto,18
-おもい,重い,pesado,18
 かるい,軽い,liviano,18
 あつい,厚い,grueso (de espesor),18
 うすい,薄い,"fino, claro",18
@@ -664,7 +666,6 @@ kana,kanji,español,cuento
 ちゃいろ,茶色,marrón,18
 みどり,緑,verde,18
 ぐらい,,más o menos,18
-だけ,,"solo, solamente",18
 など,,etcétera,18
 おおきな,大きな,grande (ante nombre),18
 ちいさな,小さな,pequeño (ante nombre),18
@@ -699,9 +700,7 @@ kana,kanji,español,cuento
 する,,hacer,19
 わたす,渡す,entregar,19
 もらう,,recibir,19
-あげる,,dar,19
 くれる,,dar (a mí),19
-きゃく,客,"cliente, visita",19
 しんぶん,新聞,periódico,19
 ざっし,雑誌,revista,19
 ニュース,,noticia,19
@@ -716,6 +715,7 @@ kana,kanji,español,cuento
 つぎ,次,siguiente,19
 マッチ,,fósforo,19
 かた,方,persona (cortés),19
+やおや,八百屋,verdulería,20
 おとこ,男,hombre,20
 おんなのこ,女の子,niña,20
 あね,姉,mi hermana mayor,20
