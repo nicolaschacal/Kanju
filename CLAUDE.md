@@ -2,7 +2,8 @@
 - Juego limpio, cozy e intuitivo. No sumar pantallas ni reglas sin que se pidan. Lo que ya existe se reutiliza tal cual; si conviene cambiarlo, preguntar antes.
 - Dibujos nuevos: mostrarlos antes de meterlos en el juego.
 - Una palabra es solo texto hasta que se pinta su kanji. Toda palabra llega en un sobre antes de usarse (o por fusión).
-- Fude pide frases literales. Cada explicación aparece una sola vez. Español neutro, de tú.
+- El guía es Sensei (先生, el del cuento 11): da los sobres y pide las frases. Su dibujo es `GUIA` (`SENSEI` mirando hacia el otro lado) y lleva 先生 en el papel del pecho desde la primera pantalla. Es la única excepción a «una palabra es solo texto hasta que se pinta su kanji», y vale solo para él: es una decisión del autor del juego. La palabra せんせい, en el muro y en el diario, sigue la regla.
+- Sensei pide frases literales. Cada explicación aparece una sola vez. Español neutro, de tú.
 - El diario es uno solo para todas las historias (`S.w`, `S.aw`, `S.ph`…). Por historia solo se guarda por dónde vas y qué elegiste (`S.hs`).
 - El juego se llama Kanju y vive en https://kanju.chaccal.com.
 - No cambiar las claves de `localStorage` (`kanjuu-cuento`, `kanjuu-cuenta`): ahí está el avance de la gente.
@@ -21,7 +22,7 @@
 - Frases unidas en el muro (desde el cuento 8): dos ideas y una sola unión por frase, nunca tres. En los datos, `{une:[{…,f:20},{…}],pegada:1|2}`; `pegada` dice qué mitad ya viene puesta. Son de la misma persona, van en dos renglones y se cortan en la coma. Las frases simples no cambian.
 - Práctica libre: quien terminó un cuento con frases unidas también las recibe ahí. Salen de `src/js/uniones.js`, una lista escrita y revisada (primera mitad, segunda, quién): dos acciones al azar no siempre tienen sentido juntas. Una de cada tres pedidos; con seis armadas, una de cada dos, nunca dos seguidas.
 - Lo que un cuento enseña al leer se arma en su muro (regla del dueño). Lo nuevo sale en los pedidos del cuento, en las frases libres del camino y en «Jugar libre», nunca antes del cuento que lo estrena: `TEMA` y `sabe()` en `uniones.js`; las frases, en `nuevas.js`.
-- Piezas que solo aparecen si Fude las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
+- Piezas que solo aparecen si Sensei las pide: `か`, «porque» (`MARCA+'から'`), «pero» (`MARCA+'が'`), `だから`, `でも`. Campos de un pedido: `ka`, `kara`, `ab` y `antes` (la frase de arriba), `sin` (nadie nombrado), `nb` con `v:'だ'` (A es B), `cu` con `v:'なる'`; `f` 22 ないで ください, 23 て もいいです, 24 ましょう (sticker, no fila). «ないで» va en la fila de て, columna No.
 - Las uniones con «が» llevan la primera mitad en su forma de siempre; con «て» o «くて», `f:20`.
 - Un pedido reemplazado ocupa el mismo lugar del que sale: el avance guardado apunta a posiciones.
 - Solo para leer, a propósito: ね, よ, そして, それから, という delante de un nombre, かな, どう y どんな.
@@ -30,6 +31,7 @@
 - Fuera de una partida manda `src/js/casa.js`: portada, comienzo, inicio (un recuadro por cuento, con el vecino asomando) y partes. Usa las tapas, los colores y los yokai del juego; no lleva dibujos propios. Sin menú fijo mientras se juega.
 - «Repaso» pide frases de todos los cuentos hasta donde llegó la persona; «Jugar libre», al final de las partes de un cuento, solo con lo suyo. Ninguno mueve el avance (`src/js/repaso.js`).
 - El comienzo termina con la parte 1 hecha y enseña 木, ある, いる y ねる. «くる» llega en el sobre del gato.
+- La voz es una sola, la del viejo, grabada (`src/js/voz.js` y `src/voz/`: por cuento, `mN.mp3` con las palabras del muro que estrena y `lN.mp3` con su lectura). La clave de cada audio es cómo suena, en kana: si cambia un texto, eso lo dice la voz del teléfono hasta grabarlo. Todo lo que habla pasa por `speak()`. Las piezas de una frase se unen con `SEP` (invisible), no con `''`: así la voz sabe dónde cortar. `voces.json` y los mp3 van siempre juntos; no se editan a mano.
 - El pago está apagado hasta que se pueda cobrar: se enciende con `PAGO=1` en Vercel (hay que volver a publicar). Sin eso, el juego va entero y nada del pago se ve. Con eso, el muro sale al terminar el primer cuento, y los demás los entrega el servidor (`api/v1/cuentos.js`) solo a quien los tiene. Los archivos de los cuentos se escriben igual que siempre.
 - El precio, y si es pago único o suscripción, se lee de Paddle: nunca escribirlo en el juego. Nada de descuentos que no existan. Tampoco decir cuántos cuentos o partes hay: se siguen sumando.
 - Quién pagó lo decide el servidor (tabla `pases`), nunca el navegador. Todo lo que se habla con Paddle está en `api/_lib/cobro.js`.

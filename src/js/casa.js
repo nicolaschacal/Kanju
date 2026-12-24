@@ -2,8 +2,8 @@
 // Dos piezas. JUEGO es lo que la casa le pide al juego; CASA es todo lo que se ve fuera de una partida.
 const JUEGO=(()=>{
   // el escenario queda vacío y nada de lo anterior sigue hablando
-  const limpia=()=>{++run;JU.querySelectorAll('.pan,.hoja,.sheet,.lay,.drag,.fly').forEach(e=>e.remove());top_.innerHTML=stage.innerHTML=foot.innerHTML='';try{speechSynthesis.cancel()}catch(e){}};
-  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l};
+  const limpia=()=>{++run;JU.querySelectorAll('.pan,.hoja,.sheet,.lay,.drag,.fly').forEach(e=>e.remove());top_.innerHTML=stage.innerHTML=foot.innerHTML='';vCalla()};
+  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l;if(h)vBaja(S.h)};
   return{limpia,
     // «Seguir» en un cuento: donde quedó. Si su protagonista ya estaba pintado, primero se saludan
     seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();jugar()},
@@ -123,7 +123,7 @@ function ofrece(){if(actual!==portada||portada.link||S.k||CT.token||!(NUBE.googl
 // ---------- 2. Su nombre: cuatro trazos ----------
 async function nombre(){const{e,viva}=escena(nombre);const P=Math.min(300,(H-sT-sB)*.4),py=H-sB-P-34,alto=Math.min(py-sT-140,330),an=alto*352/346;
   const t=pon(e,{x:(W-an)/2+48,y:py-alto-22,w:an,h:alto,og:'50% 100%'});ki(t,0);
-  const fu=pon(e,{x:-52,y:py-222,w:205,h:206,r:12,dx:-240,dy:30,cls:'mudo'});dibuja(fu,'FU').classList.add('vive');
+  const fu=pon(e,{x:2,y:py-154,w:184,h:176,dx:-240,dy:30,cls:'mudo'});dibuja(fu,'GUIA').classList.add('vive');
   const g=letras(e,{x:0,y:sT+58,w:W,a:0},[['¡Se está borrando!',30,{po:1}],['¡Rápido, escribe 木!',20,{i:1.5}]]);g._.r=-3;pinta(g);
   const nota=pon(e,{x:0,y:H-sB-34,w:W,h:28},''),pad=pon(e,{x:(W-P)/2,y:py,w:P,h:P});pad.classList.remove('mudo');pad.style.touchAction='none';
   setTimeout(()=>son('tiembla'),200);mueve(fu,{dx:0,dy:0},460,SAL,240);mueve(g,{a:1},220,SAL,420);let ido=0;
@@ -147,9 +147,9 @@ function traza(pad,P,cb,aviso){return new Promise(res=>{const D=STROKES['木'];l
 
 // ---------- 3. El sobre ----------
 async function sobre(ws,luego){const{e,viva}=escena(()=>sobre(ws,luego));const pw=208,ph=300,x=(W-pw)/2,y=Math.max(sT+130,(H-ph)/2-8);
-  const cap=letras(e,{x:0,y:y-74,w:W},[['Un sobre de Fude',26,{po:1}]]);cap._.r=-2;pinta(cap);
+  const cap=letras(e,{x:0,y:y-74,w:W},[['Un sobre de Sensei',26,{po:1}]]);cap._.r=-2;pinta(cap);
   const s=pon(e,{x,y,w:pw,h:ph,dy:H,r:-14});
-  const cuerpo=pon(s,{x:0,y:40,w:pw,h:ph-40},`<path d="M0,0H${pw}V${ph-52}q0,12 -12,12H12q-12,0 -12,-12Z" fill="#fff"/><path d="M8,0H${pw-8}V${ph-54}q0,6 -6,6H14q-6,0 -6,-6Z" fill="${ROJO}"/>`+tx('Kanju',pw/2,ph-66,30,{po:1}));const f=pon(cuerpo,{x:26,y:8,w:156,h:176});dibuja(f,'FU').classList.remove('mira');
+  const cuerpo=pon(s,{x:0,y:40,w:pw,h:ph-40},`<path d="M0,0H${pw}V${ph-52}q0,12 -12,12H12q-12,0 -12,-12Z" fill="#fff"/><path d="M8,0H${pw-8}V${ph-54}q0,6 -6,6H14q-6,0 -6,-6Z" fill="${ROJO}"/>`+tx('Kanju',pw/2,ph-66,30,{po:1}));const f=pon(cuerpo,{x:26,y:8,w:156,h:176});dibuja(f,'GUIA').classList.remove('mira');
   let R='';for(let i=0;i<14;i++)R+=`<rect x="${8+i*13.72}" y="8" width="6.9" height="32" fill="#B32C1E"/>`;const tira=pon(s,{x:0,y:0,w:pw,h:40,og:'0 100%'},`<path d="M0,40V10q0,-10 10,-10H${pw-10}q10,0 10,10V40Z" fill="#fff"/><rect x="8" y="8" width="${pw-16}" height="32" fill="${ROJO}"/>${R}`);
   const linea=pon(s,{x:0,y:36,w:pw,h:8},`<path d="M0,4H${pw}" stroke="${CR}" stroke-width="4" stroke-dasharray="9 7"/><rect id="tajo" y="1" width="0" height="6" rx="3" fill="${CR}"/>`);
   const dedo=pon(s,{x:-15,y:25,w:30,h:30},`<circle cx="15" cy="15" r="11" fill="${CR}"/><circle cx="15" cy="15" r="14" fill="none" stroke="${CR}" stroke-width="1.500" opacity=".5"/>`);

@@ -4,7 +4,7 @@
 CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4,una:'#D3E2EC',
  llega:['¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.','Se le está borrando el nombre. Escribe 雪. Son once trazos: tiene mucha ropa puesta. No le des la mano.'],
  trazos:['Un copo. No hay nubes.','Refrescó. ¿Tú abriste la ventana?','Se está poniendo la bufanda. Se queda.',''],
- ya:[['Fude','¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.'],['Fude','Es Yuki. La pintaste tú. Pero hasta hoy solo la habíamos visto caer.'],['Yuki','Buenas noches. Si molesto, me derrito. Es un chiste. Más o menos.']],
+ ya:[['Sensei','¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.'],['Sensei','Es Yuki. La pintaste tú. Pero hasta hoy solo la habíamos visto caer.'],['Yuki','Buenas noches. Si molesto, me derrito. Es un chiste. Más o menos.']],
  tierra:'#EAF3FA',kgc:'#6F93B8',apag:['#A9C1D6','#93AEC6'],
  kg:m=>m>=8?'明':'雪',
  fig:(f,m)=>{if(m>=3)pone(f,'YAMA',34,34,66,42);if(m>=4&&m<8)pone(f,'TSUKI',58,68,30,17);if(m>=8)pone(f,'AKARI',52,64,40,23);pone(f,'YUKI',4,31,64,40)},
@@ -43,7 +43,7 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
   {v:'みる',s:'ゆき',o:'つき',f:6,con:'は',fr:4,dice:['Yuki','Disculpe la hora. Usted ve todo desde ahí. ¿No me ha visto antes?'],es:'La nieve mira la luna, con cortesía',n:1},
   {v:'はなす',s:'ゆき',q:'つき',f:6,con:'は',fr:4,ini:['Un pegamento para dos: «と». Quiere decir «con». Va detrás de la compañía: つきと, con la luna.'],dice:['Tsuki, la luna','Todos los inviernos, querida. Todos los inviernos me preguntas lo mismo.'],es:'La nieve habla con la luna, con cortesía',n:0},
   {v:'きく',s:'ゆき',d:'つき',f:6,con:'は',fr:4,dice:['Yuki','La luz. ¿De quién es la luz?'],es:'La nieve le pregunta a la luna, con cortesía',n:1},
-  {v:'しずか',s:'つき',f:6,con:'は',fr:4,dice:['Fude','No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir.'],es:'La luna está tranquila, con cortesía',n:0}],
+  {v:'しずか',s:'つき',f:6,con:'は',fr:4,dice:['Sensei','No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir.'],es:'La luna está tranquila, con cortesía',n:0}],
   pr:['よる 、つき が たかい やま の うえ に のぼります|De noche, la luna sube por encima de la montaña alta','つき は そら で いちばん あかるいです|La luna es la más luminosa del cielo','そして 、とても きれいです|Y es muy bonita','ゆき は はじめて つき と はなします|La nieve habla con la luna por primera vez','ゆき が ききます 。「だれ の ひかり ですか」|La nieve pregunta: «¿De quién es la luz?»','つき は なにも いいません|La luna no dice nada','それから 、とおく に いきます|Después se va lejos','よる の そら は くらいです|El cielo de noche está oscuro','ゆき は また いいます 。「あいたいです」|La nieve vuelve a decir: «Quiero verlo»']},
  {t:'A quien no se puede ver',s:[['ひ'],,['てがみ','かく']],b:[
   {v:'みる',s:'ゆき',o:'ひ',f:4,con:'は',fr:3,ini:['«ひ» es el sol. Y sí: suena casi igual que el fuego.','Escritos no se confunden: el sol es 日 y el fuego es 火. De oído, se adivina por lo demás.','En los cuentos, a los niños se les dice «おひさま».'],dice:['Hi','¿ひ? ¡ESE SOY YO! ¡¿ME BUSCAS A MÍ?! …Ah. El otro. El otro es peor.'],es:'La nieve quiere ver el sol',n:0},

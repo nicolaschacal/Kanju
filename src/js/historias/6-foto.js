@@ -23,7 +23,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
   {v:'だ',s:'こ',nb:'ちち',f:6,con:'は',md:{こ:{a:'ちいさい'}},fr:4,ini:['Un nombre también puede cerrar la frase: いぬだ, es un perro.','Ponlo al final y toca su terminación. Con cortesía: です.'],dice:['El papá','Ese soy yo. El que está por estornudar.'],es:'El niño pequeño es mi papá, con cortesía',n:0},
   {v:'わらう',s:'こ',f:12,con:'は',md:{こ:{a:'ちいさい'}},te:1,fr:4,dice:['La foto','Se ríe de alguien que está de este lado. Yo no digo de quién.'],es:'El niño pequeño se está riendo, con cortesía',n:1},
   {v:'かわいい',s:'こ',f:6,con:'は',md:{こ:{a:'ちいさい'}},fr:4,dice:['La mamá','¡Qué cachetes! …Oye. ¿Y ese de atrás? —¿Cuál de atrás?'],es:'El niño pequeño es tierno, con cortesía',n:0},
-  {v:'いる',s:'だれか',d:'しゃしん',f:6,fr:4,dice:['Fude','Se sale un poco por el borde. Ayer se salía menos.'],es:'En la foto hay alguien, con cortesía',n:1}],
+  {v:'いる',s:'だれか',d:'しゃしん',f:6,fr:4,dice:['Sensei','Se sale un poco por el borde. Ayer se salía menos.'],es:'En la foto hay alguien, con cortesía',n:1}],
   pr:['ひだり に 、おんな の ひと が います|A la izquierda hay una mujer','ちち の おかあさん です|Es la mamá de mi papá','みぎ に 、こども が ふたり います|A la derecha hay dos niños','ひとり は ちち です 。とても かわいいです|Uno es mi papá. Es muy tierno','もうひとり は ちち の いもうと です|La otra es la hermana menor de mi papá','ふたり は わらっています|Los dos se están riendo','でも 、うしろ の ひと は 、かお が ありません|Pero la persona de atrás no tiene cara','おおきい め が あります|Tiene un ojo grande','ちち が いいます 。「わからない」|Mi papá dice: «No sé»']},
  {t:'La cuenta no da',s:[['カメラ','もつ'],['ならぶ','とる']],b:[
   {v:'もつ',s:'ちち',o:'カメラ',f:12,te:1,fr:4,dice:['El papá','Esta es nueva. Sin manchas. Sin nadie atrás. Van a ver.'],es:'Mi papá tiene la cámara en la mano, con cortesía',n:0},
@@ -49,7 +49,7 @@ CUENTOS.foto={t:'La foto donde faltaba uno',k:'しゃしん',muro:1,cortes:1,pas
  {t:'El otro lado de la cámara',b:[
   {v:'みる',s:'ちち',o:'しゃしん',f:6,md:{しゃしん:{a:'ふるい'}},fr:4,dice:['El papá','Él siempre decía «no se muevan». Yo creía que salía mal en las fotos. …Las sacaba él.'],es:'Mi papá mira la foto vieja, con cortesía',n:0},
   {v:'もつ',s:'ちち',o:'カメラ',f:12,md:{カメラ:{a:'ふるい'}},te:1,fr:4,dice:['El papá','Estaba en el cajón, con la foto. Todavía tiene la marca de su dedo.'],es:'Mi papá tiene la cámara vieja en la mano, con cortesía',n:0},
-  {v:'みる',s:'だれか',o:'ちち',f:12,te:1,fr:4,dice:['Fude','Tiene un solo ojo, redondo, de vidrio. Como el de una cámara. Mira el ojo. …Ya no me da miedo.'],es:'Alguien está mirando a mi papá, con cortesía',n:1},
+  {v:'みる',s:'だれか',o:'ちち',f:12,te:1,fr:4,dice:['Sensei','Tiene un solo ojo, redondo, de vidrio. Como el de una cámara. Mira el ojo. …Ya no me da miedo.'],es:'Alguien está mirando a mi papá, con cortesía',n:1},
   {fus:['おんな','こ','すき'],n:1,pide:'Pega al niño sobre la mujer',tx:'',dice:['La foto','Una mujer y su criatura, bien juntas: así se escribe «querer». Desde donde él estaba, se veía justo así.']},
   {v:'すき',s:'しゃしん',f:6,fr:4,ini:['Con «すき», lo que te gusta lleva «が»: しゃしんが すきです, me gusta la foto.','A quién le gusta no hace falta decirlo, si se entiende.'],dice:['El papá','La guardó boca abajo para que no le diera el sol. Yo pensé que era por no mirarla.'],es:'Le gusta la foto, con cortesía',n:1},
   {v:'わらう',s:'ちち',f:12,con:'は',te:1,fr:4,dice:['La hermanita','Papá, te sale agua. —Es risa. —Ah.'],es:'Mi papá se está riendo, con cortesía',n:0}],

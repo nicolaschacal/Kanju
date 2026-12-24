@@ -1,13 +1,13 @@
 // ================= Montaje con borde de sticker vivo =================
 // Se dibuja dos veces: abajo una copia blanca y engordada que se mueve igual, así cada pieza lleva su borde.
-const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消着被履脱差渡曲探覚答借使習分咲住無働疲')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);
+const VB={_:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消着被履脱差渡曲探覚答借使習分咲住無働疲')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);
 const NS='http://www.w3.org/2000/svg';
 const JU=document.getElementById('juego'),cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
 // lo que un dibujo no puede contar antes de tiempo
 const sinSorpresa=()=>{const p=prog('perro');return p<6||p===6&&!(S.h==='perro'&&S.p===6&&S.b>0)};
 function mount(host,key,border=17,m){if(key==='INU'&&sinSorpresa())key='INU0';const q=key+border;if(!cache[q]){build(lab,key,border);cache[q]=lab.innerHTML;lab.innerHTML=''}const x='_'+(++nu);host.innerHTML=cache[q].replace(/id="(\w+)"/g,(_,a)=>`id="${a+x}"`).replace(/url\((?:&quot;)?#(\w+)(?:&quot;)?\)/g,(_,a)=>`url(#${a+x})`);if(m)vestir(host.firstChild,key,m);return host.firstChild}
 function build(host,key,border){
-  const html=art[key]();host.innerHTML=`<svg class="cr" viewBox="${VB[key]||VB.FU}" aria-hidden="true"><g class="idle"><g class="bd">${html}</g><g class="main">${html}</g></g></svg>`;
+  const html=art[key]();host.innerHTML=`<svg class="cr" viewBox="${VB[key]||VB._}" aria-hidden="true"><g class="idle"><g class="bd">${html}</g><g class="main">${html}</g></g></svg>`;
   const s=host.firstChild,bd=s.querySelector('.bd');bd.querySelectorAll('defs,g[clip-path],text').forEach(e=>e.remove());
   const m0=s.querySelector('.idle').getCTM(),k0=m0?Math.hypot(m0.a,m0.b):1;
   bd.querySelectorAll('path,circle,rect,ellipse').forEach(e=>{const m=e.getCTM(),k=m?Math.hypot(m.a,m.b)/k0:1,w=+(e.getAttribute('stroke-width')||0);e.setAttribute('stroke','#fff');if(e.getAttribute('fill')!=='none')e.setAttribute('fill','#fff');e.setAttribute('stroke-width',(w+border/(k||1)).toFixed(1));e.setAttribute('stroke-linejoin','round')});
@@ -67,7 +67,7 @@ const ST={
 
  木:[{w:['木','が','ある'],es:'Hay un árbol.',do:['grr'],get:'ある',di:'«Hay». Como quien dice «hay una silla». Acércate. Las sillas no te miran, ¿no?'},
   {w:['木','が','いる'],es:'Hay un árbol. Es alguien.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas y las plantas. «いる», para los que somos alguien. Un árbol de la calle va con «ある». Ki, no.'},
-  {ask:'Fude baja la voz y escribe «hay un árbol». ¿Cuál usa, si Ki es alguien?',ok:'いる',no:['ある']},
+  {ask:'Sensei baja la voz y escribe «hay un árbol». ¿Cuál usa, si Ki es alguien?',ok:'いる',no:['ある']},
   {w:['木','が','くる'],es:'El árbol viene.',do:['cerca'],get:'くる',di:'No te vayas. Solo quiero ver quién llegó.'},
   {w:['木','が','ねる'],es:'El árbol duerme.',do:['ねる'],get:'ねる'},
   {ask:'Es de noche y Ki sigue solo. ¿Qué hace?',ok:'ねる',no:['くる','いる']}]};
@@ -84,5 +84,6 @@ const RD={木:'き',火:'ひ',水:'みず',林:'はやし',森:'もり',炎:'ほ
 let TALE=0;/* en las historias el starter siempre va en su primera forma */const me=()=>{const d=KJ[S.k];return !TALE&&S.form===2&&S.sf!==1?{a:d.f2[0],k:d.f2[1],r:d.f2[2],m:d.f2[3]}:{a:d.a,k:d.kk||S.k,r:d.r,m:d.m}};
 // Dos palabras que suenan igual (ふく soplar, ふく ropa) son dos claves: la segunda lleva delante una marca invisible.
 // En los datos se escribe «ふく2»; el conversor pone la marca. No se ve ni se oye.
-const MARCA='\u2060',suena=t=>t.replaceAll(MARCA,'');
-const speak=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
+// SEP separa las piezas de una frase para la voz. Tampoco se ve ni se oye.
+const MARCA='\u2060',SEP='\u200b',suena=t=>t.replaceAll(MARCA,'').replaceAll(SEP,'');
+const speakTel=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};

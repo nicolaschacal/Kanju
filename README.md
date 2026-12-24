@@ -10,6 +10,7 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 - `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
 - `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
 - `src/js/arte-tenebroso.js`: árbol, fuego, agua, gato y compañía, más beber, dormir e ir. `src/js/arte-cielo.js`: la montaña y los rayos del sol. `docs/historia-4/` guarda el guion original y la hoja de criaturas.
+- `src/js/voz.js` y `src/voz/`: la voz grabada, un paquete por cuento que se baja al abrirlo. Si falta un audio, habla la voz del teléfono.
 
 ## Variables en Vercel
 | Variable | Qué es |
@@ -50,5 +51,7 @@ La cuenta del dueño lleva un pase puesto a mano, para mirar todo con `?todo`: e
 
 El repo no puede ser público con el pago encendido: los cuentos están aquí.
 
+Pendiente antes de encenderlo: los audios de los cuentos de pago y su índice (`public/voz`) salen a la vista de cualquiera que sepa la dirección, aunque el juego no los use sin pase. Falta decidir si también los entrega el servidor.
+
 ## Créditos
-Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Letras: Potta One y Zen Maru Gothic, OFL.
+Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Voz: hecha con Qwen3-TTS, Apache 2.0. Letras: Potta One y Zen Maru Gothic, OFL.
