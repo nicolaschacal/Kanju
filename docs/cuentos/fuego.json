@@ -1,0 +1,1499 @@
+{
+ "palabras": {
+  "fuego": [
+   {
+    "w": "火",
+    "kj": "火",
+    "c": "n",
+    "es": "fuego",
+    "g": "m",
+    "ind": "un fuego",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ",
+     "もり"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "あかい",
+    "kj": "赤い",
+    "c": "a",
+    "na": 0,
+    "es_m": "rojo",
+    "es_f": "roja",
+    "ser": "es",
+    "de": [
+     "火",
+     "ほのお"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "あかるい",
+    "kj": "明るい",
+    "c": "a",
+    "na": 0,
+    "es_m": "luminoso",
+    "es_f": "luminosa",
+    "ser": "es",
+    "de": [
+     "火",
+     "ほのお",
+     "いえ",
+     "だいどころ",
+     "でんき",
+     "まど"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "あつい",
+    "kj": "熱い",
+    "c": "a",
+    "na": 0,
+    "es_m": "caliente",
+    "es_f": "caliente",
+    "ser": "está",
+    "de": [
+     "火",
+     "ほのお",
+     "ごはん",
+     "たまご"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "まつ",
+    "kj": "待つ",
+    "c": "v",
+    "grupo": 1,
+    "es": "esperar",
+    "pres": "espera",
+    "pas": "esperó",
+    "ger": "esperando",
+    "rige": "を",
+    "sujetos": [
+     "火",
+     "木",
+     "ねこ",
+     "いえ",
+     "だれか"
+    ],
+    "objetos": [
+     "木",
+     "ねこ",
+     "火",
+     "あめ",
+     "ごはん",
+     "さかな"
+    ],
+    "efecto": "espera",
+    "parte": 1
+   },
+   {
+    "w": "ともだち",
+    "kj": "友達",
+    "c": "l",
+    "es": "amigo",
+    "parte": 1
+   },
+   {
+    "w": "いう",
+    "kj": "言う",
+    "c": "l",
+    "es": "decir",
+    "parte": 1
+   },
+   {
+    "w": "そこ",
+    "kj": "",
+    "c": "l",
+    "es": "ahí",
+    "parte": 1
+   },
+   {
+    "w": "そして",
+    "kj": "",
+    "c": "l",
+    "es": "y entonces",
+    "parte": 1
+   },
+   {
+    "w": "いえ",
+    "kj": "家",
+    "c": "n",
+    "es": "casa",
+    "g": "f",
+    "ind": "una casa",
+    "tipo": "lugar",
+    "sitio": [
+     "もり",
+     "にわ"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "ふるい",
+    "kj": "古い",
+    "c": "a",
+    "na": 0,
+    "es_m": "viejo",
+    "es_f": "vieja",
+    "ser": "es",
+    "de": [
+     "いえ",
+     "だいどころ",
+     "まど",
+     "でんき"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "くらい",
+    "kj": "暗い",
+    "c": "a",
+    "na": 0,
+    "es_m": "oscuro",
+    "es_f": "oscura",
+    "ser": "está",
+    "de": [
+     "いえ",
+     "だいどころ",
+     "もり",
+     "にわ",
+     "まど"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "はいる",
+    "kj": "入る",
+    "c": "v",
+    "grupo": 1,
+    "es": "entrar",
+    "pres": "entra",
+    "pas": "entró",
+    "ger": "entrando",
+    "rige": "に",
+    "sujetos": [
+     "火",
+     "ねこ",
+     "木",
+     "みず"
+    ],
+    "objetos": [
+     "いえ",
+     "だいどころ",
+     "もり",
+     "にわ"
+    ],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "でんき",
+    "kj": "電気",
+    "c": "n",
+    "es": "luz",
+    "g": "f",
+    "ind": "una luz",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 2,
+    "nm": "luz eléctrica, lámpara"
+   },
+   {
+    "w": "つける",
+    "kj": "",
+    "c": "v",
+    "grupo": 2,
+    "es": "prender",
+    "pres": "prende",
+    "pas": "prendió",
+    "ger": "prendiendo",
+    "rige": "を",
+    "sujetos": [
+     "いえ",
+     "木",
+     "ねこ",
+     "火"
+    ],
+    "objetos": [
+     "でんき"
+    ],
+    "efecto": "otro: se prende la luz",
+    "parte": 2
+   },
+   {
+    "w": "だれも",
+    "kj": "誰も",
+    "c": "l",
+    "es": "nadie",
+    "parte": 2
+   },
+   {
+    "w": "まいばん",
+    "kj": "毎晩",
+    "c": "l",
+    "es": "todas las noches",
+    "parte": 2
+   },
+   {
+    "w": "すぐ",
+    "kj": "",
+    "c": "l",
+    "es": "enseguida",
+    "parte": 2
+   },
+   {
+    "w": "なる",
+    "kj": "",
+    "c": "l",
+    "es": "volverse",
+    "parte": 2
+   },
+   {
+    "w": "だいどころ",
+    "kj": "台所",
+    "c": "n",
+    "es": "cocina",
+    "g": "f",
+    "ind": "una cocina",
+    "tipo": "lugar",
+    "sitio": [
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "だれか",
+    "kj": "誰か",
+    "c": "n",
+    "es": "alguien",
+    "g": "m",
+    "ind": "alguien",
+    "tipo": "ser",
+    "sitio": [
+     "だいどころ",
+     "いえ",
+     "もり"
+    ],
+    "parte": 3,
+    "art": ""
+   },
+   {
+    "w": "ごはん",
+    "kj": "ご飯",
+    "c": "n",
+    "es": "comida",
+    "g": "f",
+    "ind": "comida",
+    "tipo": "comida",
+    "sitio": [
+     "だいどころ",
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "つくる",
+    "kj": "作る",
+    "c": "v",
+    "grupo": 1,
+    "es": "preparar",
+    "pres": "prepara",
+    "pas": "preparó",
+    "ger": "preparando",
+    "rige": "を",
+    "sujetos": [
+     "火",
+     "ほのお",
+     "ねこ",
+     "木",
+     "だれか"
+    ],
+    "objetos": [
+     "ごはん",
+     "たまご"
+    ],
+    "efecto": "otro: aparece la comida",
+    "parte": 3
+   },
+   {
+    "w": "たまご",
+    "kj": "卵",
+    "c": "n",
+    "es": "huevo",
+    "g": "m",
+    "ind": "un huevo",
+    "tipo": "comida",
+    "sitio": [
+     "だいどころ",
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "め",
+    "kj": "目",
+    "c": "l",
+    "es": "ojo",
+    "parte": 3
+   },
+   {
+    "w": "きょう",
+    "kj": "今日",
+    "c": "l",
+    "es": "hoy",
+    "parte": 3
+   },
+   {
+    "w": "すこし",
+    "kj": "少し",
+    "c": "l",
+    "es": "un poco",
+    "parte": 3
+   },
+   {
+    "w": "おいしい",
+    "kj": "",
+    "c": "a",
+    "na": 0,
+    "es_m": "rico",
+    "es_f": "rica",
+    "ser": "está",
+    "de": [
+     "ごはん",
+     "さかな",
+     "たまご",
+     "みず"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "とても",
+    "kj": "",
+    "c": "d",
+    "es": "muy",
+    "parte": 4
+   },
+   {
+    "w": "だから",
+    "kj": "",
+    "c": "l",
+    "es": "por eso",
+    "parte": 4
+   },
+   {
+    "w": "まど",
+    "kj": "窓",
+    "c": "n",
+    "es": "ventana",
+    "g": "f",
+    "ind": "una ventana",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "あける",
+    "kj": "開ける",
+    "c": "v",
+    "grupo": 2,
+    "es": "abrir",
+    "pres": "abre",
+    "pas": "abrió",
+    "ger": "abriendo",
+    "rige": "を",
+    "sujetos": [
+     "ねこ",
+     "いえ",
+     "木",
+     "だれか"
+    ],
+    "objetos": [
+     "まど"
+    ],
+    "efecto": "abre",
+    "parte": 5
+   },
+   {
+    "w": "でる",
+    "kj": "出る",
+    "c": "v",
+    "grupo": 2,
+    "es": "salir",
+    "pres": "sale",
+    "pas": "salió",
+    "ger": "saliendo",
+    "rige": "を",
+    "sujetos": [
+     "ねこ",
+     "火",
+     "みず",
+     "木"
+    ],
+    "objetos": [
+     "いえ",
+     "だいどころ",
+     "もり",
+     "にわ"
+    ],
+    "efecto": "mueve",
+    "parte": 5
+   },
+   {
+    "w": "きのう",
+    "kj": "昨日",
+    "c": "l",
+    "es": "ayer",
+    "parte": 5
+   },
+   {
+    "w": "そば",
+    "kj": "",
+    "c": "l",
+    "es": "al lado",
+    "parte": 5
+   },
+   {
+    "w": "ほのお",
+    "kj": "炎",
+    "c": "n",
+    "es": "llama",
+    "g": "f",
+    "ind": "una llama",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 7
+   },
+   {
+    "w": "みんな",
+    "kj": "",
+    "c": "l",
+    "es": "todos",
+    "parte": 8
+   }
+  ]
+ },
+ "cuentos": {
+  "fuego": {
+   "t": "El fuego que gritaba",
+   "k": "火",
+   "llega": [
+    "¿Ves mi frasco? Vacío. La tinta se hace con hollín, y el hollín, con fuego. Pero esta noche algo ya está ardiendo por ahí. No sé dónde.",
+    "Escribe 火. Cuatro trazos. Si grita, es normal. Si se queda callado, apártate."
+   ],
+   "trazos": [
+    "Una chispa.",
+    "Otra chispa. No la hiciste tú.",
+    "Ya mira para todos lados.",
+    ""
+   ],
+   "vida": {
+    "火": "Era la hornalla de una casa donde siempre había alguien gritando que la comida se quemaba. Aprendió a hablar así. Cuando no grita, es que está escuchando.",
+    "いえ": "Hace años que no vive nadie en ella. Duerme con el ojo abierto. Si le preguntas quién anda adentro, mira para otro lado.",
+    "ほのお": "Dos fuegos que no se ponen de acuerdo ni en la sal. Uno grita. El otro también, pero más bajito."
+   },
+   "ex": [
+    {
+     "v": "つくる",
+     "s": "火",
+     "o": "ごはん",
+     "p": "だいどころ",
+     "es": "El fuego prepara comida en la cocina"
+    },
+    {
+     "v": "あける",
+     "s": "だれか",
+     "o": "まど",
+     "f": 2,
+     "es": "Alguien abrió la ventana"
+    },
+    {
+     "v": "はいる",
+     "s": "火",
+     "d": "いえ",
+     "es": "El fuego entra a la casa"
+    },
+    {
+     "v": "たべる",
+     "s": "だれか",
+     "o": "ごはん",
+     "poss": {
+      "ごはん": "ねこ"
+     },
+     "es": "Alguien se come la comida del gato"
+    },
+    {
+     "v": "でる",
+     "s": "ねこ",
+     "o": "いえ",
+     "f": 2,
+     "es": "El gato salió de la casa"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Un metro de mal humor",
+     "sobres": {
+      "1": [
+       "あかい",
+       "あかるい"
+      ],
+      "4": [
+       "あつい",
+       "まつ"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "火",
+       "es": "Hay un fuego, y es alguien",
+       "dice": [
+        "Hi",
+        "¡¿QUÉ?! ¡¿NUNCA VISTE UN FUEGO?!"
+       ]
+      },
+      {
+       "v": "あかい",
+       "s": "火",
+       "con": "は",
+       "es": "El fuego es rojo",
+       "dice": [
+        "Hi",
+        "¡NO ESTOY ROJO! ¡ES MI COLOR!"
+       ]
+      },
+      {
+       "v": "あかるい",
+       "s": "火",
+       "con": "は",
+       "es": "El fuego es luminoso",
+       "dice": [
+        "Hi",
+        "¡ALUMBRO! ¡Y NO ME GUSTA LO QUE SE VE! …¿Quién anda ahí?"
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "木",
+       "es": "El árbol viene",
+       "dice": [
+        "Ki",
+        "Hola, vecino. Vine a… uy. ¿No hace un poquito de calor?"
+       ]
+      },
+      {
+       "v": "あつい",
+       "s": "火",
+       "con": "は",
+       "es": "El fuego está caliente",
+       "dice": [
+        "Fude",
+        "Ki ya no está. No sabía que los árboles corrían."
+       ]
+      },
+      {
+       "v": "まつ",
+       "s": "火",
+       "con": "は",
+       "o": "木",
+       "es": "El fuego espera al árbol",
+       "dice": [
+        "Hi",
+        "¡NO LO ESTOY ESPERANDO! ¡ESTOY PARADO AQUÍ, SOLO, DE NOCHE, PORQUE QUIERO!"
+       ]
+      }
+     ],
+     "pr": [
+      "火 が いる|Hay un fuego, y es alguien",
+      "火 は あかくて 、あかるい|El fuego es rojo y luminoso",
+      "火 は ともだち が いない|El fuego no tiene amigos",
+      "そこ に 木 が くる|En eso viene el árbol",
+      "でも 、火 は あつい|Pero el fuego está caliente",
+      "木 は 、もう いく|El árbol ya se va",
+      "火 が いう 。「まって」|El fuego dice: «Espera»",
+      "火 は 木 を まつ|El fuego espera al árbol",
+      "でも 、木 は こない|Pero el árbol no viene",
+      "そして 、あめ が ふる|Y llueve"
+     ]
+    },
+    {
+     "t": "La casa sin nadie",
+     "sobres": {
+      "0": [
+       "いえ",
+       "ふるい",
+       "くらい"
+      ],
+      "2": [
+       "はいる",
+       "でんき",
+       "つける"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "いえ",
+       "md": {
+        "いえ": {
+         "a": "ふるい"
+        }
+       },
+       "es": "Hay una casa vieja",
+       "dice": [
+        "Fude",
+        "Ahí no vive nadie. Eso dicen. Pero todas las noches, desde lejos, se ve una luz."
+       ]
+      },
+      {
+       "v": "くらい",
+       "s": "いえ",
+       "con": "は",
+       "es": "La casa está oscura",
+       "dice": [
+        "La casa",
+        "Estoy durmiendo. Con el ojo abierto, sí. Es una costumbre."
+       ]
+      },
+      {
+       "v": "はいる",
+       "s": "火",
+       "con": "は",
+       "d": "いえ",
+       "es": "El fuego entra a la casa",
+       "dice": [
+        "Hi",
+        "¡SOLO VINE A SECARME! ¡YA ME VOY! …¿Quién dejó la puerta abierta?"
+       ]
+      },
+      {
+       "v": "ちいさい",
+       "s": "火",
+       "con": "は",
+       "ini": [
+        "Cuando algo cambia, la い se vuelve く y va con なる: ちいさく なる, volverse pequeño."
+       ],
+       "es": "El fuego es pequeño",
+       "dice": [
+        "Hi",
+        "¡GOTERAS! ¡¿QUIÉN CONSTRUYÓ ES…? psss."
+       ]
+      },
+      {
+       "v": "つける",
+       "s": "火",
+       "con": "は",
+       "o": "でんき",
+       "f": 1,
+       "es": "El fuego no prende la luz",
+       "dice": [
+        "Hi",
+        "¡YO NO TOQUÉ NADA! ¡NI TENGO MANOS! …Entonces, ¿por qué se ve todo?"
+       ]
+      },
+      {
+       "v": "つける",
+       "s": "いえ",
+       "con": "は",
+       "o": "でんき",
+       "f": 1,
+       "es": "La casa no prende la luz",
+       "dice": [
+        "La casa",
+        "Yo tampoco. …No me preguntes más. Prometí no decir nada."
+       ]
+      }
+     ],
+     "pr": [
+      "ふるい いえ が ある|Hay una casa vieja",
+      "いえ は くらい 。だれも いない|La casa está oscura. No hay nadie",
+      "火 は すぐ いえ に はいる|El fuego entra enseguida a la casa",
+      "でも 、いえ に も あめ が ふる|Pero en la casa también llueve",
+      "火 は ちいさく なる|El fuego se vuelve pequeño",
+      "そのとき 、いえ が あかるく なる|En ese momento, la casa se ilumina",
+      "火 は でんき を つけない|El fuego no prende la luz",
+      "火 が いう 。「だれ？」|El fuego dice: «¿Quién es?»",
+      "まいばん 、いえ は あかるく なる|Todas las noches la casa se ilumina",
+      "でも 、だれも いない|Pero no hay nadie"
+     ]
+    },
+    {
+     "t": "Un ojo en la cocina",
+     "sobres": {
+      "1": [
+       "だいどころ",
+       "だれか"
+      ],
+      "2": [
+       "ごはん",
+       "つくる",
+       "たまご"
+      ]
+     },
+     "b": [
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "d": "いえ",
+       "es": "El gato viene a casa",
+       "dice": [
+        "Neko",
+        "Olí humo. El humo casi siempre termina en cena. Casi."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "だれか",
+       "d": "だいどころ",
+       "es": "Alguien está en la cocina",
+       "dice": [
+        "Neko",
+        "No soy yo. Yo estoy aquí, contigo. …¿Verdad?"
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "火",
+       "o": "ごはん",
+       "es": "El fuego prepara comida",
+       "dice": [
+        "Hi",
+        "¡SI HAY ALGUIEN, QUE COMA! ¡Y SI NO HAY NADIE, MEJOR! …¡¿CON SAL O SIN SAL?!"
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "火",
+       "o": "ごはん",
+       "p": "だいどころ",
+       "ini": [
+        "Llegó un pegamento nuevo: «で».",
+        "Si alguien solo está en un lugar, el lugar lleva «に». Si hace algo ahí, lleva «で»."
+       ],
+       "es": "El fuego prepara comida en la cocina",
+       "dice": [
+        "La casa",
+        "Hacía años que nadie cocinaba aquí. Bueno. Casi nadie."
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "たまご",
+       "d": "だいどころ",
+       "es": "Hay un huevo en la cocina",
+       "dice": [
+        "Neko",
+        "Había dos. Los conté. Siempre cuento los huevos."
+       ]
+      },
+      {
+       "k": "come",
+       "ini": [
+        "Esta vez no te pido nada. Hay dos caminos y eliges tú.",
+        "El que armes en el muro es el que pasa. Y así va a quedar en el cuento."
+       ],
+       "op": [
+        {
+         "v": "たべる",
+         "s": "ねこ",
+         "o": "ごはん",
+         "es": "El gato se come la comida",
+         "dice": [
+          "Neko",
+          "Como de espaldas a la pared. Me siento más tranquilo."
+         ]
+        },
+        {
+         "v": "たべる",
+         "s": "木",
+         "o": "ごはん",
+         "es": "El árbol se come la comida",
+         "dice": [
+          "Ki",
+          "Volví. Como desde la puerta, con cuchara larga. …¿Y ese quién es?"
+         ]
+        }
+       ]
+      }
+     ],
+     "pr": [
+      "きょう 、ねこ が いえ に くる|Hoy viene el gato a la casa",
+      "火 は ふるい だいどころ で ごはん を つくる|El fuego prepara comida en la cocina vieja",
+      "そこ に 、たまご が ある|Ahí hay un huevo",
+      {
+       "k": "come",
+       "o": [
+        "ねこ は すこし たべる|El gato come un poco",
+        "木 は すこし たべる|El árbol come un poco"
+       ]
+      },
+      "だいどころ は くらい|La cocina está oscura",
+      "そこ に 、あかい め が ある|Ahí hay un ojo rojo",
+      "ねこ が いう 。「だれか いる」|El gato dice: «Hay alguien»",
+      "火 は すぐ だいどころ に はいる|El fuego entra enseguida a la cocina",
+      "でも 、もう だれも いない|Pero ya no hay nadie",
+      "そして 、たまご も ない|Y tampoco está el huevo"
+     ]
+    },
+    {
+     "t": "Alguien dijo «rico»",
+     "sobres": {
+      "0": [
+       "おいしい",
+       "とても"
+      ]
+     },
+     "b": [
+      {
+       "v": "おいしい",
+       "s": "ごはん",
+       "con": "は",
+       "es": "La comida está rica",
+       "dice": [
+        "Hi",
+        "¡CLARO QUE ESTÁ RICA! …Un momento. ¿Quién dijo eso?"
+       ]
+      },
+      {
+       "v": "おいしい",
+       "s": "ごはん",
+       "con": "は",
+       "a": "とても",
+       "es": "La comida está muy rica",
+       "dice": [
+        "Neko",
+        "No fui yo. Yo tengo la boca llena."
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "火",
+       "o": "ごはん",
+       "poss": {
+        "ごはん": "ねこ"
+       },
+       "ini": [
+        "Otro pegamento: «の». Une dos palabras: primero el dueño, después lo suyo.",
+        "ねこのごはん: la comida del gato. Al revés que en español."
+       ],
+       "es": "El fuego prepara la comida del gato",
+       "dice": [
+        "Hi",
+        "¡ESTE ES EL PLATO DEL GATO! ¡Y NO LO PIERDAN DE VISTA!"
+       ]
+      },
+      {
+       "v": "たべる",
+       "s": "だれか",
+       "o": "ごはん",
+       "poss": {
+        "ごはん": "ねこ"
+       },
+       "es": "Alguien se come la comida del gato",
+       "dice": [
+        "Neko",
+        "Lo estaba mirando. Yo siempre miro el plato. Parpadeé una vez."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "火",
+       "con": "は",
+       "f": 1,
+       "es": "El fuego no duerme",
+       "dice": [
+        "Hi",
+        "¡HOY HAGO GUARDIA YO! ¡TODA LA NOCHE! ¡CON LOS DOS OJOS!"
+       ]
+      }
+     ],
+     "pr": [
+      "きょう の ごはん は とても おいしい|La comida de hoy está muy rica",
+      "火 は ねこ の ごはん も つくる|El fuego prepara también la comida del gato",
+      "でも 、ねこ は すこし まつ|Pero el gato espera un poco",
+      "そのとき 、だいどころ が くらく なる|En ese momento, la cocina se oscurece",
+      "そこ に 、また あかい め が ある|Ahí está otra vez el ojo rojo",
+      "ねこ の ごはん が 、もう ない|La comida del gato ya no está",
+      "だれか が いう 。「おいしい」|Alguien dice: «Qué rico»",
+      "火 が いう 。「だれ？」|El fuego dice: «¿Quién es?»",
+      "でも 、だれも いない|Pero no hay nadie",
+      "だから 、火 は ねない|Por eso el fuego no duerme"
+     ]
+    },
+    {
+     "t": "Lo que pasó anoche",
+     "sobres": {
+      "2": [
+       "まど",
+       "あける",
+       "でる"
+      ]
+     },
+     "b": [
+      {
+       "v": "ねる",
+       "s": "火",
+       "con": "は",
+       "f": 2,
+       "ini": [
+        "Es de mañana, y todo esto ya pasó. En japonés, lo que ya pasó termina en た.",
+        "Pon la acción y toca su terminación. Hay una fila nueva: Pasado."
+       ],
+       "es": "El fuego durmió",
+       "dice": [
+        "Hi",
+        "¿Yo? ¿Dormir? ¡DESCANSÉ LOS OJOS! ¡UN SEGUNDO! ¡OCHO HORAS!"
+       ]
+      },
+      {
+       "v": "たべる",
+       "s": "だれか",
+       "o": "さかな",
+       "f": 2,
+       "es": "Alguien se comió el pescado",
+       "dice": [
+        "Neko",
+        "Por primera vez en mi vida, no fui yo. Odio cómo suena."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "だれか",
+       "o": "まど",
+       "f": 2,
+       "es": "Alguien abrió la ventana",
+       "dice": [
+        "La casa",
+        "Hacía calor. Digo… no sé quién fue."
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "だれか",
+       "o": "たまご",
+       "f": 2,
+       "ini": [
+        "Un aviso: algunos verbos tropiezan antes de la た. つくる dice つくった. いく, いった. A veces suena だ: のむ, のんだ."
+       ],
+       "es": "Alguien preparó un huevo",
+       "dice": [
+        "Hi",
+        "¡YO NO FUI! ¡Y ESTÁ MEJOR QUE LOS MÍOS!"
+       ]
+      },
+      {
+       "v": "でる",
+       "s": "ねこ",
+       "con": "は",
+       "o": "いえ",
+       "f": 2,
+       "es": "El gato salió de la casa",
+       "dice": [
+        "Fude",
+        "Por la ventana. La puerta estaba abierta. No quiso pasar por la cocina."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "ねこ",
+       "con": "は",
+       "d": "もり",
+       "f": 2,
+       "es": "El gato fue al bosque",
+       "dice": [
+        "Hi",
+        "¡PUES QUE SE VAYA! …¿Dijo a qué hora vuelve? No quiero estar solo con eso."
+       ]
+      }
+     ],
+     "pr": [
+      "きのう 、火 は まど の そば で ねた|Ayer el fuego durmió al lado de la ventana",
+      "だれか が まど を あけた|Alguien abrió la ventana",
+      "だれか が ねこ の さかな を たべた|Alguien se comió el pescado del gato",
+      "だいどころ に 、たまご が あった|En la cocina había un huevo",
+      "たまご は とても あつかった|El huevo estaba muy caliente",
+      "でも 、だいどころ に は だれも いなかった|Pero en la cocina no había nadie",
+      "火 が いう 。「きのう 、だれ が いた？」|El fuego dice: «Ayer, ¿quién estaba?»",
+      "ねこ が いう 。「もう いく」|El gato dice: «Ya me voy»",
+      "ねこ は いえ を でた 。すぐ もり に いった|El gato salió de la casa. Se fue enseguida al bosque"
+     ]
+    },
+    {
+     "t": "La casa no está oscura",
+     "sobres": {},
+     "b": [
+      {
+       "k": "busca",
+       "op": [
+        {
+         "v": "いく",
+         "s": "火",
+         "d": "もり",
+         "es": "El fuego va al bosque",
+         "dice": [
+          "Mori",
+          "Un fuego. En un bosque. ¿Buscas al gato? Está arriba. Más arriba. No baja."
+         ]
+        },
+        {
+         "v": "いる",
+         "s": "火",
+         "d": "いえ",
+         "es": "El fuego está en casa",
+         "dice": [
+          "La casa",
+          "Quédate, quédate. No estás solo. …Digo, en general."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "f": 2,
+       "es": "Llovió",
+       "dice": [
+        "Ame, la lluvia",
+        "Perdón. Me dijeron que había un fuego suelto. ¿Eras tú? …¿Y el otro?"
+       ]
+      },
+      {
+       "v": "ちいさい",
+       "s": "火",
+       "con": "は",
+       "es": "El fuego es pequeño",
+       "dice": [
+        "Hi",
+        "estoy bien. no estoy gritando porque no quiero."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "木",
+       "es": "El árbol viene",
+       "dice": [
+        "Ki",
+        "Toma. Una rama. Es de las secas, no me duele. Bueno, un poco. Agárrala antes de que me arrepienta."
+       ]
+      },
+      {
+       "v": "まつ",
+       "s": "だれか",
+       "p": "だいどころ",
+       "es": "Alguien espera en la cocina",
+       "dice": [
+        "Fude",
+        "No se va. No sale. Todas las noches, a oscuras, esperando. ¿Qué espera?"
+       ]
+      }
+     ],
+     "pr": [
+      {
+       "k": "busca",
+       "o": [
+        "火 は もり に いく|El fuego va al bosque",
+        "火 は いえ に いる|El fuego está en la casa"
+       ]
+      },
+      "きょう も あめ が ふる|Hoy también llueve",
+      "火 は すこし ちいさく なる|El fuego se vuelve un poco más pequeño",
+      "そこ に 木 が くる|En eso viene el árbol",
+      "木 が いう 。「たべる？」|El árbol dice: «¿Comes?»",
+      "火 は すこし おおきく なる|El fuego se vuelve un poco más grande",
+      "木 は 火 の ともだち だ|El árbol es amigo del fuego",
+      "でも 、いえ の だいどころ は あかるい|Pero la cocina de la casa está iluminada",
+      "だれか が まど を あける|Alguien abre la ventana",
+      "火 も 木 も ここ に いる 。だれ かな|El fuego y el árbol están aquí. ¿Quién será?"
+     ]
+    },
+    {
+     "t": "Dos bocas",
+     "sobres": {},
+     "b": [
+      {
+       "v": "はいる",
+       "s": "火",
+       "con": "は",
+       "d": "だいどころ",
+       "es": "El fuego entra a la cocina",
+       "dice": [
+        "Hi",
+        "¡SAL DE AHÍ! ¡NO TENGO MIEDO! ¡TENGO… tengo un poco de miedo!"
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "火",
+       "d": "だいどころ",
+       "md": {
+        "火": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "En la cocina hay un fuego pequeño, y es alguien",
+       "dice": [
+        "El otro",
+        "…no grites, por favor. me apago."
+       ]
+      },
+      {
+       "fus": [
+        "火",
+        "火",
+        "ほのお"
+       ],
+       "n": 1,
+       "pide": "Pega un fuego sobre el otro",
+       "tx": "",
+       "dice": [
+        "Honoo",
+        "¡AHORA GRITO CON DOS BOCAS! ¡yo no grito! ¡YO SÍ!"
+       ]
+      },
+      {
+       "v": "おおきい",
+       "s": "ほのお",
+       "con": "は",
+       "es": "La llama es grande",
+       "dice": [
+        "La casa",
+        "Me pidió que no dijera nada. Era muy tímido. Yo soy una tumba. Digo, una casa."
+       ]
+      },
+      {
+       "v": "あかるい",
+       "s": "ほのお",
+       "con": "は",
+       "es": "La llama es luminosa",
+       "dice": [
+        "Fude",
+        "Mira la cocina ahora. No había ningún monstruo. Había un plato lavado."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "f": 2,
+       "es": "El gato vino",
+       "dice": [
+        "Neko",
+        "Vi la luz desde el bosque. Pensé: cena. ¿Así que fuiste tú? …Buen huevo."
+       ]
+      }
+     ],
+     "pr": [
+      "くらい だいどころ に 、あかい め が ある|En la cocina oscura hay un ojo rojo",
+      "火 が いう 。「だれ？」|El fuego dice: «¿Quién es?»",
+      "そこ に 、ちいさい 火 が いる|Ahí hay un fuego pequeño, y es alguien",
+      "でんき じゃない 。火 だ|No es una luz eléctrica. Es un fuego",
+      "ちいさい 火 は 、いつも ひとり だった|El fuego pequeño estaba siempre solo",
+      "だから 、まいばん だれか を まった|Por eso, todas las noches esperó a alguien",
+      "きのう の たまご も 、ちいさい 火 が つくった|El huevo de ayer también lo preparó el fuego pequeño",
+      "ちいさい 火 が いう 。「ごはん 、おいしかった」|El fuego pequeño dice: «La comida estaba rica»",
+      "火 と 火 は ほのお に なる|El fuego y el fuego se vuelven una llama",
+      "いえ は とても あかるい|La casa está muy iluminada"
+     ]
+    },
+    {
+     "t": "La mesa puesta",
+     "sobres": {},
+     "b": [
+      {
+       "v": "つくる",
+       "s": "ほのお",
+       "con": "は",
+       "o": "ごはん",
+       "p": "だいどころ",
+       "es": "La llama prepara comida en la cocina",
+       "dice": [
+        "Honoo",
+        "¡CON SAL! sin sal. ¡CON SAL! Hoy decide la boca de la izquierda."
+       ]
+      },
+      {
+       "v": "たべる",
+       "s": "木",
+       "o": "ごはん",
+       "es": "El árbol se come la comida",
+       "dice": [
+        "Ki",
+        "Hoy me siento a un metro. Mañana, no sé. Soy un árbol nuevo."
+       ]
+      },
+      {
+       "v": "あつい",
+       "s": "火",
+       "con": "は",
+       "f": 1,
+       "es": "El fuego no está caliente",
+       "dice": [
+        "Neko",
+        "Está tibio. Me quedo aquí. No es cariño, es temperatura."
+       ]
+      },
+      {
+       "v": "つける",
+       "s": "いえ",
+       "o": "でんき",
+       "f": 2,
+       "es": "La casa prendió la luz",
+       "dice": [
+        "La casa",
+        "Esta sí la prendí yo. Con la punta del techo. Quería verlos a todos."
+       ]
+      },
+      {
+       "k": "fin",
+       "op": [
+        {
+         "v": "ねる",
+         "s": "火",
+         "es": "El fuego duerme",
+         "dice": [
+          "La casa",
+          "Duerman. Yo dejo el ojo abierto. Ahora por gusto."
+         ]
+        },
+        {
+         "v": "つくる",
+         "s": "火",
+         "o": "ごはん",
+         "es": "El fuego prepara comida",
+         "dice": [
+          "Hi",
+          "¡¿QUIÉN QUIERE MÁS?! Digo… ¿quién quiere más?"
+         ]
+        }
+       ]
+      }
+     ],
+     "pr": [
+      "いえ に みんな が いる|En la casa están todos",
+      "みんな は ほのお の ごはん を たべる|Todos comen la comida de la llama",
+      "たまご も ある 。とても おいしい|También hay huevos. Están muy ricos",
+      "火 は 、もう あつくない|El fuego ya no está caliente",
+      "だから 、ねこ は 火 の そば に いる|Por eso el gato está al lado del fuego",
+      "みんな は 火 の ともだち だ|Todos son amigos del fuego",
+      "いえ は 、もう ひとり じゃない|La casa ya no está sola",
+      {
+       "k": "fin",
+       "o": [
+        "そして 、火 は ねる|Y el fuego se duerme",
+        "そして 、火 は また ごはん を つくる|Y el fuego prepara comida otra vez"
+       ]
+      },
+      "まど の そば で 、ねこ が いう 。「だれか いる」|Al lado de la ventana, el gato dice: «Hay alguien»",
+      "くらい もり に 、あかい め が ある|En el bosque oscuro hay un ojo rojo"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "ない": {
+   "kj": "ない",
+   "es": "no hay"
+  },
+  "あった": {
+   "kj": "あった",
+   "es": "había"
+  },
+  "いない": {
+   "kj": "いない",
+   "es": "no está, no hay (alguien)"
+  },
+  "いた": {
+   "kj": "いた",
+   "es": "estaba"
+  },
+  "いなかった": {
+   "kj": "いなかった",
+   "es": "no estaba"
+  },
+  "ねた": {
+   "kj": "寝た",
+   "es": "durmió"
+  },
+  "たべた": {
+   "kj": "食べた",
+   "es": "comió"
+  },
+  "いった": {
+   "kj": "行った",
+   "es": "fue"
+  },
+  "まった": {
+   "kj": "待った",
+   "es": "esperó"
+  },
+  "まって": {
+   "kj": "待って",
+   "es": "espera, esperen"
+  },
+  "つけない": {
+   "kj": "つけない",
+   "es": "no prende"
+  },
+  "つくった": {
+   "kj": "作った",
+   "es": "preparó"
+  },
+  "あけた": {
+   "kj": "開けた",
+   "es": "abrió"
+  },
+  "でた": {
+   "kj": "出た",
+   "es": "salió"
+  },
+  "ちいさく": {
+   "kj": "小さく",
+   "es": "pequeño, bajito (cómo queda o cómo se hace)"
+  },
+  "おおきく": {
+   "kj": "大きく",
+   "es": "grande (cómo queda)"
+  },
+  "あかくて": {
+   "kj": "赤くて",
+   "es": "rojo y…"
+  },
+  "あかるく": {
+   "kj": "明るく",
+   "es": "luminoso (cómo queda)"
+  },
+  "あつくない": {
+   "kj": "熱くない",
+   "es": "no caliente"
+  },
+  "あつかった": {
+   "kj": "熱かった",
+   "es": "estaba caliente"
+  },
+  "くらく": {
+   "kj": "暗く",
+   "es": "oscuro (cómo queda)"
+  },
+  "おいしかった": {
+   "kj": "おいしかった",
+   "es": "estaba rico"
+  },
+  "だった": {
+   "kj": "だった",
+   "es": "era, fue"
+  },
+  "かな": {
+   "kj": "かな",
+   "es": "¿…será?"
+  },
+  "ここ": {
+   "kj": "ここ",
+   "es": "aquí, este lugar"
+  },
+  "そのとき": {
+   "kj": "その時",
+   "es": "en ese momento"
+  },
+  "の": {
+   "kj": "の",
+   "es": "de"
+  },
+  "と": {
+   "kj": "と",
+   "es": "y, con"
+  },
+  "も": {
+   "kj": "も",
+   "es": "también"
+  },
+  "だれ": {
+   "kj": "誰",
+   "es": "quién"
+  }
+ },
+ "amplia": [
+  {
+   "w": "いる",
+   "objetos": [
+    "だいどころ",
+    "いえ"
+   ],
+   "sujetos": [
+    "火",
+    "だれか"
+   ]
+  },
+  {
+   "w": "ある",
+   "objetos": [
+    "だいどころ"
+   ],
+   "sujetos": [
+    "いえ",
+    "たまご"
+   ]
+  },
+  {
+   "w": "ちいさい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "火"
+   ]
+  },
+  {
+   "w": "くる",
+   "objetos": [
+    "いえ"
+   ],
+   "sujetos": []
+  },
+  {
+   "w": "たべる",
+   "objetos": [
+    "ごはん"
+   ],
+   "sujetos": [
+    "木",
+    "だれか"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "火"
+   ]
+  },
+  {
+   "w": "いく",
+   "objetos": [],
+   "sujetos": [
+    "火"
+   ]
+  },
+  {
+   "w": "おおきい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "ほのお"
+   ]
+  }
+ ]
+}

@@ -2,6 +2,8 @@
 
 Hecho por una IA con criterio de especialista, no por una persona nativa. Antes de publicar, conviene que lo lea una.
 
+Los siete primeros cuentos están escritos: el texto en `docs/cuentos/`, las revisiones en `docs/revision-japones.md`. Inquietan sin dejar de ser cuentos, el español es casi literal, y cada uno cierra con su propia duda (no hay un misterio común a todos).
+
 ## 1. Qué dice la bibliografía
 
 Solo cito lo que abrí. En los PDF leí un resumen automático del documento, no cada página.
@@ -40,47 +42,47 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Desde el 5, entre 16 y 22 palabras van al muro y el resto se lee.
 - Cada cuento debería reutilizar al menos 20 palabras del anterior. Hoy: el del agua, 28 de 35; el de la nieve, 20 de 34.
 
-**1. El árbol que no quería estar solo (木, existe)** (21 palabras). Un árbol espera sin admitirlo a un gato.
+**1. El árbol que no quería estar solo (木, existe)** (23 palabras). Un árbol espera sin admitirlo a un gato.
 - Campos: naturaleza, verbos básicos
 - Gramática: が は を に, presente, negativo, adjetivos い
 - Kanji N5: 木雨水大小来行食飲
-- Palabras: 木 · 猫 · 魚 · 雨 · 水 · 庭 · ある · いる · 来る · 寝る · 食べる · 行く · 降る · 飲む · 小さい · 大きい · 一人 · いつも · でも · もう · また
+- Palabras: 木 · ある · いる · 来る · 寝る · 一人 · いつも · 猫 · 魚 · 食べる · 行く · でも · もう · また · 雨 · ふる · 水 · 飲む · 庭 · 小さい · 大きい · 林 · 森
 
-**2. El fuego que gritaba (火, reescrito)** (31 palabras). Un fuego de mal humor encuentra una casa donde ya lo esperaban.
+**2. El fuego que gritaba (火, reescrito)** (37 palabras). Un fuego de mal humor encuentra una casa donde ya lo esperaban.
 - Campos: casa, cocina, luz, ayer y hoy
 - Gramática: で (lugar), の, pasado た
 - Kanji N5: 火出入今日毎古友
-- Palabras: 赤い · 明るい · 熱い · 待つ · 友達 · そこ · 家 · 古い · 暗い · 入る · 電気 · 点ける · 毎晩 · すぐ · なる · 台所 · 卵 · ご飯 · 作る · 今日 · 少し · そして · おいしい · とても · 消す · 窓 · 開ける · 出る · 昨日 · そば · みんな
+- Palabras: 火 · 赤い · 明るい · 熱い · 待つ · 友達 · 言う · そこ · そして · 家 · 古い · 暗い · 入る · 電気 · つける · 誰も · 毎晩 · すぐ · なる · 台所 · 誰か · ご飯 · 作る · 卵 · 目 · 今日 · 少し · おいしい · とても · だから · 窓 · 開ける · 出る · 昨日 · そば · 炎 · みんな
 
-**3. El agua que se iba siempre (水, reescrito)** (30 palabras). El agua se va siete veces y vuelve ocho.
+**3. El agua que se iba siempre (水, reescrito)** (35 palabras). El agua se va siete veces y vuelve ocho.
 - Campos: transporte, paisaje, posiciones
 - Gramática: で (medio), へ, deseo たい
 - Kanji N5: 電車上下中川空花会
-- Palabras: 静か · 冷たい · ゆっくり · どこ · 電車 · 駅 · 乗る · 降りる · 好き · 時々 · 登る · 花 · 会う · 上 · 下 · 風 · 吹く · 元気 · 川 · 走る · 速く · 一緒に · 中 · たくさん · 海 · 遠い · 帰る · 空 · 明日 · コップ
+- Palabras: 静か · 冷たい · ゆっくり · 何も · どこ · 朝 · 電車 · 駅 · 乗る · 降りる · 好き · 時々 · 明日 · のぼる · 落ちる · ゆれる · 花 · 会う · 上 · 下 · 風 · 吹く · 元気 · 川 · 走る · 速く · 一緒に · 中 · たくさん · 海 · 遠い · 帰る · 空 · 雲 · コップ
 
-**4. Alguien con frío (雪, reescrito)** (28 palabras). La nieve quiere conocer el sol, que la derrite.
+**4. Alguien con frío (雪, reescrito)** (32 palabras). La nieve quiere conocer el sol, que la derrite.
 - Campos: estaciones, cartas, hablar y mirar
 - Gramática: ます/です, も, と
 - Kanji N5: 山月白高見聞話書読
-- Palabras: 雪 · 白い · 寒い · 冬 · 夜 · 近く · 冷蔵庫 · 暖かい · それから · 山 · 高い · 見る · 一番 · 春 · 初めて · 月 · きれい · 話す · 聞く · 日 · 手紙 · 書く · 家族 · 起きる · 読む · 朝 · 貸す · まだ
+- Palabras: 雪 · 白い · 寒い · 冬 · 夜 · 近く · とける · 冷蔵庫 · 暖かい · それから · 遠く · 山 · 高い · 見る · 一番 · 初めて · 月 · きれい · 話す · 聞く · 光 · 日 · 手紙 · 書く · お日さま · 家族 · 春 · 起きる · 読む · 貸す · まだ · 明かり
 
-**5. El perro que llegaba tarde (犬)** (47 palabras). Un perro corre todo el día detrás de un reloj que atrasa.
+**5. El perro que llegaba tarde (犬)** (32 palabras). Un perro corre todo el día detrás de un reloj que atrasa.
 - Campos: horas, comidas del día, números 1 a 10
 - Gramática: に con hora, ている (acción en curso), から/まで con horas y lugares, números hasta 十
 - Kanji N5: 一二三四五六七八九十時分半午
-- Palabras: 犬 · 時計 · 今 · 時 · 分 · 半 · 午前 · 午後 · 昼ご飯 · 朝ご飯 · 晩ご飯 · 夕方 · 一 · 二 · 三 · 四 · 四 · 五 · 六 · 七 · 七 · 八 · 九 · 九 · 十 · 始まる · 終わる · 時間 · 毎朝 · 毎日 · ごろ · 遅い · お腹 · 道 · 前 · 歩く · 止まる · 休む · どうして · ちょっと · 一日 · 大丈夫 · 忙しい · 鳴く · 着く · 急ぐ · 後
+- Palabras: 犬 · 六時 · しっぽ · 長い · 歩く · 後ろ · 道 · 音 · ぺた · 大丈夫 · 止まる · 急ぐ · 鳴く · 怖い · ちょっと · 十分 · 今 · 晩ご飯 · 休む · 前 · ごろ · どうして · 外 · 時計 · 七時 · 毎日 · 遅い · 始まる · 終わる · お腹 · 八時 · 着く
 
-**6. La foto donde faltaba uno (女+子=好)** (34 palabras). Una familia se saca la foto y siempre falta alguien distinto: quien la saca.
+**6. La foto donde faltaba uno (女+子=好)** (33 palabras). Una familia se saca la foto y siempre falta alguien distinto: quien la saca.
 - Campos: familia, personas, edad
 - Gramática: 父/お父さん, ませんでした, が好き, contar personas
 - Kanji N5: 人男女子父母名
-- Palabras: もう一度 · 人 · 女 · 男の子 · 子供 · 父 · 母 · お父さん · お母さん · 兄 · 妹 · お祖父さん · 私 · 写真 · カメラ · 撮る · 若い · かわいい · 二人 · 自分 · 名前 · 右 · 左 · 後ろ · 隣 · 椅子 · 座る · 立つ · 誰か · 呼ぶ · 顔 · 持つ · 見せる · 並ぶ
+- Palabras: 写真 · 父 · 母 · 人 · 兄 · 妹 · 私 · おじいさん · 五人 · 女 · 子 · 笑う · かわいい · 左 · 右 · 二人 · 顔 · お母さん · カメラ · 持つ · 並ぶ · 撮る · 四人 · 隣 · 椅子 · 座る · もう一度 · 自分 · 立つ · 呼ぶ · 名前 · 子ども · お父さん
 
-**7. La tienda que vendía de a uno (店)** (36 palabras). Una tienda yokai vende una sola cosa por día para que mañana vuelva alguien.
+**7. La tienda que vendía de a uno (店)** (34 palabras). Una tienda yokai vende una sola cosa por día para que mañana vuelva alguien.
 - Campos: compras, precios, contadores, これ/それ/あれ
 - Gramática: これ/この, contadores ひとつ a みっつ; solo leer: ください, いくら, がほしい
 - Kanji N5: 百円買安店
-- Palabras: 店 · 買う · 売る · 買い物 · お金 · 円 · 財布 · いくら · これ · それ · あれ · どれ · この · その · あの · どの · 百 · 一つ · 二つ · 三つ · 安い · 鞄 · 欲しい · ください · りんご · 果物 · 全部 · 並べる · ドア · 箱 · 閉める · 入れる · 重い · だけ · あげる · 客
+- Palabras: 店 · りんご · 売る · 買う · お客さん · だけ · いくら · 百 · 円 · これ · それ · あれ · 何 · 知らない · 欲しい · 奥 · この · その · あの · かばん · 重い · お金 · ください · 一つ · 二つ · 三つ · 財布 · 忘れる · 箱 · 全部 · ドア · 閉める · 入れる · 返す
 
 **8. La mesa demasiado larga (口)** (48 palabras). Para pasar la sal hay que viajar.
 - Campos: comida, bebida, sabores, cubiertos

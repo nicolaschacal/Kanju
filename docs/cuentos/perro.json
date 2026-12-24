@@ -77,21 +77,6 @@
     "parte": 1
    },
    {
-    "w": "だれか",
-    "kj": "誰か",
-    "c": "n",
-    "es": "alguien",
-    "g": "m",
-    "ind": "alguien",
-    "tipo": "ser",
-    "sitio": [
-     "うしろ",
-     "もり"
-    ],
-    "parte": 1,
-    "art": ""
-   },
-   {
     "w": "うしろ",
     "kj": "後ろ",
     "c": "n",
@@ -123,13 +108,6 @@
     "c": "l",
     "es": "(un paso blando)",
     "parte": 1
-   },
-   {
-    "w": "いう",
-    "kj": "言う",
-    "c": "l",
-    "es": "decir",
-    "parte": 2
    },
    {
     "w": "だいじょうぶ",
@@ -273,6 +251,13 @@
     "kj": "",
     "c": "l",
     "es": "por qué",
+    "parte": 3
+   },
+   {
+    "w": "そと",
+    "kj": "外",
+    "c": "l",
+    "es": "afuera",
     "parte": 3
    },
    {
@@ -463,7 +448,6 @@
       ],
       "2": [
        "あるく",
-       "だれか",
        "うしろ"
       ]
      },
@@ -716,7 +700,7 @@
      "pr": [
       "ろくじ はん ごろ 、火 は ばんごはん を つくっている|A eso de las seis y media, el fuego está preparando la cena",
       "ねこ は まど の まえ で みち を みている|Delante de la ventana, el gato está mirando el camino",
-      "とおく で おと が する|A lo lejos se oye un ruido",
+      "そと で おと が する|Afuera se oye un ruido",
       "火 が きく 。「いぬ？」|El fuego pregunta: «¿El perro?»",
       "ねこ が いう 。「ちがう」|El gato dice: «No»",
       "火 が いう 。「こわい」|El fuego dice: «Tengo miedo»",
@@ -815,7 +799,7 @@
       "いま 、しちじ じゅっぷん だ|Ahora son las siete y diez",
       "いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」|Delante de la casa se oye un ruido: «Paf, paf, paf»",
       "ねこ は まど から みち を みる|El gato mira el camino desde la ventana",
-      "でも 、だれも いない|Pero no hay nadie",
+      "でも 、そと に だれも いない|Pero afuera no hay nadie",
       "おと は まだ とまらない|El ruido todavía no se para"
      ]
     },
@@ -1003,7 +987,7 @@
       "はちじ ごろ 、ながい みち が おわる|A eso de las ocho termina el camino largo",
       "いぬ は いえ の まえ に つく|El perro llega delante de la casa",
       "ねこ が いう 。「おそい」|El gato dice: «Qué tarde»",
-      "でも 、いぬ は いえ に はいらない|Pero el perro no entra a la casa",
+      "でも 、いぬ は まだ そと に いる|Pero el perro todavía está afuera",
       "どうして いぬ は はいらない のかな|¿Por qué no entrará el perro?",
       "いぬ が いう 。「ちょっと まって」|El perro dice: «Esperen un poco»",
       "いぬ の うしろ で 、だれか も とまる|Detrás del perro, alguien también se para",
@@ -1189,7 +1173,7 @@
       },
       "いま 、みんな は いえ の なか で ねている|Ahora todos están durmiendo adentro de la casa",
       "いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」|Delante de la casa se oye un ruido: «Paf, paf, paf»",
-      "だれか が まだ あるいている|Alguien todavía está caminando",
+      "だれか が まだ そと を あるいている|Alguien todavía está caminando afuera",
       "そして 、おと が とまる|Y el ruido se para"
      ]
     }
@@ -1200,10 +1184,6 @@
   "ねている": {
    "kj": "寝ている",
    "es": "está durmiendo"
-  },
-  "まって": {
-   "kj": "待って",
-   "es": "espera, esperen"
   },
   "はいらない": {
    "kj": "入らない",
@@ -1285,10 +1265,6 @@
    "kj": "すいた",
    "es": "se vació (おなかがすいた: tengo hambre)"
   },
-  "め": {
-   "kj": "目",
-   "es": "ojo"
-  },
   "くち": {
    "kj": "口",
    "es": "boca"
@@ -1300,10 +1276,6 @@
   "しない": {
    "kj": "しない",
    "es": "no hace (おとがしない: no se oye nada)"
-  },
-  "だった": {
-   "kj": "だった",
-   "es": "era"
   },
   "くじ": {
    "kj": "九時",
@@ -1354,23 +1326,6 @@
    "sujetos": []
   },
   {
-   "w": "ねる",
-   "objetos": [
-    "しっぽ"
-   ],
-   "sujetos": [
-    "ねこ",
-    "いぬ"
-   ]
-  },
-  {
-   "w": "まつ",
-   "objetos": [],
-   "sujetos": [
-    "だれか"
-   ]
-  },
-  {
    "w": "あう",
    "objetos": [],
    "sujetos": [
@@ -1412,6 +1367,13 @@
    ],
    "sujetos": [
     "しっぽ"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "いぬ"
    ]
   }
  ]

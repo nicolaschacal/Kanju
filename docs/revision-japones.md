@@ -1,415 +1,281 @@
-# Revisión del japonés de los cuatro cuentos
+# Revisión: cuentos 1 a 4 y la serie completa 1→7
 
-Un límite de esta revisión: la hizo una IA con un perfil de especialista, no una persona nativa. Lo que sigue dudoso está marcado y reunido al final.
+P = parte, L = línea del párrafo, M = momento del muro.
 
-## 1. Diagnóstico general
+| Cuento | Veredicto |
+|---|---|
+| 1, árbol | **Aprobado con cambios** (2) |
+| 2, fuego | **Aprobado con cambios** (4) |
+| 3, agua | **Aprobado con cambios** (5) |
+| 4, nieve | **Aprobado con cambios** (10) |
+| Serie 1→7 | **La progresión sirve.** Un ajuste obligatorio y un hueco que conviene llenar: cortesías básicas |
 
-Casi ninguna oración suelta está mal. Lo que falla es cómo se unen. Los párrafos se armaron copiando las frases del muro, y cada frase del muro está pensada para leerse sola. Puestas en fila, parecen una lista y no un cuento.
+## Cambios obligatorios
 
-Tres causas se repiten en los cuatro:
+### 1, árbol
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 1 | `st`, segundo paso | «Hay un árbol. Uno vivo.» / «Ahora sí. «ある» es para las cosas. «いる», para los que somos alguien.» | `es`: «Hay un árbol. Es alguien.» `di`: «Ahora sí. «ある» es para las cosas y las plantas. «いる», para los que somos alguien. Un árbol de la calle va con «ある». Ki, no.» | «Uno vivo» enseña una regla falsa: un árbol vivo lleva ある. Es la primera regla del juego |
+| 2 | P5 M1, `ini`, 1.ª línea | «Ayer dijiste «ある», porque el arbolito era una cosa. Hoy abrió un ojo, y no lo cerró.» | «Ayer dijiste «ある»: era un árbol como cualquiera. Hoy abrió un ojo, y no lo cerró.» | La misma regla |
 
-1. **Siempre が.** が trae a alguien nuevo («viene **un** gato»). は sigue con alguien que ya conocemos («**el** gato no viene»). Los cuentos japoneses presentan con が y siguen con は. Aquí el mismo personaje se presenta una y otra vez.
-2. **Oraciones sin hilo.** Falta la causa o la consecuencia, o «でも» (pero) une cosas que no se oponen.
-3. **Cambios de estilo o de tiempo sin motivo.** El presente se corta con un pasado suelto (cuento 2, parte 6), o la forma corta se mezcla con ます (todo el cuento 4).
+### 2, fuego
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 3 | P6 L9 | `みんな ここ に いる 。だれ かな` | `火 も 木 も ここ に いる 。だれ かな｜El fuego y el árbol están aquí. ¿Quién será?` | El gato se fue en la P5 y vuelve en la P7: «todos» es falso y arruina la pista. みんな pasa a `"parte":8` |
+| 4 | P5 M4, `ini` | «…つくる dice つくった. いく, いった.» | «Un aviso: algunos verbos tropiezan antes de la た. つくる dice つくった. いく, いった. A veces suena だ: のむ, のんだ.» | のんだ es la clave del cuento 3 (P7 y última línea) y nadie lo explicaba |
+| 5 | P1 M1 y L1; P7 M2 y L3, traducciones | «Hay un fuego» / «En la cocina hay un fuego pequeño» / «Ahí hay un fuego pequeño» | «Hay un fuego, y es alguien» / «En la cocina hay un fuego pequeño, y es alguien» / «Ahí hay un fuego pequeño, y es alguien» | Con «hay», el alumno pondrá ある, con razón. El cuento 1 ya usa esta marca |
+| 6 | Traducciones de P1 L10 y P5 L7 | «Y empieza a llover» / «Yo me voy» | «Y llueve» / «El gato dice: «Ya me voy»» | もう es «ya», y no hay ningún «empieza» |
 
-El presente en sí no es un error: en japonés se usa para narrar escenas como si pasaran delante de ti.
-Que no haya よ ni ね también está bien. Son partículas de conversación y el narrador no las necesita.
+### 3, agua
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 7 | P6 M3 | `だれか は みず を のみたい` (`con` は, `f` 4) | `{"v":"のむ","s":"だれか","o":"みず","es":"Alguien bebe agua","dice":["Fude","Se oye beber, abajo. No es uno. Son muchos."]}`, sin `con` ni `f` | 誰かは no se dice, y el motor obliga a は con たい. El deseo queda en 「水が飲みたい」, y たい se practica 4 veces más |
+| 8 | P6 M4 (かえる, `f` 4) | sin `ini` | `"ini":["Al hablar, lo que deseas suele llevar «が»: みずが のみたい, quiero beber agua. Con «を» también se dice."]` | El párrafo usa が, y el muro enseñó を |
+| 9 | P8 L8 | `あさ 、コップ の みず は すこし ちいさい` | `あさ 、みず は すこし ちいさく なった｜A la mañana, el agua se volvió un poco más pequeña` | El agua de un vaso no es 小さい, sino 少ない; Mizu, el personaje, sí se vuelve pequeña. En `formas`: `"なった":{"kj":"なった","es":"se volvió"}` |
+| 10 | P1 M1 | `es` «Hay agua»; réplica ««Hay agua». Así me presentan siempre…» | `"es":"Hay agua, y es alguien"`; la réplica no cambia | Igual que el 5 |
+| 11 | P7 L3, traducción | «El árbol y también la flor bebieron agua» | «Tanto el árbol como la flor bebieron agua» | A も B も |
 
-## 2. Por qué el cuento 1 suena raro
+### 4, nieve
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 12 | `formas` | falta `とけますか`; en `nieve2.txt` la línea sale cortada: 「。 | Agregar `"とけますか":{"kj":"とけますか","es":"¿me derrito?, con cortesía"}` | **Error visible:** la pregunta de la P5 L8 desaparece |
+| 13 | P5 L1 | `ゆき は おひさま に あいたいです` | `ゆき が いいます 。「おひさま に あいたいです」｜La nieve dice: «Quiero encontrarme con el sol»` | たいです habla del deseo propio, no del de otro (igual que en el 6) |
+| 14 | P5 L9 | `みず が いいます 。「また かえります」` | `みず が いいます 。「はい 。でも 、また かえります」｜El agua dice: «Sí. Pero después se vuelve»` | Sola, no contesta a とけますか. Además, はい no sale en ningún cuento. En `formas`: `"はい":{"kj":"はい","es":"sí, con cortesía"}` |
+| 15 | P9 L7 | `でも 、ゆき は また かえります` | `でも 、ゆき は また きます｜Pero la nieve va a venir otra vez` | 帰ります aquí se entiende como «se vuelve a ir»: lo contrario |
+| 16 | P7 L9 | `ゆき は 、いつも おひさま の ひかり を みました` | `ゆき は 、まいばん おひさま の ひかり を みました｜La nieve vio la luz del sol todas las noches` | いつも…見ました no se sostiene: pide 見ていました, que llega en el 5 |
+| 17 | P4 L1 | `よる 、つき が たかい やま に のぼります` | `よる 、つき が たかい やま の うえ に のぼります｜De noche, la luna sube por encima de la montaña alta` | 山にのぼる es escalarla. Recupera うえ |
+| 18 | P3 L2 | `ここ が いちばん さむいです` | `やま が いちばん さむいです｜La montaña es donde hace más frío` | Quien narra no está ahí: ここ no señala nada |
+| 19 | P7 L3 | `あめ が くも を かします` | `あめ が ゆき に くも を かします｜La lluvia le presta una nube a la nieve` | Faltaba a quién |
+| 20 | P1 M2 | `es` «Hay nieve, con cortesía» | «Hay nieve, y es alguien, con cortesía» | Igual que el 5 |
+| 21 | P4 L4, traducción | «¿De quién es esa luz?» | «La nieve pregunta: «¿De quién es la luz?»» | No hay ningún «esa» |
 
-No es una impresión equivocada: se entiende y ninguna oración está mal formada, pero no suena a cuento. Los dos «ERROR» de la tabla son de lo que se enseña y en qué orden.
-
-- **木がいる。ひとりだ。** En japonés normal, un árbol va con ある. Con いる ya suena extraño, y eso es deliberado. Pero la frase siguiente es tan corta que no se sabe si hay emoción. Propuesta: 木がいる。木は、いつもひとりだ。 («El árbol siempre está solo.»)
-- **El gato se va y no pasa nada.** Faltaba la consecuencia para el árbol. Propuesta: 木は、またひとりだ。 («Está solo otra vez.»)
-- **でも、猫が来ない.** Para decir que alguien esperado no viene, lo natural en un relato es 猫**は**来ない.
-- **木は大きい。もう小さくない.** No se sabe cuál de los dos árboles es. Además usa くない una parte antes de que el juego lo enseñe.
-- **El final llega sin preparación.** «Ya no está solo» funciona mejor si antes se dijo que siempre lo estaba, y si el gato, que antes se fue, ahora se queda.
-
-El cuento 1 propuesto, entero:
-
-> 木がいる。木は、いつもひとりだ。
-> 猫が来る。魚を食べる。でも、もう行く。木は、またひとりだ。
-> 雨がふる。木は水を飲む。でも、猫は来ない。
-> 木は庭に行く。庭に猫がいる。小さい木がある。雨がふる。
-> 庭に小さい木がいる。水を飲む。もう大きい。庭に林がある。
-> 林は、もう森だ。森に猫がいる。雨がふる。でも、猫は行かない。木は、もうひとりじゃない。
-
-**Decisión que hay que tomar:** estos párrafos usan は desde la parte 1, y el juego lo entrega en la parte 5. Solo se lee, y al tocarlo ya dice «tema». Si no se quiere, se puede quitar el sujeto (いつもひとりだ), pero el texto pierde bastante.
-
-**Recomendación aparte: el pasado.** Un cuento japonés tradicional empieza así: むかしむかし、木がいました。木は、いつもひとりでした。 Adelantar el pasado cargaría demasiado el primer cuento. Sugiero dejarlo en presente y, más adelante, ofrecer «léelo como lo cuentan en Japón», en pasado.
-
-## 3. Problemas por cuento
-
-### Cuento 1
-| Gravedad | Original | Propuesta | Motivo |
+### Serie
+| # | Dónde | Corregido | Por qué |
 |---|---|---|---|
-| ERROR | Lección «いる, para los que están vivos» | «いる: personas y animales. ある: cosas y también plantas» | Un árbol está vivo y va con ある. Es la primera regla del juego |
-| ERROR | Parte 5: もう小さくない | もう大きい | Usa くない antes de enseñarlo y no se sabe qué árbol es |
-| POCO NATURAL | Parte 3: でも、猫が来ない | でも、猫は来ない | Negar algo de alguien conocido pide は |
-| POCO NATURAL | Parte 1: ひとりだ | 木は、いつもひとりだ | Demasiado seco, y prepara el final |
-| POCO NATURAL | Parte 4: 木が庭に行く | 木は庭に行く | El árbol ya es conocido |
-| DISCUTIBLE | 猫が行く como «se va» | Se mantiene | Lo más común sería 帰る o 行ってしまう, que el juego no tiene |
-| DISCUTIBLE | 小さい木が庭にある, 雨が庭にふる | 庭に小さい木がある, 庭に雨がふる | Para decir «hay», el lugar suele ir primero. El muro acepta los dos órdenes; conviene mostrar este |
-
-### Cuento 2
-| Gravedad | Original | Propuesta | Motivo |
-|---|---|---|---|
-| ERROR | Parte 6: …猫がいない。雨がふった。火は小さい。そして、木が来る | 雨がふる。火は、もう大きくない。そこに木が来る | Un pasado suelto en medio del presente |
-| POCO NATURAL | Parte 2: 火が家に行く。…火は小さい | 火は家に行く。でも、雨がふる。火は小さい | Faltaba decir que la lluvia lo achica |
-| POCO NATURAL | Parte 8: 家は、もうひとりじゃない, sin preparar | Parte 2: 家は、いつもひとりだ | Nadie había dicho que la casa estaba sola |
-| POCO NATURAL | Parte 5: 火が作った。猫が食べた | 火は作った。でも、猫は食べた | Son dos conductas opuestas: は y でも |
-| POCO NATURAL | Partes 3 a 8: そして casi siempre | Quitado donde sobra | «Y… y… y…» cansa |
-| DISCUTIBLE | みんながご飯を食べる | 家にみんながいる。ご飯を食べる | El original es correcto. Lo más natural sería みんなで, un uso de で que no se enseñó |
-| DISCUTIBLE | Parte 7: 猫が来た | Se mantiene | Vale como «¡llegó el gato!» |
-| DISCUTIBLE | 家がある, si la casa habla | Se mantiene | Como lugar, ある es lo normal |
-
-### Cuento 3
-| Gravedad | Original | Propuesta | Motivo |
-|---|---|---|---|
-| ERROR | Parte 4: 水は、もう森にいない | 水は、もういない | Si el jugador eligió el jardín, el agua nunca estuvo en el bosque |
-| ERROR | «Quien desea va siempre con は» | «En el muro, va con は» | 私が行きたい es correcto |
-| POCO NATURAL | Parte 5: 水は熱い | 火は熱い | El agua caliente tiene otra palabra: お湯 |
-| POCO NATURAL | Parte 1: 静かだ。でも、ゆっくり行く | とても静かだ。でも、もう行く。ゆっくり行く | «Tranquila» y «despacio» no se oponen |
-| POCO NATURAL | Parte 7: きのう、水が行った。でも、水が来た | きのう、水は行った。でも、また来た | Repite el sujeto y no se entiende que volvió |
-| POCO NATURAL | Parte 6: 水は…。水は… | 水は寝たい。家に行きたい | El sujeto no se repite |
-| DISCUTIBLE | 水が速く行く | Se mantiene, con は | Del agua se dice 流れる (fluir). Como personaje, pasa |
-| DISCUTIBLE | 家に行きたい | Se mantiene | «Volver a casa» es 帰りたい. 帰る (volver) sería el mejor verbo para agregar |
-
-### Cuento 4
-| Gravedad | Original | Propuesta | Motivo |
-|---|---|---|---|
-| ERROR | Párrafos con 火が行く junto a 雪は寝ます | Todo en ます/です desde la parte 2 | La cortesía es de quien cuenta hacia quien escucha. No cambia según el personaje |
-| ERROR | Parte 7: 雪は小さい。雪がふった。月が来ます | 雪は小さいです。夜、雪がふります。… | Mezcla dos tiempos y dos estilos en tres oraciones |
-| POCO NATURAL | 雪は寒い | 雪は、いつも寒い, y aclarar つめたい | Sin contexto parece un error: la nieve al tacto es 冷たい. Con «siempre» se entiende que alguien siente frío |
-| POCO NATURAL | 日を見る | お日さまを見る en los párrafos | 日 solo suele ir en expresiones como 日がのぼる, y mirar 日 puede sonar a «día». A los niños se les dice お日さま |
-| POCO NATURAL | Parte 2: 火が行く。でも、雪は家で寝ます | 火は熱いです。雪がとけます。火は、もう行きます | Faltaba la causa y でも no oponía nada |
-| POCO NATURAL | 雪がとけません | 雪はとけません | Es la sorpresa del final |
-| DISCUTIBLE | 水がとけなかった | は, o quitarla | Se derrite el hielo, no el agua. Solo se salva como chiste |
-| DISCUTIBLE | 日が見たい en el párrafo, 日を見たい en el muro | お日さまを見たい | Las dos son correctas. Mejor una sola |
-| DISCUTIBLE | 月はきれいだ | Se mantiene | Al verla esta noche se diría 月がきれい |
-| DISCUTIBLE | 明かり para la luz del amanecer | Se mantiene | Suele ser la luz que alumbra en lo oscuro. La del sol es 光 |
-
-La parte 1 del cuento 4 queda en forma corta, porque ます se enseña en la parte 2. Es el único corte de estilo que queda. Si se quiere evitar, puede ir en ます desde el inicio: 雪がふります。雪は、いつも寒いです。そこに火が来ます。
-
-## 4. Lecciones y mensajes
-
-Lo que hoy enseña algo falso o engañoso, con el texto nuevo en `cambios.json`:
-
-1. **ある/いる** no depende de estar vivo. Es lo más importante de corregir.
-2. **El mensaje de error del muro** (está en `src/js/motor.js`, no en el documento) dice «Para presentar a alguien, usa は». Es al revés: quien presenta es が.
-3. **は/が:** decir que が «señala justo quién fue» cuenta solo una parte.
-4. **たい:** ni «siempre» con は, ni sirve sin más para lo que quiere otra persona real.
-5. **日 y 火** no suenan exactamente igual en Tokio: cambia la melodía.
-6. **«Siempre» al final:** hablando se agregan よ o ね.
-
-En el juego libre, «はやく» con «dormir» se traduce «temprano», pero la palabra se pinta con 速 (rápido). Temprano es **早く**. Hay que dejarlo en kana en ese caso.
-
-Las demás lecciones (を, へ/に, に/で, で con transporte, な, くない, じゃない, た) están bien para este nivel. Dos simplificaciones aceptables: へ y に casi siempre se intercambian, y el ない de los verbos y el de los adjetivos son, para un gramático, dos palabras distintas.
-
-## 5. Traducciones
-
-Corresponden casi todas. Tres detalles:
-- «El gato está…» con が y «Hay un gato…» también con が confunde. Con は para el conocido, la traducción coincide sola.
-- 木がゆれる es moverse sin querer: «se mece» o «tiembla». «Se sacude» suena a propósito, pero el chiste de Ki juega con eso, así que lo dejaría.
-- «La nieve tiene frío» es correcta para 雪は寒い. Que nunca se traduzca «la nieve es fría».
-
-## 6. Frases del muro: solo cambia la partícula, salvo una
-
-En los cuentos 1 a 3 hay frases con が que son correctas sueltas; el cambio busca que «el gato» lleve は y «un gato» lleve が. Las primeras partes del cuento 1 quedan igual. Si 38 cambios son muchos, los más importantes son 水は熱い, 水がとけなかった, y las negaciones 水が森にいない, 雪が日を見ません y 雪がとけません.
-
-Un aviso: antes de exigir は en tantas frases hay que cambiar el mensaje de error del muro.
-
-| Cuento.parte | Hoy | Propuesta |
-|---|---|---|
-| 1.5 | 小さい木が水を飲む | 小さい木は水を飲む |
-| 1.6 | 猫が森にいる | 猫は森にいる |
-| 2.2 | 火が家に行く | 火は家に行く |
-| 2.4 | 火が寝る | 火は寝る |
-| 2.5 | 火が寝た | 火は寝た |
-| 2.5 | 猫が森に行った | 猫は森に行った |
-| 2.6 | 火が森に行く | 火は森に行く |
-| 2.6 | 火が家にいる | 火は家にいる |
-| 2.8 | 炎が家でご飯を作る | 炎は家でご飯を作る |
-| 2.8 | 火が寝る | 火は寝る |
-| 2.8 | 火がご飯を作る | 火はご飯を作る |
-| 3.1 | 水がゆっくり行く | 水はゆっくり行く |
-| 3.2 | 水が森へ行く | 水は森へ行く |
-| 3.2 | 水が庭へ行く | 水は庭へ行く |
-| 3.4 | 水が速く行く | 水は速く行く |
-| 3.4 | 水が森にいない | 水は森にいない |
-| 3.5 | 水が家に行く | 水は家に行く |
-| 3.5 | 水は熱い | 火は熱い |
-| 3.7 | 水が行った | 水は行った |
-| 3.7 | 水がきた | 水はきた |
-| 3.8 | 水が家にいる | 水は家にいる |
-| 3.8 | 水がゆっくり行く | 水はゆっくり行く |
-| 3.8 | 水が家で寝る | 水は家で寝る |
-| 4.2 | 雪が家で寝ます | 雪は家で寝ます |
-| 4.3 | 雪が山にのぼります | 雪は山にのぼります |
-| 4.3 | 山が雪を見る | 山は雪を見る |
-| 4.4 | 雪が月を見ます | 雪は月を見ます |
-| 4.5 | 雪が日を見ません | 雪は日を見ません |
-| 4.5 | 水がとけなかった | 水はとけなかった |
-| 4.6 | 雪が山にいる | 雪は山にいる |
-| 4.6 | 雪が家にいる | 雪は家にいる |
-| 4.6 | 雪が日を見ます | 雪は日を見ます |
-| 4.7 | 月が日を見ます | 月は日を見ます |
-| 4.8 | 雪が明かりを見ます | 雪は明かりを見ます |
-| 4.8 | 雪がとけません | 雪はとけません |
-| 4.9 | 火が雪を見る | 火は雪を見る |
-| 4.9 | 雪が山で寝ます | 雪は山で寝ます |
-| 4.9 | 雪が家で寝ます | 雪は家で寝ます |
-
-## 7. Todos los párrafos propuestos
-
-(1) y (2) son las dos opciones del jugador.
-
-**Cuento 1, parte 1** · para leer: ひとり (solo), いつも (siempre)
-
-- 木がいる。 Hay un árbol.
-- 木は、いつもひとりだ。 El árbol siempre está solo.
-
-**Cuento 1, parte 2** · para leer: でも (pero), もう (ya), また (otra vez)
-
-- 猫が来る。 Viene un gato.
-- 魚を食べる。 Se come un pescado.
-- でも、もう行く。 Pero ya se va.
-- 木は、またひとりだ。 El árbol está solo otra vez.
-
-**Cuento 1, parte 3**
-
-- 雨がふる。 Llueve.
-- 木は水を飲む。 El árbol bebe agua.
-- でも、猫は来ない。 Pero el gato no viene.
-
-**Cuento 1, parte 4**
-
-- 木は庭に行く。 El árbol va al jardín.
-- 庭に猫がいる。 En el jardín está el gato.
-- 小さい木がある。 Hay un árbol pequeño.
-- 雨がふる。 Llueve.
-
-**Cuento 1, parte 5**
-
-- 庭に小さい木がいる。 En el jardín hay un árbol pequeño.
-- 水を飲む。 Bebe agua.
-- もう大きい。 Ya es grande.
-- 庭に林がある。 En el jardín hay una arboleda.
-
-**Cuento 1, parte 6**
-
-- 林は、もう森だ。 La arboleda ya es un bosque.
-- 森に猫がいる。 En el bosque está el gato.
-- 雨がふる。 Llueve.
-- でも、猫は行かない。 Pero el gato no se va.
-- 木は、もうひとりじゃない。 El árbol ya no está solo.
-
-**Cuento 2, parte 2**
-
-- 家がある。 Hay una casa.
-- 家は、いつもひとりだ。 La casa siempre está sola.
-- 火は家に行く。 El fuego va a la casa.
-- でも、雨がふる。 Pero llueve.
-- 火は小さい。 El fuego es pequeño.
-
-**Cuento 2, parte 3** · para leer: そして (y entonces)
-
-- 猫が家に来る。 El gato viene a la casa.
-- 火は家でご飯を作る。 El fuego prepara comida en la casa.
-- (1) そして、猫がご飯を食べる。 Y el gato se come la comida.
-- (2) そして、木がご飯を食べる。 Y el árbol se come la comida.
-
-**Cuento 2, parte 4**
-
-- ご飯はとてもおいしい。 La comida está muy rica.
-- 火は、もう小さくない。 El fuego ya no es pequeño.
-- 火は寝る。 El fuego duerme.
-
-**Cuento 2, parte 5** · para leer: きのう (ayer)
-
-- きのう、火はご飯を作った。 Ayer el fuego preparó comida.
-- でも、猫は魚を食べた。 Pero el gato se comió el pescado.
-- そして、森に行った。 Y se fue al bosque.
-
-**Cuento 2, parte 6** · para leer: そこ (ahí)
-
-- (1) 火は森に行く。 El fuego va al bosque.
-- (2) 火は家にいる。 El fuego está en la casa.
-- でも、猫がいない。 Pero el gato no está.
-- 雨がふる。 Llueve.
-- 火は、もう大きくない。 El fuego ya no es grande.
-- そこに木が来る。 En eso viene el árbol.
-
-**Cuento 2, parte 8** · para leer: みんな (todos)
-
-- 家にみんながいる。 En la casa están todos.
-- ご飯を食べる。 Comen.
-- 火は、もう熱くない。 El fuego ya no está caliente.
-- 家は、もうひとりじゃない。 La casa ya no está sola.
-- (1) そして、火は寝る。 Y el fuego se duerme.
-- (2) そして、火はまたご飯を作る。 Y el fuego prepara comida otra vez.
-
-**Cuento 3, parte 1**
-
-- 水がいる。 Hay agua.
-- 水は家に来る。 El agua viene a la casa.
-- とても静かだ。 Está muy tranquila.
-- でも、もう行く。 Pero ya se va.
-- ゆっくり行く。 Se va despacio.
-
-**Cuento 3, parte 2**
-
-- 電車が来る。 Viene el tren.
-- (1) 水は電車で森へ行く。 El agua va en tren hacia el bosque.
-- (2) 水は電車で庭へ行く。 El agua va en tren hacia el jardín.
-- そこに木がいる。 Ahí está el árbol.
-- 木は水を飲む。 El árbol bebe agua.
-
-**Cuento 3, parte 3**
-
-- 水は小さい。 El agua es pequeña.
-- 木にのぼる。 Se sube al árbol.
-- でも、木がゆれる。 Pero el árbol se sacude.
-- そして、水がおちる。 Y el agua se cae.
-
-**Cuento 3, parte 4**
-
-- 元気な猫が来る。 Viene el gato enérgico.
-- でも、水は速く行く。 Pero el agua se va rápido.
-- 水は、もういない。 El agua ya no está.
-- 猫は寝る。 El gato duerme.
-
-**Cuento 3, parte 5**
-
-- 水は家に行く。 El agua va a la casa.
-- 家に火がいる。 En la casa está el fuego.
-- 火は熱い。 El fuego está caliente.
-- 水はのぼる。 El agua sube.
-- 家は、また静かだ。 La casa está tranquila otra vez.
-
-**Cuento 3, parte 6**
-
-- 水は寝たい。 El agua quiere dormir.
-- 家に行きたい。 Quiere ir a la casa.
-- 雨がふる。 Llueve.
-- (1) そして、水は家におちる。 Y el agua se cae sobre la casa.
-- (2) そして、水は庭におちる。 Y el agua se cae sobre el jardín.
-
-**Cuento 3, parte 7**
-
-- きのう、水は行った。 Ayer el agua se fue.
-- でも、また来た。 Pero vino otra vez.
-- とても元気だ。 Está muy enérgica.
-- 水は家にいたい。 El agua quiere estar en la casa.
-
-**Cuento 3, parte 8**
-
-- 水は、また家にいる。 El agua está otra vez en la casa.
-- もう小さくない。 Ya no es pequeña.
-- 火はご飯を作る。 El fuego prepara comida.
-- (1) 水はゆっくり行く。 El agua se va despacio.
-- (2) 水は家で寝る。 El agua duerme en la casa.
-- (1) でも、また来る。 Pero viene otra vez.
-- (2) もう行かない。 Ya no se va.
-
-**Cuento 4, parte 1**
-
-- 雪がふる。 Nieva.
-- 雪は、いつも寒い。 La nieve siempre tiene frío.
-- そこに火が来る。 En eso viene el fuego.
-
-**Cuento 4, parte 2**
-
-- 火は熱いです。 El fuego está caliente.
-- 雪がとけます。 La nieve se derrite.
-- 火は、もう行きます。 El fuego ya se va.
-- 雪は家で寝ます。 La nieve duerme en casa.
-
-**Cuento 4, parte 3**
-
-- 山があります。 Hay una montaña.
-- とても静かです。 Está muy tranquila.
-- (1) 猫が山にのぼります。 El gato sube a la montaña.
-- (2) 木が山にのぼります。 El árbol sube a la montaña.
-- そして、雪がのぼります。 Y la nieve sube.
-- 山は雪を見ます。 La montaña mira la nieve.
-
-**Cuento 4, parte 4** · para leer: よる (de noche)
-
-- 夜、月がのぼります。 De noche sale la luna.
-- 月はとてもきれいです。 La luna es muy bonita.
-- 雪は月を見ます。 La nieve mira la luna.
-- でも、月は静かです。 Pero la luna está tranquila.
-
-**Cuento 4, parte 5** · para leer: おひさま (el sol, dicho con cariño)
-
-- 雪はお日さまを見たいです。 La nieve quiere ver el sol.
-- でも、お日さまは熱いです。 Pero el sol está caliente.
-- 雪はお日さまを見ません。 La nieve no mira el sol.
-
-**Cuento 4, parte 6** · para leer: あさ (a la mañana)
-
-- (1) 雪は山にいます。 La nieve está en la montaña.
-- (2) 雪は家にいます。 La nieve está en casa.
-- 朝、お日さまがのぼります。 A la mañana sale el sol.
-- 雪はお日さまを見ます。 La nieve mira el sol.
-- そして、とけます。 Y se derrite.
-
-**Cuento 4, parte 7**
-
-- 雪は小さいです。 La nieve es pequeña.
-- 夜、雪がふります。 De noche nieva.
-- 雪は、もう小さくないです。 La nieve ya no es pequeña.
-- 月が来ます。 Viene la luna.
-- 月はお日さまを見ます。 La luna mira el sol.
-
-**Cuento 4, parte 8**
-
-- 明かりがあります。 Hay una luz.
-- 雪は明かりを見ます。 La nieve mira la luz.
-- でも、とけません。 Pero no se derrite.
-- 雪はとてもきれいです。 La nieve es muy bonita.
-
-**Cuento 4, parte 9** · para leer: まだ (todavía)
-
-- 火は雪を見ます。 El fuego mira la nieve.
-- みんながいます。 Están todos.
-- 雪は、まだ寒いです。 La nieve todavía tiene frío.
-- でも、もうひとりじゃないです。 Pero ya no está sola.
-- (1) そして、雪は山で寝ます。 Y la nieve duerme en la montaña.
-- (2) そして、雪は家で寝ます。 Y la nieve duerme en casa.
-
-## 8. Notas para quien lo aplique
-
-- Palabras de solo lectura nuevas: いつも (siempre), そこ (ahí), おひさま (el sol, con cariño) y まだ (todavía). また (otra vez) pasa del cuento 3 al 1. もう y でも siguen donde estaban.
-- Los textos de esas palabras se definen en `src/js/cuento.js` (`EXT` y «Para leer»). También faltan ahí あります y じゃないです, que no salen de ninguna tabla de formas.
-- おひさま debería mostrarse como お日さま cuando 日 ya está pintado.
-- しずかです, きれいです, あついです y similares van en un solo token: así los reconoce la tabla de formas del juego.
-- No se tocan los párrafos del cuento 2, partes 1 y 7.
-- No probé los cambios dentro del juego.
-
-## 9. Lo que debe mirar una persona nativa
-
-1. ¿猫は行かない se entiende como «el gato no se va», o hace falta どこにも行かない?
-2. ¿もう行く y 水がゆっくり行く suenan a irse, o a medias?
-3. ¿木がいる y 雪は、いつも寒い se leen como personajes, sin el dibujo delante?
-4. ¿ひとりじゃないです, o mejor ひとりじゃありません para la frase más emotiva?
-5. ¿明かり sirve para esa hora en que se ven el sol y la luna?
-6. ¿Pasar a ます en la parte 2 del cuento 4 se siente natural o como un corte?
-7. El ritmo general, leído en voz alta a un niño.
-
-## 10. Fuentes consultadas
-
-Respaldan puntos concretos. Varias son guías para estudiantes, no obras de referencia, y lo demás es criterio propio.
-
-- が para presentar y は para seguir, en el inicio de Momotaro: [elon.io](https://elon.io/grammar/japanese/texts/momotaro-opening). Más matices: [Tofugu](https://www.tofugu.com/japanese/wa-and-ga)
-- Plantas con ある, y いる para lo que se trata como compañero: [elon.io](https://elon.io/grammar/japanese/verbs/iru-vs-aru-edge-cases)
-- Alternar presente y pasado al narrar: [Trowell, 2021](https://jll.pitt.edu/ojs/JLL/article/view/190) (leí solo el resumen) y [hilo de JREF](https://jref.com/posts/867179/) (foro)
-- たい con otra persona, permitido al narrador: [elon.io](https://elon.io/grammar/japanese/verbs/tagaru-third-person-desire). が o を con たい: [Bunpro](https://bunpro.jp/ja/grammar_points/%E3%81%9F%E3%81%84)
-- 寒い y 冷たい: [Japan Times](https://www.japantimes.co.jp/life/2016/02/22/language/comes-taking-temperature-talking-japanese-sensational)
-- お湯 y no 熱い水: [Guide to Japanese](https://www.guidetojapanese.org/blog/2008/08/26/there-is-no-such-thing-as-hot-water)
-- お日さま, palabra infantil: [Alex Rock](https://www.alexrockinjapanese.com/best-ways-to-say-sun-in-japanese-words-and-kanji/)
-- Melodía de 日 (con el sentido de «día») y 火: [Kanshudo](https://www.kanshudo.com/howto/pitch)
-- 明かり: [Jisho](https://jisho.org/word/%E6%98%8E%E3%81%8B%E3%82%8A)
-
-No encontré una fuente que diga de forma directa que no se mezclen ます y la forma corta en un relato. Es la norma de redacción habitual y lo digo por criterio propio.
+| 22 | すき | Es «solo para leer» en `agua2`, y el 6 la forma por fusión y la pone en el muro. Al integrar, conservar la entrada actual del juego que la sube (`"sube":1`, `"nm":"gustar"`) | Sin eso, la palabra no llega al muro. No comprobé el motor con los JSON nuevos |
+
+## La serie 1→7
+- **Enseñadas dos veces:** ninguna. **Usadas sin ficha:** solo とけますか (12).
+- **Palabras nuevas por cuento:** 23, 37, 35, 32, 32, 33, 34. Es parejo desde el 2.
+- **Salto más grande: del 1 al 2.** Entran 37 palabras y 28 formas, y con ellas で, の, el pasado, て y ～くなる. Las P2 y P3 traen 10 y 9 palabras. Se sostiene porque las oraciones son cortas, pero es donde un principiante puede abandonar.
+- **Gramática que se lee y nadie explica:** ～くなる (ちいさく なる, desde el 2, en casi todos los cuentos) y くて (あかくて).
+- **Gramática sin recuperar:** へ (3) no vuelve nunca; たくない (3) tampoco; まで (5) tampoco. Pasado, ている, も, の, と, で, たい y ます sí vuelven.
+- **Vocabulario sin recuperar:**
+  - Del 3: かぜ, ふく, ゆれる, おちる, げんき, はやく, ときどき.
+  - Del 4: さむい, あたたかい, ふゆ, はる, やま, きれい, ひかり, よむ, かく, かす, ちかく, とおく.
+  - Del 5 y del 6, casi todo lo propio del tema (horas; familia e izquierda/derecha). El 8 debería empezar por ahí.
+- **Nunca enseñadas y básicas en la calle:** ありがとう, すみません, いいえ, おはよう, こんにちは (はい entra con el cambio 14). きく solo se enseña como «preguntar»; falta «escuchar».
+- `perro2`: las líneas nuevas con そと (外で音がする, まだ外にいる, 外を歩いている) son correctas y naturales.
+
+## Sugerencias opcionales
+**Recuperar, sin sumar líneas**
+- `tienda2` P7 L8: `いぬ が いう 。「ありがとう 、また あした くる」｜El perro dice: «Gracias, mañana vengo otra vez»`. Es lo que se dice cuando te devuelven la billetera. Pide la forma ありがとう. **La que más recomiendo.**
+- `nieve2` P2 L3: `だから 、火 は とおく へ いきます`. Recupera へ.
+- `foto2` P8, `fin`, segunda opción: `きょう 、わたし の かぞく は でんしゃ で いえ へ かえります｜Hoy mi familia vuelve a casa en tren`. Recupera へ.
+- `tienda2` P8 L7: `よる 、みんな は まだ かえりたくない｜De noche, todos siguen sin querer irse`. Recupera たくない.
+
+**Explicar**
+- `fuego2` P2 M4, un `ini`: «Cuando algo cambia, la い se vuelve く y va con なる: ちいさく なる, volverse pequeño.»
+
+**Afinar**
+- でんき: glosar «luz eléctrica, lámpara». Hoy でんき, ひかり y あかり dicen «luz».
+- `fuego2` P5 L6: `だいどころ に は だれも いなかった`, más natural.
+- `agua2` P1 L7: `みず は ゆっくり いえ を でる`, orden más usual.
+- `nieve2` P3 L8, traducción: «La nieve mira el cielo lejano».
+
+## Aprobado con dudas
+- **1, P3 L5, 雨は、もうふらない:** dice «ya no va a llover». Para «paró» se diría もう降っていない, pero ている llega en el 5. Pasa.
+- **1, P2 L4, 「もう行く？」:** no se dice quién habla. Se deduce del árbol, y いう aún no existe.
+- **3, 水は寝たい y otros たい del narrador:** en forma simple valen como voz de cuento. Con です, no (cambio 13).
+- **3, 水は速く行く:** se entiende; de un río se diría 流れる.
+- **4, P5 M1, みたい sin です:** el muro no tiene たいです, así que rompe un momento la cortesía.
+
+## Lo que está bien
+- Historias: las cuatro inquietan con lo mínimo (ある → いる, だれか, のかな, el agua que mengua, 「会いたいです」 desde el refrigerador). Aptas para todo público.
+- Diálogos de uso real: 「誰かいる」, 「もう行く」, 「ご飯、おいしかった」, 「食べない？」, 「少し、いい？」, 「水が飲みたい」, 「ここにいたい」, 「冷蔵庫はどこですか」, 「初めまして」.
+- に/で, の, へ, も, と, さむい / つめたい y きれいな: bien explicados.
+- Las demás traducciones y glosas son exactas.
+# Revisión: «El perro que llegaba tarde» (perro2)
+
+**Veredicto: aprobado con cambios.** La historia inquieta, se sigue bien y sirve para todo público. Las oraciones sueltas son japonés real en su mayoría. Hay que corregir los 21 puntos de abajo antes de publicarlo; el 1 afecta a todos los diálogos.
+
+## Cambios obligatorios
+
+### A. Japonés
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 1 | Todas las líneas con verbo + `、「` (きく、いう) | `いぬ が きく 、「だれか いる？」` | `いぬ が きく 。「だれか いる？」` En general: `、「` pasa a `。「` después de きく / いう | 犬が聞く、「…」 no se escribe: con coma, la frase queda sin と y rota. 犬が聞く。「…」 sí es normal en un libro infantil. **Pide un ajuste técnico**: que `cuento.js` (`limpia` y el pintado, que hoy solo separan `、`) y el verificador acepten `。` al comienzo de un token |
+| 2 | P2, línea 3 | `いぬ は ちょっと まつ 、だれか も まつ` | `いぬ は ちょっと まつ 。だれか も まつ` | Son dos oraciones completas; en japonés no se unen con coma |
+| 3 | P2, línea 4 | `いぬ は いそぐ 、だれか も いそぐ` | `いぬ は いそぐ 。だれか も いそぐ` | Igual |
+| 4 | P2, línea 5 | `いぬ は はしる 、だれか も はしる` | `いぬ は はしる 。だれか も はしる` | Igual. El corte, además, da más miedo |
+| 5 | P1, línea 1 | `ろくじ に 、いぬ は でんしゃ を おりる` | `ろくじ に 、いぬ が でんしゃ を おりる` | El perro aparece por primera vez: が. Desde la línea 2, は |
+| 6 | P1, líneas 7 y 9; P2, línea 8 | `いぬ が きく…` / `いぬ が いう…` / `いぬ が いう…` | `いぬ は きく 。「だれか いる？」` / `いぬ は いう 。「だいじょうぶ」` / `いぬ は いう 。「こわい」` | Está solo en escena y ya es el tema: は. Cuando varios se turnan para hablar (P3 a P7), が está bien |
+| 7 | P2, línea 1 | `ろくじ じゅっぷん 、いぬ は みち で とまる｜Las seis y diez: el perro…` | `ろくじ じゅっぷん に 、いぬ は みち で とまる｜A las seis y diez, el perro se para en el camino` | Es el concepto del cuento y aquí falta el に |
+| 8 | P4, línea 5 | `「だいじょうぶ 、いぬ は くる」｜«No pasa nada, el perro viene»` | `いえ が いう 。「だいじょうぶ 、いぬ は もう すぐ くる」｜La casa dice: «No pasa nada, el perro viene pronto»` | 犬は来る suena a sentencia. Con もうすぐ (cuento 4) es lo que se dice en la calle |
+| 9 | P4, línea 7, y P8, línea 8 | `いえ の まえ で 「ぺた 、ぺた 、ぺた」 と おと が する` | `いえ の まえ で おと が する 。「ぺた 、ぺた 、ぺた」` | Este と de cita no se enseñó, y el juego lo glosa «y, con», que aquí es falso. Se conserva la traducción |
+| 10 | P5, línea 9 | `だから 、ながい みち を あるく` | `だから 、いぬ は ながい みち を あるく｜Por eso el perro camina por un camino largo` | La oración anterior habla de だれか: sin sujeto, quien camina es ese alguien |
+| 11 | P8, línea 4 | `あした 、いぬ は おそくない｜Mañana el perro no va a tardar` | `あした 、いぬ は おそく ならない｜Mañana el perro no va a llegar tarde` | 明日、犬は遅くない no se dice; es 遅くならない. なる es del cuento 2. En `formas`: quitar おそくない; agregar `"おそく":{"kj":"遅く","es":"tarde (cómo queda)"}` y `"ならない":{"kj":"ならない","es":"no se vuelve"}` |
+| 12 | P8, línea 10 | `そして 、だれか が とまる｜Y alguien se para` | `そして 、おと が とまる｜Y el ruido se para` | Repetir 誰かが presenta a **otro** alguien. 音が止まる es natural y responde a 音はまだ止まらない, de la P4 |
+| 13 | P8, decisión `fin` | `いぬ は しっぽ と いっしょに ねる` / `いぬ は うしろ を みて 、しっぽ と ねる` | `いぬ は しっぽ と あさ まで ねる｜El perro duerme con la cola hasta la mañana` / `いぬ は うしろ を みて 、しっぽ と あさ まで ねる｜El perro mira atrás y duerme con la cola hasta la mañana` | から/まで solo se practica en la P5 y no vuelve. 朝まで寝る es muy usual y muestra まで sin から |
+
+### B. Explicaciones de Fude (`ini`)
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 14 | P1, momento 1, 2.ª línea | «Es el mismo «に» de los lugares: marca el punto exacto donde algo pasa.» | «Aquí «に» marca un punto exacto en el tiempo: la hora en que algo pasa.» | Es falso y contradice el cuento 2: el lugar donde algo pasa lleva で |
+| 15 | P1, momento 4 (だれか・うしろ・あるく) | sin `ini` | `"ini":["«を» también marca por dónde caminas o corres: うしろを あるく, caminar por detrás."]` | Uso nuevo de を en el muro (vuelve en la P2). El alumno pondrá に o で, con razón |
+| 16 | P3, momento 1 | dos líneas | Agregar una tercera: «Se arma como el pasado: はしった, はしっている. Si el pasado es だ, es でいる: やすんだ, やすんでいる.» | «Termina en ている» no cubre やすんでいる, que sale en esa misma parte |
+| 17 | P6, momento 2 (とけい・とまる, f 10) | sin `ini` | `"ini":["«とまる» pasa en un instante. Por eso とまっている no es «se está parando».","Es que ya se paró y sigue así: está parado."]` | Con solo la regla de la P3 («lo que está pasando ahora mismo»), el alumno lo lee mal |
+| 18 | P5, momento 1 | «Dos pegamentos que van juntos» | «Dos pegamentos que suelen ir juntos» | から ya salió solo (きのうから, まどから), y まで sale solo en la P8 |
+
+### C. Traducciones y glosas
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 19 | おそい (`palabras` y P4, momento 3) | solo «lento» | Agregar `"nm":"lento; tarde"` y en el momento `"ini":["«おそい» es lento, y también que llega tarde."]`. P6, línea 3: «El gato dice: «Qué tarde»» | En los párrafos siempre significa «tarde». Con la glosa actual, 「おそい」 no se entiende |
+| 20 | Traducciones de P3, línea 2, y P7, línea 7 | «…mirando el camino delante de la ventana» / «¿comes con nosotros?» | «Delante de la ventana, el gato está mirando el camino» / «El perro pregunta: «No pasa nada, ¿comemos juntos?»» | La primera ubica el camino, no al gato. La segunda agrega un «nosotros» que no está |
+| 21 | Glosas | する «suena…» · しない «no suena» · ちいさく «pequeño (cómo queda)» · じゅっぷん «diez minutos» | する «hace (おとがする: se oye un ruido)» · しない «no hace (おとがしない: no se oye nada)» · ちいさく «pequeño, bajito (cómo queda o cómo se hace)» · じゅっぷん «diez minutos; y diez (en la hora)» | する no significa «sonar», y しない ya se usa como «no hace» en el cuento 7. 小さく鳴く es «bajito». 六時十分 es «y diez» |
+
+## Sugerencias opcionales
+- P8, línea 7: `みんな は いえ の なか で ねている`, sin いま. Todos (は) adentro, alguien (が) afuera: el contraste enseña solo.
+- P8, línea 9: `だれか が まだ あるいている｜Alguien todavía está caminando`. Recupera まだ y ata mejor con la P4.
+- P6, línea 5: `どうして いぬ は はいらない のかな`, con sujeto, según la regla 1 del encargo.
+- P3, opción 1 del muro: かわで やすむ se acepta, pero parece dentro del agua. El párrafo (かわ の そば で) es mejor.
+- P4: avisar que まいにち e いま van sin に.
+- なく: glosar «ladrar (y la voz de cualquier animal)».
+- `vida` de いぬ dice «Camina rápido desde cachorro», y la P1 dice ゆっくり あるく. Conviene unificar.
+
+## Aprobado con dudas
+- **P1 carga demasiado:** 12 palabras nuevas más する/しない; en los cuentos 2 a 4 el máximo es 10. Alivio posible: quitar la línea 9 y dejar いう para la P2 y だいじょうぶ para la P4 (だいじょうぶ quedaría en 3 encuentros, el mínimo de `encargo.md`, no el 4 de `encargo-miedo.md`).
+- **晩ご飯が始まる / 始まらない:** se entiende, pero en una casa se diría 晩ご飯は七時だ. Pasa como tono de cuento.
+- **誰かも…:** marcado, pero correcto si «alguien» ya es un personaje. Es el estribillo: se queda.
+- **後ろの誰かは、犬のしっぽだった:** correcto y literario. だった sale una sola vez, solo con glosa.
+- **しっぽがいる:** a propósito, y la réplica de Fude lo explica. Se queda.
+
+## Lo que está bien
+- 音がする, とおくで音がする, 「誰かいる？」, 「違う」, 「ちょっと待って」, 「お腹がすいた」, 「うん、ちょっとお腹がすいた」: así se habla.
+- 駅から家まで十分だ, 道はまだ終わらない, 父はまだ帰らない como patrón de まだ帰らない: correctos.
+- ある/いる y に/で, sin errores. ている se practica de sobra; に con hora, lo suficiente con el cambio 7.
+- Recupera の, も, と, たい, el pasado, なる y のかな. No recupera la cortesía del cuento 4; es coherente con el registro y puede volver en el 6.
+- Las demás glosas de `formas` y `palabras` son exactas.
+- Historia: la pista de las 7:10 y el final abierto funcionan. Sin sangre ni crueldad.
+
+## Premisas de los otros cuentos (solo lo didáctico)
+- **1, árbol:** sí. ある/いる y la negación alcanzan para todo.
+- **2, fuego:** sí, con un cambio. 電気がある/ない no significa luz prendida o apagada, sino que hay o no hay lámpara; usar いえ は あかるい / くらい / あかるく なる. El «para que alguien viniera» no se puede decir aún: contarlo con hechos (いえ は ひとり だ, いえ は 火 を まった).
+- **3, agua:** sí, si «un lugar donde no se la bebieran» se cuenta en oraciones simples (木 も はな も みず を のむ / みず は いえ に いたい). だれか entra solo para leer.
+- **4, nieve:** sí. どうして llega en el 5: las preguntas con «por qué» van en las réplicas en español. だれか tiene que llegar antes de la última línea.
+- **6, foto:** sí. «Quien falta es quien saca la foto» exige una relativa: usar ちち が とります / だから 、ちち は しゃしん に いません. Glosar よにん (四人), de lectura irregular, y ろくにん.
+- **7, tienda:** sí, con palabras nuevas. «Lo que cada cliente olvidó» exige una relativa: usar おきゃくさん は さいふ を わすれた / さいふ は はこ の なか に ある. わすれる y かえす (devolver) no están en la lista; もう ひとつ («uno más») necesita glosa propia.
+
+---
+
+# Segunda lectura: veredicto final
+
+**APROBADO.** De los 21 obligatorios, 20 están completos y bien puestos. Del 21 falta solo una glosa, que no está en `perro2.json` sino en la tabla compartida.
+
+**Por corregir (al integrar), en `src/js/historias/0-palabras.js`, `FOR`:**
+- `'ちいさく'`: hoy `'pequeño (cómo queda)'` → `'pequeño, bajito (cómo queda o cómo se hace)'`. La P2 y la P6 lo usan para 小さく鳴く.
+- `'しない'`: hoy `'no hace'` → `'no hace (おとがしない: no se oye nada)'`. En `perro2.json` ya está bien; que no gane la glosa vieja.
+
+**Lo que se tocó de más: todo correcto y natural.**
+- P1 aliviada: 10 palabras nuevas y 9 líneas. いう pasa a la P2 y だいじょうぶ a la P4, sin huecos.
+- 「大丈夫、おやすみ」: natural. だいじょうぶ vuelve a tener 4 encuentros.
+- 誰かがまだ歩いている: natural, y enlaza con 音はまだ止まらない de la P4.
+- 今、みんなは家の中で寝ている: correcto; contrasta con 誰かが.
+- どうして犬は入らないのかな: correcto.
+- Avisos nuevos de Fude (を de recorrido, でいる, まいにち e いま sin に, おそい, とまっている): exactos.
+
+Las dudas de 晩ご飯が始まる, 誰かも y 後ろの誰かは…だった quedan aceptadas como tono de cuento.
+# Revisión: «La foto donde faltaba uno» (foto2)
+
+**Veredicto: aprobado con cambios.** El misterio es claro, la cuenta (4 → 5 → 7) se sigue con lo aprendido y el final es sólido. Hay 9 cambios obligatorios.
+P = parte, L = línea del párrafo, M = momento del muro.
+
+## Cambios obligatorios
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 1 | P5 L2 | `でも 、しゃしん を とりたいです` | `でも 、いもうと が いいます 。「わたし も とりたい」｜Pero mi hermanita dice: «Yo también quiero sacarla»` | 妹は…撮りたいです no se dice: con です, たい habla del deseo propio, y aquí narra otra persona. En boca de la niña es perfecto. En `formas`: quitar とりたいです; agregar `"とりたい":{"kj":"撮りたい","es":"quiere sacar"}` |
+| 2 | P3 L7 | `ちち が とりました 。だから 、ちち は いません｜…Por eso mi papá no está` | `ちち が とりました 。だから 、ちち は しゃしん に いません｜La sacó mi papá. Por eso mi papá no está en la foto` | Es la pista central. Sin lugar, parece que el papá se fue |
+| 3 | P8 L3 | `みぎ は あたらしい しゃしん です 。じぶん の かお も あります｜…mi propia cara` | `みぎ は あたらしい しゃしん です 。わたし の かお も あります｜La de la derecha es la foto nueva. También está mi cara` | 自分 necesita un sujeto al que volver, y aquí no hay |
+| 4 | P8 L4 | `ちち は おとうさん の となり に います` | `ちち は じぶん の おとうさん の となり に います｜Mi papá está al lado de su propio papá` | Sin 自分の, parece «mi papá está al lado de papá». じぶん conserva sus 4 encuentros |
+| 5 | P8 L2, traducción | «La mujer y los niños también se están riendo» | «Tanto la mujer como los niños se están riendo» | A も B も es «tanto A como B»; «también» agrega algo falso |
+| 6 | P4 L8, traducción | «Es la silla de al lado de la mía» | «Es la silla que está a mi lado» | 私の隣 es «a mi lado», no «al lado de mi silla» |
+| 7 | P7 L9, traducción | «¡Abuelo, sonría!» | «¡Abuelo, sonríe!» | 笑って es de confianza, no de usted |
+| 8 | P7 L1, glosa de ひとり | «solo» (cuento 1) | «solo; una persona» en la tabla compartida (`EXT`, `cuento.js`) | 一人いませんでした es «faltaba una persona». Con «solo», la oración no se entiende |
+| 9 | P2 M1 | sin `ini` | `"ini":["«おんな» sola suena brusca. De una persona se dice おんなの ひと, con «の»."]` | Llega como palabra suelta («mujer»), y así suena mal en la calle |
+
+## Sugerencias opcionales
+- P6 L3: `ふるい しゃしん は 、おじいさん が とりました`. Más natural, porque la foto ya se conoce; pero el objeto con は no se enseñó.
+- P6 L5: agregar いつも (`おじいさん は いつも こども の なまえ を よびました`): así se justifica «llamaba».
+- P1 L6: 「四人いるよ」 sería lo más real, pero よ no se enseñó.
+- Recuperar una hora con に o un から…まで del cuento 5: no sale ninguno.
+
+## Aprobado con dudas
+- **おじいさん para el abuelo propio:** Fude enseña ちち / はは frente a おとうさん / おかあさん; por esa regla, el propio sería そふ. Un niño sí escribe おじいさん. Aliviaría glosarlo «abuelo (así lo escribe un niño, aunque sea el suyo)».
+- **P5 M1, いすに たちます:** se entiende; lo usual es いすの うえに, como en el párrafo.
+- **La séptima persona:** el árbol y el fuego también posaron. La cuenta vale porque dice 人, pero algún alumno los va a sumar.
+
+## Lo que está bien
+- に/が, ある/いる y los contadores de personas, sin errores. ました / ませんでした y すき con が, explicados con exactitud.
+- Diálogos de uso real: 「誰？」, 「分からない」, 「お母さん、待って」, 「笑って」, 「お父さん、ここ」, 「お母さん、またいる」.
+- Recupera だれか, うしろ, まえ, まって, どうして, いま, ている de estado (座っています), も y の.
+- Carga por parte dentro del máximo ya usado (10). Las demás glosas son exactas.
+- Tono: inquieta sin crueldad y nunca dice que el abuelo murió. Apto para todo público.
+# Revisión: «La tienda que vendía de a uno» (tienda2)
+
+**Veredicto: aprobado con cambios.** El truco se entiende, los diálogos son cortos y vivos, y これ/それ/あれ sostiene el misterio. Hay 6 cambios obligatorios.
+P = parte, L = línea del párrafo, M = momento del muro.
+
+## Cambios obligatorios
+| # | Dónde | Actual | Corregido | Por qué |
+|---|---|---|---|---|
+| 1 | P4 L6 | `みんな は この みせ で わすれた` | `みんな は それ を この みせ に わすれた｜Todos se olvidaron eso en esta tienda` | Dejar algo olvidado en un lugar lleva に: 店に忘れた. Además faltaba el objeto |
+| 2 | P5 L5 | `これ は ゆき の コップ だ 。それ は 火 の てがみ だ` | `みせ が いう 。「これ は ゆき の コップ 。これ は 火 の てがみ」｜La tienda dice: «Esto es el vaso de la nieve. Esto es la carta del fuego»` | Nadie hablaba, y それ es «cerca de ti»: no hay ningún «ti». Contradecía la regla de la P2. En boca de la tienda, sola, es correcto e inquieta más |
+| 3 | P6 L4, decisión `ultima` | `いぬ は その りんご を かう` / `ゆき は その りんご を かう` | `いぬ は りんご を ひとつ かう｜El perro compra una manzana` / `ゆき は りんご を ひとつ かう｜La nieve compra una manzana` | その señala algo ya nombrado, y en esta parte no se nombró ninguna manzana |
+| 4 | P3 L3, decisión `bolso` | `…「この かばん を ください 。いくら？」` | `木 が いう 。「この かばん を ください 。いくら ですか」` / `火 が いう 。「この かばん を ください 。いくら ですか」` (traducción igual) | Es lo que se dice de verdad en una tienda. ください seguido de いくら？ mezcla dos tratos. ですか ya es del cuento 4 |
+| 5 | P8 L5 | `だれも 、もう なにも わすれない` | `もう 、だれも なにも わすれない` (traducción igual) | もう va primero: もう誰も何も忘れない |
+| 6 | P2 M2 (それ・たかい) | `es`: «Eso es alto»; la explicación llega después, en la réplica | `"es":"Eso es caro"`, `"ini":["«たかい» también es caro: alto, de precio."]`, `"dice":["La tienda","Más que esto. Menos que aquello."]`. Glosa de たかい: «alto; caro» | Se pide «alto» cuando significa «caro», y el alumno lo sabe tarde |
+
+## Sugerencias opcionales
+- P5 L2: `でも 、つき が まど から みせ を みている`, con objeto.
+- P8 L7: `よる 、みんな は かえる`: ya son conocidos.
+- P7 M3, aviso: «かえす es devolver una cosa; かえる, volver uno mismo.» En la P8 salen かえした y かえる casi juntos.
+- P4 L8: 毎日少しずつ重くなる es lo más natural; ずつ no se enseñó y 毎日少し se acepta.
+- `llega`: 店 «es un techo con alguien adentro» es un truco para recordar, no el origen del kanji. Mejor «Imagina un techo con alguien adentro».
+
+## Aprobado con dudas
+- **猫はあれが欲しい / 店はお金が欲しくない:** 欲しい en tercera persona vale en un narrador de cuento en forma simple; en la conversación, no. Lo mismo que ねこは…かいたい en el muro. Se acepta.
+- **「それはりんご」:** correcto y seco, como habla la tienda.
+- **店はいつも一人だった:** personifica a la tienda, igual que la casa del cuento 2.
+- **La tienda no saluda ni usa です:** es su carácter. Con el cambio 4 el alumno ya se lleva la fórmula que sirve en la calle.
+
+## Lo que está bien
+- これ/それ/あれ, この/その/あの y los contadores sin partícula, explicados con exactitud.
+- Diálogos de uso real: 「いくら？」, 「これは何？」, 「知らない」, 「卵を二つください」, 「一つ百円」, 「財布はどこ？」, 「ごめん。これを返す」, 「また明日来る」.
+- あの箱 (la que ya conocemos) y もう一つ, bien usados. それは誰のかな cierra muy bien.
+- Recupera 音がする, 七時に, ている, まって, どうして, のかな, だから, なる, el pasado y も.
+- Las demás glosas y traducciones son exactas. Miedo de linterna, apto para todo público.
+# Revisión final de la serie 1→7
+
+| Cuento | Veredicto |
+|---|---|
+| 1, árbol | **Aprobado** |
+| 2, fuego | **Aprobado con 1 cambio** |
+| 3, agua | **Aprobado** |
+| 4, nieve | **Aprobado** |
+| 5, perro | **Aprobado** |
+| 6, foto | **Aprobado** |
+| 7, tienda | **Aprobado** |
+
+## Obligatorio que queda
+**Fuego, P8 L7: quitar la línea** `きのう 、いえ は くらかった 。きょう は あかるい｜Ayer la casa estaba oscura. Hoy está iluminada`, y quitar `くらかった` de `formas`.
+- Contradice el cuento: la casa se ilumina todas las noches (P2) y la cocina ya estaba iluminada en la P6.
+- La parte pasa de 11 líneas a 10, el máximo del encargo.
+
+## Comprobado
+- Leídos los párrafos de los siete. Los cambios pedidos están bien puestos y las líneas nuevas son correctas y naturales.
+- Todas las palabras de los párrafos tienen ficha en el punto donde aparecen; ninguna se enseña dos veces. La línea cortada de la nieve (とけますか) está arreglada.
+- `verifica_perro2`, `verifica_foto2` y `verifica_tienda2` dan errores (だれか, いう, まって…) porque leen el viejo `cuentos.json` y no los cuentos 1 a 4 nuevos. No son fallos del texto, pero hay que apuntarlos a los JSON nuevos antes de volver a usarlos.
+
+## Aceptado con duda
+- **Foto, P7 L2, おじいさんは そこに すわりました:** そこ («ahí») es el lugar de quien falta. Se entiende por la P4, donde alguien ocupa la silla vacía. その人の椅子に era más claro, pero その se enseña en el 7.
+- **Agua, P5 L3, たくさんの水に会う:** natural como imagen; es la única vez que sale たくさんの.

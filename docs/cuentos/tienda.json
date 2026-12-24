@@ -1,0 +1,1372 @@
+{
+ "palabras": {
+  "tienda": [
+   {
+    "w": "みせ",
+    "kj": "店",
+    "c": "n",
+    "es": "tienda",
+    "g": "f",
+    "ind": "una tienda",
+    "tipo": "lugar",
+    "sitio": [
+     "もり",
+     "えき"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "りんご",
+    "kj": "",
+    "c": "n",
+    "es": "manzana",
+    "g": "f",
+    "ind": "una manzana",
+    "tipo": "comida",
+    "sitio": [
+     "みせ",
+     "はこ",
+     "だいどころ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "うる",
+    "kj": "売る",
+    "c": "v",
+    "grupo": 1,
+    "es": "vender",
+    "pres": "vende",
+    "pas": "vendió",
+    "ger": "vendiendo",
+    "rige": "を",
+    "sujetos": [
+     "みせ"
+    ],
+    "objetos": [
+     "りんご",
+     "あれ",
+     "かばん",
+     "たまご",
+     "さいふ"
+    ],
+    "efecto": "da",
+    "parte": 1
+   },
+   {
+    "w": "かう",
+    "kj": "買う",
+    "c": "v",
+    "grupo": 1,
+    "es": "comprar",
+    "pres": "compra",
+    "pas": "compró",
+    "ger": "comprando",
+    "rige": "を",
+    "sujetos": [
+     "いぬ",
+     "ねこ",
+     "木",
+     "火",
+     "ゆき",
+     "ひと"
+    ],
+    "objetos": [
+     "りんご",
+     "あれ",
+     "かばん",
+     "たまご"
+    ],
+    "efecto": "compra",
+    "parte": 1
+   },
+   {
+    "w": "おきゃくさん",
+    "kj": "お客さん",
+    "c": "l",
+    "es": "cliente",
+    "parte": 1
+   },
+   {
+    "w": "だけ",
+    "kj": "",
+    "c": "l",
+    "es": "solo, nada más",
+    "parte": 1
+   },
+   {
+    "w": "いくら",
+    "kj": "",
+    "c": "l",
+    "es": "cuánto cuesta",
+    "parte": 1
+   },
+   {
+    "w": "ひゃく",
+    "kj": "百",
+    "c": "l",
+    "es": "cien",
+    "parte": 1
+   },
+   {
+    "w": "えん",
+    "kj": "円",
+    "c": "l",
+    "es": "yen",
+    "parte": 1
+   },
+   {
+    "w": "これ",
+    "kj": "",
+    "c": "n",
+    "es": "esto",
+    "g": "m",
+    "ind": "esto",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 2,
+    "art": ""
+   },
+   {
+    "w": "それ",
+    "kj": "",
+    "c": "n",
+    "es": "eso",
+    "g": "m",
+    "ind": "eso",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 2,
+    "art": ""
+   },
+   {
+    "w": "あれ",
+    "kj": "",
+    "c": "n",
+    "es": "aquello",
+    "g": "m",
+    "ind": "aquello",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 2,
+    "art": ""
+   },
+   {
+    "w": "なに",
+    "kj": "何",
+    "c": "l",
+    "es": "qué",
+    "parte": 2
+   },
+   {
+    "w": "しらない",
+    "kj": "知らない",
+    "c": "l",
+    "es": "no sé",
+    "parte": 2
+   },
+   {
+    "w": "ほしい",
+    "kj": "欲しい",
+    "c": "l",
+    "es": "querer (algo)",
+    "parte": 2
+   },
+   {
+    "w": "おく",
+    "kj": "奥",
+    "c": "l",
+    "es": "el fondo",
+    "parte": 2
+   },
+   {
+    "w": "この",
+    "kj": "",
+    "c": "r",
+    "es": "este",
+    "es_m": "este",
+    "es_f": "esta",
+    "parte": 3
+   },
+   {
+    "w": "その",
+    "kj": "",
+    "c": "r",
+    "es": "ese",
+    "es_m": "ese",
+    "es_f": "esa",
+    "parte": 3
+   },
+   {
+    "w": "あの",
+    "kj": "",
+    "c": "r",
+    "es": "aquel",
+    "es_m": "aquel",
+    "es_f": "aquella",
+    "parte": 3
+   },
+   {
+    "w": "かばん",
+    "kj": "",
+    "c": "n",
+    "es": "bolso",
+    "g": "m",
+    "ind": "un bolso",
+    "tipo": "cosa",
+    "sitio": [
+     "みせ",
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "おもい",
+    "kj": "重い",
+    "c": "a",
+    "na": 0,
+    "es_m": "pesado",
+    "es_f": "pesada",
+    "ser": "es",
+    "de": [
+     "かばん",
+     "はこ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "おかね",
+    "kj": "お金",
+    "c": "l",
+    "es": "dinero",
+    "parte": 3
+   },
+   {
+    "w": "ください",
+    "kj": "",
+    "c": "l",
+    "es": "por favor, deme",
+    "parte": 3
+   },
+   {
+    "w": "ひとつ",
+    "kj": "一つ",
+    "c": "d",
+    "es": "uno",
+    "parte": 1,
+    "ini": 0
+   },
+   {
+    "w": "ふたつ",
+    "kj": "二つ",
+    "c": "d",
+    "es": "dos",
+    "parte": 4,
+    "ini": 0
+   },
+   {
+    "w": "みっつ",
+    "kj": "三つ",
+    "c": "d",
+    "es": "tres",
+    "parte": 4,
+    "ini": 0
+   },
+   {
+    "w": "さいふ",
+    "kj": "財布",
+    "c": "n",
+    "es": "billetera",
+    "g": "f",
+    "ind": "una billetera",
+    "tipo": "cosa",
+    "sitio": [
+     "みせ",
+     "はこ"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "わすれる",
+    "kj": "忘れる",
+    "c": "v",
+    "grupo": 2,
+    "es": "olvidarse",
+    "pres": "se olvida",
+    "pas": "se olvidó",
+    "ger": "olvidándose",
+    "rige": "を",
+    "sujetos": [
+     "いぬ",
+     "ゆき"
+    ],
+    "objetos": [
+     "さいふ",
+     "コップ"
+    ],
+    "efecto": "otro: la cosa queda ahí y se apaga",
+    "parte": 4,
+    "nm": "olvidar, dejar olvidado"
+   },
+   {
+    "w": "はこ",
+    "kj": "箱",
+    "c": "n",
+    "es": "caja",
+    "g": "f",
+    "ind": "una caja",
+    "tipo": "cosa",
+    "sitio": [
+     "みせ",
+     "いえ"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "ぜんぶ",
+    "kj": "全部",
+    "c": "l",
+    "es": "todo",
+    "parte": 4
+   },
+   {
+    "w": "ドア",
+    "kj": "",
+    "c": "n",
+    "es": "puerta",
+    "g": "f",
+    "ind": "una puerta",
+    "tipo": "cosa",
+    "sitio": [
+     "みせ",
+     "いえ"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "しめる",
+    "kj": "閉める",
+    "c": "v",
+    "grupo": 2,
+    "es": "cerrar",
+    "pres": "cierra",
+    "pas": "cerró",
+    "ger": "cerrando",
+    "rige": "を",
+    "sujetos": [
+     "みせ"
+    ],
+    "objetos": [
+     "ドア"
+    ],
+    "efecto": "cierra",
+    "parte": 5
+   },
+   {
+    "w": "いれる",
+    "kj": "入れる",
+    "c": "v",
+    "grupo": 2,
+    "es": "meter",
+    "pres": "mete",
+    "pas": "metió",
+    "ger": "metiendo",
+    "rige": "を",
+    "sujetos": [
+     "みせ"
+    ],
+    "objetos": [
+     "さいふ"
+    ],
+    "efecto": "pone",
+    "parte": 5
+   },
+   {
+    "w": "かえす",
+    "kj": "返す",
+    "c": "v",
+    "grupo": 1,
+    "es": "devolver",
+    "pres": "devuelve",
+    "pas": "devolvió",
+    "ger": "devolviendo",
+    "rige": "を",
+    "sujetos": [
+     "みせ"
+    ],
+    "objetos": [
+     "さいふ"
+    ],
+    "efecto": "da",
+    "parte": 7
+   }
+  ]
+ },
+ "cuentos": {
+  "tienda": {
+   "t": "La tienda que vendía de a uno",
+   "k": "みせ",
+   "llega": [
+    "En la curva del camino hay una puerta con dientes. No corras. Es una tienda vieja, y las cosas muy viejas se despiertan.",
+    "El mostrador es la boca. Detrás de la cortina hay un ojo. Vende una sola cosa por día, y al fondo tiene algo que no vende.",
+    "Escribe 店. Imagina un techo con alguien adentro, esperando. Ocho trazos. No dejes nada olvidado aquí."
+   ],
+   "trazos": [
+    "Un techo. Cruje.",
+    "Se movió la cortina. No hay viento.",
+    "Sacó la lengua. Tiene una manzana encima. Es para ti.",
+    ""
+   ],
+   "vida": {
+    "みせ": "Era un puesto junto al camino, con una cortina y un cajón de manzanas. A los cien años le salieron dientes. Nunca mordió a nadie. Tampoco le preguntaron nunca si tenía ganas.",
+    "はこ": "Guardaba sombreros y aprendió a cerrarse sola, para que no entrara el polvo. Desde entonces decide ella qué entra y qué sale.",
+    "かばん": "Recorrió todas las estaciones de la línea y nadie volvió a buscarlo a ninguna. Está vacío. Igual pesa."
+   },
+   "ex": [
+    {
+     "v": "かう",
+     "s": "ねこ",
+     "o": "りんご",
+     "a": "ふたつ",
+     "f": 2,
+     "es": "El gato compró dos manzanas"
+    },
+    {
+     "v": "おもい",
+     "s": "かばん",
+     "con": "は",
+     "md": {
+      "かばん": {
+       "a": "この"
+      }
+     },
+     "es": "Este bolso es pesado"
+    },
+    {
+     "v": "うる",
+     "s": "みせ",
+     "con": "は",
+     "o": "あれ",
+     "f": 1,
+     "es": "La tienda no vende aquello"
+    },
+    {
+     "v": "しめる",
+     "s": "みせ",
+     "o": "ドア",
+     "h": "しちじ",
+     "es": "La tienda cierra la puerta a las siete"
+    },
+    {
+     "v": "わすれる",
+     "s": "いぬ",
+     "o": "さいふ",
+     "f": 2,
+     "es": "El perro se olvidó la billetera"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Hoy, una manzana",
+     "sobres": {
+      "1": [
+       "りんご",
+       "うる",
+       "ひとつ"
+      ],
+      "3": [
+       "かう"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "みせ",
+       "es": "Hay una tienda",
+       "dice": [
+        "La tienda",
+        "«ある». De acuerdo: soy un lugar. Un lugar que te está mirando."
+       ]
+      },
+      {
+       "v": "うる",
+       "s": "みせ",
+       "o": "りんご",
+       "a": "ひとつ",
+       "ini": [
+        "Para contar cosas: ひとつ, una.",
+        "Va sin pegamento, justo antes de la acción: りんごを ひとつ うる, vende una manzana."
+       ],
+       "es": "La tienda vende una manzana",
+       "dice": [
+        "La tienda",
+        "Una. Hoy vendo una. Está sobre la lengua. Tómala con cuidado."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "d": "みせ",
+       "es": "El gato viene a la tienda",
+       "dice": [
+        "Neko",
+        "¿Tienen pescado? …¿Y por qué me mira la cortina?"
+       ]
+      },
+      {
+       "v": "かう",
+       "s": "いぬ",
+       "o": "りんご",
+       "es": "El perro compra la manzana",
+       "dice": [
+        "Inu, el perro",
+        "¡La compré! ¡La última! …¿Cómo que también era la primera?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "みせ",
+       "o": "いぬ",
+       "f": 10,
+       "es": "La tienda está mirando al perro",
+       "dice": [
+        "Fude",
+        "Lo mira irse por debajo de la cortina. Lo mira hasta que dobla. Y un rato más."
+       ]
+      }
+     ],
+     "pr": [
+      "みち の そば に 、ふるい みせ が ある|Al lado del camino hay una tienda vieja",
+      "りんご が ひとつ だけ ある|Hay solo una manzana",
+      "おきゃくさん が くる 。いぬ と ねこ だ|Vienen clientes. Son el perro y el gato",
+      "いぬ が きく 。「いくら？」|El perro pregunta: «¿Cuánto cuesta?»",
+      "みせ が いう 。「ひゃく えん」|La tienda dice: «Cien yenes»",
+      "いぬ は りんご を かう|El perro compra la manzana",
+      "みせ は 、もう なにも うらない|La tienda ya no vende nada",
+      "ねこ が きく 。「どうして ひとつ だけ？」|El gato pregunta: «¿Por qué solo una?»",
+      "みせ は なにも いわない|La tienda no dice nada"
+     ]
+    },
+    {
+     "t": "Aquello",
+     "sobres": {
+      "0": [
+       "これ",
+       "それ",
+       "あれ"
+      ]
+     },
+     "b": [
+      {
+       "v": "ふるい",
+       "s": "これ",
+       "con": "は",
+       "ini": [
+        "Tres palabras para señalar. «これ» es esto, lo que está cerca de mí. «それ» es eso, lo que está cerca de ti.",
+        "«あれ» es aquello, lo que está lejos de los dos. No hace falta saber qué es la cosa."
+       ],
+       "es": "Esto es viejo",
+       "dice": [
+        "La tienda",
+        "Eso es el mostrador. No metas los dedos. Hoy no comió."
+       ]
+      },
+      {
+       "v": "たかい",
+       "s": "それ",
+       "con": "は",
+       "ini": [
+        "«たかい» también es caro: alto, de precio."
+       ],
+       "es": "Eso es caro",
+       "dice": [
+        "La tienda",
+        "Más que esto. Menos que aquello."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ねこ",
+       "o": "あれ",
+       "es": "El gato mira aquello",
+       "dice": [
+        "Neko",
+        "Aquello. Allá, en el fondo. …Se movió."
+       ]
+      },
+      {
+       "v": "かう",
+       "s": "ねこ",
+       "con": "は",
+       "o": "あれ",
+       "f": 4,
+       "es": "El gato quiere comprar aquello",
+       "dice": [
+        "Neko",
+        "¿Cuánto cuesta? —No. —¿Cuánto cuesta el «no»?"
+       ]
+      },
+      {
+       "v": "うる",
+       "s": "みせ",
+       "con": "は",
+       "o": "あれ",
+       "f": 1,
+       "es": "La tienda no vende aquello",
+       "dice": [
+        "La tienda",
+        "Aquello no se vende. Aquello no se toca. Aquello no está."
+       ]
+      }
+     ],
+     "pr": [
+      "きょう 、おきゃくさん は ねこ だけ だ|Hoy el único cliente es el gato",
+      "ねこ が きく 。「これ は なに？」|El gato pregunta: «¿Qué es esto?»",
+      "みせ が いう 。「それ は りんご」|La tienda dice: «Eso es una manzana»",
+      "みせ の おく は くらい|El fondo de la tienda está oscuro",
+      "ねこ が きく 。「あれ は なに？」|El gato pregunta: «¿Qué es aquello?»",
+      "みせ が いう 。「しらない」|La tienda dice: «No sé»",
+      "ねこ は あれ が ほしい|El gato quiere aquello",
+      "ねこ が きく 。「いくら？」|El gato pregunta: «¿Cuánto cuesta?»",
+      "みせ が いう 。「あれ は うらない」|La tienda dice: «Aquello no lo vendo»",
+      "みせ の め が 、ねこ を みている|El ojo de la tienda está mirando al gato"
+     ]
+    },
+    {
+     "t": "Ayer estaba",
+     "sobres": {
+      "0": [
+       "この",
+       "その",
+       "あの"
+      ],
+      "1": [
+       "かばん",
+       "おもい"
+      ]
+     },
+     "b": [
+      {
+       "v": "あかい",
+       "s": "りんご",
+       "con": "は",
+       "md": {
+        "りんご": {
+         "a": "この"
+        }
+       },
+       "ini": [
+        "Si dices qué cosa es, cambia la palabra y se pega delante: このりんご, esta manzana.",
+        "その es ese o esa; あの, aquel o aquella. Nunca van solas y no llevan pegamento."
+       ],
+       "es": "Esta manzana es roja",
+       "dice": [
+        "La tienda",
+        "Roja, sí. Se pone así cuando la miran mucho."
+       ]
+      },
+      {
+       "v": "おもい",
+       "s": "かばん",
+       "con": "は",
+       "md": {
+        "かばん": {
+         "a": "その"
+        }
+       },
+       "es": "Ese bolso es pesado",
+       "dice": [
+        "La tienda",
+        "Está vacío. —Pesa. —Está vacío."
+       ]
+      },
+      {
+       "k": "bolso",
+       "op": [
+        {
+         "v": "かう",
+         "s": "木",
+         "o": "かばん",
+         "md": {
+          "かばん": {
+           "a": "この"
+          }
+         },
+         "es": "El árbol compra este bolso",
+         "dice": [
+          "Ki",
+          "Para las hojas. Se me caen todas juntas y no sé dónde ponerlas. …¿Alguien me tocó una rama?"
+         ]
+        },
+        {
+         "v": "かう",
+         "s": "火",
+         "o": "かばん",
+         "md": {
+          "かばん": {
+           "a": "この"
+          }
+         },
+         "es": "El fuego compra este bolso",
+         "dice": [
+          "Hi",
+          "¡ME ENCANTA! ¡¿CÓMO QUE SE QUEMA?! …¿Y quién me está soplando la nuca?"
+         ]
+        }
+       ]
+      },
+      {
+       "v": "うる",
+       "s": "みせ",
+       "o": "かばん",
+       "f": 2,
+       "es": "La tienda vendió un bolso",
+       "dice": [
+        "La tienda",
+        "Uno. Listo. Vuelvan con cuidado. Y fíjense bien qué llevan. Y qué no."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "いぬ",
+       "d": "みせ",
+       "es": "El perro viene a la tienda",
+       "dice": [
+        "Inu, el perro",
+        "¿Nadie vio mi billetera? Ayer la tenía. Ayer. Aquí."
+       ]
+      }
+     ],
+     "pr": [
+      "きょう は かばん が ひとつ だけ ある|Hoy hay solo un bolso",
+      {
+       "k": "bolso",
+       "o": [
+        "木 は その かばん が ほしい|El árbol quiere ese bolso",
+        "火 は その かばん が ほしい|El fuego quiere ese bolso"
+       ]
+      },
+      {
+       "k": "bolso",
+       "o": [
+        "木 が いう 。「この かばん を ください 。いくら ですか」|El árbol dice: «Este bolso, por favor. ¿Cuánto cuesta?»",
+        "火 が いう 。「この かばん を ください 。いくら ですか」|El fuego dice: «Este bolso, por favor. ¿Cuánto cuesta?»"
+       ]
+      },
+      "みせ が いう 。「ひゃく えん」|La tienda dice: «Cien yenes»",
+      "そのとき 、いぬ が くる|En ese momento viene el perro",
+      "いぬ が いう 。「おかね が ない 。きのう は あった」|El perro dice: «No está el dinero. Ayer estaba»",
+      "みせ が いう 。「しらない」|La tienda dice: «No sé»",
+      "みせ の おく で 、おと が する|En el fondo de la tienda se oye un ruido",
+      "あれ は なに かな|¿Qué será aquello?"
+     ]
+    },
+    {
+     "t": "Faltan tres cosas",
+     "sobres": {
+      "0": [
+       "ふたつ",
+       "みっつ"
+      ],
+      "2": [
+       "さいふ",
+       "わすれる",
+       "はこ"
+      ]
+     },
+     "b": [
+      {
+       "v": "かう",
+       "s": "ねこ",
+       "con": "は",
+       "o": "たまご",
+       "a": "ふたつ",
+       "f": 4,
+       "ini": [
+        "La cuenta sigue: ひとつ, una; ふたつ, dos; みっつ, tres.",
+        "Van en el mismo lugar: たまごを ふたつ かう, compra dos huevos."
+       ],
+       "es": "El gato quiere comprar dos huevos",
+       "dice": [
+        "Neko",
+        "Dos. Uno para comer, y otro para mirar qué hacen cuando no miro."
+       ]
+      },
+      {
+       "v": "うる",
+       "s": "みせ",
+       "con": "は",
+       "o": "たまご",
+       "a": "ひとつ",
+       "es": "La tienda vende un huevo",
+       "dice": [
+        "La tienda",
+        "Uno. Por el otro vas a tener que volver mañana. Vas a tener que volver."
+       ]
+      },
+      {
+       "v": "わすれる",
+       "s": "いぬ",
+       "o": "さいふ",
+       "f": 2,
+       "es": "El perro se olvidó la billetera",
+       "dice": [
+        "Inu, el perro",
+        "La dejé aquí. O en el tren. O en otro perro. …No. Aquí."
+       ]
+      },
+      {
+       "v": "わすれる",
+       "s": "ゆき",
+       "o": "コップ",
+       "f": 2,
+       "es": "La nieve se olvidó el vaso",
+       "dice": [
+        "Yuki",
+        "Qué descuido el mío. Siempre me olvido algo en esta tienda. Solo en esta tienda."
+       ]
+      },
+      {
+       "v": "おもい",
+       "s": "はこ",
+       "con": "は",
+       "md": {
+        "はこ": {
+         "a": "あの"
+        }
+       },
+       "es": "Aquella caja es pesada",
+       "dice": [
+        "La tienda",
+        "Está vacía. …¿Por qué todos me preguntan lo mismo? Está vacía."
+       ]
+      }
+     ],
+     "pr": [
+      "ねこ が いう 。「たまご を ふたつ ください」|El gato dice: «Dos huevos, por favor»",
+      "火 が いう 。「みっつ ください」|El fuego dice: «Tres, por favor»",
+      "みせ が いう 。「ひとつ だけ 。ひゃく えん」|La tienda dice: «Solo uno. Cien yenes»",
+      "いぬ の さいふ が ない|No está la billetera del perro",
+      "ゆき の コップ も 、火 の てがみ も ない|Tampoco están el vaso de la nieve ni la carta del fuego",
+      "みんな は それ を この みせ に わすれた|Todos se olvidaron eso en esta tienda",
+      "みせ の おく に 、おおきい はこ が ある|En el fondo de la tienda hay una caja grande",
+      "その はこ は まいにち すこし おもく なる|Esa caja se vuelve un poco más pesada cada día",
+      "ねこ が きく 。「なか は なに？」|El gato pregunta: «¿Qué hay adentro?»",
+      "みせ が いう 。「しらない」|La tienda dice: «No sé»"
+     ]
+    },
+    {
+     "t": "Lo que vio la luna",
+     "sobres": {
+      "0": [
+       "ドア",
+       "しめる"
+      ],
+      "3": [
+       "いれる"
+      ]
+     },
+     "b": [
+      {
+       "v": "しめる",
+       "s": "みせ",
+       "o": "ドア",
+       "h": "しちじ",
+       "es": "La tienda cierra la puerta a las siete",
+       "dice": [
+        "La tienda",
+        "Por hoy, cerramos. ¿Se fueron todos? ¿Seguro?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "つき",
+       "o": "みせ",
+       "f": 10,
+       "es": "La luna está mirando la tienda",
+       "dice": [
+        "Tsuki, la luna",
+        "Hay una rendija en la cortina. Yo no quería mirar. Yo no puedo no mirar."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "みせ",
+       "o": "はこ",
+       "md": {
+        "はこ": {
+         "a": "あの"
+        }
+       },
+       "es": "La tienda abre aquella caja",
+       "dice": [
+        "Tsuki, la luna",
+        "La abrió con los dientes. Muy despacio. Como para no despertarla."
+       ]
+      },
+      {
+       "v": "いれる",
+       "s": "みせ",
+       "d": "はこ",
+       "o": "さいふ",
+       "es": "La tienda mete la billetera en la caja",
+       "dice": [
+        "Fude",
+        "Ah. …Era ella. Yo tampoco entiendo para qué."
+       ]
+      },
+      {
+       "v": "うる",
+       "s": "みせ",
+       "con": "は",
+       "o": "さいふ",
+       "f": 1,
+       "es": "La tienda no vende la billetera",
+       "dice": [
+        "Tsuki, la luna",
+        "No la vende. No la gasta. La mira. Toda la noche la mira."
+       ]
+      }
+     ],
+     "pr": [
+      "しちじ に 、みせ は ドア を しめる|A las siete, la tienda cierra la puerta",
+      "でも 、つき が まど から みせ を みている|Pero la luna está mirando la tienda desde la ventana",
+      "みせ は おく の はこ を あける|La tienda abre la caja del fondo",
+      "そして 、いぬ の さいふ を いれる|Y mete la billetera del perro",
+      "みせ が いう 。「これ は ゆき の コップ 。これ は 火 の てがみ」|La tienda dice: «Esto es el vaso de la nieve. Esto es la carta del fuego»",
+      "はこ の なか に 、ひとつ 、ふたつ 、みっつ ある|Adentro de la caja hay una, dos, tres cosas",
+      "さいふ に おかね が ある|En la billetera hay dinero",
+      "でも 、みせ は おかね が ほしくない|Pero la tienda no quiere el dinero",
+      "どうして ぜんぶ はこ に いれる のかな|¿Por qué meterá todo en la caja?"
+     ]
+    },
+    {
+     "t": "No se vayan",
+     "sobres": {},
+     "b": [
+      {
+       "v": "くる",
+       "s": "いぬ",
+       "d": "みせ",
+       "a": "まいにち",
+       "es": "Todos los días el perro viene a la tienda",
+       "dice": [
+        "Inu, el perro",
+        "Vengo a buscar la billetera. Como ayer. Como antes de ayer. Ya me sé el camino."
+       ]
+      },
+      {
+       "k": "ultima",
+       "op": [
+        {
+         "v": "かう",
+         "s": "いぬ",
+         "o": "りんご",
+         "md": {
+          "りんご": {
+           "a": "その"
+          }
+         },
+         "es": "El perro compra esa manzana",
+         "dice": [
+          "Inu, el perro",
+          "Me la fían. Dicen que siempre vuelvo. …¿Quién dice?"
+         ]
+        },
+        {
+         "v": "かう",
+         "s": "ゆき",
+         "o": "りんご",
+         "md": {
+          "りんご": {
+           "a": "その"
+          }
+         },
+         "es": "La nieve compra esa manzana",
+         "dice": [
+          "Yuki",
+          "Disculpe, ¿me la envuelve? …Disculpe. ¿Me suelta la mano?"
+         ]
+        }
+       ]
+      },
+      {
+       "v": "かう",
+       "s": "ねこ",
+       "con": "は",
+       "o": "りんご",
+       "f": 1,
+       "es": "El gato no compra la manzana",
+       "dice": [
+        "Neko",
+        "Hoy no compro. Hoy voy al fondo."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "ねこ",
+       "o": "はこ",
+       "md": {
+        "はこ": {
+         "a": "あの"
+        }
+       },
+       "f": 2,
+       "es": "El gato abrió aquella caja",
+       "dice": [
+        "Neko",
+        "…Perro. Ven. Ven a ver esto. Despacio."
+       ]
+      },
+      {
+       "v": "しめる",
+       "s": "みせ",
+       "o": "ドア",
+       "f": 2,
+       "es": "La tienda cerró la puerta",
+       "dice": [
+        "La tienda",
+        "No se vayan."
+       ]
+      }
+     ],
+     "pr": [
+      "まいにち 、いぬ は みせ に くる|Todos los días el perro viene a la tienda",
+      "いぬ が きく 。「さいふ は どこ？」|El perro pregunta: «¿Dónde está la billetera?»",
+      "みせ が いう 。「しらない」|La tienda dice: «No sé»",
+      {
+       "k": "ultima",
+       "o": [
+        "いぬ は りんご を ひとつ かう|El perro compra una manzana",
+        "ゆき は りんご を ひとつ かう|La nieve compra una manzana"
+       ]
+      },
+      "ねこ は りんご が ほしくない 。おく に いく|El gato no quiere la manzana. Va al fondo",
+      "そして 、あの はこ を あける|Y abre aquella caja",
+      "ねこ が いう 。「みっつ ぜんぶ ここ に ある」|El gato dice: «Las tres cosas están aquí»",
+      "そのとき 、みせ が ドア を しめる|En ese momento, la tienda cierra la puerta",
+      "みんな は まだ みせ の なか に いる|Todos están todavía adentro de la tienda",
+      "みせ が いう 。「まって」|La tienda dice: «Esperen»"
+     ]
+    },
+    {
+     "t": "El truco",
+     "sobres": {
+      "2": [
+       "かえす"
+      ]
+     },
+     "b": [
+      {
+       "v": "かう",
+       "s": "ひと",
+       "o": "りんご",
+       "f": 2,
+       "es": "La gente compró las manzanas",
+       "dice": [
+        "La tienda",
+        "Fue un día de fiesta. Se llevaron las manzanas, las cajas, los clavos. Yo estaba feliz."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "ひと",
+       "con": "は",
+       "f": 3,
+       "es": "La gente no vino",
+       "dice": [
+        "La tienda",
+        "Al otro día no tenía nada para vender. No vino nadie. Ni al otro. Conté veinte años de otros."
+       ]
+      },
+      {
+       "v": "かえす",
+       "s": "みせ",
+       "d": "いぬ",
+       "o": "さいふ",
+       "ini": [
+        "«かえす» es devolver una cosa. «かえる», volver uno mismo."
+       ],
+       "es": "La tienda le devuelve la billetera al perro",
+       "dice": [
+        "La tienda",
+        "No falta nada. La contaba todas las noches. Si algo tuyo estaba aquí, tú volvías."
+       ]
+      },
+      {
+       "v": "つくる",
+       "s": "火",
+       "o": "ごはん",
+       "p": "みせ",
+       "es": "El fuego prepara la comida en la tienda",
+       "dice": [
+        "Hi",
+        "¡NOS HUBIERAS DICHO! ¡ABRE ESA BOCA! ¡ES PARA QUE COMAS TÚ!"
+       ]
+      },
+      {
+       "v": "しめる",
+       "s": "みせ",
+       "con": "は",
+       "o": "ドア",
+       "f": 1,
+       "es": "La tienda no cierra la puerta",
+       "dice": [
+        "La tienda",
+        "Son más de las siete. Nunca estuve abierta a esta hora. Se ve la luna. …Ah. Hola."
+       ]
+      }
+     ],
+     "pr": [
+      "みせ が いう 。「むかし 、おきゃくさん が たくさん きた」|La tienda dice: «Hace mucho tiempo vinieron muchos clientes»",
+      "「りんご を ぜんぶ うった 。それから 、だれも こなかった」|«Vendí todas las manzanas. Después no vino nadie»",
+      "みせ は いつも ひとり だった|La tienda estaba siempre sola",
+      "いぬ は さいふ を わすれた 。だから 、また きた|El perro se olvidó la billetera. Por eso vino otra vez",
+      "ゆき も 火 も 、また きた|La nieve y el fuego también vinieron otra vez",
+      "みせ が いう 。「ごめん 。これ を かえす」|La tienda dice: «Perdón. Les devuelvo esto»",
+      "みせ は みっつ ぜんぶ かえす 。おかね も ある|La tienda devuelve las tres cosas. También está el dinero",
+      "いぬ が いう 。「ありがとう 、また あした くる」|El perro dice: «Gracias, mañana vengo otra vez»",
+      "みせ は 、もう なにも はこ に いれない|La tienda ya no mete nada en la caja",
+      "ドア も しめない|Tampoco cierra la puerta"
+     ]
+    },
+    {
+     "t": "Una más",
+     "sobres": {},
+     "b": [
+      {
+       "v": "かう",
+       "s": "ねこ",
+       "o": "りんご",
+       "a": "ひとつ",
+       "f": 2,
+       "es": "El gato compró una manzana",
+       "dice": [
+        "Neko",
+        "No como manzanas. Es para tener una."
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "みせ",
+       "f": 10,
+       "es": "La tienda se está riendo",
+       "dice": [
+        "Fude",
+        "Se oyó desde la estación. Tiene dientes hasta para reírse."
+       ]
+      },
+      {
+       "v": "わすれる",
+       "s": "いぬ",
+       "con": "は",
+       "o": "さいふ",
+       "f": 1,
+       "es": "El perro no se olvida la billetera",
+       "dice": [
+        "Inu, el perro",
+        "Aquí está. Me la olvidé solamente en casa."
+       ]
+      },
+      {
+       "k": "fin",
+       "op": [
+        {
+         "v": "うる",
+         "s": "みせ",
+         "o": "りんご",
+         "a": "みっつ",
+         "es": "La tienda vende tres manzanas",
+         "dice": [
+          "La tienda",
+          "Tres. Hoy, tres. Mañana no me queda nada. Mañana vienen igual."
+         ]
+        },
+        {
+         "v": "うる",
+         "s": "みせ",
+         "o": "りんご",
+         "a": "ひとつ",
+         "es": "La tienda vende una manzana",
+         "dice": [
+          "La tienda",
+          "Una por día. Antes era un truco. Ahora es para que la charla dure."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "おもい",
+       "s": "はこ",
+       "con": "は",
+       "md": {
+        "はこ": {
+         "a": "あの"
+        }
+       },
+       "es": "Aquella caja es pesada",
+       "dice": [
+        "La tienda",
+        "Sí. Todavía pesa. …No, de ustedes ya no queda nada. De ustedes, no."
+       ]
+      }
+     ],
+     "pr": [
+      "まいにち 、おきゃくさん が たくさん くる|Todos los días vienen muchos clientes",
+      {
+       "k": "fin",
+       "o": [
+        "みせ は りんご を みっつ うる|La tienda vende tres manzanas",
+        "みせ は りんご を ひとつ だけ うる|La tienda vende solo una manzana"
+       ]
+      },
+      "ねこ が いう 。「りんご を ふたつ ください 。いくら？」|El gato dice: «Dos manzanas, por favor. ¿Cuánto cuesta?»",
+      "みせ が いう 。「ひとつ ひゃく えん」|La tienda dice: «Cien yenes cada una»",
+      "もう 、だれも なにも わすれない|Ya nadie se olvida nada",
+      "みせ は ぜんぶ かえした|La tienda devolvió todo",
+      "よる 、みんな は まだ かえりたくない|De noche, nadie quiere irse todavía",
+      "でも 、あの はこ は まだ おもい|Pero aquella caja todavía es pesada",
+      "なか に 、もうひとつ ある|Adentro hay una cosa más",
+      "それ は だれ の かな|¿De quién será eso?"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "きた": {
+   "kj": "来た",
+   "es": "vino"
+  },
+  "こなかった": {
+   "kj": "来なかった",
+   "es": "no vino"
+  },
+  "かえりたくない": {
+   "kj": "帰りたくない",
+   "es": "no quiere volver"
+  },
+  "うらない": {
+   "kj": "売らない",
+   "es": "no vende"
+  },
+  "うった": {
+   "kj": "売った",
+   "es": "vendió"
+  },
+  "わすれない": {
+   "kj": "忘れない",
+   "es": "no se olvida"
+  },
+  "わすれた": {
+   "kj": "忘れた",
+   "es": "se olvidó"
+  },
+  "しめない": {
+   "kj": "閉めない",
+   "es": "no cierra"
+  },
+  "いれない": {
+   "kj": "入れない",
+   "es": "no mete"
+  },
+  "かえした": {
+   "kj": "返した",
+   "es": "devolvió"
+  },
+  "おもく": {
+   "kj": "重く",
+   "es": "pesado (cómo queda)"
+  },
+  "もうひとつ": {
+   "kj": "もう一つ",
+   "es": "una cosa más"
+  },
+  "ごめん": {
+   "kj": "ごめん",
+   "es": "perdón, entre amigos"
+  },
+  "むかし": {
+   "kj": "昔",
+   "es": "hace mucho tiempo"
+  },
+  "ほしくない": {
+   "kj": "欲しくない",
+   "es": "no quiere"
+  },
+  "ありがとう": {
+   "kj": "ありがとう",
+   "es": "gracias, entre amigos"
+  }
+ },
+ "amplia": [
+  {
+   "w": "ある",
+   "objetos": [],
+   "sujetos": [
+    "みせ"
+   ]
+  },
+  {
+   "w": "くる",
+   "objetos": [
+    "みせ"
+   ],
+   "sujetos": [
+    "いぬ",
+    "ひと"
+   ]
+  },
+  {
+   "w": "みる",
+   "objetos": [
+    "いぬ",
+    "あれ",
+    "みせ"
+   ],
+   "sujetos": [
+    "みせ"
+   ]
+  },
+  {
+   "w": "ふるい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "これ"
+   ]
+  },
+  {
+   "w": "たかい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "それ"
+   ]
+  },
+  {
+   "w": "あかい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "りんご"
+   ]
+  },
+  {
+   "w": "あける",
+   "objetos": [
+    "はこ"
+   ],
+   "sujetos": [
+    "みせ"
+   ]
+  },
+  {
+   "w": "わらう",
+   "objetos": [],
+   "sujetos": [
+    "みせ"
+   ]
+  }
+ ]
+}

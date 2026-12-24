@@ -3,7 +3,9 @@
 const VB={FU:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';VB.Y3='-190 -304 380 338';
 const NS='http://www.w3.org/2000/svg';
 const cache={};let nu=0;const lab=document.createElement('div');lab.style.cssText='position:absolute;left:-999px;top:0;width:200px;height:200px;visibility:hidden';document.body.append(lab);
-function mount(host,key,border=17,m){const q=key+border;if(!cache[q]){build(lab,key,border);cache[q]=lab.innerHTML;lab.innerHTML=''}const x='_'+(++nu);host.innerHTML=cache[q].replace(/id="(\w+)"/g,(_,a)=>`id="${a+x}"`).replace(/url\((?:&quot;)?#(\w+)(?:&quot;)?\)/g,(_,a)=>`url(#${a+x})`);if(m)vestir(host.firstChild,key,m);return host.firstChild}
+// lo que un dibujo no puede contar antes de tiempo
+const sinSorpresa=()=>{const p=prog('perro');return p<6||p===6&&!(S.h==='perro'&&S.p===6&&S.b>0)};
+function mount(host,key,border=17,m){if(key==='INU'&&sinSorpresa())key='INU0';const q=key+border;if(!cache[q]){build(lab,key,border);cache[q]=lab.innerHTML;lab.innerHTML=''}const x='_'+(++nu);host.innerHTML=cache[q].replace(/id="(\w+)"/g,(_,a)=>`id="${a+x}"`).replace(/url\((?:&quot;)?#(\w+)(?:&quot;)?\)/g,(_,a)=>`url(#${a+x})`);if(m)vestir(host.firstChild,key,m);return host.firstChild}
 function build(host,key,border){
   const html=art[key]();host.innerHTML=`<svg class="cr" viewBox="${VB[key]||VB.FU}" aria-hidden="true"><g class="idle"><g class="bd">${html}</g><g class="main">${html}</g></g></svg>`;
   const s=host.firstChild,bd=s.querySelector('.bd');bd.querySelectorAll('defs,g[clip-path],text').forEach(e=>e.remove());
@@ -50,12 +52,12 @@ const ST={
   {w:['水','は','おおきい'],es:'¡Mizu es grande!',do:['おおきい'],get:'おおきい'},
   {ask:'El gato vuelve con sed. Dile cómo es Mizu ahora.',ok:'おおきい',no:['ちいさい','のむ']}],
 
- 木:[{w:['木','が','ある'],es:'Hay un árbol.',do:['grr'],get:'ある',di:'¿«Hay»? ¿Como «hay una silla»? ¡No soy un mueble!'},
-  {w:['木','が','いる'],es:'Hay un árbol. Uno vivo.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas. «いる», para los que somos alguien.'},
-  {ask:'Fude escribe «hay un árbol». ¿Cuál usa, si Ki está vivo?',ok:'いる',no:['ある']},
-  {w:['木','が','くる'],es:'El árbol viene.',do:['cerca'],get:'くる',di:'¿Muy cerca? Yo te veo perfecto.'},
+ 木:[{w:['木','が','ある'],es:'Hay un árbol.',do:['grr'],get:'ある',di:'«Hay». Como quien dice «hay una silla». Acércate. Las sillas no te miran, ¿no?'},
+  {w:['木','が','いる'],es:'Hay un árbol. Es alguien.',do:['木'],get:'いる',di:'Ahora sí. «ある» es para las cosas y las plantas. «いる», para los que somos alguien. Un árbol de la calle va con «ある». Ki, no.'},
+  {ask:'Fude baja la voz y escribe «hay un árbol». ¿Cuál usa, si Ki es alguien?',ok:'いる',no:['ある']},
+  {w:['木','が','くる'],es:'El árbol viene.',do:['cerca'],get:'くる',di:'No te vayas. Solo quiero ver quién llegó.'},
   {w:['木','が','ねる'],es:'El árbol duerme.',do:['ねる'],get:'ねる'},
-  {ask:'Ki está agotado de estar solo. ¿Qué hace?',ok:'ねる',no:['くる','いる']}]};
+  {ask:'Es de noche y Ki sigue solo. ¿Qué hace?',ok:'ねる',no:['くる','いる']}]};
 
 // ================= Guardado y sonido =================
 let PRU=null;const LLAVE='kanjuu-cuento';

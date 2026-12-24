@@ -10,4 +10,5 @@
 - Antes de subir: `npm run build && npm test`.
 - Palabras nuevas: se agregan en `src/js/historias/0-palabras.js` (tabla); `src/js/palabras.js` las conjuga y las traduce. Sin dibujo aprobado salen como sticker de texto y no se pintan.
 - El rumbo es el N5: `docs/plan-n5.md` y `docs/n5-palabras.csv` dicen qué trae cada cuento. Meta por cuento: 32 a 40 palabras, 16 a 22 en el muro.
+- Tono: cuentos inquietantes, casi literales, con diálogos cortos de japonés real. Cada uno cierra con su propia duda; no hay un hilo común entre cuentos.
 - Los dibujos son yokai propios; se permite algún guiño a uno del folclore, no la copia. Cada uno sale de lo que la palabra es (el río, del agua; el perro, de ser perro) y funciona solo: nada de objetos que solo se entienden en un cuento, porque la pieza se reutiliza en otros. Un ojo, colmillos, lengua, algo raro que lo haga único; nada de mascotas tiernas. Los verbos son objetos que cobraron vida y se registran con `verbo(kanji, dibujo)`, que arma solo sus diez gestos.

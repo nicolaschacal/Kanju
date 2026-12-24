@@ -1,0 +1,1400 @@
+{
+ "palabras": {
+  "agua": [
+   {
+    "w": "しずか",
+    "kj": "静か",
+    "c": "a",
+    "na": 1,
+    "es_m": "tranquilo",
+    "es_f": "tranquila",
+    "ser": "está",
+    "de": [
+     "みず",
+     "いえ",
+     "もり",
+     "にわ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "つめたい",
+    "kj": "冷たい",
+    "c": "a",
+    "na": 0,
+    "es_m": "frío",
+    "es_f": "fría",
+    "ser": "está",
+    "de": [
+     "みず",
+     "あめ",
+     "ごはん",
+     "かわ",
+     "うみ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ゆっくり",
+    "kj": "",
+    "c": "d",
+    "es": "despacio",
+    "parte": 1
+   },
+   {
+    "w": "なにも",
+    "kj": "何も",
+    "c": "l",
+    "es": "nada",
+    "parte": 1
+   },
+   {
+    "w": "どこ",
+    "kj": "",
+    "c": "l",
+    "es": "dónde",
+    "parte": 1
+   },
+   {
+    "w": "あさ",
+    "kj": "朝",
+    "c": "l",
+    "es": "mañana, a la mañana",
+    "parte": 1
+   },
+   {
+    "w": "でんしゃ",
+    "kj": "電車",
+    "c": "n",
+    "es": "tren",
+    "g": "m",
+    "ind": "un tren",
+    "tipo": "cosa",
+    "sitio": [
+     "えき"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "えき",
+    "kj": "駅",
+    "c": "n",
+    "es": "estación",
+    "g": "f",
+    "ind": "una estación",
+    "tipo": "lugar",
+    "sitio": [
+     "もり"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "のる",
+    "kj": "乗る",
+    "c": "v",
+    "grupo": 1,
+    "es": "subirse",
+    "pres": "se sube",
+    "pas": "se subió",
+    "ger": "subiéndose",
+    "rige": "に",
+    "sujetos": [
+     "みず",
+     "ねこ",
+     "火",
+     "木"
+    ],
+    "objetos": [
+     "でんしゃ"
+    ],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "おりる",
+    "kj": "降りる",
+    "c": "v",
+    "grupo": 2,
+    "es": "bajarse",
+    "pres": "se baja",
+    "pas": "se bajó",
+    "ger": "bajándose",
+    "rige": "を",
+    "sujetos": [
+     "みず",
+     "ねこ",
+     "火",
+     "木"
+    ],
+    "objetos": [
+     "でんしゃ"
+    ],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "すき",
+    "kj": "好き",
+    "c": "l",
+    "es": "le gusta",
+    "parte": 2
+   },
+   {
+    "w": "ときどき",
+    "kj": "時々",
+    "c": "l",
+    "es": "a veces",
+    "parte": 2
+   },
+   {
+    "w": "あした",
+    "kj": "明日",
+    "c": "l",
+    "es": "mañana (el día siguiente)",
+    "parte": 2
+   },
+   {
+    "w": "のぼる",
+    "kj": "",
+    "c": "v",
+    "grupo": 1,
+    "es": "subir",
+    "pres": "sube",
+    "pas": "subió",
+    "ger": "subiendo",
+    "rige": "に",
+    "sujetos": [
+     "みず",
+     "ねこ"
+    ],
+    "objetos": [
+     "木"
+    ],
+    "efecto": "mueve",
+    "parte": 3
+   },
+   {
+    "w": "おちる",
+    "kj": "落ちる",
+    "c": "v",
+    "grupo": 2,
+    "es": "caer",
+    "pres": "cae",
+    "pas": "cayó",
+    "ger": "cayendo",
+    "rige": "に",
+    "sujetos": [
+     "みず",
+     "あめ",
+     "たまご"
+    ],
+    "objetos": [
+     "いえ",
+     "にわ",
+     "はな"
+    ],
+    "efecto": "mueve",
+    "parte": 3
+   },
+   {
+    "w": "ゆれる",
+    "kj": "",
+    "c": "v",
+    "grupo": 2,
+    "es": "sacudirse",
+    "pres": "se sacude",
+    "pas": "se sacudió",
+    "ger": "sacudiéndose",
+    "rige": "が",
+    "sujetos": [
+     "木",
+     "はな",
+     "いえ",
+     "でんしゃ"
+    ],
+    "objetos": [],
+    "efecto": "otro: se sacude",
+    "parte": 3
+   },
+   {
+    "w": "はな",
+    "kj": "花",
+    "c": "n",
+    "es": "flor",
+    "g": "f",
+    "ind": "una flor",
+    "tipo": "ser",
+    "sitio": [
+     "にわ",
+     "もり",
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "あう",
+    "kj": "会う",
+    "c": "v",
+    "grupo": 1,
+    "es": "encontrarse",
+    "pres": "se encuentra",
+    "pas": "se encontró",
+    "ger": "encontrándose",
+    "rige": "に",
+    "sujetos": [
+     "みず",
+     "ねこ",
+     "火",
+     "木"
+    ],
+    "objetos": [
+     "はな",
+     "火",
+     "ねこ",
+     "木",
+     "みず"
+    ],
+    "efecto": "otro: se saludan",
+    "parte": 3
+   },
+   {
+    "w": "うえ",
+    "kj": "上",
+    "c": "l",
+    "es": "arriba",
+    "parte": 3
+   },
+   {
+    "w": "した",
+    "kj": "下",
+    "c": "l",
+    "es": "abajo",
+    "parte": 3
+   },
+   {
+    "w": "かぜ",
+    "kj": "風",
+    "c": "l",
+    "es": "viento",
+    "parte": 3
+   },
+   {
+    "w": "ふく",
+    "kj": "吹く",
+    "c": "l",
+    "es": "soplar",
+    "parte": 3
+   },
+   {
+    "w": "げんき",
+    "kj": "元気",
+    "c": "a",
+    "na": 1,
+    "es_m": "enérgico",
+    "es_f": "enérgica",
+    "ser": "está",
+    "de": [
+     "ねこ",
+     "みず",
+     "火",
+     "木",
+     "はな"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "かわ",
+    "kj": "川",
+    "c": "n",
+    "es": "río",
+    "g": "m",
+    "ind": "un río",
+    "tipo": "lugar",
+    "sitio": [
+     "もり"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "はしる",
+    "kj": "走る",
+    "c": "v",
+    "grupo": 1,
+    "es": "correr",
+    "pres": "corre",
+    "pas": "corrió",
+    "ger": "corriendo",
+    "rige": "",
+    "sujetos": [
+     "ねこ",
+     "みず",
+     "でんしゃ"
+    ],
+    "objetos": [],
+    "efecto": "mueve",
+    "parte": 4
+   },
+   {
+    "w": "はやく",
+    "kj": "速く",
+    "c": "d",
+    "es": "rápido",
+    "parte": 4
+   },
+   {
+    "w": "いっしょに",
+    "kj": "一緒に",
+    "c": "l",
+    "es": "juntos",
+    "parte": 4
+   },
+   {
+    "w": "なか",
+    "kj": "中",
+    "c": "l",
+    "es": "adentro",
+    "parte": 4
+   },
+   {
+    "w": "たくさん",
+    "kj": "",
+    "c": "l",
+    "es": "mucho",
+    "parte": 4
+   },
+   {
+    "w": "うみ",
+    "kj": "海",
+    "c": "n",
+    "es": "mar",
+    "g": "m",
+    "ind": "un mar",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 5
+   },
+   {
+    "w": "とおい",
+    "kj": "遠い",
+    "c": "a",
+    "na": 0,
+    "es_m": "lejano",
+    "es_f": "lejana",
+    "ser": "está",
+    "de": [
+     "うみ",
+     "いえ",
+     "もり",
+     "えき"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "かえる",
+    "kj": "帰る",
+    "c": "v",
+    "grupo": 1,
+    "es": "volver",
+    "pres": "vuelve",
+    "pas": "volvió",
+    "ger": "volviendo",
+    "rige": "に",
+    "sujetos": [
+     "みず",
+     "ねこ",
+     "木",
+     "火"
+    ],
+    "objetos": [
+     "いえ",
+     "もり",
+     "うみ"
+    ],
+    "efecto": "mueve",
+    "parte": 5
+   },
+   {
+    "w": "そら",
+    "kj": "空",
+    "c": "l",
+    "es": "cielo",
+    "parte": 5
+   },
+   {
+    "w": "くも",
+    "kj": "雲",
+    "c": "n",
+    "es": "nube",
+    "g": "f",
+    "ind": "una nube",
+    "tipo": "cosa",
+    "sitio": [],
+    "parte": 6
+   },
+   {
+    "w": "コップ",
+    "kj": "",
+    "c": "n",
+    "es": "vaso",
+    "g": "m",
+    "ind": "un vaso",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "だいどころ",
+     "まど"
+    ],
+    "parte": 8
+   }
+  ]
+ },
+ "cuentos": {
+  "agua": {
+   "t": "El agua que se iba siempre",
+   "k": "みず",
+   "llega": [
+    "Mi tinta está seca. Anoche el frasco estaba lleno. Lo dejé tapado.",
+    "Escribe 水. Cuatro trazos. Apúrate, que siempre se está yendo. Y no la mires con sed."
+   ],
+   "trazos": [
+    "Una gota.",
+    "Dos gotas. Bosteza.",
+    "Ya mira la puerta.",
+    ""
+   ],
+   "vida": {
+    "みず": "Era un vaso que alguien sirvió y olvidó en una ventana. Aprendió a dormir de pie y a despertarse cuando alguien traga saliva.",
+    "でんしゃ": "Un día pasó de largo su última estación. Le gustó tanto que todavía no vuelve. El último vagón va siempre vacío. Casi siempre."
+   },
+   "ex": [
+    {
+     "v": "いく",
+     "s": "みず",
+     "p": "でんしゃ",
+     "d": "うみ",
+     "he": 1,
+     "es": "El agua va hacia el mar en tren"
+    },
+    {
+     "v": "おちる",
+     "s": "みず",
+     "d": "いえ",
+     "es": "El agua se cae sobre la casa"
+    },
+    {
+     "v": "はしる",
+     "s": "ねこ",
+     "a": "はやく",
+     "es": "El gato corre rápido"
+    },
+    {
+     "v": "かえる",
+     "s": "みず",
+     "con": "は",
+     "d": "いえ",
+     "f": 4,
+     "es": "El agua quiere volver a casa"
+    },
+    {
+     "v": "のむ",
+     "s": "木",
+     "con": "は",
+     "o": "みず",
+     "f": 1,
+     "es": "El árbol no bebe agua"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Justo me iba",
+     "sobres": {
+      "2": [
+       "しずか",
+       "つめたい"
+      ],
+      "4": [
+       "ゆっくり"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "みず",
+       "es": "Hay agua, y es alguien",
+       "dice": [
+        "Mizu",
+        "«Hay agua». Así me presentan siempre. Y después alguien dice: «qué sed»."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "みず",
+       "d": "いえ",
+       "es": "El agua viene a casa",
+       "dice": [
+        "La casa",
+        "Pasa, siéntate. …¿Por qué cuentas los vasos?"
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "みず",
+       "con": "は",
+       "es": "El agua está tranquila",
+       "dice": [
+        "Hi",
+        "¡¿POR QUÉ NO DICE NADA?! ¡¿QUÉ SABE?!"
+       ]
+      },
+      {
+       "v": "つめたい",
+       "s": "みず",
+       "con": "は",
+       "es": "El agua está fría",
+       "dice": [
+        "Neko",
+        "Metí una pata. Me la miró. No dijo nada. Yo tampoco."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "みず",
+       "con": "は",
+       "a": "ゆっくり",
+       "es": "El agua se va despacio",
+       "dice": [
+        "Mizu",
+        "No me estoy yendo. Me estoy escurriendo. Es distinto."
+       ]
+      }
+     ],
+     "pr": [
+      "きょう の あさ 、いえ に みず が くる|Esta mañana viene el agua a la casa",
+      "みず は つめたくて 、しずか だ|El agua es fría y tranquila",
+      "火 は ごはん を つくる|El fuego prepara comida",
+      "でも 、みず は なにも たべない|Pero el agua no come nada",
+      "火 が いう 。「たべない？」|El fuego dice: «¿No comes?»",
+      "みず は なにも いわない|El agua no dice nada",
+      "みず は ゆっくり いえ を でる|El agua sale despacio de la casa",
+      "どこ に いく のかな|¿Adónde irá?"
+     ]
+    },
+    {
+     "t": "Un boleto de ida",
+     "sobres": {
+      "0": [
+       "でんしゃ",
+       "えき"
+      ],
+      "1": [
+       "のる",
+       "おりる"
+      ]
+     },
+     "b": [
+      {
+       "v": "くる",
+       "s": "でんしゃ",
+       "d": "えき",
+       "es": "El tren viene a la estación",
+       "dice": [
+        "El tren",
+        "Suban. El último vagón va vacío. Siempre. No miren el último vagón."
+       ]
+      },
+      {
+       "v": "のる",
+       "s": "みず",
+       "d": "でんしゃ",
+       "es": "El agua se sube al tren",
+       "dice": [
+        "Mizu",
+        "¿A dónde va? Me da igual. Con que me aleje."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "みず",
+       "p": "でんしゃ",
+       "ini": [
+        "El «で» que ya conoces tiene otro trabajo: también dice en qué viajas. En tren: でんしゃで."
+       ],
+       "es": "El agua va en tren",
+       "dice": [
+        "El tren",
+        "Ocupó un asiento. Y el de al lado. Y el piso. Miraba para atrás."
+       ]
+      },
+      {
+       "k": "baja",
+       "ini": [
+        "Un pegamento parecido a «に»: «へ». Dice hacia dónde: hacia el bosque, もりへ.",
+        "Se escribe «he», pero se dice «e»."
+       ],
+       "op": [
+        {
+         "v": "いく",
+         "s": "みず",
+         "d": "もり",
+         "he": 1,
+         "es": "El agua va hacia el bosque",
+         "dice": [
+          "Mori",
+          "¿Te quedas? Tenemos sed. Los tres. …Digo: hola."
+         ]
+        },
+        {
+         "v": "いく",
+         "s": "みず",
+         "d": "にわ",
+         "he": 1,
+         "es": "El agua va hacia el jardín",
+         "dice": [
+          "El jardín",
+          "¡Una visita! Hace días que no llueve. Qué bien te ves. Qué… fresca."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "おりる",
+       "s": "みず",
+       "o": "でんしゃ",
+       "es": "El agua se baja del tren",
+       "dice": [
+        "El tren",
+        "Subió pesada y bajó pesada. Las dos últimas veces no fue así. Yo no pregunto."
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "木",
+       "o": "みず",
+       "es": "El árbol bebe agua",
+       "dice": [
+        "Ki",
+        "Solo un sorbo. Bueno, dos. …No me mires así. Estaba ahí."
+       ]
+      }
+     ],
+     "pr": [
+      "ときどき 、えき に でんしゃ が くる|A veces viene un tren a la estación",
+      "みず は でんしゃ に のる|El agua se sube al tren",
+      "みず は でんしゃ が すき だ|Al agua le gusta el tren",
+      {
+       "k": "baja",
+       "o": [
+        "みず は でんしゃ で もり へ いく|El agua va en tren hacia el bosque",
+        "みず は でんしゃ で にわ へ いく|El agua va en tren hacia el jardín"
+       ]
+      },
+      "みず は でんしゃ を おりる|El agua se baja del tren",
+      "そこ に 木 が いる|Ahí está el árbol",
+      "木 は つめたい みず を のむ|El árbol bebe agua fría",
+      "木 が いう 。「おいしい 。あした も くる？」|El árbol dice: «Qué rica. ¿Mañana también vienes?»",
+      "みず は ちいさく なる|El agua se vuelve pequeña",
+      "どこ に いく のかな|¿Adónde irá?"
+     ]
+    },
+    {
+     "t": "Arriba no llegan",
+     "sobres": {
+      "1": [
+       "のぼる",
+       "おちる",
+       "ゆれる"
+      ],
+      "4": [
+       "はな",
+       "あう"
+      ]
+     },
+     "b": [
+      {
+       "v": "ちいさい",
+       "s": "みず",
+       "con": "は",
+       "es": "El agua es pequeña",
+       "dice": [
+        "Mizu",
+        "Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto."
+       ]
+      },
+      {
+       "v": "のぼる",
+       "s": "みず",
+       "d": "木",
+       "es": "El agua se sube al árbol",
+       "dice": [
+        "Ki",
+        "¿Qué haces ahí arriba? Baja. …No te voy a hacer nada. Baja."
+       ]
+      },
+      {
+       "v": "ゆれる",
+       "s": "木",
+       "es": "El árbol se sacude",
+       "dice": [
+        "Ki",
+        "Yo no fui. Fue el viento. Yo solo lo aproveché."
+       ]
+      },
+      {
+       "v": "おちる",
+       "s": "みず",
+       "es": "El agua se cae",
+       "dice": [
+        "Mizu",
+        "Caerse es irse, pero hacia abajo. Y abajo siempre hay alguien."
+       ]
+      },
+      {
+       "v": "あう",
+       "s": "みず",
+       "d": "はな",
+       "es": "El agua se encuentra con una flor",
+       "dice": [
+        "La flor",
+        "Hola. Acércate más. No muerdo. …No tengo con qué."
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "はな",
+       "con": "は",
+       "o": "みず",
+       "es": "La flor bebe agua",
+       "dice": [
+        "La flor",
+        "Con permiso. …Gracias. ¿Mañana vuelves?"
+       ]
+      }
+     ],
+     "pr": [
+      "みず は 木 の うえ に のぼる|El agua se sube a lo alto del árbol",
+      "うえ は しずか だ 。だれも いない|Arriba está tranquilo. No hay nadie",
+      "でも 、ときどき かぜ が ふく|Pero a veces sopla el viento",
+      "木 が ゆれる|El árbol se sacude",
+      "みず は した に おちる|El agua se cae abajo",
+      "した で 、みず は はな に あう|Abajo, el agua se encuentra con una flor",
+      "はな が いう 。「すこし 、いい？」|La flor dice: «¿Puedo, un poco?»",
+      "はな も みず を のむ|La flor también bebe agua",
+      "みず は 、また ちいさく なる|El agua se vuelve pequeña otra vez",
+      "みず は なにも いわない|El agua no dice nada"
+     ]
+    },
+    {
+     "t": "Agua en el agua",
+     "sobres": {
+      "0": [
+       "げんき"
+      ],
+      "1": [
+       "かわ",
+       "はしる",
+       "はやく"
+      ]
+     },
+     "b": [
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "md": {
+        "ねこ": {
+         "a": "げんき"
+        }
+       },
+       "es": "El gato enérgico viene",
+       "dice": [
+        "Neko",
+        "Alguien dijo «agua» y salí corriendo. Todavía no sé si detrás o delante."
+       ]
+      },
+      {
+       "v": "はいる",
+       "s": "みず",
+       "d": "かわ",
+       "es": "El agua entra al río",
+       "dice": [
+        "Fude",
+        "Se escondió en el río. Agua en el agua. Es muy buena idea. O muy mala."
+       ]
+      },
+      {
+       "v": "はしる",
+       "s": "ねこ",
+       "a": "はやく",
+       "es": "El gato corre rápido",
+       "dice": [
+        "Neko",
+        "No la persigo. Voy para el mismo lado, a la misma velocidad."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "みず",
+       "con": "は",
+       "a": "はやく",
+       "es": "El agua se va rápido",
+       "dice": [
+        "Mizu",
+        "No miro atrás. Atrás siempre hay alguien con un vaso."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "みず",
+       "con": "は",
+       "f": 1,
+       "es": "El agua no está",
+       "dice": [
+        "Fude",
+        "Estaba ahí. Miré un segundo al gato, y ya no estaba."
+       ]
+      }
+     ],
+     "pr": [
+      "もり に かわ が ある|En el bosque hay un río",
+      "みず は かわ の なか に はいる|El agua se mete adentro del río",
+      "そこ に 、げんきな ねこ が くる|En eso viene el gato enérgico",
+      "みず は はやく いく|El agua se va rápido",
+      "ねこ も いっしょに はしる|El gato corre con ella",
+      "ねこ が いう 。「まって」|El gato dice: «Espera»",
+      "かわ に さかな が たくさん いる|En el río hay muchos peces",
+      "でも 、みず は 、もう いない|Pero el agua ya no está",
+      "ねこ が いう 。「どこ？」|El gato dice: «¿Dónde está?»"
+     ]
+    },
+    {
+     "t": "Ninguna es ella",
+     "sobres": {
+      "0": [
+       "うみ",
+       "とおい",
+       "かえる"
+      ]
+     },
+     "b": [
+      {
+       "v": "とおい",
+       "s": "うみ",
+       "con": "は",
+       "es": "El mar está lejos",
+       "dice": [
+        "Fude",
+        "El río tarda tres días en llegar. Se queja todo el camino."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "みず",
+       "con": "は",
+       "d": "うみ",
+       "he": 1,
+       "es": "El agua va hacia el mar",
+       "dice": [
+        "Mizu",
+        "Llegué. Era todo agua. Levanté la mano, y nadie supo cuál era yo. Yo tampoco."
+       ]
+      },
+      {
+       "v": "かえる",
+       "s": "みず",
+       "d": "いえ",
+       "p": "でんしゃ",
+       "es": "El agua vuelve a casa en tren",
+       "dice": [
+        "La casa",
+        "Volviste. …Estás más flaca. ¿Quién te hizo eso?"
+       ]
+      },
+      {
+       "v": "あつい",
+       "s": "火",
+       "con": "は",
+       "es": "El fuego está caliente",
+       "dice": [
+        "Hi",
+        "¡NO LA TOQUÉ! ¡SOLO LE DIJE BUENAS TARDES! …De cerca."
+       ]
+      },
+      {
+       "v": "のぼる",
+       "s": "みず",
+       "es": "El agua sube",
+       "dice": [
+        "Fude",
+        "Se hizo vapor. Míralo. Ni para irse usa la puerta."
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "いえ",
+       "con": "は",
+       "es": "La casa está tranquila",
+       "dice": [
+        "La casa",
+        "Demasiado. …¿Mizu?"
+       ]
+      }
+     ],
+     "pr": [
+      "うみ は とおい|El mar está lejos",
+      "でも 、みず は うみ へ いく|Pero el agua va hacia el mar",
+      "うみ で 、みず は たくさん の みず に あう|En el mar, el agua se encuentra con mucha agua",
+      "みず は どこ に いる のかな|¿Dónde estará el agua?",
+      "みず は うみ が すき じゃない|Al agua no le gusta el mar",
+      "だから 、でんしゃ で いえ に かえる|Por eso vuelve a la casa en tren",
+      "でも 、いえ の 火 は とても あつい|Pero el fuego de la casa está muy caliente",
+      "みず は そら に のぼる|El agua sube al cielo",
+      "火 が いう 。「まって」|El fuego dice: «Espera»",
+      "みず は 、もう いえ に いない|El agua ya no está en la casa"
+     ]
+    },
+    {
+     "t": "Una voz abajo",
+     "sobres": {
+      "0": [
+       "くも"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "くも",
+       "es": "Hay una nube",
+       "dice": [
+        "Fude",
+        "Hay una nube. Tiene cara de estar escondiéndose."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "みず",
+       "con": "は",
+       "f": 4,
+       "ini": [
+        "Hasta ahora contaste lo que pasa. Hoy vas a contar lo que alguien quiere. Eso termina en たい.",
+        "Pon la acción, toca su terminación y busca la fila Deseo. Si no quiere: たくない.",
+        "En el muro, quien desea va con «は»."
+       ],
+       "es": "El agua quiere dormir",
+       "dice": [
+        "Mizu",
+        "Aquí no hay nadie. Nadie. Por fin puedo cerrar los ojos. …¿Oyeron eso?"
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "だれか",
+       "o": "みず",
+       "es": "Alguien bebe agua",
+       "dice": [
+        "Fude",
+        "Se oye beber, abajo. No es uno. Son muchos."
+       ]
+      },
+      {
+       "v": "かえる",
+       "s": "みず",
+       "con": "は",
+       "d": "いえ",
+       "f": 4,
+       "ini": [
+        "Al hablar, lo que deseas suele llevar «が»: みずが のみたい, quiero beber agua.",
+        "Con «を» también se dice."
+       ],
+       "es": "El agua quiere volver a casa",
+       "dice": [
+        "Mizu",
+        "No lo digas tan fuerte. Tengo fama de irme."
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "es": "Llueve",
+       "dice": [
+        "Ame, la lluvia",
+        "¿Bajas? Yo te llevo. Pero no elijo dónde caemos. Nunca elegí."
+       ]
+      },
+      {
+       "k": "cae",
+       "op": [
+        {
+         "v": "おちる",
+         "s": "みず",
+         "d": "いえ",
+         "es": "El agua se cae sobre la casa",
+         "dice": [
+          "La casa",
+          "Entró por la gotera. Corre. Métete aquí. No hagas ruido."
+         ]
+        },
+        {
+         "v": "おちる",
+         "s": "みず",
+         "d": "にわ",
+         "es": "El agua se cae sobre el jardín",
+         "dice": [
+          "El jardín",
+          "¡Volviste! …Shhh. No, no lo digo yo. Lo dicen las raíces."
+         ]
+        }
+       ]
+      }
+     ],
+     "pr": [
+      "そら で 、みず は くも に なる|En el cielo, el agua se vuelve nube",
+      "くも は かぜ と いっしょに ゆっくり いく|La nube va despacio junto con el viento",
+      "うえ に は だれも いない|Arriba no hay nadie",
+      "みず は ねたい|El agua quiere dormir",
+      "でも 、した で だれか が いう|Pero abajo alguien dice",
+      "「みず が のみたい」|«Quiero beber agua»",
+      "みず は 、した に いきたくない|El agua no quiere ir abajo",
+      "でも 、いえ に かえりたい|Pero quiere volver a la casa",
+      "かぜ が ふいて 、くも が ゆれる 。あめ が ふる|Sopla el viento y la nube se sacude. Llueve",
+      {
+       "k": "cae",
+       "o": [
+        "そして 、みず は いえ に おちる|Y el agua se cae sobre la casa",
+        "そして 、みず は にわ に おちる|Y el agua se cae sobre el jardín"
+       ]
+      }
+     ]
+    },
+    {
+     "t": "La cuenta de la casa",
+     "sobres": {},
+     "b": [
+      {
+       "v": "いく",
+       "s": "みず",
+       "con": "は",
+       "p": "でんしゃ",
+       "f": 2,
+       "es": "El agua se fue en tren",
+       "dice": [
+        "La casa",
+        "Siete veces se fue. Y las siete, más chica que cuando llegó."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "みず",
+       "con": "は",
+       "f": 2,
+       "es": "El agua vino",
+       "dice": [
+        "La casa",
+        "Ocho veces vino. ¿Quieren saber por qué se va? Mírense la boca."
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "木",
+       "con": "は",
+       "o": "みず",
+       "f": 1,
+       "es": "El árbol no bebe agua",
+       "dice": [
+        "Ki",
+        "¿Era eso? ¿Era por mí? …Ya no tengo sed. Mentira. Pero me aguanto."
+       ]
+      },
+      {
+       "v": "あう",
+       "s": "みず",
+       "con": "は",
+       "d": "火",
+       "f": 4,
+       "es": "El agua quiere encontrarse con el fuego",
+       "dice": [
+        "Hi",
+        "¡¿CONMIGO?! ¡¿PARA QUÉ?! …Pónganle una silla. Lejos. Pero que me vea."
+       ]
+      },
+      {
+       "v": "のる",
+       "s": "みず",
+       "con": "は",
+       "d": "でんしゃ",
+       "f": 5,
+       "es": "El agua no quiere subirse al tren",
+       "dice": [
+        "El tren",
+        "La esperé tres minutos. Para un tren, eso es una vida."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "みず",
+       "con": "は",
+       "d": "いえ",
+       "f": 4,
+       "es": "El agua quiere estar en casa",
+       "dice": [
+        "Mizu",
+        "Dije «estar». No «servir». …Gracias por entender la diferencia."
+       ]
+      }
+     ],
+     "pr": [
+      "きのう 、みず は いえ に かえった|Ayer el agua volvió a la casa",
+      "とても ちいさかった|Era muy pequeña",
+      "木 も はな も みず を たくさん のんだ|Tanto el árbol como la flor bebieron mucha agua",
+      "だから 、みず は いつも いえ を でた|Por eso el agua siempre se iba de la casa",
+      "みず が いう 。「ここ に いたい」|El agua dice: «Quiero estar aquí»",
+      "木 が いう 。「もう のまない」|El árbol dice: «Ya no bebo más»",
+      "はな も いう 。「あした も のまない」|La flor también dice: «Mañana tampoco bebo»",
+      "あさ 、えき に でんしゃ が くる|A la mañana viene el tren a la estación",
+      "でも 、みず は 、もう のりたくない|Pero el agua ya no quiere subirse",
+      "みんな と いっしょに いたい|Quiere estar junto con todos"
+     ]
+    },
+    {
+     "t": "El vaso de la ventana",
+     "sobres": {
+      "1": [
+       "コップ"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "みず",
+       "con": "は",
+       "d": "いえ",
+       "es": "El agua está en casa",
+       "dice": [
+        "La casa",
+        "Te guardé una cosa. Está en la ventana. No es para lo que tú crees."
+       ]
+      },
+      {
+       "v": "はいる",
+       "s": "みず",
+       "d": "コップ",
+       "poss": {
+        "コップ": "いえ"
+       },
+       "es": "El agua entra al vaso de la casa",
+       "dice": [
+        "La casa",
+        "Es una cama. Siempre fue una cama. Los demás lo usaban mal."
+       ]
+      },
+      {
+       "v": "げんき",
+       "s": "みず",
+       "con": "は",
+       "es": "El agua está enérgica",
+       "dice": [
+        "Mizu",
+        "Dormí toda la noche. Conté mis gotas. Estaban todas. No sabía que se podía."
+       ]
+      },
+      {
+       "v": "ちいさい",
+       "s": "みず",
+       "con": "は",
+       "f": 1,
+       "es": "El agua no es pequeña",
+       "dice": [
+        "Ki",
+        "Hoy no bebí. Quiero que alguien lo anote."
+       ]
+      },
+      {
+       "k": "fin",
+       "op": [
+        {
+         "v": "いく",
+         "s": "みず",
+         "a": "ゆっくり",
+         "es": "El agua se va despacio",
+         "dice": [
+          "La casa",
+          "Anda. La ventana queda abierta. Y tu cama, hecha."
+         ]
+        },
+        {
+         "v": "ねる",
+         "s": "みず",
+         "p": "いえ",
+         "es": "El agua duerme en casa",
+         "dice": [
+          "La casa",
+          "Shhh. Se durmió. Que nadie tenga sed."
+         ]
+        }
+       ]
+      }
+     ],
+     "pr": [
+      "まど の そば に 、ふるい コップ が ある|Al lado de la ventana hay un vaso viejo",
+      "みず は コップ の なか に はいる|El agua se mete adentro del vaso",
+      "なか は とても しずか だ|Adentro está muy tranquilo",
+      "みず は コップ が すき だ|Al agua le gusta el vaso",
+      "ときどき かぜ が ふいて 、はな が ゆれる|A veces sopla el viento y la flor se sacude",
+      "でも 、だれも みず を のまない|Pero nadie bebe el agua",
+      "みず は げんき だ 。もう ちいさくない|El agua está enérgica. Ya no es pequeña",
+      {
+       "k": "fin",
+       "o": [
+        "みず は かわ へ いく 。そして 、また コップ に かえる|El agua va hacia el río. Y vuelve otra vez al vaso",
+        "みず は コップ で ねる|El agua duerme en el vaso"
+       ]
+      },
+      "あさ 、みず は すこし ちいさく なった|A la mañana, el agua se volvió un poco más pequeña",
+      "だれ が のんだ のかな|¿Quién la habrá bebido?"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "いたい": {
+   "kj": "いたい",
+   "es": "quiere estar"
+  },
+  "ねたい": {
+   "kj": "寝たい",
+   "es": "quiere dormir"
+  },
+  "いきたくない": {
+   "kj": "行きたくない",
+   "es": "no quiere ir"
+  },
+  "のまない": {
+   "kj": "飲まない",
+   "es": "no bebe"
+  },
+  "のんだ": {
+   "kj": "飲んだ",
+   "es": "bebió"
+  },
+  "のみたい": {
+   "kj": "飲みたい",
+   "es": "quiere beber"
+  },
+  "いわない": {
+   "kj": "言わない",
+   "es": "no dice"
+  },
+  "なった": {
+   "kj": "なった",
+   "es": "se volvió"
+  },
+  "のりたくない": {
+   "kj": "乗りたくない",
+   "es": "no quiere subirse"
+  },
+  "ふいて": {
+   "kj": "吹いて",
+   "es": "sopla y…"
+  },
+  "かえった": {
+   "kj": "帰った",
+   "es": "volvió"
+  },
+  "かえりたい": {
+   "kj": "帰りたい",
+   "es": "quiere volver"
+  },
+  "ちいさくない": {
+   "kj": "小さくない",
+   "es": "no pequeño"
+  },
+  "ちいさかった": {
+   "kj": "小さかった",
+   "es": "era pequeño"
+  },
+  "つめたくて": {
+   "kj": "冷たくて",
+   "es": "frío y…"
+  },
+  "げんきな": {
+   "kj": "元気な",
+   "es": "enérgico"
+  },
+  "いい": {
+   "kj": "いい",
+   "es": "bueno; está bien"
+  },
+  "のかな": {
+   "kj": "のかな",
+   "es": "¿…será?"
+  }
+ },
+ "amplia": [
+  {
+   "w": "いる",
+   "objetos": [
+    "いえ"
+   ],
+   "sujetos": [
+    "みず"
+   ]
+  },
+  {
+   "w": "くる",
+   "objetos": [
+    "いえ",
+    "えき"
+   ],
+   "sujetos": [
+    "みず",
+    "でんしゃ"
+   ]
+  },
+  {
+   "w": "いく",
+   "objetos": [
+    "うみ"
+   ],
+   "sujetos": [
+    "みず"
+   ]
+  },
+  {
+   "w": "ちいさい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "みず"
+   ]
+  },
+  {
+   "w": "のむ",
+   "objetos": [],
+   "sujetos": [
+    "はな",
+    "だれか"
+   ]
+  },
+  {
+   "w": "はいる",
+   "objetos": [
+    "かわ",
+    "コップ"
+   ],
+   "sujetos": []
+  },
+  {
+   "w": "ある",
+   "objetos": [],
+   "sujetos": [
+    "くも"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "みず"
+   ]
+  }
+ ]
+}

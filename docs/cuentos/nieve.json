@@ -1,0 +1,1641 @@
+{
+ "palabras": {
+  "nieve": [
+   {
+    "w": "ゆき",
+    "kj": "雪",
+    "c": "n",
+    "es": "nieve",
+    "g": "f",
+    "ind": "nieve",
+    "tipo": "ser",
+    "sitio": [
+     "やま",
+     "いえ",
+     "にわ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "しろい",
+    "kj": "白い",
+    "c": "a",
+    "na": 0,
+    "es_m": "blanco",
+    "es_f": "blanca",
+    "ser": "es",
+    "de": [
+     "ゆき",
+     "くも",
+     "つき",
+     "はな"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "さむい",
+    "kj": "寒い",
+    "c": "a",
+    "na": 0,
+    "es_m": "frío",
+    "es_f": "fría",
+    "ser": "está",
+    "de": [
+     "ゆき",
+     "ねこ",
+     "木",
+     "やま",
+     "いえ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ふゆ",
+    "kj": "冬",
+    "c": "l",
+    "es": "invierno",
+    "parte": 1
+   },
+   {
+    "w": "よる",
+    "kj": "夜",
+    "c": "l",
+    "es": "de noche",
+    "parte": 1
+   },
+   {
+    "w": "ちかく",
+    "kj": "近く",
+    "c": "l",
+    "es": "cerca",
+    "parte": 1
+   },
+   {
+    "w": "とける",
+    "kj": "",
+    "c": "v",
+    "grupo": 2,
+    "es": "derretirse",
+    "pres": "se derrite",
+    "pas": "se derritió",
+    "ger": "derritiéndose",
+    "rige": "が",
+    "sujetos": [
+     "ゆき",
+     "みず"
+    ],
+    "objetos": [],
+    "efecto": "otro: se achica y gotea",
+    "parte": 2
+   },
+   {
+    "w": "れいぞうこ",
+    "kj": "冷蔵庫",
+    "c": "n",
+    "es": "refrigerador",
+    "g": "m",
+    "ind": "un refrigerador",
+    "tipo": "lugar",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "あたたかい",
+    "kj": "暖かい",
+    "c": "a",
+    "na": 0,
+    "es_m": "cálido",
+    "es_f": "cálida",
+    "ser": "está",
+    "de": [
+     "いえ",
+     "だいどころ",
+     "にわ",
+     "もり"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "それから",
+    "kj": "",
+    "c": "l",
+    "es": "después",
+    "parte": 2
+   },
+   {
+    "w": "とおく",
+    "kj": "遠く",
+    "c": "l",
+    "es": "lejos",
+    "parte": 2
+   },
+   {
+    "w": "やま",
+    "kj": "山",
+    "c": "n",
+    "es": "montaña",
+    "g": "f",
+    "ind": "una montaña",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 3
+   },
+   {
+    "w": "たかい",
+    "kj": "高い",
+    "c": "a",
+    "na": 0,
+    "es_m": "alto",
+    "es_f": "alta",
+    "ser": "es",
+    "de": [
+     "やま",
+     "木"
+    ],
+    "parte": 3,
+    "nm": "alto; caro (de precio)"
+   },
+   {
+    "w": "みる",
+    "kj": "見る",
+    "c": "v",
+    "grupo": 2,
+    "es": "mirar",
+    "pres": "mira",
+    "pas": "miró",
+    "ger": "mirando",
+    "rige": "を",
+    "sujetos": [
+     "ゆき",
+     "やま",
+     "つき",
+     "ひ",
+     "火",
+     "ねこ",
+     "木"
+    ],
+    "objetos": [
+     "つき",
+     "ゆき",
+     "ひ",
+     "やま",
+     "あかり",
+     "はな",
+     "うみ",
+     "くも"
+    ],
+    "efecto": "otro: mira",
+    "parte": 3
+   },
+   {
+    "w": "いちばん",
+    "kj": "一番",
+    "c": "l",
+    "es": "lo más",
+    "parte": 3
+   },
+   {
+    "w": "はじめて",
+    "kj": "初めて",
+    "c": "l",
+    "es": "por primera vez",
+    "parte": 3
+   },
+   {
+    "w": "つき",
+    "kj": "月",
+    "c": "n",
+    "es": "luna",
+    "g": "f",
+    "ind": "una luna",
+    "tipo": "ser",
+    "sitio": [
+     "やま"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "きれい",
+    "kj": "",
+    "c": "a",
+    "na": 1,
+    "es_m": "bonito",
+    "es_f": "bonita",
+    "ser": "es",
+    "de": [
+     "つき",
+     "ゆき",
+     "はな",
+     "あかり",
+     "うみ",
+     "やま"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "はなす",
+    "kj": "話す",
+    "c": "v",
+    "grupo": 1,
+    "es": "hablar",
+    "pres": "habla",
+    "pas": "habló",
+    "ger": "hablando",
+    "rige": "と",
+    "sujetos": [
+     "ゆき",
+     "つき",
+     "ひ",
+     "みず",
+     "火",
+     "ねこ",
+     "木"
+    ],
+    "objetos": [
+     "つき",
+     "ゆき",
+     "ひ",
+     "みず",
+     "火",
+     "ねこ",
+     "木"
+    ],
+    "efecto": "habla",
+    "parte": 4
+   },
+   {
+    "w": "きく",
+    "kj": "聞く",
+    "c": "v",
+    "grupo": 1,
+    "es": "preguntar",
+    "pres": "pregunta",
+    "pas": "preguntó",
+    "ger": "preguntando",
+    "rige": "に",
+    "sujetos": [
+     "ゆき",
+     "ねこ",
+     "火",
+     "木"
+    ],
+    "objetos": [
+     "つき",
+     "みず",
+     "やま",
+     "ねこ",
+     "木"
+    ],
+    "efecto": "oye",
+    "parte": 4
+   },
+   {
+    "w": "ひかり",
+    "kj": "光",
+    "c": "l",
+    "es": "luz que brilla",
+    "parte": 4
+   },
+   {
+    "w": "ひ",
+    "kj": "日",
+    "c": "n",
+    "es": "sol",
+    "g": "m",
+    "ind": "un sol",
+    "tipo": "ser",
+    "sitio": [
+     "やま"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "てがみ",
+    "kj": "手紙",
+    "c": "n",
+    "es": "carta",
+    "g": "f",
+    "ind": "una carta",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "やま",
+     "まど"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "かく",
+    "kj": "書く",
+    "c": "v",
+    "grupo": 1,
+    "es": "escribir",
+    "pres": "escribe",
+    "pas": "escribió",
+    "ger": "escribiendo",
+    "rige": "を",
+    "sujetos": [
+     "ゆき",
+     "ひ",
+     "つき",
+     "ねこ"
+    ],
+    "objetos": [
+     "てがみ"
+    ],
+    "efecto": "escribe",
+    "parte": 5
+   },
+   {
+    "w": "おひさま",
+    "kj": "お日さま",
+    "c": "l",
+    "es": "el sol, con cariño",
+    "parte": 5
+   },
+   {
+    "w": "かぞく",
+    "kj": "家族",
+    "c": "l",
+    "es": "familia",
+    "parte": 5
+   },
+   {
+    "w": "はる",
+    "kj": "春",
+    "c": "l",
+    "es": "primavera",
+    "parte": 5
+   },
+   {
+    "w": "おきる",
+    "kj": "起きる",
+    "c": "v",
+    "grupo": 2,
+    "es": "despertarse",
+    "pres": "se despierta",
+    "pas": "se despertó",
+    "ger": "despertándose",
+    "rige": "",
+    "sujetos": [
+     "ねこ",
+     "火",
+     "ひ",
+     "ゆき",
+     "木"
+    ],
+    "objetos": [],
+    "efecto": "otro: abre los ojos",
+    "parte": 6
+   },
+   {
+    "w": "よむ",
+    "kj": "読む",
+    "c": "v",
+    "grupo": 1,
+    "es": "leer",
+    "pres": "lee",
+    "pas": "leyó",
+    "ger": "leyendo",
+    "rige": "を",
+    "sujetos": [
+     "ひ",
+     "ゆき",
+     "つき",
+     "ねこ",
+     "火"
+    ],
+    "objetos": [
+     "てがみ"
+    ],
+    "efecto": "lee",
+    "parte": 6
+   },
+   {
+    "w": "かす",
+    "kj": "貸す",
+    "c": "v",
+    "grupo": 1,
+    "es": "prestar",
+    "pres": "presta",
+    "pas": "prestó",
+    "ger": "prestando",
+    "rige": "を",
+    "sujetos": [
+     "あめ",
+     "ひ",
+     "ゆき",
+     "ねこ"
+    ],
+    "objetos": [
+     "くも",
+     "コップ"
+    ],
+    "efecto": "da",
+    "parte": 7
+   },
+   {
+    "w": "まだ",
+    "kj": "",
+    "c": "l",
+    "es": "todavía",
+    "parte": 7
+   },
+   {
+    "w": "あかり",
+    "kj": "明かり",
+    "c": "n",
+    "es": "luz",
+    "g": "f",
+    "ind": "una luz",
+    "tipo": "cosa",
+    "sitio": [
+     "やま",
+     "いえ"
+    ],
+    "parte": 8
+   }
+  ]
+ },
+ "cuentos": {
+  "nieve": {
+   "t": "Alguien con frío",
+   "k": "ゆき",
+   "llega": [
+    "¿Oyes? Alguien golpea la puerta. Muy bajito, como pidiendo perdón por golpear. Hace una hora que golpea.",
+    "Se le está borrando el nombre. Escribe 雪. Son once trazos: tiene mucha ropa puesta. No le des la mano."
+   ],
+   "trazos": [
+    "Un copo. No hay nubes.",
+    "Refrescó. ¿Tú abriste la ventana?",
+    "Se está poniendo la bufanda. Se queda.",
+    ""
+   ],
+   "vida": {
+    "ゆき": "Llega de noche, sin huellas, y pide permiso para todo. Dice que es la primera vez que viene. Lo dice todos los inviernos.",
+    "つき": "Era un espejo de tocador. Una noche lo dejaron en la ventana, y desde entonces le devuelve la luz a quien no puede dormir. No dice de quién es la luz.",
+    "ひ": "Quiso saludar a todo el mundo de cerca. Se quedó a ciento cincuenta millones de kilómetros, por buena educación.",
+    "やま": "Un grano de arena que decidió no moverse hasta que le pidieran permiso. Lleva la cuenta de todos los que subieron. Y de los que bajaron."
+   },
+   "ex": [
+    {
+     "v": "さむい",
+     "s": "ゆき",
+     "con": "は",
+     "f": 6,
+     "es": "La nieve tiene frío, con cortesía"
+    },
+    {
+     "v": "かく",
+     "s": "ゆき",
+     "o": "てがみ",
+     "f": 6,
+     "es": "La nieve escribe una carta, con cortesía"
+    },
+    {
+     "v": "はなす",
+     "s": "ゆき",
+     "q": "つき",
+     "f": 6,
+     "es": "La nieve habla con la luna, con cortesía"
+    },
+    {
+     "v": "のぼる",
+     "s": "ゆき",
+     "con": "も",
+     "d": "やま",
+     "f": 6,
+     "es": "La nieve también sube a la montaña, con cortesía"
+    },
+    {
+     "v": "とける",
+     "s": "ゆき",
+     "con": "は",
+     "f": 7,
+     "es": "La nieve no se derrite, con cortesía"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Una visita educada",
+     "sobres": {
+      "2": [
+       "しろい",
+       "さむい"
+      ]
+     },
+     "b": [
+      {
+       "v": "ふる",
+       "s": "ゆき",
+       "es": "Nieva",
+       "dice": [
+        "Ame, la lluvia",
+        "A mí no me miren. Yo estoy aquí sentada. Eso no lo mandé yo."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ゆき",
+       "f": 6,
+       "ini": [
+        "¿Oyes cómo habla? Yuki es muy educada. Pide permiso hasta para caer.",
+        "Para hablar así, cambia el final: acciones en ます, cualidades en です. El no: ません. Lo que ya pasó: ました.",
+        "No cambia lo que pasa, sino cómo tratas a quien te escucha. Desde aquí, todo el cuento va así."
+       ],
+       "es": "Hay nieve, y es alguien, con cortesía",
+       "dice": [
+        "Yuki",
+        "Buenas noches. Perdón por la hora. ¿Podría pasar? Hace mucho que golpeo."
+       ]
+      },
+      {
+       "v": "しろい",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "es": "La nieve es blanca, con cortesía",
+       "dice": [
+        "Yuki",
+        "Es lo único que tenía limpio."
+       ]
+      },
+      {
+       "v": "さむい",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "ini": [
+        "«さむい» es el frío que alguien siente, o el del tiempo.",
+        "No es «つめたい», como el agua: ese es el frío de lo que tocas."
+       ],
+       "es": "La nieve tiene frío, con cortesía",
+       "dice": [
+        "Yuki",
+        "Un poquito. Desde que nací. No se preocupen. No cierren con llave, por favor."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "火",
+       "f": 6,
+       "es": "El fuego viene, con cortesía",
+       "dice": [
+        "Hi",
+        "¡YO LO ARREGLO! ¡UN ABRAZO Y YA ESTÁ! ¡¿QUIÉN ES?!"
+       ]
+      }
+     ],
+     "pr": [
+      "ふゆ の よる です|Es una noche de invierno",
+      "いえ の ちかく に 、だれか います|Cerca de la casa hay alguien",
+      "しろくて 、とても しずかです|Es blanco y muy tranquilo",
+      "だれか が いいます 。「さむいです」|Alguien dice: «Tengo frío»",
+      "いえ は まど を あけます|La casa abre la ventana",
+      "ゆき です|Es la nieve",
+      "ゆき は いつも さむいです|La nieve siempre tiene frío",
+      "でも 、いえ に はいりません|Pero no entra a la casa",
+      "そこ に 、火 が きます|En eso viene el fuego"
+     ]
+    },
+    {
+     "t": "La puerta del refrigerador",
+     "sobres": {
+      "0": [
+       "とける"
+      ],
+      "2": [
+       "れいぞうこ",
+       "あたたかい"
+      ]
+     },
+     "b": [
+      {
+       "v": "とける",
+       "s": "ゆき",
+       "f": 6,
+       "es": "La nieve se derrite, con cortesía",
+       "dice": [
+        "Yuki",
+        "No es nada. Era solo un hombro. Tengo otro."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "火",
+       "f": 6,
+       "es": "El fuego se va, con cortesía",
+       "dice": [
+        "Hi",
+        "¡YO SOLO QUERÍA…! …Perdón. Voy a estar ahí. Lejos. Cuidándote de mí."
+       ]
+      },
+      {
+       "v": "あたたかい",
+       "s": "いえ",
+       "f": 6,
+       "con": "は",
+       "es": "La casa está cálida, con cortesía",
+       "dice": [
+        "La casa",
+        "Gracias. …Ah. No era un elogio. Era un problema."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "p": "れいぞうこ",
+       "es": "La nieve duerme en el refrigerador, con cortesía",
+       "dice": [
+        "La casa",
+        "Cerró la puerta desde adentro. No sabía que se podía."
+       ]
+      },
+      {
+       "v": "ねる",
+       "s": "ねこ",
+       "f": 7,
+       "con": "は",
+       "es": "El gato no duerme, con cortesía",
+       "dice": [
+        "Neko",
+        "Se oye algo en el refrigerador. Repite siempre lo mismo. Muy bajito."
+       ]
+      }
+     ],
+     "pr": [
+      "火 は とても あついです|El fuego está muy caliente",
+      "ゆき は すこし とけます|La nieve se derrite un poco",
+      "だから 、火 は とおく へ いきます|Por eso el fuego se va lejos",
+      "それから 、ゆき は いえ に はいります|Después, la nieve entra a la casa",
+      "でも 、いえ は あたたかいです|Pero la casa está cálida",
+      "ゆき が いいます 。「れいぞうこ は どこ ですか」|La nieve dice: «¿Dónde está el refrigerador?»",
+      "ゆき は れいぞうこ で ねます|La nieve duerme en el refrigerador",
+      "よる 、れいぞうこ の なか で 、ゆき が いいます|De noche, adentro del refrigerador, la nieve dice",
+      "「あいたいです」|«Quiero verlo»"
+     ]
+    },
+    {
+     "t": "¿Otra vez?",
+     "sobres": {
+      "0": [
+       "やま",
+       "たかい"
+      ],
+      "4": [
+       "みる"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "やま",
+       "f": 6,
+       "es": "Hay una montaña, con cortesía",
+       "dice": [
+        "Yama, la montaña",
+        "…Sí."
+       ]
+      },
+      {
+       "v": "たかい",
+       "s": "やま",
+       "f": 6,
+       "con": "は",
+       "es": "La montaña es alta, con cortesía",
+       "dice": [
+        "Yama, la montaña",
+        "…Lo bastante. Desde aquí se ve llegar a todos."
+       ]
+      },
+      {
+       "k": "sube",
+       "op": [
+        {
+         "v": "のぼる",
+         "s": "ねこ",
+         "f": 6,
+         "d": "やま",
+         "es": "El gato sube a la montaña, con cortesía",
+         "dice": [
+          "Neko",
+          "Subo contigo. No es por ti. Es que quiero saber qué buscas."
+         ]
+        },
+        {
+         "v": "のぼる",
+         "s": "木",
+         "f": 6,
+         "d": "やま",
+         "es": "El árbol sube a la montaña, con cortesía",
+         "dice": [
+          "Ki",
+          "Subo contigo. Los árboles no subimos montañas. Que conste que tengo un poco de miedo."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "のぼる",
+       "s": "ゆき",
+       "f": 6,
+       "con": "も",
+       "d": "やま",
+       "ini": [
+        "Un pegamento nuevo: «も». Quiere decir «también».",
+        "Va detrás de quien se suma, y ocupa el lugar de «が» o de «は»."
+       ],
+       "es": "La nieve también sube a la montaña, con cortesía",
+       "dice": [
+        "Yuki",
+        "Es muy bonito. Nunca había estado aquí. …¿Por qué hay huellas mías?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "やま",
+       "f": 6,
+       "con": "は",
+       "o": "ゆき",
+       "es": "La montaña mira la nieve, con cortesía",
+       "dice": [
+        "Yama, la montaña",
+        "…Otra vez tú."
+       ]
+      }
+     ],
+     "pr": [
+      "いえ の ちかく に 、たかい やま が あります|Cerca de la casa hay una montaña alta",
+      "ふゆ の やま は しろいです|La montaña en invierno es blanca",
+      "やま が いちばん さむいです|La montaña es donde hace más frío",
+      {
+       "k": "sube",
+       "o": [
+        "ねこ が やま に のぼります|El gato sube a la montaña",
+        "木 が やま に のぼります|El árbol sube a la montaña"
+       ]
+      },
+      "それから 、ゆき も のぼります|Después sube también la nieve",
+      "ゆき が いいます 。「はじめて です」|La nieve dice: «Es la primera vez»",
+      "やま は ゆき を みます|La montaña mira la nieve",
+      "やま が いいます 。「また？」|La montaña dice: «¿Otra vez?»",
+      "ゆき は とおく の そら を みます|La nieve mira el cielo lejano"
+     ]
+    },
+    {
+     "t": "Lo que calla la luna",
+     "sobres": {
+      "0": [
+       "つき",
+       "きれい"
+      ],
+      "3": [
+       "はなす",
+       "きく"
+      ]
+     },
+     "b": [
+      {
+       "v": "のぼる",
+       "s": "つき",
+       "f": 6,
+       "es": "La luna sube, con cortesía",
+       "dice": [
+        "Tsuki, la luna",
+        "No se levanten. Paso, ilumino un rato y me voy."
+       ]
+      },
+      {
+       "v": "きれい",
+       "s": "つき",
+       "f": 6,
+       "con": "は",
+       "ini": [
+        "Cuidado: «きれい» parece de la familia de おおきい, porque termina en い. No es.",
+        "Es de la familia de しずか: para pegarse a alguien pide un «な»."
+       ],
+       "es": "La luna es bonita, con cortesía",
+       "dice": [
+        "Tsuki, la luna",
+        "Gracias. Pero la luz no es mía. …No dije nada. Olvídenlo."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "o": "つき",
+       "es": "La nieve mira la luna, con cortesía",
+       "dice": [
+        "Yuki",
+        "Disculpe la hora. Usted ve todo desde ahí. ¿No me ha visto antes?"
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "q": "つき",
+       "ini": [
+        "Un pegamento para dos: «と». Quiere decir «con». Va detrás de la compañía: つきと, con la luna."
+       ],
+       "es": "La nieve habla con la luna, con cortesía",
+       "dice": [
+        "Tsuki, la luna",
+        "Todos los inviernos, querida. Todos los inviernos me preguntas lo mismo."
+       ]
+      },
+      {
+       "v": "きく",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "d": "つき",
+       "es": "La nieve le pregunta a la luna, con cortesía",
+       "dice": [
+        "Yuki",
+        "La luz. ¿De quién es la luz?"
+       ]
+      },
+      {
+       "v": "しずか",
+       "s": "つき",
+       "f": 6,
+       "con": "は",
+       "es": "La luna está tranquila, con cortesía",
+       "dice": [
+        "Fude",
+        "No contestó. Se tapó con una nube. Las lunas hacen eso cuando no quieren mentir."
+       ]
+      }
+     ],
+     "pr": [
+      "よる 、つき が たかい やま の うえ に のぼります|De noche, la luna sube por encima de la montaña alta",
+      "つき は そら で いちばん あかるいです|La luna es la más luminosa del cielo",
+      "そして 、とても きれいです|Y es muy bonita",
+      "ゆき は はじめて つき と はなします|La nieve habla con la luna por primera vez",
+      "ゆき が ききます 。「だれ の ひかり ですか」|La nieve pregunta: «¿De quién es la luz?»",
+      "つき は なにも いいません|La luna no dice nada",
+      "それから 、とおく に いきます|Después se va lejos",
+      "よる の そら は くらいです|El cielo de noche está oscuro",
+      "ゆき は また いいます 。「あいたいです」|La nieve vuelve a decir: «Quiero verlo»"
+     ]
+    },
+    {
+     "t": "A quien no se puede ver",
+     "sobres": {
+      "0": [
+       "ひ"
+      ],
+      "2": [
+       "てがみ",
+       "かく"
+      ]
+     },
+     "b": [
+      {
+       "v": "みる",
+       "s": "ゆき",
+       "con": "は",
+       "o": "ひ",
+       "f": 4,
+       "ini": [
+        "«ひ» es el sol. Y sí: suena casi igual que el fuego.",
+        "Escritos no se confunden: el sol es 日 y el fuego es 火. De oído, se adivina por lo demás.",
+        "En los cuentos, a los niños se les dice «おひさま»."
+       ],
+       "es": "La nieve quiere ver el sol",
+       "dice": [
+        "Hi",
+        "¿ひ? ¡ESE SOY YO! ¡¿ME BUSCAS A MÍ?! …Ah. El otro. El otro es peor."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ゆき",
+       "f": 7,
+       "con": "は",
+       "o": "ひ",
+       "es": "La nieve no mira el sol, con cortesía",
+       "dice": [
+        "Yuki",
+        "Mi familia lo miró. Todos a la vez, una mañana. Yo llegué tarde."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "o": "てがみ",
+       "es": "La nieve escribe una carta, con cortesía",
+       "dice": [
+        "Yuki",
+        "«Estimado señor sol: usted no me conoce. Quizás sea mejor así.»"
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "みず",
+       "f": 6,
+       "p": "でんしゃ",
+       "es": "El agua viene en tren, con cortesía",
+       "dice": [
+        "Mizu",
+        "Llegamos. Venimos muchos. …¿No nos reconoces? Cambiamos un poco."
+       ]
+      },
+      {
+       "v": "とける",
+       "s": "みず",
+       "f": 7,
+       "con": "は",
+       "es": "El agua no se derrite, con cortesía",
+       "dice": [
+        "Mizu",
+        "No duele. Uno se estira. Después se sube, y después se baja. Ya vas a ver."
+       ]
+      },
+      {
+       "v": "きく",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "d": "みず",
+       "es": "La nieve le pregunta al agua, con cortesía",
+       "dice": [
+        "Mizu",
+        "¿Que si se vuelve? Siempre. Lo que no siempre se trae es la memoria."
+       ]
+      }
+     ],
+     "pr": [
+      "ゆき が いいます 。「おひさま に あいたいです」|La nieve dice: «Quiero encontrarme con el sol»",
+      "でも 、おひさま は とても あついです|Pero el sol está muy caliente",
+      "はる に 、ゆき の かぞく は みんな とけました|En primavera, toda la familia de la nieve se derritió",
+      "だから 、ゆき は てがみ を かきます|Por eso la nieve escribe una carta",
+      "「おひさま 、はじめまして」|«Señor sol, mucho gusto»",
+      "うみ から 、みず が きます|Desde el mar viene el agua",
+      "みず も ゆき の かぞく です|El agua también es familia de la nieve",
+      "ゆき が ききます 。「とけますか」|La nieve pregunta: «¿Me derrito?»",
+      "みず が いいます 。「はい 。でも 、また かえります」|El agua dice: «Sí. Pero después se vuelve»",
+      "あした 、ゆき は おひさま に あいます|Mañana la nieve se encuentra con el sol"
+     ]
+    },
+    {
+     "t": "La primera mañana",
+     "sobres": {
+      "1": [
+       "おきる"
+      ],
+      "5": [
+       "よむ"
+      ]
+     },
+     "b": [
+      {
+       "k": "espera",
+       "op": [
+        {
+         "v": "いる",
+         "s": "ゆき",
+         "f": 6,
+         "d": "やま",
+         "es": "La nieve está en la montaña, con cortesía",
+         "dice": [
+          "Yama, la montaña",
+          "…Aquí es donde llega primero. …Siempre eliges aquí."
+         ]
+        },
+        {
+         "v": "いる",
+         "s": "ゆき",
+         "f": 6,
+         "d": "いえ",
+         "es": "La nieve está en casa, con cortesía",
+         "dice": [
+          "La casa",
+          "Te corrí la cortina. Dos dedos. ¿Estás segura? Tres dedos ya no se puede cerrar."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "おきる",
+       "s": "ねこ",
+       "f": 6,
+       "es": "El gato se despierta, con cortesía",
+       "dice": [
+        "Neko",
+        "Hay demasiado silencio. El refrigerador está abierto."
+       ]
+      },
+      {
+       "v": "のぼる",
+       "s": "ひ",
+       "f": 6,
+       "es": "El sol sube, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "¡Buenos días a todos! ¿Hola? ¿Por qué cierran los ojos? ¿Por qué cierran siempre los ojos?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "o": "ひ",
+       "es": "La nieve mira el sol, con cortesía",
+       "dice": [
+        "Yuki",
+        "Es muy… ay. Es mucho más… ay. Valió la pena. Ay."
+       ]
+      },
+      {
+       "v": "とける",
+       "s": "ゆき",
+       "f": 6,
+       "es": "La nieve se derrite, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "¡No, no, no! ¡Perdón! Siempre me pasa. Por eso nunca tengo visitas."
+       ]
+      },
+      {
+       "v": "よむ",
+       "s": "ひ",
+       "f": 6,
+       "o": "てがみ",
+       "poss": {
+        "てがみ": "ゆき"
+       },
+       "es": "El sol lee la carta de la nieve, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "«Estimado señor sol»… Ya tengo una igual. Tengo muchas iguales. …¿Todas son tuyas?"
+       ]
+      }
+     ],
+     "pr": [
+      {
+       "k": "espera",
+       "o": [
+        "ゆき は やま に います|La nieve está en la montaña",
+        "ゆき は いえ に います|La nieve está en la casa"
+       ]
+      },
+      "ふゆ の あさ です 。みんな が おきます|Es una mañana de invierno. Todos se despiertan",
+      "おひさま が のぼります|El sol sale",
+      "ゆき は はじめて おひさま を みます|La nieve ve el sol por primera vez",
+      "ひかり は とても あたたかいです|La luz es muy cálida",
+      "ゆき が いいます 。「きれいです」|La nieve dice: «Es bonito»",
+      "そして 、とけます|Y se derrite",
+      "ゆき は 、もう いません|La nieve ya no está",
+      "そこ に てがみ が あります|Ahí hay una carta",
+      "おひさま は てがみ を よみます|El sol lee la carta"
+     ]
+    },
+    {
+     "t": "Lo que cabe en un vaso",
+     "sobres": {
+      "1": [
+       "かす"
+      ]
+     },
+     "b": [
+      {
+       "v": "ちいさい",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "es": "La nieve es pequeña, con cortesía",
+       "dice": [
+        "Yuki",
+        "Estoy bien. Queda lo importante. Es muy poquito, pero es lo importante."
+       ]
+      },
+      {
+       "v": "かす",
+       "s": "あめ",
+       "f": 6,
+       "d": "ゆき",
+       "o": "くも",
+       "es": "La lluvia le presta una nube a la nieve, con cortesía",
+       "dice": [
+        "Ame, la lluvia",
+        "Siempre vuelve por aquí. Le tengo guardada la mejor."
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "ゆき",
+       "f": 8,
+       "es": "Nevó, con cortesía",
+       "dice": [
+        "Ame, la lluvia",
+        "Le bajé la temperatura yo misma, a soplidos. Ya le tomé la mano."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "つき",
+       "f": 6,
+       "con": "も",
+       "es": "La luna también viene, con cortesía",
+       "dice": [
+        "Tsuki, la luna",
+        "Perdón por callarme. Me da vergüenza. ¿De verdad no lo adivinas?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "つき",
+       "f": 6,
+       "con": "は",
+       "o": "ひ",
+       "es": "La luna mira el sol, con cortesía",
+       "dice": [
+        "Tsuki, la luna",
+        "La luz es de él. Todas las noches me la presta, para que alguien pueda mirarlo sin quemarse."
+       ]
+      },
+      {
+       "v": "かく",
+       "s": "ひ",
+       "f": 6,
+       "o": "てがみ",
+       "es": "El sol escribe una carta, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "«Querida nieve: perdón por lo de ayer.» …¿Queda muy caluroso?"
+       ]
+      }
+     ],
+     "pr": [
+      "コップ の なか に 、ちいさい ゆき が います|Adentro del vaso está la nieve, pequeña",
+      "ゆき は まだ います|La nieve todavía está",
+      "あめ も ゆき の かぞく です|La lluvia también es familia de la nieve",
+      "あめ が ゆき に くも を かします|La lluvia le presta una nube a la nieve",
+      "よる 、ゆき が たくさん ふります|De noche nieva mucho",
+      "ゆき は 、もう ちいさくないです|La nieve ya no es pequeña",
+      "それから 、つき が ちかく に きます|Después, la luna viene cerca",
+      "つき が いいます 。「おひさま の ひかり です」|La luna dice: «Es la luz del sol»",
+      "おひさま は まいばん つき に ひかり を かします|El sol le presta luz a la luna todas las noches",
+      "ゆき は 、まいばん おひさま の ひかり を みました|La nieve vio la luz del sol todas las noches"
+     ]
+    },
+    {
+     "t": "Una hora para los dos",
+     "sobres": {},
+     "b": [
+      {
+       "fus": [
+        "ひ",
+        "つき",
+        "あかり"
+       ],
+       "n": 1,
+       "pide": "Pega el sol sobre la luna",
+       "tx": "",
+       "dice": [
+        "Akari",
+        "Hay una hora en que estamos los dos en el cielo. Dura poco. Ven, rápido, despacito."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "o": "あかり",
+       "es": "La nieve mira la luz, con cortesía",
+       "dice": [
+        "Yuki",
+        "…Es él. Lo vi todas las noches, y nadie me dijo que era él."
+       ]
+      },
+      {
+       "v": "とける",
+       "s": "ゆき",
+       "f": 7,
+       "con": "は",
+       "es": "La nieve no se derrite, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "¿Me está mirando? ¿Me está mirando y sigue ahí? No se muevan. Nadie se mueva."
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "q": "ひ",
+       "es": "La nieve habla con el sol, con cortesía",
+       "dice": [
+        "Yuki",
+        "Mucho gusto. …Perdón. —No, perdón yo. —No, por favor, perdón yo."
+       ]
+      },
+      {
+       "v": "きれい",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "a": "とても",
+       "es": "La nieve es muy bonita, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "Voy a acordarme yo. Por los dos. Todos los inviernos."
+       ]
+      }
+     ],
+     "pr": [
+      "まだ よる です 。でも 、もう すぐ あさ です|Todavía es de noche. Pero pronto es la mañana",
+      "おひさま が とおく で おきます|El sol se despierta a lo lejos",
+      "つき も まだ そら に います|La luna también está todavía en el cielo",
+      "つき と おひさま は 、あかり に なります|La luna y el sol se vuelven una luz",
+      "ゆき は あかり を みます|La nieve mira la luz",
+      "でも 、とけません|Pero no se derrite",
+      "ゆき は おひさま の てがみ を よみます|La nieve lee la carta del sol",
+      "それから 、おひさま と はなします|Después habla con el sol",
+      "おひさま が いいます 。「はじめまして」|El sol dice: «Mucho gusto»",
+      "いちばん きれいな あさ です|Es la mañana más bonita"
+     ]
+    },
+    {
+     "t": "Buenas noches",
+     "sobres": {},
+     "b": [
+      {
+       "v": "みる",
+       "s": "火",
+       "f": 6,
+       "con": "は",
+       "o": "ゆき",
+       "es": "El fuego mira la nieve, con cortesía",
+       "dice": [
+        "Hi",
+        "Desde aquí. Tres metros. Esto también es un abrazo, ¿no? ¡¿NO?!"
+       ]
+      },
+      {
+       "v": "さむい",
+       "s": "ゆき",
+       "f": 6,
+       "con": "は",
+       "es": "La nieve tiene frío, con cortesía",
+       "dice": [
+        "Yuki",
+        "Sí, todavía. Pero ya no lo digo para que me abran. Lo digo para que se acerquen un poquito."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "ひ",
+       "f": 6,
+       "con": "も",
+       "es": "El sol también viene, con cortesía",
+       "dice": [
+        "Nichi, el sol",
+        "Vengo con lentes oscuros. Son para ustedes. Repártanlos."
+       ]
+      },
+      {
+       "v": "はなす",
+       "s": "ねこ",
+       "f": 6,
+       "q": "ゆき",
+       "es": "El gato habla con la nieve, con cortesía",
+       "dice": [
+        "Neko",
+        "Le dije que si se olvida, yo le cuento. Tengo buena memoria para lo que me debe comida."
+       ]
+      },
+      {
+       "k": "duerme",
+       "op": [
+        {
+         "v": "ねる",
+         "s": "ゆき",
+         "f": 6,
+         "p": "やま",
+         "es": "La nieve duerme en la montaña, con cortesía",
+         "dice": [
+          "Yama, la montaña",
+          "…Buenas noches. Hasta la próxima primera vez."
+         ]
+        },
+        {
+         "v": "ねる",
+         "s": "ゆき",
+         "f": 6,
+         "p": "いえ",
+         "es": "La nieve duerme en casa, con cortesía",
+         "dice": [
+          "La casa",
+          "El refrigerador es tuyo. Le puse tu nombre, por si acaso."
+         ]
+        }
+       ]
+      }
+     ],
+     "pr": [
+      "ふゆ の よる です 。みんな が います|Es una noche de invierno. Están todos",
+      "火 は とおく で ゆき を みます|El fuego mira la nieve desde lejos",
+      "ゆき は 、まだ さむいです|La nieve todavía tiene frío",
+      "でも 、もう ひとり じゃないです|Pero ya no está sola",
+      {
+       "k": "duerme",
+       "o": [
+        "ゆき は やま で ねます|La nieve duerme en la montaña",
+        "ゆき は いえ で ねます|La nieve duerme en casa"
+       ]
+      },
+      "もう すぐ はる です|Pronto es primavera",
+      "でも 、ゆき は また きます|Pero la nieve va a venir otra vez",
+      "あさ 、いえ に てがみ が あります|A la mañana hay una carta en la casa",
+      "てがみ は しろくて 、とても つめたいです|La carta es blanca y está muy fría",
+      "だれ の てがみ ですか|¿De quién es la carta?"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "あります": {
+   "kj": "あります",
+   "es": "hay, con cortesía"
+  },
+  "います": {
+   "kj": "います",
+   "es": "está, con cortesía"
+  },
+  "いません": {
+   "kj": "いません",
+   "es": "no está, con cortesía"
+  },
+  "きます": {
+   "kj": "来ます",
+   "es": "viene, con cortesía"
+  },
+  "ねます": {
+   "kj": "寝ます",
+   "es": "duerme, con cortesía"
+  },
+  "いきます": {
+   "kj": "行きます",
+   "es": "va, con cortesía"
+  },
+  "ふります": {
+   "kj": "ふります",
+   "es": "cae (lluvia o nieve), con cortesía"
+  },
+  "いいます": {
+   "kj": "言います",
+   "es": "dice, con cortesía"
+  },
+  "いいません": {
+   "kj": "言いません",
+   "es": "no dice, con cortesía"
+  },
+  "はいります": {
+   "kj": "入ります",
+   "es": "entra, con cortesía"
+  },
+  "はいりません": {
+   "kj": "入りません",
+   "es": "no entra, con cortesía"
+  },
+  "なります": {
+   "kj": "なります",
+   "es": "se vuelve, con cortesía"
+  },
+  "あけます": {
+   "kj": "開けます",
+   "es": "abre, con cortesía"
+  },
+  "のぼります": {
+   "kj": "のぼります",
+   "es": "sube, con cortesía"
+  },
+  "あいます": {
+   "kj": "会います",
+   "es": "se encuentra, con cortesía"
+  },
+  "あいたいです": {
+   "kj": "会いたいです",
+   "es": "quiere encontrarse, con cortesía"
+  },
+  "かえります": {
+   "kj": "帰ります",
+   "es": "vuelve, con cortesía"
+  },
+  "とけます": {
+   "kj": "とけます",
+   "es": "se derrite, con cortesía"
+  },
+  "とけません": {
+   "kj": "とけません",
+   "es": "no se derrite, con cortesía"
+  },
+  "とけました": {
+   "kj": "とけました",
+   "es": "se derritió, con cortesía"
+  },
+  "みます": {
+   "kj": "見ます",
+   "es": "mira, con cortesía"
+  },
+  "みました": {
+   "kj": "見ました",
+   "es": "miró, con cortesía"
+  },
+  "はなします": {
+   "kj": "話します",
+   "es": "habla, con cortesía"
+  },
+  "ききます": {
+   "kj": "聞きます",
+   "es": "pregunta, con cortesía"
+  },
+  "かきます": {
+   "kj": "書きます",
+   "es": "escribe, con cortesía"
+  },
+  "おきます": {
+   "kj": "起きます",
+   "es": "se despierta, con cortesía"
+  },
+  "よみます": {
+   "kj": "読みます",
+   "es": "lee, con cortesía"
+  },
+  "かします": {
+   "kj": "貸します",
+   "es": "presta, con cortesía"
+  },
+  "ちいさくないです": {
+   "kj": "小さくないです",
+   "es": "no pequeño, con cortesía"
+  },
+  "あかるいです": {
+   "kj": "明るいです",
+   "es": "luminoso, con cortesía"
+  },
+  "あついです": {
+   "kj": "熱いです",
+   "es": "caliente, con cortesía"
+  },
+  "くらいです": {
+   "kj": "暗いです",
+   "es": "oscuro, con cortesía"
+  },
+  "しずかです": {
+   "kj": "静かです",
+   "es": "tranquilo, con cortesía"
+  },
+  "つめたいです": {
+   "kj": "冷たいです",
+   "es": "frío, con cortesía"
+  },
+  "しろくて": {
+   "kj": "白くて",
+   "es": "blanco y…"
+  },
+  "しろいです": {
+   "kj": "白いです",
+   "es": "blanco, con cortesía"
+  },
+  "さむいです": {
+   "kj": "寒いです",
+   "es": "frío, con cortesía"
+  },
+  "あたたかいです": {
+   "kj": "暖かいです",
+   "es": "cálido, con cortesía"
+  },
+  "きれいな": {
+   "kj": "きれいな",
+   "es": "bonito"
+  },
+  "きれいです": {
+   "kj": "きれいです",
+   "es": "bonito, con cortesía"
+  },
+  "です": {
+   "kj": "です",
+   "es": "es, está, con cortesía"
+  },
+  "から": {
+   "kj": "から",
+   "es": "desde"
+  },
+  "ですか": {
+   "kj": "ですか",
+   "es": "¿es…?, con cortesía"
+  },
+  "じゃないです": {
+   "kj": "じゃないです",
+   "es": "no es, no está, con cortesía"
+  },
+  "とけますか": {
+   "kj": "とけますか",
+   "es": "¿me derrito?, con cortesía"
+  },
+  "はい": {
+   "kj": "はい",
+   "es": "sí, con cortesía"
+  },
+  "はじめまして": {
+   "kj": "初めまして",
+   "es": "mucho gusto"
+  }
+ },
+ "amplia": [
+  {
+   "w": "ふる",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "やま",
+    "いえ"
+   ],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "くる",
+   "objetos": [],
+   "sujetos": [
+    "火",
+    "みず",
+    "つき",
+    "ひ"
+   ]
+  },
+  {
+   "w": "いく",
+   "objetos": [],
+   "sujetos": [
+    "火"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "ゆき"
+   ]
+  },
+  {
+   "w": "ある",
+   "objetos": [],
+   "sujetos": [
+    "やま"
+   ]
+  },
+  {
+   "w": "のぼる",
+   "objetos": [
+    "やま"
+   ],
+   "sujetos": [
+    "木",
+    "ゆき",
+    "つき",
+    "ひ"
+   ]
+  },
+  {
+   "w": "しずか",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "つき"
+   ]
+  },
+  {
+   "w": "ちいさい",
+   "objetos": [],
+   "sujetos": [],
+   "de": [
+    "ゆき"
+   ]
+  }
+ ]
+}

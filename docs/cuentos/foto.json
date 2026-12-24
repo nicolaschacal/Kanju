@@ -1,0 +1,1449 @@
+{
+ "palabras": {
+  "foto": [
+   {
+    "w": "しゃしん",
+    "kj": "写真",
+    "c": "n",
+    "es": "foto",
+    "g": "f",
+    "ind": "una foto",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ちち",
+    "kj": "父",
+    "c": "n",
+    "es": "papá",
+    "g": "m",
+    "ind": "mi papá",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 1,
+    "art": "mi"
+   },
+   {
+    "w": "はは",
+    "kj": "母",
+    "c": "n",
+    "es": "mamá",
+    "g": "f",
+    "ind": "mi mamá",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 1,
+    "art": "mi"
+   },
+   {
+    "w": "ひと",
+    "kj": "人",
+    "c": "n",
+    "es": "persona",
+    "g": "f",
+    "ind": "una persona",
+    "tipo": "ser",
+    "sitio": [
+     "しゃしん",
+     "いえ",
+     "えき"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "あに",
+    "kj": "兄",
+    "c": "n",
+    "es": "hermano mayor",
+    "g": "m",
+    "ind": "mi hermano mayor",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 1,
+    "art": "mi"
+   },
+   {
+    "w": "いもうと",
+    "kj": "妹",
+    "c": "n",
+    "es": "hermanita",
+    "g": "f",
+    "ind": "mi hermanita",
+    "tipo": "ser",
+    "sitio": [
+     "いえ",
+     "だいどころ"
+    ],
+    "parte": 1,
+    "art": "mi"
+   },
+   {
+    "w": "わたし",
+    "kj": "私",
+    "c": "l",
+    "es": "yo",
+    "parte": 1
+   },
+   {
+    "w": "おじいさん",
+    "kj": "",
+    "c": "l",
+    "es": "abuelo (así lo escribe un niño, aunque sea el suyo)",
+    "parte": 1
+   },
+   {
+    "w": "ごにん",
+    "kj": "五人",
+    "c": "l",
+    "es": "cinco personas",
+    "parte": 1
+   },
+   {
+    "w": "おんな",
+    "kj": "女",
+    "c": "n",
+    "es": "mujer",
+    "g": "f",
+    "ind": "una mujer",
+    "tipo": "ser",
+    "sitio": [
+     "しゃしん"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "こ",
+    "kj": "子",
+    "c": "n",
+    "es": "niño",
+    "g": "m",
+    "ind": "un niño",
+    "tipo": "ser",
+    "sitio": [
+     "しゃしん",
+     "いえ",
+     "にわ"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "わらう",
+    "kj": "笑う",
+    "c": "v",
+    "grupo": 1,
+    "es": "reírse",
+    "pres": "se ríe",
+    "pas": "se rió",
+    "ger": "riéndose",
+    "rige": "",
+    "sujetos": [
+     "こ",
+     "ちち",
+     "はは"
+    ],
+    "objetos": [],
+    "efecto": "ríe",
+    "parte": 2
+   },
+   {
+    "w": "かわいい",
+    "kj": "",
+    "c": "a",
+    "na": 0,
+    "es_m": "tierno",
+    "es_f": "tierna",
+    "ser": "es",
+    "de": [
+     "こ",
+     "いもうと",
+     "いぬ",
+     "ねこ"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "ひだり",
+    "kj": "左",
+    "c": "l",
+    "es": "izquierda",
+    "parte": 2
+   },
+   {
+    "w": "みぎ",
+    "kj": "右",
+    "c": "l",
+    "es": "derecha",
+    "parte": 2
+   },
+   {
+    "w": "ふたり",
+    "kj": "二人",
+    "c": "l",
+    "es": "dos personas",
+    "parte": 2
+   },
+   {
+    "w": "かお",
+    "kj": "顔",
+    "c": "l",
+    "es": "cara",
+    "parte": 2
+   },
+   {
+    "w": "おかあさん",
+    "kj": "お母さん",
+    "c": "l",
+    "es": "mamá (al llamarla, o la de otro)",
+    "parte": 2
+   },
+   {
+    "w": "カメラ",
+    "kj": "",
+    "c": "n",
+    "es": "cámara",
+    "g": "f",
+    "ind": "una cámara",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "もつ",
+    "kj": "持つ",
+    "c": "v",
+    "grupo": 1,
+    "es": "sostener",
+    "pres": "sostiene",
+    "pas": "sostuvo",
+    "ger": "sosteniendo",
+    "rige": "を",
+    "sujetos": [
+     "ちち",
+     "あに"
+    ],
+    "objetos": [
+     "カメラ"
+    ],
+    "efecto": "toma",
+    "parte": 3,
+    "nm": "sostener, tener en la mano"
+   },
+   {
+    "w": "ならぶ",
+    "kj": "並ぶ",
+    "c": "v",
+    "grupo": 1,
+    "es": "ponerse en fila",
+    "pres": "se pone en fila",
+    "pas": "se puso en fila",
+    "ger": "poniéndose en fila",
+    "rige": "と",
+    "sujetos": [
+     "いもうと",
+     "ちち",
+     "あに",
+     "火"
+    ],
+    "objetos": [
+     "あに",
+     "いもうと"
+    ],
+    "efecto": "pone",
+    "parte": 3
+   },
+   {
+    "w": "とる",
+    "kj": "撮る",
+    "c": "v",
+    "grupo": 1,
+    "es": "sacar",
+    "pres": "saca",
+    "pas": "sacó",
+    "ger": "sacando",
+    "rige": "を",
+    "sujetos": [
+     "ちち",
+     "あに",
+     "はは",
+     "いもうと",
+     "ねこ",
+     "つき"
+    ],
+    "objetos": [
+     "しゃしん"
+    ],
+    "efecto": "otro: destello de la cámara",
+    "parte": 3,
+    "nm": "sacar una foto"
+   },
+   {
+    "w": "よにん",
+    "kj": "四人",
+    "c": "l",
+    "es": "cuatro personas",
+    "parte": 1
+   },
+   {
+    "w": "となり",
+    "kj": "隣",
+    "c": "l",
+    "es": "al lado",
+    "parte": 3
+   },
+   {
+    "w": "いす",
+    "kj": "椅子",
+    "c": "n",
+    "es": "silla",
+    "g": "f",
+    "ind": "una silla",
+    "tipo": "cosa",
+    "sitio": [
+     "いえ",
+     "だいどころ",
+     "にわ"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "すわる",
+    "kj": "座る",
+    "c": "v",
+    "grupo": 1,
+    "es": "sentarse",
+    "pres": "se sienta",
+    "pas": "se sentó",
+    "ger": "sentándose",
+    "rige": "に",
+    "sujetos": [
+     "いもうと",
+     "ねこ",
+     "木",
+     "だれか"
+    ],
+    "objetos": [
+     "いす"
+    ],
+    "efecto": "pone",
+    "parte": 4,
+    "est": "está sentado"
+   },
+   {
+    "w": "もういちど",
+    "kj": "もう一度",
+    "c": "d",
+    "es": "una vez más",
+    "parte": 4
+   },
+   {
+    "w": "じぶん",
+    "kj": "自分",
+    "c": "l",
+    "es": "uno mismo",
+    "parte": 4
+   },
+   {
+    "w": "たつ",
+    "kj": "立つ",
+    "c": "v",
+    "grupo": 1,
+    "es": "pararse",
+    "pres": "se para",
+    "pas": "se paró",
+    "ger": "parándose",
+    "rige": "に",
+    "sujetos": [
+     "いもうと"
+    ],
+    "objetos": [
+     "いす"
+    ],
+    "efecto": "pone",
+    "parte": 5,
+    "nm": "ponerse de pie"
+   },
+   {
+    "w": "よぶ",
+    "kj": "呼ぶ",
+    "c": "v",
+    "grupo": 1,
+    "es": "llamar",
+    "pres": "llama",
+    "pas": "llamó",
+    "ger": "llamando",
+    "rige": "を",
+    "sujetos": [
+     "はは"
+    ],
+    "objetos": [
+     "いもうと"
+    ],
+    "efecto": "habla",
+    "parte": 5
+   },
+   {
+    "w": "なまえ",
+    "kj": "名前",
+    "c": "l",
+    "es": "nombre",
+    "parte": 5
+   },
+   {
+    "w": "こども",
+    "kj": "子ども",
+    "c": "l",
+    "es": "niño, hijo",
+    "parte": 2
+   },
+   {
+    "w": "おとうさん",
+    "kj": "お父さん",
+    "c": "l",
+    "es": "papá (al llamarlo, o el de otro)",
+    "parte": 5
+   }
+  ]
+ },
+ "cuentos": {
+  "foto": {
+   "t": "La foto donde faltaba uno",
+   "k": "しゃしん",
+   "llega": [
+    "En la casa vieja hay una pared con un cuadrado más claro. Ahí colgaba una foto. Alguien la guardó boca abajo.",
+    "Tiene tres personas. Eso dicen todos. Tú mírala bien, sobre todo por el borde.",
+    "Escribe 写真. «Copiar» y «verdad». Quince trazos. Quédate quieto y no parpadees. Ella no parpadea."
+   ],
+   "trazos": [
+    "Un marco. Todavía no hay nadie.",
+    "Uno, dos, tres. Ya se acomodaron.",
+    "Listo. …¿Tú también contaste cuatro?",
+    ""
+   ],
+   "vida": {
+    "しゃしん": "Hubo que quedarse quieto mucho rato para que existiera. Salieron todos los que estaban delante. Desde entonces algo se asoma por el borde, con un ojo redondo de vidrio, y mira a quien la mira.",
+    "すき": "Una mujer y una criatura que se quedaron una al lado de la otra. Nadie les explicó lo que quería decir. No hizo falta."
+   },
+   "ex": [
+    {
+     "v": "とる",
+     "s": "ちち",
+     "o": "しゃしん",
+     "f": 6,
+     "es": "Mi papá saca una foto, con cortesía"
+    },
+    {
+     "v": "もつ",
+     "s": "あに",
+     "o": "カメラ",
+     "f": 12,
+     "es": "Mi hermano mayor tiene la cámara en la mano, con cortesía"
+    },
+    {
+     "v": "わらう",
+     "s": "はは",
+     "con": "は",
+     "f": 9,
+     "es": "Mi mamá no se rió, con cortesía"
+    },
+    {
+     "v": "すわる",
+     "s": "いもうと",
+     "d": "いす",
+     "f": 6,
+     "es": "Mi hermanita se sienta en la silla, con cortesía"
+    },
+    {
+     "v": "いる",
+     "s": "ちち",
+     "con": "は",
+     "d": "しゃしん",
+     "f": 7,
+     "es": "Mi papá no está en la foto, con cortesía"
+    }
+   ],
+   "cambia": [
+    {
+     "w": "すき",
+     "kj": "好き",
+     "c": "a",
+     "na": 1,
+     "es_m": "querido",
+     "es_f": "querida",
+     "ser": "es",
+     "de": [
+      "しゃしん"
+     ],
+     "parte": 6,
+     "sube": 1,
+     "nm": "gustar"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Tres y alguien",
+     "sobres": {
+      "1": [
+       "ちち",
+       "はは",
+       "ひと"
+      ],
+      "3": [
+       "あに",
+       "いもうと"
+      ]
+     },
+     "b": [
+      {
+       "v": "ある",
+       "s": "しゃしん",
+       "f": 6,
+       "es": "Hay una foto, con cortesía",
+       "dice": [
+        "La foto",
+        "«Hay una foto». Exacto: yo soy de «ある». De «いる» son los que salen. Cuéntalos tú."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "はは",
+       "f": 6,
+       "o": "しゃしん",
+       "ini": [
+        "«ちち» y «はは» son mi papá y mi mamá, cuando hablo de ellos con alguien de afuera.",
+        "Si los llamo, o si son los papás de otro: «おとうさん», «おかあさん».",
+        "Este cuento lo escribe una niña, con cortesía, como una tarea de la escuela."
+       ],
+       "es": "Mi mamá mira la foto, con cortesía",
+       "dice": [
+        "La mamá",
+        "Esta es la casa del abuelo. Y estos son… uno, dos, tres. …A ver otra vez."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "ちち",
+       "f": 6,
+       "o": "まど",
+       "es": "Mi papá abre la ventana, con cortesía",
+       "dice": [
+        "La casa",
+        "¿Son ustedes? …Prendí la luz todas las noches. No, por nada. Por costumbre."
+       ]
+      },
+      {
+       "v": "あける",
+       "s": "あに",
+       "f": 6,
+       "o": "れいぞうこ",
+       "es": "Mi hermano mayor abre el refrigerador, con cortesía",
+       "dice": [
+        "El hermano",
+        "Aquí adentro hay nieve. Dice «buenas noches»."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "いもうと",
+       "f": 12,
+       "o": "しゃしん",
+       "es": "Mi hermanita está mirando la foto, con cortesía",
+       "dice": [
+        "La hermanita",
+        "El de atrás me mira. —Es una mancha. —Las manchas no siguen a la gente con el ojo."
+       ]
+      }
+     ],
+     "pr": [
+      "ここ は おじいさん の いえ です|Esta es la casa de mi abuelo",
+      "わたし の かぞく は ごにん です|En mi familia somos cinco",
+      "ちち 、はは 、あに 、いもうと 、わたし です|Mi papá, mi mamá, mi hermano, mi hermanita y yo",
+      "いえ に ふるい しゃしん が あります|En la casa hay una foto vieja",
+      "しゃしん に ひと が さんにん います|En la foto hay tres personas",
+      "でも 、いもうと が いいます 。「よにん いる」|Pero mi hermanita dice: «Hay cuatro»",
+      "うしろ に だれか います|Atrás hay alguien",
+      "ちいさくて 、しろいです|Es pequeño y blanco",
+      "はは が ききます 。「だれ？」|Mi mamá pregunta: «¿Quién es?»"
+     ]
+    },
+    {
+     "t": "El que no tiene cara",
+     "sobres": {
+      "0": [
+       "おんな",
+       "こ"
+      ],
+      "2": [
+       "わらう",
+       "かわいい"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "ひと",
+       "f": 6,
+       "d": "しゃしん",
+       "poss": {
+        "ひと": "おんな"
+       },
+       "ini": [
+        "«おんな» sola suena brusca. De una persona se dice おんなの ひと, con «の»."
+       ],
+       "es": "En la foto hay una mujer, con cortesía",
+       "dice": [
+        "La foto",
+        "La abuela. Ese día hacía mucho frío y nadie dijo nada. Se nota en los hombros."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "こ",
+       "f": 6,
+       "d": "しゃしん",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "En la foto hay un niño pequeño, con cortesía",
+       "dice": [
+        "El papá",
+        "Ese soy yo. El que está por estornudar."
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "こ",
+       "f": 12,
+       "con": "は",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "El niño pequeño se está riendo, con cortesía",
+       "dice": [
+        "La foto",
+        "Se ríe de alguien que está de este lado. Yo no digo de quién."
+       ]
+      },
+      {
+       "v": "かわいい",
+       "s": "こ",
+       "f": 6,
+       "con": "は",
+       "md": {
+        "こ": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "El niño pequeño es tierno, con cortesía",
+       "dice": [
+        "La mamá",
+        "¡Qué cachetes! …Oye. ¿Y ese de atrás? —¿Cuál de atrás?"
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "だれか",
+       "f": 6,
+       "d": "しゃしん",
+       "es": "En la foto hay alguien, con cortesía",
+       "dice": [
+        "Fude",
+        "Se sale un poco por el borde. Ayer se salía menos."
+       ]
+      }
+     ],
+     "pr": [
+      "ひだり に 、おんな の ひと が います|A la izquierda hay una mujer",
+      "ちち の おかあさん です|Es la mamá de mi papá",
+      "みぎ に 、こども が ふたり います|A la derecha hay dos niños",
+      "ひとり は ちち です 。とても かわいいです|Uno es mi papá. Es muy tierno",
+      "もうひとり は ちち の いもうと です|La otra es la hermana menor de mi papá",
+      "ふたり は わらっています|Los dos se están riendo",
+      "でも 、うしろ の ひと は 、かお が ありません|Pero la persona de atrás no tiene cara",
+      "おおきい め が あります|Tiene un ojo grande",
+      "ちち が いいます 。「わからない」|Mi papá dice: «No sé»"
+     ]
+    },
+    {
+     "t": "La cuenta no da",
+     "sobres": {
+      "0": [
+       "カメラ",
+       "もつ"
+      ],
+      "1": [
+       "ならぶ",
+       "とる"
+      ]
+     },
+     "b": [
+      {
+       "v": "もつ",
+       "s": "ちち",
+       "f": 12,
+       "o": "カメラ",
+       "es": "Mi papá tiene la cámara en la mano, con cortesía",
+       "dice": [
+        "El papá",
+        "Esta es nueva. Sin manchas. Sin nadie atrás. Van a ver."
+       ]
+      },
+      {
+       "v": "ならぶ",
+       "s": "いもうと",
+       "f": 6,
+       "q": "あに",
+       "es": "Mi hermanita se pone en fila con mi hermano mayor, con cortesía",
+       "dice": [
+        "El hermano",
+        "Me estás pisando. —Yo estoy de este lado. —¿Y entonces quién me pisa?"
+       ]
+      },
+      {
+       "v": "とる",
+       "s": "ちち",
+       "f": 6,
+       "o": "しゃしん",
+       "es": "Mi papá saca una foto, con cortesía",
+       "dice": [
+        "La foto",
+        "Uno, dos, tres. …Listo. Ahora cuenten. Despacio."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ちち",
+       "f": 7,
+       "con": "は",
+       "d": "しゃしん",
+       "es": "Mi papá no está en la foto, con cortesía",
+       "dice": [
+        "El papá",
+        "Claro que no estoy: la saqué yo. Entonces somos cuatro. …¿Por qué cuento cinco?"
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "はは",
+       "f": 12,
+       "o": "しゃしん",
+       "es": "Mi mamá está mirando la foto, con cortesía",
+       "dice": [
+        "La mamá",
+        "Nadie se mueva. …No, no me den la mano. ¿De quién es esta mano?"
+       ]
+      }
+     ],
+     "pr": [
+      "わたし の かぞく も しゃしん を とります|Mi familia también se saca una foto",
+      "ちち が カメラ を もちます|Mi papá toma la cámara",
+      "みんな は いえ の まえ に ならびます|Todos se ponen en fila delante de la casa",
+      "いもうと が いいます 。「おかあさん 、まって」|Mi hermanita dice: «¡Mamá, espera!»",
+      "わたし は あに の となり に います|Yo estoy al lado de mi hermano",
+      "ちち が いいます 。「わらって」|Mi papá dice: «¡Sonrían!»",
+      "ちち が とりました 。だから 、ちち は しゃしん に いません|La sacó mi papá. Por eso mi papá no está en la foto",
+      "はは 、あに 、いもうと 、わたし 。よにん です|Mi mamá, mi hermano, mi hermanita, yo. Somos cuatro",
+      "でも 、しゃしん に ひと が ごにん います|Pero en la foto hay cinco personas",
+      "うしろ の ひと は だれ ですか|¿Quién es la persona de atrás?"
+     ]
+    },
+    {
+     "t": "La silla ocupada",
+     "sobres": {
+      "0": [
+       "いす",
+       "すわる"
+      ],
+      "2": [
+       "もういちど"
+      ]
+     },
+     "b": [
+      {
+       "v": "すわる",
+       "s": "いもうと",
+       "f": 6,
+       "d": "いす",
+       "es": "Mi hermanita se sienta en la silla, con cortesía",
+       "dice": [
+        "La hermanita",
+        "Hay una silla para cada uno. Así nadie se cuela."
+       ]
+      },
+      {
+       "v": "すわる",
+       "s": "ねこ",
+       "f": 6,
+       "d": "いす",
+       "poss": {
+        "いす": "あに"
+       },
+       "es": "El gato se sienta en la silla de mi hermano mayor, con cortesía",
+       "dice": [
+        "Neko",
+        "Estaba tibia. Y él todavía no se había sentado. Yo solo lo comento."
+       ]
+      },
+      {
+       "v": "ならぶ",
+       "s": "ちち",
+       "f": 6,
+       "a": "もういちど",
+       "es": "Mi papá se pone en fila una vez más, con cortesía",
+       "dice": [
+        "El papá",
+        "Esta vez salgo yo. Este es mi lado bueno. Este otro, también."
+       ]
+      },
+      {
+       "k": "toma",
+       "op": [
+        {
+         "v": "とる",
+         "s": "あに",
+         "f": 6,
+         "o": "しゃしん",
+         "es": "Mi hermano mayor saca una foto, con cortesía",
+         "dice": [
+          "El hermano",
+          "Los miro por la cámara. Se ven bien. …Se ven todos. ¿Por qué se ven todos, si falto yo?"
+         ]
+        },
+        {
+         "v": "とる",
+         "s": "はは",
+         "f": 6,
+         "o": "しゃしん",
+         "es": "Mi mamá saca una foto, con cortesía",
+         "dice": [
+          "La mamá",
+          "Más juntos. Más. …No, tú no. No sé quién eres tú."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "いもうと",
+       "f": 6,
+       "o": "しゃしん",
+       "es": "Mi hermanita mira la foto, con cortesía",
+       "dice": [
+        "La hermanita",
+        "Uno, dos, tres, cuatro… cinco. Otra vez. Y ahora está sentado."
+       ]
+      }
+     ],
+     "pr": [
+      "しちじ に 、もういちど しゃしん を とります|A las siete sacamos una foto una vez más",
+      "ちち は ひだり の いす に すわります|Mi papá se sienta en la silla de la izquierda",
+      "いもうと は みぎ の いす に すわります|Mi hermanita se sienta en la silla de la derecha",
+      "わたし も じぶん の いす に すわります|Yo también me siento en mi propia silla",
+      {
+       "k": "toma",
+       "o": [
+        "あに が とります 。だから 、よにん です|La saca mi hermano. Por eso somos cuatro",
+        "はは が とります 。だから 、よにん です|La saca mi mamá. Por eso somos cuatro"
+       ]
+      },
+      "でも 、しゃしん に ひと が ごにん います|Pero en la foto hay cinco personas",
+      {
+       "k": "toma",
+       "o": [
+        "だれか が あに の いす に すわっています|Alguien está sentado en la silla de mi hermano",
+        "だれか が はは の いす に すわっています|Alguien está sentado en la silla de mi mamá"
+       ]
+      },
+      "わたし の となり の いす です|Es la silla que está a mi lado",
+      "いもうと が いいます 。「おかあさん 、また いる」|Mi hermanita dice: «Mamá, otra vez está»"
+     ]
+    },
+    {
+     "t": "Una sola cara",
+     "sobres": {
+      "0": [
+       "たつ",
+       "よぶ"
+      ]
+     },
+     "b": [
+      {
+       "v": "たつ",
+       "s": "いもうと",
+       "f": 6,
+       "d": "いす",
+       "es": "Mi hermanita se para en la silla, con cortesía",
+       "dice": [
+        "La hermanita",
+        "Ahora la saco yo. A ver si conmigo también se mete."
+       ]
+      },
+      {
+       "v": "よぶ",
+       "s": "はは",
+       "f": 6,
+       "o": "いもうと",
+       "es": "Mi mamá llama a mi hermanita, con cortesía",
+       "dice": [
+        "La mamá",
+        "¡Bájate de ahí! …Bueno. Sácala. Pero rápido. No me gusta darle la espalda."
+       ]
+      },
+      {
+       "v": "とる",
+       "s": "いもうと",
+       "f": 8,
+       "o": "しゃしん",
+       "es": "Mi hermanita sacó una foto, con cortesía",
+       "dice": [
+        "La foto",
+        "Ocho rodillas, un techo precioso. Y una cara. Una sola."
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "はは",
+       "f": 9,
+       "con": "は",
+       "ini": [
+        "ました es que ya pasó, con cortesía. Si no pasó: ませんでした. Dos pasos, una sola terminación."
+       ],
+       "es": "Mi mamá no se rió, con cortesía",
+       "dice": [
+        "La mamá",
+        "Esa cara la vi antes. En algún lado. Todos los días."
+       ]
+      },
+      {
+       "v": "ならぶ",
+       "s": "あに",
+       "f": 9,
+       "con": "は",
+       "es": "Mi hermano mayor no se puso en fila, con cortesía",
+       "dice": [
+        "El hermano",
+        "No fue por miedo. Fui a ver la nieve. …Fue por miedo."
+       ]
+      }
+     ],
+     "pr": [
+      "いもうと は まだ ちいさくて 、かわいい こ です|Mi hermanita todavía es una niña pequeña y tierna",
+      "でも 、いもうと が いいます 。「わたし も とりたい」|Pero mi hermanita dice: «Yo también quiero sacarla»",
+      "いもうと は じぶん の いす の うえ に たちます|Mi hermanita se para arriba de su propia silla",
+      "はは が いもうと の なまえ を よびます|Mi mamá llama a mi hermanita por su nombre",
+      "いもうと が いいます 。「おかあさん 、わらって」|Mi hermanita dice: «¡Mamá, sonríe!»",
+      "いもうと は とりました 。でも 、だれも わらいませんでした|Mi hermanita sacó la foto. Pero nadie se rió",
+      "しゃしん に 、わたし の かお は ありません|En la foto no está mi cara",
+      "でも 、うしろ の ひと の かお は あります|Pero está la cara de la persona de atrás",
+      "ちち は ゆっくり たちます|Mi papá se pone de pie despacio",
+      "ちち が いいます 。「おとうさん？」|Mi papá dice: «¿Papá?»"
+     ]
+    },
+    {
+     "t": "El otro lado de la cámara",
+     "sobres": {},
+     "b": [
+      {
+       "v": "みる",
+       "s": "ちち",
+       "f": 6,
+       "o": "しゃしん",
+       "md": {
+        "しゃしん": {
+         "a": "ふるい"
+        }
+       },
+       "es": "Mi papá mira la foto vieja, con cortesía",
+       "dice": [
+        "El papá",
+        "Él siempre decía «no se muevan». Yo creía que salía mal en las fotos. …Las sacaba él."
+       ]
+      },
+      {
+       "v": "もつ",
+       "s": "ちち",
+       "f": 12,
+       "o": "カメラ",
+       "md": {
+        "カメラ": {
+         "a": "ふるい"
+        }
+       },
+       "es": "Mi papá tiene la cámara vieja en la mano, con cortesía",
+       "dice": [
+        "El papá",
+        "Estaba en el cajón, con la foto. Todavía tiene la marca de su dedo."
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "だれか",
+       "f": 12,
+       "o": "ちち",
+       "es": "Alguien está mirando a mi papá, con cortesía",
+       "dice": [
+        "Fude",
+        "Tiene un solo ojo, redondo, de vidrio. Como el de una cámara. Mira el ojo. …Ya no me da miedo."
+       ]
+      },
+      {
+       "fus": [
+        "おんな",
+        "こ",
+        "すき"
+       ],
+       "n": 1,
+       "pide": "Pega al niño sobre la mujer",
+       "tx": "",
+       "dice": [
+        "La foto",
+        "Una mujer y su criatura, bien juntas: así se escribe «querer». Desde donde él estaba, se veía justo así."
+       ]
+      },
+      {
+       "v": "すき",
+       "s": "しゃしん",
+       "f": 6,
+       "con": "が",
+       "ini": [
+        "Con «すき», lo que te gusta lleva «が»: しゃしんが すきです, me gusta la foto.",
+        "A quién le gusta no hace falta decirlo, si se entiende."
+       ],
+       "es": "Le gusta la foto, con cortesía",
+       "dice": [
+        "El papá",
+        "La guardó boca abajo para que no le diera el sol. Yo pensé que era por no mirarla."
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "ちち",
+       "f": 12,
+       "con": "は",
+       "es": "Mi papá se está riendo, con cortesía",
+       "dice": [
+        "La hermanita",
+        "Papá, te sale agua. —Es risa. —Ah."
+       ]
+      }
+     ],
+     "pr": [
+      "うしろ の ひと は おじいさん です 。ちち の おとうさん です|La persona de atrás es mi abuelo. Es el papá de mi papá",
+      "ちち は おじいさん の カメラ を もっています|Mi papá tiene en la mano la cámara de mi abuelo",
+      "おじいさん が ふるい しゃしん を とりました|La foto vieja la sacó mi abuelo",
+      "いつも カメラ の うしろ に いました|Siempre estaba detrás de la cámara",
+      "おじいさん は いつも こども の なまえ を よびました|Mi abuelo llamaba siempre a sus hijos por su nombre",
+      "ふたり の こども の かお が すきでした|Le gustaban las caras de sus dos hijos",
+      "でも 、じぶん の かお は とりませんでした|Pero no fotografiaba su propia cara",
+      "だから 、しゃしん に いませんでした|Por eso no estaba en la foto",
+      "でも 、いま 、おじいさん は しゃしん に います|Pero ahora mi abuelo está en la foto",
+      "どうして ですか|¿Por qué?"
+     ]
+    },
+    {
+     "t": "El lugar de cada uno",
+     "sobres": {},
+     "b": [
+      {
+       "v": "すわる",
+       "s": "木",
+       "f": 6,
+       "d": "いす",
+       "es": "El árbol se sienta en la silla, con cortesía",
+       "dice": [
+        "Ki",
+        "Nunca me había sentado en uno de los míos. Es raro. Es cómodo. Es muy raro."
+       ]
+      },
+      {
+       "v": "ならぶ",
+       "s": "火",
+       "f": 6,
+       "q": "いもうと",
+       "es": "El fuego se pone en fila con mi hermanita, con cortesía",
+       "dice": [
+        "Hi",
+        "¡UN METRO! ¡POR EL PELO DE LA NIÑA! …¿Salgo muy rojo?"
+       ]
+      },
+      {
+       "v": "すわる",
+       "s": "だれか",
+       "f": 6,
+       "d": "いす",
+       "poss": {
+        "いす": "ちち"
+       },
+       "es": "Alguien se sienta en la silla de mi papá, con cortesía",
+       "dice": [
+        "El papá",
+        "Es la del medio. Es para ti. Yo me quedo de pie, al lado. Como antes tú."
+       ]
+      },
+      {
+       "k": "quien",
+       "op": [
+        {
+         "v": "とる",
+         "s": "ねこ",
+         "f": 6,
+         "o": "しゃしん",
+         "es": "El gato saca una foto, con cortesía",
+         "dice": [
+          "Neko",
+          "La saco yo. Hay siete casas donde no conviene que me vean aquí."
+         ]
+        },
+        {
+         "v": "とる",
+         "s": "つき",
+         "f": 6,
+         "o": "しゃしん",
+         "es": "La luna saca una foto, con cortesía",
+         "dice": [
+          "Tsuki, la luna",
+          "Desde aquí entran todos. Quietos. …Ya. Yo alumbro, ustedes brillan."
+         ]
+        }
+       ]
+      },
+      {
+       "v": "わらう",
+       "s": "はは",
+       "f": 12,
+       "con": "は",
+       "es": "Mi mamá se está riendo, con cortesía",
+       "dice": [
+        "La mamá",
+        "Ya sé dónde vi esa cara. Es la que pone él cuando nos mira."
+       ]
+      }
+     ],
+     "pr": [
+      "しゃしん に 、いつも ひとり いませんでした|En la foto siempre faltaba uno",
+      "おじいさん は そこ に すわりました|Mi abuelo se sentaba ahí",
+      "だから 、いつも ごにん でした|Por eso siempre éramos cinco",
+      "ちち が よびます 。「おとうさん 、ここ」|Mi papá llama: «Papá, aquí»",
+      "おじいさん は ちち の いす に すわります|Mi abuelo se sienta en la silla de mi papá",
+      "ちち は となり に たちます 。ふたり の かお は おなじ です|Mi papá se para al lado. Las caras de los dos son iguales",
+      "木 は ひだり に 、火 は みぎ に たちます|El árbol se para a la izquierda; el fuego, a la derecha",
+      {
+       "k": "quien",
+       "o": [
+        "ねこ が カメラ を もちます|El gato toma la cámara",
+        "つき が そら から とります|La luna la saca desde el cielo"
+       ]
+      },
+      "はは が いいます 。「おじいさん 、わらって」|Mi mamá dice: «¡Abuelo, sonríe!»",
+      "みんな が わらいます|Todos se ríen"
+     ]
+    },
+    {
+     "t": "Contar otra vez",
+     "sobres": {},
+     "b": [
+      {
+       "v": "ある",
+       "s": "しゃしん",
+       "f": 6,
+       "d": "いえ",
+       "es": "Hay una foto en casa, con cortesía",
+       "dice": [
+        "La foto",
+        "Me colgaron otra vez. Al lado pusieron una nueva. Es joven. Ya aprenderá."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ちち",
+       "f": 6,
+       "con": "は",
+       "d": "しゃしん",
+       "es": "Mi papá está en la foto, con cortesía",
+       "dice": [
+        "El papá",
+        "¡Salí! Con los ojos cerrados. ¡Pero salí! Y él también."
+       ]
+      },
+      {
+       "v": "かわいい",
+       "s": "いもうと",
+       "f": 6,
+       "con": "は",
+       "es": "Mi hermanita es tierna, con cortesía",
+       "dice": [
+        "La hermanita",
+        "Ya sé."
+       ]
+      },
+      {
+       "k": "fin",
+       "op": [
+        {
+         "v": "ねる",
+         "s": "いもうと",
+         "f": 6,
+         "p": "いえ",
+         "es": "Mi hermanita duerme en casa, con cortesía",
+         "dice": [
+          "La casa",
+          "Cinco, más los de siempre. Voy a necesitar una noche más grande."
+         ]
+        },
+        {
+         "v": "のる",
+         "s": "いもうと",
+         "f": 6,
+         "d": "でんしゃ",
+         "es": "Mi hermanita se sube al tren, con cortesía",
+         "dice": [
+          "La hermanita",
+          "¡Volvemos el domingo! ¡Que nadie se salga de la foto!"
+         ]
+        }
+       ]
+      },
+      {
+       "v": "みる",
+       "s": "はは",
+       "f": 6,
+       "o": "しゃしん",
+       "a": "もういちど",
+       "es": "Mi mamá mira la foto una vez más, con cortesía",
+       "dice": [
+        "La mamá",
+        "Uno, dos, tres, cuatro, cinco, seis. …Siete."
+       ]
+      }
+     ],
+     "pr": [
+      "ひだり は ふるい しゃしん です 。よにん います|La de la izquierda es la foto vieja. Hay cuatro personas",
+      "おんな の ひと も こども も わらっています|Tanto la mujer como los niños se están riendo",
+      "みぎ は あたらしい しゃしん です 。わたし の かお も あります|La de la derecha es la foto nueva. También está mi cara",
+      "ちち は じぶん の おとうさん の となり に います|Mi papá está al lado de su propio papá",
+      "わたし は あたらしい しゃしん が いちばん すきです|La foto nueva es la que más me gusta",
+      {
+       "k": "fin",
+       "o": [
+        "きょう は 、おじいさん の いえ で ねます|Hoy dormimos en la casa de mi abuelo",
+        "きょう 、わたし の かぞく は でんしゃ で いえ へ かえります|Hoy mi familia vuelve a casa en tren"
+       ]
+      },
+      "よる 、もういちど しゃしん を みます|De noche miro la foto una vez más",
+      "しゃしん の した に なまえ が あります|Debajo de la foto están los nombres",
+      "ろくにん の なまえ です|Son los nombres de seis personas",
+      "でも 、しゃしん に ひと が ななにん います|Pero en la foto hay siete personas"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "ありません": {
+   "kj": "ありません",
+   "es": "no hay, con cortesía"
+  },
+  "いました": {
+   "kj": "いました",
+   "es": "estuvo, con cortesía"
+  },
+  "いませんでした": {
+   "kj": "いませんでした",
+   "es": "no estuvo, con cortesía"
+  },
+  "わらいます": {
+   "kj": "笑います",
+   "es": "se ríe, con cortesía"
+  },
+  "わらいませんでした": {
+   "kj": "笑いませんでした",
+   "es": "no se rió, con cortesía"
+  },
+  "わらっています": {
+   "kj": "笑っています",
+   "es": "se está riendo, con cortesía"
+  },
+  "わらって": {
+   "kj": "笑って",
+   "es": "¡sonrían! (al sacar una foto)"
+  },
+  "もちます": {
+   "kj": "持ちます",
+   "es": "sostiene, con cortesía"
+  },
+  "もっています": {
+   "kj": "持っています",
+   "es": "está sosteniendo, con cortesía"
+  },
+  "ならびます": {
+   "kj": "並びます",
+   "es": "se pone en fila, con cortesía"
+  },
+  "とりたい": {
+   "kj": "撮りたい",
+   "es": "quiere sacar"
+  },
+  "とります": {
+   "kj": "撮ります",
+   "es": "saca, con cortesía"
+  },
+  "とりました": {
+   "kj": "撮りました",
+   "es": "sacó, con cortesía"
+  },
+  "とりませんでした": {
+   "kj": "撮りませんでした",
+   "es": "no sacó, con cortesía"
+  },
+  "すわります": {
+   "kj": "座ります",
+   "es": "se sienta, con cortesía"
+  },
+  "すわりました": {
+   "kj": "座りました",
+   "es": "se sentó, con cortesía"
+  },
+  "すわっています": {
+   "kj": "座っています",
+   "es": "está sentado, con cortesía"
+  },
+  "たちます": {
+   "kj": "立ちます",
+   "es": "se para, con cortesía"
+  },
+  "よびます": {
+   "kj": "呼びます",
+   "es": "llama, con cortesía"
+  },
+  "よびました": {
+   "kj": "呼びました",
+   "es": "llamó, con cortesía"
+  },
+  "すきです": {
+   "kj": "好きです",
+   "es": "le gusta, con cortesía"
+  },
+  "ちいさくて": {
+   "kj": "小さくて",
+   "es": "pequeño y…"
+  },
+  "かわいいです": {
+   "kj": "かわいいです",
+   "es": "tierno, con cortesía"
+  },
+  "おなじ": {
+   "kj": "同じ",
+   "es": "igual"
+  },
+  "わからない": {
+   "kj": "分からない",
+   "es": "no sé, no entiendo"
+  },
+  "さんにん": {
+   "kj": "三人",
+   "es": "tres personas"
+  },
+  "ろくにん": {
+   "kj": "六人",
+   "es": "seis personas"
+  },
+  "ななにん": {
+   "kj": "七人",
+   "es": "siete personas"
+  },
+  "でした": {
+   "kj": "でした",
+   "es": "era, fue, con cortesía"
+  },
+  "あたらしい": {
+   "kj": "新しい",
+   "es": "nuevo"
+  },
+  "すきでした": {
+   "kj": "好きでした",
+   "es": "le gustaba, con cortesía"
+  },
+  "もうひとり": {
+   "kj": "もう一人",
+   "es": "la otra persona, uno más"
+  }
+ },
+ "amplia": [
+  {
+   "w": "ある",
+   "objetos": [
+    "いえ"
+   ],
+   "sujetos": [
+    "しゃしん"
+   ]
+  },
+  {
+   "w": "みる",
+   "objetos": [
+    "しゃしん",
+    "ちち"
+   ],
+   "sujetos": [
+    "はは",
+    "いもうと",
+    "ちち",
+    "だれか"
+   ]
+  },
+  {
+   "w": "あける",
+   "objetos": [
+    "れいぞうこ"
+   ],
+   "sujetos": [
+    "ちち",
+    "あに"
+   ]
+  },
+  {
+   "w": "いる",
+   "objetos": [
+    "しゃしん"
+   ],
+   "sujetos": [
+    "ひと",
+    "こ",
+    "だれか",
+    "ちち"
+   ]
+  },
+  {
+   "w": "ねる",
+   "objetos": [],
+   "sujetos": [
+    "いもうと"
+   ]
+  },
+  {
+   "w": "のる",
+   "objetos": [],
+   "sujetos": [
+    "いもうと"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1773 @@
+# Kanju: los siete cuentos
+
+Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que se elija en el muro.
+
+
+## El árbol que no quería estar solo
+
+
+**1. Alguien despierta**
+
+木がある。  
+*Hay un árbol*
+
+木がいる。  
+*Hay un árbol, y es alguien*
+
+木は、いつも一人だ。  
+*El árbol siempre está solo*
+
+木は寝る。  
+*El árbol duerme*
+
+
+**2. Viene un gato**
+
+猫が来る。  
+*Viene un gato*
+
+猫は魚を食べる。  
+*El gato se come un pescado*
+
+でも、猫は行く。  
+*Pero el gato se va*
+
+「もう行く？」  
+*«¿Ya te vas?»*
+
+木は、また一人だ。  
+*El árbol está solo otra vez*
+
+
+**3. No para de llover**
+
+雨がふる。  
+*Llueve*
+
+木は水を飲む。  
+*El árbol bebe agua*
+
+でも、猫は来ない。  
+*Pero el gato no viene*
+
+「猫？」  
+*«¿Gato?»*
+
+雨は、もうふらない。  
+*Ya no llueve*
+
+でも、木は寝ない。  
+*Pero el árbol no duerme*
+
+
+**4. El jardín de al lado**
+
+木は庭に行く。  
+*El árbol va al jardín*
+
+庭に猫がいる。  
+*En el jardín está el gato*
+
+猫は、魚を食べない。  
+*El gato no come pescado*
+
+庭に、小さい木がある。  
+*En el jardín hay un árbol pequeño*
+
+雨がふる。  
+*Llueve*
+
+小さい木は水を飲む。  
+*El árbol pequeño bebe agua*
+
+
+**5. Otro árbol**
+
+庭に小さい木がいる。  
+*En el jardín hay un árbol pequeño, y es alguien*
+
+小さい木は、いつも一人だ。  
+*El árbol pequeño siempre está solo*
+
+「一人？」  
+*«¿Solo?»*
+
+木は行かない。  
+*El árbol no se va*
+
+小さい木は、もう大きい。  
+*El árbol pequeño ya es grande*
+
+庭に林がある。  
+*En el jardín hay una arboleda*
+
+
+**6. El bosque**
+
+林は、もう森だ。  
+*La arboleda ya es un bosque*
+
+森に猫がいる。  
+*En el bosque está el gato*
+
+雨がふる。でも、猫は行かない。  
+*Llueve. Pero el gato no se va*
+
+木は、もう一人じゃない。  
+*El árbol ya no está solo*
+
+猫は寝る。  
+*El gato duerme*
+
+森に、また小さい木がある。  
+*En el bosque hay otra vez un árbol pequeño*
+
+
+## El fuego que gritaba
+
+
+**1. Un metro de mal humor**
+
+火がいる。  
+*Hay un fuego, y es alguien*
+
+火は赤くて、明るい。  
+*El fuego es rojo y luminoso*
+
+火は友達がいない。  
+*El fuego no tiene amigos*
+
+そこに木が来る。  
+*En eso viene el árbol*
+
+でも、火は熱い。  
+*Pero el fuego está caliente*
+
+木は、もう行く。  
+*El árbol ya se va*
+
+火が言う。「待って」  
+*El fuego dice: «Espera»*
+
+火は木を待つ。  
+*El fuego espera al árbol*
+
+でも、木は来ない。  
+*Pero el árbol no viene*
+
+そして、雨がふる。  
+*Y llueve*
+
+
+**2. La casa sin nadie**
+
+古い家がある。  
+*Hay una casa vieja*
+
+家は暗い。誰もいない。  
+*La casa está oscura. No hay nadie*
+
+火はすぐ家に入る。  
+*El fuego entra enseguida a la casa*
+
+でも、家にも雨がふる。  
+*Pero en la casa también llueve*
+
+火は小さくなる。  
+*El fuego se vuelve pequeño*
+
+その時、家が明るくなる。  
+*En ese momento, la casa se ilumina*
+
+火は電気をつけない。  
+*El fuego no prende la luz*
+
+火が言う。「誰？」  
+*El fuego dice: «¿Quién es?»*
+
+毎晩、家は明るくなる。  
+*Todas las noches la casa se ilumina*
+
+でも、誰もいない。  
+*Pero no hay nadie*
+
+
+**3. Un ojo en la cocina**
+
+今日、猫が家に来る。  
+*Hoy viene el gato a la casa*
+
+火は古い台所でご飯を作る。  
+*El fuego prepara comida en la cocina vieja*
+
+そこに、卵がある。  
+*Ahí hay un huevo*
+
+· 猫は少し食べる。  
+*El gato come un poco*
+
+· 木は少し食べる。  
+*El árbol come un poco*
+
+台所は暗い。  
+*La cocina está oscura*
+
+そこに、赤い目がある。  
+*Ahí hay un ojo rojo*
+
+猫が言う。「誰かいる」  
+*El gato dice: «Hay alguien»*
+
+火はすぐ台所に入る。  
+*El fuego entra enseguida a la cocina*
+
+でも、もう誰もいない。  
+*Pero ya no hay nadie*
+
+そして、卵もない。  
+*Y tampoco está el huevo*
+
+
+**4. Alguien dijo «rico»**
+
+今日のご飯はとてもおいしい。  
+*La comida de hoy está muy rica*
+
+火は猫のご飯も作る。  
+*El fuego prepara también la comida del gato*
+
+でも、猫は少し待つ。  
+*Pero el gato espera un poco*
+
+その時、台所が暗くなる。  
+*En ese momento, la cocina se oscurece*
+
+そこに、また赤い目がある。  
+*Ahí está otra vez el ojo rojo*
+
+猫のご飯が、もうない。  
+*La comida del gato ya no está*
+
+誰かが言う。「おいしい」  
+*Alguien dice: «Qué rico»*
+
+火が言う。「誰？」  
+*El fuego dice: «¿Quién es?»*
+
+でも、誰もいない。  
+*Pero no hay nadie*
+
+だから、火は寝ない。  
+*Por eso el fuego no duerme*
+
+
+**5. Lo que pasó anoche**
+
+昨日、火は窓のそばで寝た。  
+*Ayer el fuego durmió al lado de la ventana*
+
+誰かが窓を開けた。  
+*Alguien abrió la ventana*
+
+誰かが猫の魚を食べた。  
+*Alguien se comió el pescado del gato*
+
+台所に、卵があった。  
+*En la cocina había un huevo*
+
+卵はとても熱かった。  
+*El huevo estaba muy caliente*
+
+でも、台所には誰もいなかった。  
+*Pero en la cocina no había nadie*
+
+火が言う。「昨日、誰がいた？」  
+*El fuego dice: «Ayer, ¿quién estaba?»*
+
+猫が言う。「もう行く」  
+*El gato dice: «Ya me voy»*
+
+猫は家を出た。すぐ森に行った。  
+*El gato salió de la casa. Se fue enseguida al bosque*
+
+
+**6. La casa no está oscura**
+
+· 火は森に行く。  
+*El fuego va al bosque*
+
+· 火は家にいる。  
+*El fuego está en la casa*
+
+今日も雨がふる。  
+*Hoy también llueve*
+
+火は少し小さくなる。  
+*El fuego se vuelve un poco más pequeño*
+
+そこに木が来る。  
+*En eso viene el árbol*
+
+木が言う。「食べる？」  
+*El árbol dice: «¿Comes?»*
+
+火は少し大きくなる。  
+*El fuego se vuelve un poco más grande*
+
+木は火の友達だ。  
+*El árbol es amigo del fuego*
+
+でも、家の台所は明るい。  
+*Pero la cocina de la casa está iluminada*
+
+誰かが窓を開ける。  
+*Alguien abre la ventana*
+
+火も木もここにいる。誰かな。  
+*El fuego y el árbol están aquí. ¿Quién será?*
+
+
+**7. Dos bocas**
+
+暗い台所に、赤い目がある。  
+*En la cocina oscura hay un ojo rojo*
+
+火が言う。「誰？」  
+*El fuego dice: «¿Quién es?»*
+
+そこに、小さい火がいる。  
+*Ahí hay un fuego pequeño, y es alguien*
+
+電気じゃない。火だ。  
+*No es una luz eléctrica. Es un fuego*
+
+小さい火は、いつも一人だった。  
+*El fuego pequeño estaba siempre solo*
+
+だから、毎晩誰かを待った。  
+*Por eso, todas las noches esperó a alguien*
+
+昨日の卵も、小さい火が作った。  
+*El huevo de ayer también lo preparó el fuego pequeño*
+
+小さい火が言う。「ご飯、おいしかった」  
+*El fuego pequeño dice: «La comida estaba rica»*
+
+火と火は炎になる。  
+*El fuego y el fuego se vuelven una llama*
+
+家はとても明るい。  
+*La casa está muy iluminada*
+
+
+**8. La mesa puesta**
+
+家にみんながいる。  
+*En la casa están todos*
+
+みんなは炎のご飯を食べる。  
+*Todos comen la comida de la llama*
+
+卵もある。とてもおいしい。  
+*También hay huevos. Están muy ricos*
+
+火は、もう熱くない。  
+*El fuego ya no está caliente*
+
+だから、猫は火のそばにいる。  
+*Por eso el gato está al lado del fuego*
+
+みんなは火の友達だ。  
+*Todos son amigos del fuego*
+
+家は、もう一人じゃない。  
+*La casa ya no está sola*
+
+· そして、火は寝る。  
+*Y el fuego se duerme*
+
+· そして、火はまたご飯を作る。  
+*Y el fuego prepara comida otra vez*
+
+窓のそばで、猫が言う。「誰かいる」  
+*Al lado de la ventana, el gato dice: «Hay alguien»*
+
+暗い森に、赤い目がある。  
+*En el bosque oscuro hay un ojo rojo*
+
+
+## El agua que se iba siempre
+
+
+**1. Justo me iba**
+
+今日の朝、家に水が来る。  
+*Esta mañana viene el agua a la casa*
+
+水は冷たくて、静かだ。  
+*El agua es fría y tranquila*
+
+火はご飯を作る。  
+*El fuego prepara comida*
+
+でも、水は何も食べない。  
+*Pero el agua no come nada*
+
+火が言う。「食べない？」  
+*El fuego dice: «¿No comes?»*
+
+水は何も言わない。  
+*El agua no dice nada*
+
+水はゆっくり家を出る。  
+*El agua sale despacio de la casa*
+
+どこに行くのかな。  
+*¿Adónde irá?*
+
+
+**2. Un boleto de ida**
+
+時々、駅に電車が来る。  
+*A veces viene un tren a la estación*
+
+水は電車に乗る。  
+*El agua se sube al tren*
+
+水は電車が好きだ。  
+*Al agua le gusta el tren*
+
+· 水は電車で森へ行く。  
+*El agua va en tren hacia el bosque*
+
+· 水は電車で庭へ行く。  
+*El agua va en tren hacia el jardín*
+
+水は電車を降りる。  
+*El agua se baja del tren*
+
+そこに木がいる。  
+*Ahí está el árbol*
+
+木は冷たい水を飲む。  
+*El árbol bebe agua fría*
+
+木が言う。「おいしい。明日も来る？」  
+*El árbol dice: «Qué rica. ¿Mañana también vienes?»*
+
+水は小さくなる。  
+*El agua se vuelve pequeña*
+
+どこに行くのかな。  
+*¿Adónde irá?*
+
+
+**3. Arriba no llegan**
+
+水は木の上にのぼる。  
+*El agua se sube a lo alto del árbol*
+
+上は静かだ。誰もいない。  
+*Arriba está tranquilo. No hay nadie*
+
+でも、時々風が吹く。  
+*Pero a veces sopla el viento*
+
+木がゆれる。  
+*El árbol se sacude*
+
+水は下に落ちる。  
+*El agua se cae abajo*
+
+下で、水は花に会う。  
+*Abajo, el agua se encuentra con una flor*
+
+花が言う。「少し、いい？」  
+*La flor dice: «¿Puedo, un poco?»*
+
+花も水を飲む。  
+*La flor también bebe agua*
+
+水は、また小さくなる。  
+*El agua se vuelve pequeña otra vez*
+
+水は何も言わない。  
+*El agua no dice nada*
+
+
+**4. Agua en el agua**
+
+森に川がある。  
+*En el bosque hay un río*
+
+水は川の中に入る。  
+*El agua se mete adentro del río*
+
+そこに、元気な猫が来る。  
+*En eso viene el gato enérgico*
+
+水は速く行く。  
+*El agua se va rápido*
+
+猫も一緒に走る。  
+*El gato corre con ella*
+
+猫が言う。「待って」  
+*El gato dice: «Espera»*
+
+川に魚がたくさんいる。  
+*En el río hay muchos peces*
+
+でも、水は、もういない。  
+*Pero el agua ya no está*
+
+猫が言う。「どこ？」  
+*El gato dice: «¿Dónde está?»*
+
+
+**5. Ninguna es ella**
+
+海は遠い。  
+*El mar está lejos*
+
+でも、水は海へ行く。  
+*Pero el agua va hacia el mar*
+
+海で、水はたくさんの水に会う。  
+*En el mar, el agua se encuentra con mucha agua*
+
+水はどこにいるのかな。  
+*¿Dónde estará el agua?*
+
+水は海が好きじゃない。  
+*Al agua no le gusta el mar*
+
+だから、電車で家に帰る。  
+*Por eso vuelve a la casa en tren*
+
+でも、家の火はとても熱い。  
+*Pero el fuego de la casa está muy caliente*
+
+水は空にのぼる。  
+*El agua sube al cielo*
+
+火が言う。「待って」  
+*El fuego dice: «Espera»*
+
+水は、もう家にいない。  
+*El agua ya no está en la casa*
+
+
+**6. Una voz abajo**
+
+空で、水は雲になる。  
+*En el cielo, el agua se vuelve nube*
+
+雲は風と一緒にゆっくり行く。  
+*La nube va despacio junto con el viento*
+
+上には誰もいない。  
+*Arriba no hay nadie*
+
+水は寝たい。  
+*El agua quiere dormir*
+
+でも、下で誰かが言う。  
+*Pero abajo alguien dice*
+
+「水が飲みたい」  
+*«Quiero beber agua»*
+
+水は、下に行きたくない。  
+*El agua no quiere ir abajo*
+
+でも、家に帰りたい。  
+*Pero quiere volver a la casa*
+
+風が吹いて、雲がゆれる。雨がふる。  
+*Sopla el viento y la nube se sacude. Llueve*
+
+· そして、水は家に落ちる。  
+*Y el agua se cae sobre la casa*
+
+· そして、水は庭に落ちる。  
+*Y el agua se cae sobre el jardín*
+
+
+**7. La cuenta de la casa**
+
+昨日、水は家に帰った。  
+*Ayer el agua volvió a la casa*
+
+とても小さかった。  
+*Era muy pequeña*
+
+木も花も水をたくさん飲んだ。  
+*Tanto el árbol como la flor bebieron mucha agua*
+
+だから、水はいつも家を出た。  
+*Por eso el agua siempre se iba de la casa*
+
+水が言う。「ここにいたい」  
+*El agua dice: «Quiero estar aquí»*
+
+木が言う。「もう飲まない」  
+*El árbol dice: «Ya no bebo más»*
+
+花も言う。「明日も飲まない」  
+*La flor también dice: «Mañana tampoco bebo»*
+
+朝、駅に電車が来る。  
+*A la mañana viene el tren a la estación*
+
+でも、水は、もう乗りたくない。  
+*Pero el agua ya no quiere subirse*
+
+みんなと一緒にいたい。  
+*Quiere estar junto con todos*
+
+
+**8. El vaso de la ventana**
+
+窓のそばに、古いコップがある。  
+*Al lado de la ventana hay un vaso viejo*
+
+水はコップの中に入る。  
+*El agua se mete adentro del vaso*
+
+中はとても静かだ。  
+*Adentro está muy tranquilo*
+
+水はコップが好きだ。  
+*Al agua le gusta el vaso*
+
+時々風が吹いて、花がゆれる。  
+*A veces sopla el viento y la flor se sacude*
+
+でも、誰も水を飲まない。  
+*Pero nadie bebe el agua*
+
+水は元気だ。もう小さくない。  
+*El agua está enérgica. Ya no es pequeña*
+
+· 水は川へ行く。そして、またコップに帰る。  
+*El agua va hacia el río. Y vuelve otra vez al vaso*
+
+· 水はコップで寝る。  
+*El agua duerme en el vaso*
+
+朝、水は少し小さくなった。  
+*A la mañana, el agua se volvió un poco más pequeña*
+
+誰が飲んだのかな。  
+*¿Quién la habrá bebido?*
+
+
+## Alguien con frío
+
+
+**1. Una visita educada**
+
+冬の夜です。  
+*Es una noche de invierno*
+
+家の近くに、誰かいます。  
+*Cerca de la casa hay alguien*
+
+白くて、とても静かです。  
+*Es blanco y muy tranquilo*
+
+誰かが言います。「寒いです」  
+*Alguien dice: «Tengo frío»*
+
+家は窓を開けます。  
+*La casa abre la ventana*
+
+雪です。  
+*Es la nieve*
+
+雪はいつも寒いです。  
+*La nieve siempre tiene frío*
+
+でも、家に入りません。  
+*Pero no entra a la casa*
+
+そこに、火が来ます。  
+*En eso viene el fuego*
+
+
+**2. La puerta del refrigerador**
+
+火はとても熱いです。  
+*El fuego está muy caliente*
+
+雪は少しとけます。  
+*La nieve se derrite un poco*
+
+だから、火は遠くへ行きます。  
+*Por eso el fuego se va lejos*
+
+それから、雪は家に入ります。  
+*Después, la nieve entra a la casa*
+
+でも、家は暖かいです。  
+*Pero la casa está cálida*
+
+雪が言います。「冷蔵庫はどこですか」  
+*La nieve dice: «¿Dónde está el refrigerador?»*
+
+雪は冷蔵庫で寝ます。  
+*La nieve duerme en el refrigerador*
+
+夜、冷蔵庫の中で、雪が言います。  
+*De noche, adentro del refrigerador, la nieve dice*
+
+「会いたいです」  
+*«Quiero verlo»*
+
+
+**3. ¿Otra vez?**
+
+家の近くに、高い山があります。  
+*Cerca de la casa hay una montaña alta*
+
+冬の山は白いです。  
+*La montaña en invierno es blanca*
+
+山が一番寒いです。  
+*La montaña es donde hace más frío*
+
+· 猫が山にのぼります。  
+*El gato sube a la montaña*
+
+· 木が山にのぼります。  
+*El árbol sube a la montaña*
+
+それから、雪ものぼります。  
+*Después sube también la nieve*
+
+雪が言います。「初めてです」  
+*La nieve dice: «Es la primera vez»*
+
+山は雪を見ます。  
+*La montaña mira la nieve*
+
+山が言います。「また？」  
+*La montaña dice: «¿Otra vez?»*
+
+雪は遠くの空を見ます。  
+*La nieve mira el cielo lejano*
+
+
+**4. Lo que calla la luna**
+
+夜、月が高い山の上にのぼります。  
+*De noche, la luna sube por encima de la montaña alta*
+
+月は空で一番明るいです。  
+*La luna es la más luminosa del cielo*
+
+そして、とてもきれいです。  
+*Y es muy bonita*
+
+雪は初めて月と話します。  
+*La nieve habla con la luna por primera vez*
+
+雪が聞きます。「誰の光ですか」  
+*La nieve pregunta: «¿De quién es la luz?»*
+
+月は何も言いません。  
+*La luna no dice nada*
+
+それから、遠くに行きます。  
+*Después se va lejos*
+
+夜の空は暗いです。  
+*El cielo de noche está oscuro*
+
+雪はまた言います。「会いたいです」  
+*La nieve vuelve a decir: «Quiero verlo»*
+
+
+**5. A quien no se puede ver**
+
+雪が言います。「お日さまに会いたいです」  
+*La nieve dice: «Quiero encontrarme con el sol»*
+
+でも、お日さまはとても熱いです。  
+*Pero el sol está muy caliente*
+
+春に、雪の家族はみんなとけました。  
+*En primavera, toda la familia de la nieve se derritió*
+
+だから、雪は手紙を書きます。  
+*Por eso la nieve escribe una carta*
+
+「お日さま、初めまして」  
+*«Señor sol, mucho gusto»*
+
+海から、水が来ます。  
+*Desde el mar viene el agua*
+
+水も雪の家族です。  
+*El agua también es familia de la nieve*
+
+雪が聞きます。「とけますか」  
+*La nieve pregunta: «¿Me derrito?»*
+
+水が言います。「はい。でも、また帰ります」  
+*El agua dice: «Sí. Pero después se vuelve»*
+
+明日、雪はお日さまに会います。  
+*Mañana la nieve se encuentra con el sol*
+
+
+**6. La primera mañana**
+
+· 雪は山にいます。  
+*La nieve está en la montaña*
+
+· 雪は家にいます。  
+*La nieve está en la casa*
+
+冬の朝です。みんなが起きます。  
+*Es una mañana de invierno. Todos se despiertan*
+
+お日さまがのぼります。  
+*El sol sale*
+
+雪は初めてお日さまを見ます。  
+*La nieve ve el sol por primera vez*
+
+光はとても暖かいです。  
+*La luz es muy cálida*
+
+雪が言います。「きれいです」  
+*La nieve dice: «Es bonito»*
+
+そして、とけます。  
+*Y se derrite*
+
+雪は、もういません。  
+*La nieve ya no está*
+
+そこに手紙があります。  
+*Ahí hay una carta*
+
+お日さまは手紙を読みます。  
+*El sol lee la carta*
+
+
+**7. Lo que cabe en un vaso**
+
+コップの中に、小さい雪がいます。  
+*Adentro del vaso está la nieve, pequeña*
+
+雪はまだいます。  
+*La nieve todavía está*
+
+雨も雪の家族です。  
+*La lluvia también es familia de la nieve*
+
+雨が雪に雲を貸します。  
+*La lluvia le presta una nube a la nieve*
+
+夜、雪がたくさんふります。  
+*De noche nieva mucho*
+
+雪は、もう小さくないです。  
+*La nieve ya no es pequeña*
+
+それから、月が近くに来ます。  
+*Después, la luna viene cerca*
+
+月が言います。「お日さまの光です」  
+*La luna dice: «Es la luz del sol»*
+
+お日さまは毎晩月に光を貸します。  
+*El sol le presta luz a la luna todas las noches*
+
+雪は、毎晩お日さまの光を見ました。  
+*La nieve vio la luz del sol todas las noches*
+
+
+**8. Una hora para los dos**
+
+まだ夜です。でも、もうすぐ朝です。  
+*Todavía es de noche. Pero pronto es la mañana*
+
+お日さまが遠くで起きます。  
+*El sol se despierta a lo lejos*
+
+月もまだ空にいます。  
+*La luna también está todavía en el cielo*
+
+月とお日さまは、明かりになります。  
+*La luna y el sol se vuelven una luz*
+
+雪は明かりを見ます。  
+*La nieve mira la luz*
+
+でも、とけません。  
+*Pero no se derrite*
+
+雪はお日さまの手紙を読みます。  
+*La nieve lee la carta del sol*
+
+それから、お日さまと話します。  
+*Después habla con el sol*
+
+お日さまが言います。「初めまして」  
+*El sol dice: «Mucho gusto»*
+
+一番きれいな朝です。  
+*Es la mañana más bonita*
+
+
+**9. Buenas noches**
+
+冬の夜です。みんながいます。  
+*Es una noche de invierno. Están todos*
+
+火は遠くで雪を見ます。  
+*El fuego mira la nieve desde lejos*
+
+雪は、まだ寒いです。  
+*La nieve todavía tiene frío*
+
+でも、もう一人じゃないです。  
+*Pero ya no está sola*
+
+· 雪は山で寝ます。  
+*La nieve duerme en la montaña*
+
+· 雪は家で寝ます。  
+*La nieve duerme en casa*
+
+もうすぐ春です。  
+*Pronto es primavera*
+
+でも、雪はまた来ます。  
+*Pero la nieve va a venir otra vez*
+
+朝、家に手紙があります。  
+*A la mañana hay una carta en la casa*
+
+手紙は白くて、とても冷たいです。  
+*La carta es blanca y está muy fría*
+
+誰の手紙ですか。  
+*¿De quién es la carta?*
+
+
+## El perro que llegaba tarde
+
+
+**1. Cuatro patas**
+
+六時に、犬が電車を降りる。  
+*A las seis, el perro se baja del tren*
+
+犬のしっぽはとても長い。  
+*La cola del perro es muy larga*
+
+夜の道は暗い。  
+*El camino de noche está oscuro*
+
+犬はゆっくり歩く。  
+*El perro camina despacio*
+
+後ろで音がする。  
+*Atrás se oye un ruido*
+
+「ぺた、ぺた、ぺた」  
+*«Paf, paf, paf»*
+
+犬は聞く。「誰かいる？」  
+*El perro pregunta: «¿Hay alguien?»*
+
+音は、もうしない。  
+*El ruido ya no se oye*
+
+でも、犬は後ろを見ない。  
+*Pero el perro no mira atrás*
+
+
+**2. Si se para, se para**
+
+六時十分に、犬は道で止まる。  
+*A las seis y diez, el perro se para en el camino*
+
+誰かも止まる。  
+*Alguien también se para*
+
+犬はちょっと待つ。誰かも待つ。  
+*El perro espera un poco. Alguien también espera*
+
+犬は急ぐ。誰かも急ぐ。  
+*El perro se apura. Alguien también se apura*
+
+犬は走る。誰かも走る。  
+*El perro corre. Alguien también corre*
+
+「ぺた、ぺた、ぺた」  
+*«Paf, paf, paf»*
+
+犬は小さく鳴く。  
+*El perro ladra bajito*
+
+犬は言う。「怖い」  
+*El perro dice: «Tengo miedo»*
+
+後ろで、誰かが言う。  
+*Atrás, alguien dice*
+
+「待って」  
+*«Espera»*
+
+
+**3. Lo que oye el gato**
+
+六時半ごろ、火は晩ご飯を作っている。  
+*A eso de las seis y media, el fuego está preparando la cena*
+
+猫は窓の前で道を見ている。  
+*Delante de la ventana, el gato está mirando el camino*
+
+外で音がする。  
+*Afuera se oye un ruido*
+
+火が聞く。「犬？」  
+*El fuego pregunta: «¿El perro?»*
+
+猫が言う。「違う」  
+*El gato dice: «No»*
+
+火が言う。「怖い」  
+*El fuego dice: «Tengo miedo»*
+
+犬はまだ家に帰らない。  
+*El perro todavía no vuelve a la casa*
+
+· 犬は川のそばで休んでいる。  
+*El perro está descansando al lado del río*
+
+· 犬は森で休んでいる。  
+*El perro está descansando en el bosque*
+
+犬の後ろで、誰かも休んでいる。  
+*Detrás del perro, alguien también está descansando*
+
+どうして犬は帰らないのかな。  
+*¿Por qué no volverá el perro?*
+
+
+**4. Las siete, siempre**
+
+時計は毎日七時に止まる。  
+*El reloj se para todos los días a las siete*
+
+晩ご飯は七時に始まる。  
+*La cena empieza a las siete*
+
+どうして犬は遅いのかな。  
+*¿Por qué tardará el perro?*
+
+火が言う。「お腹がすいた」  
+*El fuego dice: «Tengo hambre»*
+
+家が言う。「大丈夫、犬はもうすぐ来る」  
+*La casa dice: «No pasa nada, el perro viene pronto»*
+
+今、七時十分だ。  
+*Ahora son las siete y diez*
+
+家の前で音がする。「ぺた、ぺた、ぺた」  
+*Delante de la casa se oye un ruido: «Paf, paf, paf»*
+
+猫は窓から道を見る。  
+*El gato mira el camino desde la ventana*
+
+でも、外に誰もいない。  
+*Pero afuera no hay nadie*
+
+音はまだ止まらない。  
+*El ruido todavía no se para*
+
+
+**5. El camino de diez minutos**
+
+駅から家まで十分だ。  
+*De la estación a la casa son diez minutos*
+
+でも、犬は六時から八時まで歩く。  
+*Pero el perro camina desde las seis hasta las ocho*
+
+今、七時半だ。  
+*Ahora son las siete y media*
+
+· 花が聞く。「大丈夫？」  
+*La flor pregunta: «¿Estás bien?»*
+
+· 木が聞く。「大丈夫？」  
+*El árbol pregunta: «¿Estás bien?»*
+
+犬が言う。「ちょっと怖い」  
+*El perro dice: «Tengo un poco de miedo»*
+
+「毎日、後ろに誰かいる」  
+*«Todos los días hay alguien detrás»*
+
+犬はお腹がすいて、家に帰りたい。  
+*El perro tiene hambre y quiere volver a la casa*
+
+でも、誰かも家に来る。  
+*Pero alguien también viene a la casa*
+
+だから、犬は長い道を歩く。  
+*Por eso el perro camina por un camino largo*
+
+道はまだ終わらない。  
+*El camino todavía no termina*
+
+
+**6. Delante de la puerta**
+
+八時ごろ、長い道が終わる。  
+*A eso de las ocho termina el camino largo*
+
+犬は家の前に着く。  
+*El perro llega delante de la casa*
+
+猫が言う。「遅い」  
+*El gato dice: «Qué tarde»*
+
+でも、犬はまだ外にいる。  
+*Pero el perro todavía está afuera*
+
+どうして犬は入らないのかな。  
+*¿Por qué no entrará el perro?*
+
+犬が言う。「ちょっと待って」  
+*El perro dice: «Esperen un poco»*
+
+犬の後ろで、誰かも止まる。  
+*Detrás del perro, alguien también se para*
+
+犬は小さく鳴く。  
+*El perro ladra bajito*
+
+みんなは犬の後ろを見る。  
+*Todos miran detrás del perro*
+
+火が聞く。「誰？」  
+*El fuego pregunta: «¿Quién es?»*
+
+
+**7. Mirar atrás**
+
+犬はゆっくり後ろを見る。  
+*El perro mira despacio atrás*
+
+後ろに、長いしっぽがいる。  
+*Atrás está la cola larga*
+
+しっぽに、目と口がある。  
+*La cola tiene un ojo y una boca*
+
+後ろの誰かは、犬のしっぽだった。  
+*El alguien de atrás era la cola del perro*
+
+犬が聞く。「どうして？」  
+*El perro pregunta: «¿Por qué?»*
+
+しっぽが言う。「一人は怖い」  
+*La cola dice: «Estar sola da miedo»*
+
+犬が聞く。「大丈夫、一緒に食べる？」  
+*El perro pregunta: «No pasa nada, ¿comemos juntos?»*
+
+しっぽが言う。「うん、ちょっとお腹がすいた」  
+*La cola dice: «Sí, tengo un poco de hambre»*
+
+しっぽも家に着いた。  
+*La cola también llegó a la casa*
+
+八時十分ごろ、晩ご飯が始まる。  
+*A eso de las ocho y diez empieza la cena*
+
+
+**8. Todos adentro**
+
+九時ごろ、晩ご飯が終わる。  
+*A eso de las nueve termina la cena*
+
+犬もしっぽも、お腹がいっぱいだ。  
+*El perro y la cola tienen la panza llena*
+
+時計は、もう止まっていない。  
+*El reloj ya no está parado*
+
+明日、犬は遅くならない。  
+*Mañana el perro no va a llegar tarde*
+
+猫が言う。「大丈夫、おやすみ」  
+*El gato dice: «No pasa nada, buenas noches»*
+
+· 犬はしっぽと朝まで寝る。  
+*El perro duerme con la cola hasta la mañana*
+
+· 犬は後ろを見て、しっぽと朝まで寝る。  
+*El perro mira atrás y duerme con la cola hasta la mañana*
+
+今、みんなは家の中で寝ている。  
+*Ahora todos están durmiendo adentro de la casa*
+
+家の前で音がする。「ぺた、ぺた、ぺた」  
+*Delante de la casa se oye un ruido: «Paf, paf, paf»*
+
+誰かがまだ外を歩いている。  
+*Alguien todavía está caminando afuera*
+
+そして、音が止まる。  
+*Y el ruido se para*
+
+
+## La foto donde faltaba uno
+
+
+**1. Tres y alguien**
+
+ここはおじいさんの家です。  
+*Esta es la casa de mi abuelo*
+
+私の家族は五人です。  
+*En mi familia somos cinco*
+
+父、母、兄、妹、私です。  
+*Mi papá, mi mamá, mi hermano, mi hermanita y yo*
+
+家に古い写真があります。  
+*En la casa hay una foto vieja*
+
+写真に人が三人います。  
+*En la foto hay tres personas*
+
+でも、妹が言います。「四人いる」  
+*Pero mi hermanita dice: «Hay cuatro»*
+
+後ろに誰かいます。  
+*Atrás hay alguien*
+
+小さくて、白いです。  
+*Es pequeño y blanco*
+
+母が聞きます。「誰？」  
+*Mi mamá pregunta: «¿Quién es?»*
+
+
+**2. El que no tiene cara**
+
+左に、女の人がいます。  
+*A la izquierda hay una mujer*
+
+父のお母さんです。  
+*Es la mamá de mi papá*
+
+右に、子どもが二人います。  
+*A la derecha hay dos niños*
+
+一人は父です。とてもかわいいです。  
+*Uno es mi papá. Es muy tierno*
+
+もう一人は父の妹です。  
+*La otra es la hermana menor de mi papá*
+
+二人は笑っています。  
+*Los dos se están riendo*
+
+でも、後ろの人は、顔がありません。  
+*Pero la persona de atrás no tiene cara*
+
+大きい目があります。  
+*Tiene un ojo grande*
+
+父が言います。「分からない」  
+*Mi papá dice: «No sé»*
+
+
+**3. La cuenta no da**
+
+私の家族も写真を撮ります。  
+*Mi familia también se saca una foto*
+
+父がカメラを持ちます。  
+*Mi papá toma la cámara*
+
+みんなは家の前に並びます。  
+*Todos se ponen en fila delante de la casa*
+
+妹が言います。「お母さん、待って」  
+*Mi hermanita dice: «¡Mamá, espera!»*
+
+私は兄の隣にいます。  
+*Yo estoy al lado de mi hermano*
+
+父が言います。「笑って」  
+*Mi papá dice: «¡Sonrían!»*
+
+父が撮りました。だから、父は写真にいません。  
+*La sacó mi papá. Por eso mi papá no está en la foto*
+
+母、兄、妹、私。四人です。  
+*Mi mamá, mi hermano, mi hermanita, yo. Somos cuatro*
+
+でも、写真に人が五人います。  
+*Pero en la foto hay cinco personas*
+
+後ろの人は誰ですか。  
+*¿Quién es la persona de atrás?*
+
+
+**4. La silla ocupada**
+
+七時に、もう一度写真を撮ります。  
+*A las siete sacamos una foto una vez más*
+
+父は左の椅子に座ります。  
+*Mi papá se sienta en la silla de la izquierda*
+
+妹は右の椅子に座ります。  
+*Mi hermanita se sienta en la silla de la derecha*
+
+私も自分の椅子に座ります。  
+*Yo también me siento en mi propia silla*
+
+· 兄が撮ります。だから、四人です。  
+*La saca mi hermano. Por eso somos cuatro*
+
+· 母が撮ります。だから、四人です。  
+*La saca mi mamá. Por eso somos cuatro*
+
+でも、写真に人が五人います。  
+*Pero en la foto hay cinco personas*
+
+· 誰かが兄の椅子に座っています。  
+*Alguien está sentado en la silla de mi hermano*
+
+· 誰かが母の椅子に座っています。  
+*Alguien está sentado en la silla de mi mamá*
+
+私の隣の椅子です。  
+*Es la silla que está a mi lado*
+
+妹が言います。「お母さん、またいる」  
+*Mi hermanita dice: «Mamá, otra vez está»*
+
+
+**5. Una sola cara**
+
+妹はまだ小さくて、かわいい子です。  
+*Mi hermanita todavía es una niña pequeña y tierna*
+
+でも、妹が言います。「私も撮りたい」  
+*Pero mi hermanita dice: «Yo también quiero sacarla»*
+
+妹は自分の椅子の上に立ちます。  
+*Mi hermanita se para arriba de su propia silla*
+
+母が妹の名前を呼びます。  
+*Mi mamá llama a mi hermanita por su nombre*
+
+妹が言います。「お母さん、笑って」  
+*Mi hermanita dice: «¡Mamá, sonríe!»*
+
+妹は撮りました。でも、誰も笑いませんでした。  
+*Mi hermanita sacó la foto. Pero nadie se rió*
+
+写真に、私の顔はありません。  
+*En la foto no está mi cara*
+
+でも、後ろの人の顔はあります。  
+*Pero está la cara de la persona de atrás*
+
+父はゆっくり立ちます。  
+*Mi papá se pone de pie despacio*
+
+父が言います。「お父さん？」  
+*Mi papá dice: «¿Papá?»*
+
+
+**6. El otro lado de la cámara**
+
+後ろの人はおじいさんです。父のお父さんです。  
+*La persona de atrás es mi abuelo. Es el papá de mi papá*
+
+父はおじいさんのカメラを持っています。  
+*Mi papá tiene en la mano la cámara de mi abuelo*
+
+おじいさんが古い写真を撮りました。  
+*La foto vieja la sacó mi abuelo*
+
+いつもカメラの後ろにいました。  
+*Siempre estaba detrás de la cámara*
+
+おじいさんはいつも子どもの名前を呼びました。  
+*Mi abuelo llamaba siempre a sus hijos por su nombre*
+
+二人の子どもの顔が好きでした。  
+*Le gustaban las caras de sus dos hijos*
+
+でも、自分の顔は撮りませんでした。  
+*Pero no fotografiaba su propia cara*
+
+だから、写真にいませんでした。  
+*Por eso no estaba en la foto*
+
+でも、今、おじいさんは写真にいます。  
+*Pero ahora mi abuelo está en la foto*
+
+どうしてですか。  
+*¿Por qué?*
+
+
+**7. El lugar de cada uno**
+
+写真に、いつも一人いませんでした。  
+*En la foto siempre faltaba uno*
+
+おじいさんはそこに座りました。  
+*Mi abuelo se sentaba ahí*
+
+だから、いつも五人でした。  
+*Por eso siempre éramos cinco*
+
+父が呼びます。「お父さん、ここ」  
+*Mi papá llama: «Papá, aquí»*
+
+おじいさんは父の椅子に座ります。  
+*Mi abuelo se sienta en la silla de mi papá*
+
+父は隣に立ちます。二人の顔は同じです。  
+*Mi papá se para al lado. Las caras de los dos son iguales*
+
+木は左に、火は右に立ちます。  
+*El árbol se para a la izquierda; el fuego, a la derecha*
+
+· 猫がカメラを持ちます。  
+*El gato toma la cámara*
+
+· 月が空から撮ります。  
+*La luna la saca desde el cielo*
+
+母が言います。「おじいさん、笑って」  
+*Mi mamá dice: «¡Abuelo, sonríe!»*
+
+みんなが笑います。  
+*Todos se ríen*
+
+
+**8. Contar otra vez**
+
+左は古い写真です。四人います。  
+*La de la izquierda es la foto vieja. Hay cuatro personas*
+
+女の人も子どもも笑っています。  
+*Tanto la mujer como los niños se están riendo*
+
+右は新しい写真です。私の顔もあります。  
+*La de la derecha es la foto nueva. También está mi cara*
+
+父は自分のお父さんの隣にいます。  
+*Mi papá está al lado de su propio papá*
+
+私は新しい写真が一番好きです。  
+*La foto nueva es la que más me gusta*
+
+· 今日は、おじいさんの家で寝ます。  
+*Hoy dormimos en la casa de mi abuelo*
+
+· 今日、私の家族は電車で家へ帰ります。  
+*Hoy mi familia vuelve a casa en tren*
+
+夜、もう一度写真を見ます。  
+*De noche miro la foto una vez más*
+
+写真の下に名前があります。  
+*Debajo de la foto están los nombres*
+
+六人の名前です。  
+*Son los nombres de seis personas*
+
+でも、写真に人が七人います。  
+*Pero en la foto hay siete personas*
+
+
+## La tienda que vendía de a uno
+
+
+**1. Hoy, una manzana**
+
+道のそばに、古い店がある。  
+*Al lado del camino hay una tienda vieja*
+
+りんごが一つだけある。  
+*Hay solo una manzana*
+
+お客さんが来る。犬と猫だ。  
+*Vienen clientes. Son el perro y el gato*
+
+犬が聞く。「いくら？」  
+*El perro pregunta: «¿Cuánto cuesta?»*
+
+店が言う。「百円」  
+*La tienda dice: «Cien yenes»*
+
+犬はりんごを買う。  
+*El perro compra la manzana*
+
+店は、もう何も売らない。  
+*La tienda ya no vende nada*
+
+猫が聞く。「どうして一つだけ？」  
+*El gato pregunta: «¿Por qué solo una?»*
+
+店は何も言わない。  
+*La tienda no dice nada*
+
+
+**2. Aquello**
+
+今日、お客さんは猫だけだ。  
+*Hoy el único cliente es el gato*
+
+猫が聞く。「これは何？」  
+*El gato pregunta: «¿Qué es esto?»*
+
+店が言う。「それはりんご」  
+*La tienda dice: «Eso es una manzana»*
+
+店の奥は暗い。  
+*El fondo de la tienda está oscuro*
+
+猫が聞く。「あれは何？」  
+*El gato pregunta: «¿Qué es aquello?»*
+
+店が言う。「知らない」  
+*La tienda dice: «No sé»*
+
+猫はあれが欲しい。  
+*El gato quiere aquello*
+
+猫が聞く。「いくら？」  
+*El gato pregunta: «¿Cuánto cuesta?»*
+
+店が言う。「あれは売らない」  
+*La tienda dice: «Aquello no lo vendo»*
+
+店の目が、猫を見ている。  
+*El ojo de la tienda está mirando al gato*
+
+
+**3. Ayer estaba**
+
+今日はかばんが一つだけある。  
+*Hoy hay solo un bolso*
+
+· 木はそのかばんが欲しい。  
+*El árbol quiere ese bolso*
+
+· 火はそのかばんが欲しい。  
+*El fuego quiere ese bolso*
+
+· 木が言う。「このかばんをください。いくらですか」  
+*El árbol dice: «Este bolso, por favor. ¿Cuánto cuesta?»*
+
+· 火が言う。「このかばんをください。いくらですか」  
+*El fuego dice: «Este bolso, por favor. ¿Cuánto cuesta?»*
+
+店が言う。「百円」  
+*La tienda dice: «Cien yenes»*
+
+その時、犬が来る。  
+*En ese momento viene el perro*
+
+犬が言う。「お金がない。昨日はあった」  
+*El perro dice: «No está el dinero. Ayer estaba»*
+
+店が言う。「知らない」  
+*La tienda dice: «No sé»*
+
+店の奥で、音がする。  
+*En el fondo de la tienda se oye un ruido*
+
+あれは何かな。  
+*¿Qué será aquello?*
+
+
+**4. Faltan tres cosas**
+
+猫が言う。「卵を二つください」  
+*El gato dice: «Dos huevos, por favor»*
+
+火が言う。「三つください」  
+*El fuego dice: «Tres, por favor»*
+
+店が言う。「一つだけ。百円」  
+*La tienda dice: «Solo uno. Cien yenes»*
+
+犬の財布がない。  
+*No está la billetera del perro*
+
+雪のコップも、火の手紙もない。  
+*Tampoco están el vaso de la nieve ni la carta del fuego*
+
+みんなはそれをこの店に忘れた。  
+*Todos se olvidaron eso en esta tienda*
+
+店の奥に、大きい箱がある。  
+*En el fondo de la tienda hay una caja grande*
+
+その箱は毎日少し重くなる。  
+*Esa caja se vuelve un poco más pesada cada día*
+
+猫が聞く。「中は何？」  
+*El gato pregunta: «¿Qué hay adentro?»*
+
+店が言う。「知らない」  
+*La tienda dice: «No sé»*
+
+
+**5. Lo que vio la luna**
+
+七時に、店はドアを閉める。  
+*A las siete, la tienda cierra la puerta*
+
+でも、月が窓から店を見ている。  
+*Pero la luna está mirando la tienda desde la ventana*
+
+店は奥の箱を開ける。  
+*La tienda abre la caja del fondo*
+
+そして、犬の財布を入れる。  
+*Y mete la billetera del perro*
+
+店が言う。「これは雪のコップ。これは火の手紙」  
+*La tienda dice: «Esto es el vaso de la nieve. Esto es la carta del fuego»*
+
+箱の中に、一つ、二つ、三つある。  
+*Adentro de la caja hay una, dos, tres cosas*
+
+財布にお金がある。  
+*En la billetera hay dinero*
+
+でも、店はお金が欲しくない。  
+*Pero la tienda no quiere el dinero*
+
+どうして全部箱に入れるのかな。  
+*¿Por qué meterá todo en la caja?*
+
+
+**6. No se vayan**
+
+毎日、犬は店に来る。  
+*Todos los días el perro viene a la tienda*
+
+犬が聞く。「財布はどこ？」  
+*El perro pregunta: «¿Dónde está la billetera?»*
+
+店が言う。「知らない」  
+*La tienda dice: «No sé»*
+
+· 犬はりんごを一つ買う。  
+*El perro compra una manzana*
+
+· 雪はりんごを一つ買う。  
+*La nieve compra una manzana*
+
+猫はりんごが欲しくない。奥に行く。  
+*El gato no quiere la manzana. Va al fondo*
+
+そして、あの箱を開ける。  
+*Y abre aquella caja*
+
+猫が言う。「三つ全部ここにある」  
+*El gato dice: «Las tres cosas están aquí»*
+
+その時、店がドアを閉める。  
+*En ese momento, la tienda cierra la puerta*
+
+みんなはまだ店の中にいる。  
+*Todos están todavía adentro de la tienda*
+
+店が言う。「待って」  
+*La tienda dice: «Esperen»*
+
+
+**7. El truco**
+
+店が言う。「昔、お客さんがたくさん来た」  
+*La tienda dice: «Hace mucho tiempo vinieron muchos clientes»*
+
+「りんごを全部売った。それから、誰も来なかった」  
+*«Vendí todas las manzanas. Después no vino nadie»*
+
+店はいつも一人だった。  
+*La tienda estaba siempre sola*
+
+犬は財布を忘れた。だから、また来た。  
+*El perro se olvidó la billetera. Por eso vino otra vez*
+
+雪も火も、また来た。  
+*La nieve y el fuego también vinieron otra vez*
+
+店が言う。「ごめん。これを返す」  
+*La tienda dice: «Perdón. Les devuelvo esto»*
+
+店は三つ全部返す。お金もある。  
+*La tienda devuelve las tres cosas. También está el dinero*
+
+犬が言う。「ありがとう、また明日来る」  
+*El perro dice: «Gracias, mañana vengo otra vez»*
+
+店は、もう何も箱に入れない。  
+*La tienda ya no mete nada en la caja*
+
+ドアも閉めない。  
+*Tampoco cierra la puerta*
+
+
+**8. Una más**
+
+毎日、お客さんがたくさん来る。  
+*Todos los días vienen muchos clientes*
+
+· 店はりんごを三つ売る。  
+*La tienda vende tres manzanas*
+
+· 店はりんごを一つだけ売る。  
+*La tienda vende solo una manzana*
+
+猫が言う。「りんごを二つください。いくら？」  
+*El gato dice: «Dos manzanas, por favor. ¿Cuánto cuesta?»*
+
+店が言う。「一つ百円」  
+*La tienda dice: «Cien yenes cada una»*
+
+もう、誰も何も忘れない。  
+*Ya nadie se olvida nada*
+
+店は全部返した。  
+*La tienda devolvió todo*
+
+夜、みんなはまだ帰りたくない。  
+*De noche, nadie quiere irse todavía*
+
+でも、あの箱はまだ重い。  
+*Pero aquella caja todavía es pesada*
+
+中に、もう一つある。  
+*Adentro hay una cosa más*
+
+それは誰のかな。  
+*¿De quién será eso?*

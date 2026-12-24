@@ -44,7 +44,7 @@ kana,kanji,español,cuento
 そして,,y entonces,2
 おいしい,,rico,2
 とても,,muy,2
-けす,消す,apagar,2
+けす,消す,apagar,8
 まど,窓,ventana,2
 あける,開ける,abrir,2
 でる,出る,salir,2
@@ -106,38 +106,38 @@ kana,kanji,español,cuento
 かぞく,家族,familia,4
 おきる,起きる,despertarse,4
 よむ,読む,leer,4
-あさ,朝,mañana,4
+あさ,朝,mañana,3
 かす,貸す,prestar,4
 まだ,,todavía,4
 いぬ,犬,perro,5
 とけい,時計,reloj,5
 いま,今,ahora,5
-じ,時,hora (en punto),5
-ふん,分,minuto,5
-はん,半,y media,5
-ごぜん,午前,de la mañana,5
-ごご,午後,de la tarde,5
-ひるごはん,昼ご飯,almuerzo,5
-あさごはん,朝ご飯,desayuno,5
+じ,時,hora (en punto),8
+ふん,分,minuto,8
+はん,半,y media,8
+ごぜん,午前,de la mañana,8
+ごご,午後,de la tarde,8
+ひるごはん,昼ご飯,almuerzo,8
+あさごはん,朝ご飯,desayuno,8
 ばんごはん,晩ご飯,cena,5
-ゆうがた,夕方,atardecer,5
-いち,一,uno,5
-に,二,dos,5
-さん,三,tres,5
-よん,四,cuatro,5
-し,四,cuatro (otra lectura),5
-ご,五,cinco,5
-ろく,六,seis,5
-なな,七,siete,5
-しち,七,siete (otra lectura),5
-はち,八,ocho,5
-きゅう,九,nueve,5
-く,九,nueve (otra lectura),5
-じゅう,十,diez,5
+ゆうがた,夕方,atardecer,8
+いち,一,uno,8
+に,二,dos,8
+さん,三,tres,8
+よん,四,cuatro,8
+し,四,cuatro (otra lectura),8
+ご,五,cinco,8
+ろく,六,seis,8
+なな,七,siete,8
+しち,七,siete (otra lectura),8
+はち,八,ocho,8
+きゅう,九,nueve,8
+く,九,nueve (otra lectura),8
+じゅう,十,diez,8
 はじまる,始まる,empezar,5
 おわる,終わる,terminar,5
-じかん,時間,"hora, tiempo",5
-まいあさ,毎朝,todas las mañanas,5
+じかん,時間,"hora, tiempo",8
+まいあさ,毎朝,todas las mañanas,8
 まいにち,毎日,todos los días,5
 ごろ,,a eso de,5
 おそい,遅い,"tarde, lento",5
@@ -149,17 +149,17 @@ kana,kanji,español,cuento
 やすむ,休む,"descansar, faltar",5
 どうして,,por qué,5
 ちょっと,,"un poco, un momento",5
-いちにち,一日,un día,5
+いちにち,一日,un día,8
 だいじょうぶ,大丈夫,está bien,5
-いそがしい,忙しい,ocupado,5
+いそがしい,忙しい,ocupado,8
 なく,鳴く,"cantar, maullar",5
 つく,着く,llegar,5
 いそぐ,急ぐ,apurarse,5
-あと,後,después,5
+あと,後,después,8
 もういちど,もう一度,una vez más,6
 ひと,人,persona,6
 おんな,女,mujer,6
-おとこのこ,男の子,niño,6
+おとこのこ,男の子,niño,8
 こども,子供,"niño, hijo",6
 ちち,父,mi padre,6
 はは,母,mi madre,6
@@ -172,28 +172,28 @@ kana,kanji,español,cuento
 しゃしん,写真,foto,6
 カメラ,,cámara,6
 とる,撮る,sacar (una foto),6
-わかい,若い,joven,6
+わかい,若い,joven,8
 かわいい,,"tierno, lindo",6
 ふたり,二人,dos personas,6
 じぶん,自分,uno mismo,6
 なまえ,名前,nombre,6
 みぎ,右,derecha,6
 ひだり,左,izquierda,6
-うしろ,後ろ,atrás,6
+うしろ,後ろ,atrás,5
 となり,隣,"al lado, vecino",6
 いす,椅子,silla,6
 すわる,座る,sentarse,6
 たつ,立つ,ponerse de pie,6
-だれか,誰か,alguien,6
+だれか,誰か,alguien,2
 よぶ,呼ぶ,llamar,6
 かお,顔,cara,6
 もつ,持つ,"sostener, tener",6
-みせる,見せる,mostrar,6
+みせる,見せる,mostrar,8
 ならぶ,並ぶ,hacer fila,6
 みせ,店,tienda,7
 かう,買う,comprar,7
 うる,売る,vender,7
-かいもの,買い物,compras,7
+かいもの,買い物,compras,8
 おかね,お金,dinero,7
 えん,円,yen,7
 さいふ,財布,billetera,7
@@ -201,31 +201,31 @@ kana,kanji,español,cuento
 これ,,esto,7
 それ,,eso,7
 あれ,,aquello,7
-どれ,,cuál,7
+どれ,,cuál,8
 この,,este,7
 その,,ese,7
 あの,,aquel,7
-どの,,"qué, cuál",7
+どの,,"qué, cuál",8
 ひゃく,百,cien,7
 ひとつ,一つ,uno (cosas),7
 ふたつ,二つ,dos (cosas),7
 みっつ,三つ,tres (cosas),7
-やすい,安い,barato,7
+やすい,安い,barato,8
 かばん,鞄,bolso,7
 ほしい,欲しい,querer (algo),7
 ください,,"por favor, deme",7
 りんご,,manzana,7
-くだもの,果物,fruta,7
+くだもの,果物,fruta,8
 ぜんぶ,全部,todo,7
-ならべる,並べる,poner en fila,7
+ならべる,並べる,poner en fila,8
 ドア,,puerta,7
 はこ,箱,caja,7
 しめる,閉める,cerrar,7
 いれる,入れる,meter,7
 おもい,重い,pesado,7
 だけ,,"solo, solamente",7
-あげる,,dar,7
-きゃく,客,"cliente, visita",7
+あげる,,dar,8
+きゃく,客,"cliente, visita",8
 いくつ,,cuántos,8
 よっつ,四つ,cuatro (cosas),8
 いつつ,五つ,cinco (cosas),8
@@ -254,7 +254,7 @@ kana,kanji,español,cuento
 バター,,mantequilla,8
 カレー,,curry,8
 おかし,お菓子,dulces,8
-あめ,飴,caramelo,8
+あめ,飴,caramelo,1
 はし,箸,palillos,8
 スプーン,,cuchara,8
 フォーク,,tenedor,8
@@ -280,11 +280,11 @@ kana,kanji,español,cuento
 はれる,晴れる,despejarse,9
 くもり,曇り,nublado,9
 くもる,曇る,nublarse,9
-あつい,暑い,caluroso,9
+あつい,暑い,caluroso,2
 すずしい,涼しい,fresco,9
 なつ,夏,verano,9
 あき,秋,otoño,9
-ふく,服,ropa,9
+ふく,服,ropa,3
 ようふく,洋服,ropa occidental,9
 せびろ,背広,traje,9
 うわぎ,上着,"abrigo, saco",9
@@ -383,7 +383,7 @@ kana,kanji,español,cuento
 ならう,習う,aprender,11
 おしえる,教える,enseñar,11
 おぼえる,覚える,memorizar,11
-わすれる,忘れる,olvidar,11
+わすれる,忘れる,olvidar,7
 れんしゅう,練習,práctica,11
 れんしゅうする,練習する,practicar,11
 テスト,,examen,11
@@ -391,12 +391,12 @@ kana,kanji,español,cuento
 こたえる,答える,responder,11
 しつもん,質問,pregunta,11
 つくえ,机,escritorio,11
-かえす,返す,devolver,11
+かえす,返す,devolver,7
 かりる,借りる,pedir prestado,11
 なつやすみ,夏休み,vacaciones de verano,11
 ろうか,廊下,pasillo,11
 てつだう,手伝う,ayudar,11
-なに,何,qué,12
+なに,何,qué,7
 なん,何,qué (otra lectura),12
 だれ,誰,quién,12
 どなた,,quién (cortés),12
@@ -406,7 +406,7 @@ kana,kanji,español,cuento
 どんな,,qué clase de,12
 いかが,,qué tal (cortés),12
 こんな,,"así, como este",12
-いう,言う,decir,12
+いう,言う,decir,2
 ことば,言葉,palabra,12
 はなし,話,"charla, historia",12
 こえ,声,voz,12
@@ -493,9 +493,9 @@ kana,kanji,español,cuento
 シャワー,,ducha,14
 からだ,体,cuerpo,14
 あたま,頭,cabeza,14
-め,目,ojo,14
+め,目,ojo,2
 みみ,耳,oreja,14
-はな,鼻,nariz,14
+はな,鼻,nariz,3
 くち,口,boca,14
 は,歯,diente,14
 て,手,mano,14
@@ -503,7 +503,7 @@ kana,kanji,español,cuento
 せ,背,"estatura, espalda",14
 せい,背,estatura,14
 びょうき,病気,enfermedad,14
-かぜ,風邪,resfriado,14
+かぜ,風邪,resfriado,3
 くすり,薬,medicina,14
 いしゃ,医者,médico,14
 いたい,痛い,doloroso,14
@@ -548,8 +548,8 @@ kana,kanji,español,cuento
 しまる,閉まる,cerrarse,15
 あく,開く,abrirse,15
 きえる,消える,apagarse,15
-つく,点く,encenderse,15
-おく,置く,"poner, dejar",15
+つく,点く,encenderse,5
+おく,置く,"poner, dejar",7
 だす,出す,sacar,15
 そうじ,掃除,limpieza,15
 そうじする,掃除する,limpiar,15
@@ -557,7 +557,7 @@ kana,kanji,español,cuento
 ひろい,広い,amplio,15
 せまい,狭い,angosto,15
 あたらしい,新しい,nuevo,15
-そと,外,afuera,15
+そと,外,afuera,5
 いりぐち,入口,entrada,15
 でぐち,出口,salida,15
 もの,物,cosa,15
@@ -622,7 +622,7 @@ kana,kanji,español,cuento
 きって,切手,estampilla,17
 ふうとう,封筒,sobre,17
 ポスト,,buzón,17
-はる,貼る,pegar,17
+はる,貼る,pegar,4
 おくる,送る,enviar,17
 でかける,出掛ける,salir (de casa),17
 かかる,掛かる,"tardar, costar",17
@@ -639,10 +639,10 @@ kana,kanji,español,cuento
 ゼロ,,cero,18
 おおい,多い,mucho,18
 すくない,少ない,poco,18
-ながい,長い,largo,18
+ながい,長い,largo,5
 みじかい,短い,corto,18
 かるい,軽い,liviano,18
-あつい,厚い,grueso (de espesor),18
+あつい,厚い,grueso (de espesor),2
 うすい,薄い,"fino, claro",18
 ひくい,低い,bajo,18
 むずかしい,難しい,difícil,18
@@ -706,11 +706,11 @@ kana,kanji,español,cuento
 ニュース,,noticia,19
 けいかん,警官,policía,19
 おす,押す,"empujar, apretar",19
-とる,取る,"tomar, agarrar",19
+とる,取る,"tomar, agarrar",6
 なくす,無くす,perder,19
 こまる,困る,estar en apuros,19
 たのむ,頼む,pedir,19
-いる,要る,hacer falta,19
+いる,要る,hacer falta,1
 さき,先,"antes, primero",19
 つぎ,次,siguiente,19
 マッチ,,fósforo,19

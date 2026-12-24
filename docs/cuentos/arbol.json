@@ -1,0 +1,789 @@
+{
+ "palabras": {
+  "arbol": [
+   {
+    "w": "木",
+    "kj": "木",
+    "c": "n",
+    "es": "árbol",
+    "g": "m",
+    "ind": "un árbol",
+    "tipo": "ser",
+    "sitio": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "parte": 1
+   },
+   {
+    "w": "ある",
+    "kj": "",
+    "c": "v",
+    "grupo": 1,
+    "es": "haber",
+    "pres": "hay",
+    "pas": "hubo",
+    "ger": "habiendo",
+    "rige": "が",
+    "sujetos": [
+     "さかな",
+     "木"
+    ],
+    "objetos": [
+     "にわ"
+    ],
+    "efecto": "está",
+    "parte": 1
+   },
+   {
+    "w": "いる",
+    "kj": "",
+    "c": "v",
+    "grupo": 2,
+    "es": "estar",
+    "pres": "está",
+    "pas": "estuvo",
+    "ger": "estando",
+    "rige": "に",
+    "sujetos": [
+     "木",
+     "ねこ"
+    ],
+    "objetos": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "efecto": "está",
+    "parte": 1
+   },
+   {
+    "w": "くる",
+    "kj": "来る",
+    "c": "v",
+    "grupo": 3,
+    "es": "venir",
+    "pres": "viene",
+    "pas": "vino",
+    "ger": "viniendo",
+    "rige": "に",
+    "sujetos": [
+     "木",
+     "ねこ"
+    ],
+    "objetos": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "efecto": "mueve",
+    "parte": 1
+   },
+   {
+    "w": "ねる",
+    "kj": "寝る",
+    "c": "v",
+    "grupo": 2,
+    "es": "dormir",
+    "pres": "duerme",
+    "pas": "durmió",
+    "ger": "durmiendo",
+    "rige": "",
+    "sujetos": [
+     "木",
+     "ねこ"
+    ],
+    "objetos": [],
+    "efecto": "duerme",
+    "parte": 1
+   },
+   {
+    "w": "ひとり",
+    "kj": "一人",
+    "c": "l",
+    "es": "solo; una persona",
+    "parte": 1
+   },
+   {
+    "w": "いつも",
+    "kj": "",
+    "c": "l",
+    "es": "siempre",
+    "parte": 1
+   },
+   {
+    "w": "ねこ",
+    "kj": "猫",
+    "c": "n",
+    "es": "gato",
+    "g": "m",
+    "ind": "un gato",
+    "tipo": "ser",
+    "sitio": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "さかな",
+    "kj": "魚",
+    "c": "n",
+    "es": "pescado",
+    "g": "m",
+    "ind": "un pescado",
+    "tipo": "comida",
+    "sitio": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "parte": 2
+   },
+   {
+    "w": "たべる",
+    "kj": "食べる",
+    "c": "v",
+    "grupo": 2,
+    "es": "comer",
+    "pres": "come",
+    "pas": "comió",
+    "ger": "comiendo",
+    "rige": "を",
+    "sujetos": [
+     "ねこ"
+    ],
+    "objetos": [
+     "さかな"
+    ],
+    "efecto": "toma",
+    "parte": 2
+   },
+   {
+    "w": "いく",
+    "kj": "行く",
+    "c": "v",
+    "grupo": 1,
+    "es": "ir",
+    "pres": "va",
+    "pas": "fue",
+    "ger": "yendo",
+    "rige": "に",
+    "sujetos": [
+     "ねこ",
+     "木"
+    ],
+    "objetos": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "efecto": "mueve",
+    "parte": 2
+   },
+   {
+    "w": "でも",
+    "kj": "",
+    "c": "l",
+    "es": "pero",
+    "parte": 2
+   },
+   {
+    "w": "もう",
+    "kj": "",
+    "c": "l",
+    "es": "ya",
+    "parte": 2
+   },
+   {
+    "w": "また",
+    "kj": "",
+    "c": "l",
+    "es": "otra vez",
+    "parte": 2
+   },
+   {
+    "w": "あめ",
+    "kj": "雨",
+    "c": "n",
+    "es": "lluvia",
+    "g": "f",
+    "ind": "lluvia",
+    "tipo": "cielo",
+    "sitio": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "ふる",
+    "kj": "",
+    "c": "v",
+    "grupo": 1,
+    "es": "llover",
+    "pres": "llueve",
+    "pas": "llovió",
+    "ger": "lloviendo",
+    "rige": "に",
+    "sujetos": [
+     "あめ"
+    ],
+    "objetos": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "efecto": "otro: llueve",
+    "parte": 3
+   },
+   {
+    "w": "みず",
+    "kj": "水",
+    "c": "n",
+    "es": "agua",
+    "g": "f",
+    "ind": "agua",
+    "tipo": "bebida",
+    "sitio": [
+     "にわ",
+     "もり",
+     "はやし"
+    ],
+    "parte": 3
+   },
+   {
+    "w": "のむ",
+    "kj": "飲む",
+    "c": "v",
+    "grupo": 1,
+    "es": "beber",
+    "pres": "bebe",
+    "pas": "bebió",
+    "ger": "bebiendo",
+    "rige": "を",
+    "sujetos": [
+     "木"
+    ],
+    "objetos": [
+     "みず"
+    ],
+    "efecto": "toma",
+    "parte": 3
+   },
+   {
+    "w": "にわ",
+    "kj": "庭",
+    "c": "n",
+    "es": "jardín",
+    "g": "m",
+    "ind": "un jardín",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 4
+   },
+   {
+    "w": "ちいさい",
+    "kj": "小さい",
+    "c": "a",
+    "na": 0,
+    "es_m": "pequeño",
+    "es_f": "pequeña",
+    "ser": "es",
+    "de": [
+     "木"
+    ],
+    "parte": 4
+   },
+   {
+    "w": "おおきい",
+    "kj": "大きい",
+    "c": "a",
+    "na": 0,
+    "es_m": "grande",
+    "es_f": "grande",
+    "ser": "es",
+    "de": [
+     "木"
+    ],
+    "parte": 5
+   },
+   {
+    "w": "はやし",
+    "kj": "林",
+    "c": "n",
+    "es": "arboleda",
+    "g": "f",
+    "ind": "una arboleda",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 5
+   },
+   {
+    "w": "もり",
+    "kj": "森",
+    "c": "n",
+    "es": "bosque",
+    "g": "m",
+    "ind": "un bosque",
+    "tipo": "lugar",
+    "sitio": [],
+    "parte": 6
+   }
+  ]
+ },
+ "cuentos": {
+  "arbol": {
+   "t": "El árbol que no quería estar solo",
+   "k": "木",
+   "llega": [
+    "Entra despacio. En este papel no hay nada todavía. Y sin embargo, alguien respira.",
+    "Escribe 木. Cuatro trazos. Si te mira, sigue escribiendo."
+   ],
+   "trazos": [
+    "Una rama. Se movió sola.",
+    "Un tronco. Ya está de pie.",
+    "Una raíz. Se agarró de algo, abajo.",
+    ""
+   ],
+   "vida": {
+    "木": "Creció en una vereda donde nadie se sentaba. Practicó la sonrisa cien años, por si alguien pasaba. De noche, sin nadie, también la practica.",
+    "ねこ": "Vive en siete casas a la vez. En las siete mira fijo un rincón donde no hay nada. En las siete cenan igual.",
+    "はやし": "Dos árboles que se miraron de reojo durante años. Una mañana amanecieron más cerca. Ninguno dice quién se movió.",
+    "もり": "Empezó con un árbol que no quería estar solo. Después fueron dos. Después ya nadie llevó la cuenta."
+   },
+   "st": [
+    {
+     "es": "Hay un árbol.",
+     "di": "«Hay». Como quien dice «hay una silla». Acércate. Las sillas no te miran, ¿no?"
+    },
+    {
+     "es": "Hay un árbol. Es alguien.",
+     "di": "Ahora sí. «ある» es para las cosas y las plantas. «いる», para los que somos alguien. Un árbol de la calle va con «ある». Ki, no."
+    },
+    {
+     "ask": "Fude baja la voz y escribe «hay un árbol». ¿Cuál usa, si Ki es alguien?"
+    },
+    {
+     "es": "El árbol viene.",
+     "di": "No te vayas. Solo quiero ver quién llegó."
+    },
+    {
+     "es": "El árbol duerme."
+    },
+    {
+     "ask": "Es de noche y Ki sigue solo. ¿Qué hace?"
+    }
+   ],
+   "ex": [
+    {
+     "v": "たべる",
+     "s": "ねこ",
+     "o": "さかな",
+     "es": "El gato se come el pescado"
+    },
+    {
+     "v": "のむ",
+     "s": "木",
+     "o": "みず",
+     "md": {
+      "木": {
+       "a": "ちいさい"
+      }
+     },
+     "es": "El árbol pequeño bebe agua"
+    },
+    {
+     "v": "いる",
+     "s": "ねこ",
+     "d": "にわ",
+     "es": "El gato está en el jardín"
+    },
+    {
+     "v": "ふる",
+     "s": "あめ",
+     "f": 1,
+     "es": "No llueve"
+    },
+    {
+     "v": "くる",
+     "s": "ねこ",
+     "f": 1,
+     "es": "El gato no viene"
+    }
+   ],
+   "partes": [
+    {
+     "t": "Alguien despierta",
+     "sobres": {},
+     "b": [],
+     "pr": [
+      "木 が ある|Hay un árbol",
+      "木 が いる|Hay un árbol, y es alguien",
+      "木 は 、いつも ひとり だ|El árbol siempre está solo",
+      "木 は ねる|El árbol duerme"
+     ]
+    },
+    {
+     "t": "Viene un gato",
+     "sobres": {
+      "0": [
+       "ねこ",
+       "さかな"
+      ],
+      "2": [
+       "たべる",
+       "いく"
+      ]
+     },
+     "b": [
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "es": "El gato viene",
+       "dice": [
+        "Ki",
+        "Un gato. Justo lo que no pedí. …¿Se queda?"
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "さかな",
+       "es": "Hay un pescado",
+       "dice": [
+        "Fude",
+        "El pescado va con «ある»: ya es cena. Una silla, una piedra y él, todos «ある». Ninguno te mira."
+       ]
+      },
+      {
+       "v": "たべる",
+       "s": "ねこ",
+       "o": "さかな",
+       "es": "El gato se come el pescado",
+       "dice": [
+        "Fude",
+        "Come rápido. Come mirando para atrás."
+       ]
+      },
+      {
+       "v": "いく",
+       "s": "ねこ",
+       "es": "El gato se va",
+       "dice": [
+        "Neko",
+        "No es por ti, árbol. Es por lo que tienes detrás."
+       ]
+      }
+     ],
+     "pr": [
+      "ねこ が くる|Viene un gato",
+      "ねこ は さかな を たべる|El gato se come un pescado",
+      "でも 、ねこ は いく|Pero el gato se va",
+      "「もう いく？」|«¿Ya te vas?»",
+      "木 は 、また ひとり だ|El árbol está solo otra vez"
+     ]
+    },
+    {
+     "t": "No para de llover",
+     "sobres": {
+      "0": [
+       "あめ",
+       "ふる"
+      ],
+      "1": [
+       "みず",
+       "のむ"
+      ]
+     },
+     "b": [
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "es": "Llueve",
+       "dice": [
+        "Fude",
+        "Con la lluvia no se oye si alguien viene. Tampoco si alguien se va."
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "木",
+       "o": "みず",
+       "es": "El árbol bebe agua",
+       "dice": [
+        "Ki",
+        "Qué rico. Bueno, ya. Ya está. …¿Alguien más está bebiendo? Se oyen dos."
+       ]
+      },
+      {
+       "v": "くる",
+       "s": "ねこ",
+       "f": 1,
+       "ini": [
+        "Hoy aprendes a decir que no. En japonés, el «no» no va suelto: va pegado al final.",
+        "Pon la acción y toca su terminación. る es que pasa. ない es que no pasa.",
+        "Ojo con «くる»: para decir que no, se vuelve こない. Es así de caprichoso."
+       ],
+       "es": "El gato no viene",
+       "dice": [
+        "Ki",
+        "No lo estoy esperando. Miro el camino porque me gusta el camino."
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "f": 1,
+       "es": "No llueve",
+       "dice": [
+        "Fude",
+        "Paró. Y ahora, en el silencio, se oye beber. Ki ya terminó hace rato."
+       ]
+      }
+     ],
+     "pr": [
+      "あめ が ふる|Llueve",
+      "木 は みず を のむ|El árbol bebe agua",
+      "でも 、ねこ は こない|Pero el gato no viene",
+      "「ねこ？」|«¿Gato?»",
+      "あめ は 、もう ふらない|Ya no llueve",
+      "でも 、木 は ねない|Pero el árbol no duerme"
+     ]
+    },
+    {
+     "t": "El jardín de al lado",
+     "sobres": {
+      "0": [
+       "にわ"
+      ],
+      "2": [
+       "ちいさい"
+      ]
+     },
+     "b": [
+      {
+       "v": "いく",
+       "s": "木",
+       "d": "にわ",
+       "es": "El árbol va al jardín",
+       "dice": [
+        "Fude",
+        "Un árbol que camina, de noche. No mires los pies. No tiene."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ねこ",
+       "d": "にわ",
+       "es": "El gato está en el jardín",
+       "dice": [
+        "Ki",
+        "¿ESTABAS AL LADO? ¿TODO ESTE TIEMPO? …¿Qué miras?"
+       ]
+      },
+      {
+       "v": "ある",
+       "s": "木",
+       "d": "にわ",
+       "md": {
+        "木": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "Hay un árbol pequeño en el jardín",
+       "dice": [
+        "Neko",
+        "Eso miro. Ayer no estaba."
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "d": "にわ",
+       "es": "Llueve en el jardín",
+       "dice": [
+        "Fude",
+        "¿Viste eso? Abrió un ojo. Lo juro por mis tres pelos. Y lo cerró cuando lo miré."
+       ]
+      }
+     ],
+     "pr": [
+      "木 は にわ に いく|El árbol va al jardín",
+      "にわ に ねこ が いる|En el jardín está el gato",
+      "ねこ は 、さかな を たべない|El gato no come pescado",
+      "にわ に 、ちいさい 木 が ある|En el jardín hay un árbol pequeño",
+      "あめ が ふる|Llueve",
+      "ちいさい 木 は みず を のむ|El árbol pequeño bebe agua"
+     ]
+    },
+    {
+     "t": "Otro árbol",
+     "sobres": {
+      "1": [
+       "おおきい"
+      ]
+     },
+     "b": [
+      {
+       "v": "いる",
+       "s": "木",
+       "d": "にわ",
+       "md": {
+        "木": {
+         "a": "ちいさい"
+        }
+       },
+       "ini": [
+        "Ayer dijiste «ある»: era un árbol como cualquiera. Hoy abrió un ojo, y no lo cerró.",
+        "¿Te acuerdas de cómo se dice que hay alguien, y no algo?"
+       ],
+       "es": "En el jardín está el árbol pequeño",
+       "dice": [
+        "El arbolito",
+        "…¿Hola?"
+       ]
+      },
+      {
+       "v": "のむ",
+       "s": "木",
+       "con": "は",
+       "o": "みず",
+       "md": {
+        "木": {
+         "a": "ちいさい"
+        }
+       },
+       "es": "El árbol pequeño bebe agua",
+       "dice": [
+        "Ki",
+        "Eras tú. Lo de anoche. …Bebes haciendo mucho ruido, ¿sabes?"
+       ]
+      },
+      {
+       "v": "おおきい",
+       "s": "木",
+       "con": "は",
+       "es": "El árbol es grande",
+       "dice": [
+        "El arbolito",
+        "Crecí. Es que me estabas mirando. Nunca me había mirado nadie."
+       ]
+      },
+      {
+       "fus": [
+        "木",
+        "木",
+        "はやし"
+       ],
+       "n": 1,
+       "pide": "Pega un árbol sobre el otro",
+       "tx": "",
+       "dice": [
+        "Hayashi",
+        "Ahora somos dos. Yo estoy de acuerdo. El otro no."
+       ]
+      }
+     ],
+     "pr": [
+      "にわ に ちいさい 木 が いる|En el jardín hay un árbol pequeño, y es alguien",
+      "ちいさい 木 は 、いつも ひとり だ|El árbol pequeño siempre está solo",
+      "「ひとり？」|«¿Solo?»",
+      "木 は いかない|El árbol no se va",
+      "ちいさい 木 は 、もう おおきい|El árbol pequeño ya es grande",
+      "にわ に はやし が ある|En el jardín hay una arboleda"
+     ]
+    },
+    {
+     "t": "El bosque",
+     "sobres": {},
+     "b": [
+      {
+       "v": "ちいさい",
+       "s": "木",
+       "con": "は",
+       "f": 1,
+       "ini": [
+        "Desde aquí yo lo veo chiquito. ¿No? Los adjetivos también saben decir que no.",
+        "«ちいさい» suelta la い y se pone くない. Toca su terminación."
+       ],
+       "es": "El árbol no es pequeño",
+       "dice": [
+        "Fude",
+        "Tengo cien años y ningún anteojo. Pero eso lo vi: creció mientras yo parpadeaba."
+       ]
+      },
+      {
+       "v": "ふる",
+       "s": "あめ",
+       "d": "はやし",
+       "es": "Llueve en la arboleda",
+       "dice": [
+        "Fude",
+        "Brotó uno más. Con este van tres. Yo no planté ninguno."
+       ]
+      },
+      {
+       "fus": [
+        "はやし",
+        "木",
+        "もり"
+       ],
+       "n": 1,
+       "pide": "Pega el árbol sobre la arboleda",
+       "tx": "",
+       "dice": [
+        "Mori",
+        "Hablamos los tres a la vez. De noche, más bajito."
+       ]
+      },
+      {
+       "v": "いる",
+       "s": "ねこ",
+       "con": "は",
+       "d": "もり",
+       "es": "El gato está en el bosque",
+       "dice": [
+        "Neko",
+        "Me quedo. Ya sé qué había detrás. Era otro que no quería estar solo."
+       ]
+      }
+     ],
+     "pr": [
+      "はやし は 、もう もり だ|La arboleda ya es un bosque",
+      "もり に ねこ が いる|En el bosque está el gato",
+      "あめ が ふる 。でも 、ねこ は いかない|Llueve. Pero el gato no se va",
+      "木 は 、もう ひとり じゃない|El árbol ya no está solo",
+      "ねこ は ねる|El gato duerme",
+      "もり に 、また ちいさい 木 が ある|En el bosque hay otra vez un árbol pequeño"
+     ]
+    }
+   ]
+  }
+ },
+ "formas": {
+  "こない": {
+   "kj": "来ない",
+   "es": "no viene"
+  },
+  "ねない": {
+   "kj": "寝ない",
+   "es": "no duerme"
+  },
+  "たべない": {
+   "kj": "食べない",
+   "es": "no come"
+  },
+  "いかない": {
+   "kj": "行かない",
+   "es": "no va"
+  },
+  "ふらない": {
+   "kj": "ふらない",
+   "es": "no llueve"
+  }
+ },
+ "amplia": []
+}
