@@ -182,10 +182,10 @@ const borde=e=>e.querySelectorAll('text').forEach(t=>{t.setAttribute('stroke',AM
 const habla=()=>[1,1.2,.9].forEach((v,i)=>son('habla',i*.12,1,v));
 async function explica(de){const{e,viva}=escena(()=>explica());papelDe(e,AMA);const by=H-sB-80,re=by-76,fh=142,fy=re-fh-6,ti=fy-44,alto=Math.min(ti-sT-30,372),an=alto*352/346;
   const t=pon(e,{x:(W-an)/2,y:ti-alto,w:an,h:alto,og:'50% 100%',...(de?{dy:de.pie-ti,s:de.alto/alto}:{})});ki(t,'vivo');mueve(t,{dy:0,s:1},460,SAL);
-  const c=letras(e,{x:0,y:ti+4,w:W,a:0},[['Las dos dicen «hay».',21,{c:NO}]]);mueve(c,{a:1},260,SAL,200);habla();
+  const c=letras(e,{x:0,y:ti+4,w:W,a:0},[['Las dos dicen «hay» o «está».',21,{c:NO}]]);mueve(c,{a:1},260,SAL,200);habla();
   [['ある','Cosas y plantas','Una silla.','Un árbol cualquiera.'],['いる','Personas y animales','Tú. Un gato.','Yo.']].forEach(([w,q,a,b],i)=>{const f=pon(e,{x:18+i*180,y:fy,w:174,h:fh,a:0,dy:26,r:i?1.5:-1.5},`<rect y="4" width="174" height="${fh-4}" rx="20" fill="${NO}" opacity=".14"/><rect width="174" height="${fh-4}" rx="20" fill="${CR}"/><g transform="translate(${87-ancho(w)*.4} 10) scale(.8)">${cara(w,1)}</g>`+tx(q,87,84,15.500,{c:NO,w:900})+tx(a,87,105,14.500,{c:'#4F3E14'})+tx(b,87,124,14.500,{c:'#4F3E14'}));mueve(f,{a:1,dy:0},420,SAL,500+i*520);setTimeout(()=>son('pega',0,.7),560+i*520)});
   await viva(espera(1900));habla();const r=letras(e,{x:0,y:re+4,w:W,a:0},[['¿Se mueve porque quiere? «いる».',18,{c:NO}],['Soy un árbol. Y me muevo.',18,{c:NO,i:1.5}]]);mueve(r,{a:1},260);
-  mueve(t,{r:-5},160,PEGA,900).then(()=>mueve(t,{r:0},300,REB));di('Las dos dicen «hay». «ある»: cosas y plantas. Una silla. Un árbol cualquiera. «いる»: personas y animales. Tú. Un gato. Yo. ¿Se mueve porque quiere? «いる». Soy un árbol. Y me muevo.');
+  mueve(t,{r:-5},160,PEGA,900).then(()=>mueve(t,{r:0},300,REB));di('Las dos dicen «hay» o «está». «ある»: cosas y plantas. Una silla. Un árbol cualquiera. «いる»: personas y animales. Tú. Un gato. Yo. ¿Se mueve porque quiere? «いる». Soy un árbol. Y me muevo.');
   const b=boton(e,'Seguir',by,()=>parpadeo(()=>elige()),{c:NO,f:CR});b._.a=0;mueve(b,{a:1},260,SAL,300)}
 // Tres veces, los mismos dos stickers. Si no es, dice por qué y se intenta de nuevo
 const ELIGE=[['cosa',1,'ある',['Un árbol de la calle.','¿Cuál va?'],['Las plantas van con «ある».','Ya lo llamé. No contesta.']],
