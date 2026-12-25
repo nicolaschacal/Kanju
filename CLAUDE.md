@@ -15,7 +15,7 @@
 - Cada parte: tres frases de repaso (`re`), los pedidos (`b`), el párrafo (`pr`) y dos o tres preguntas (`qs`). Al final, el cuento entero y cinco preguntas (`fin`): responderlas abre el siguiente. No hay límite de intentos ni castigo.
 - Las frases `re` repasan lo que menos se armó y estrenan lo que esa parte lee y ningún pedido usa: hasta dos palabras nuevas. No mueven la posición guardada: se marcan en `vi` como `R<parte>.<i>`. Otro día, el muro abre con tres de las que hace más que no se usan (`S.ud`, `S.dia`). En «Jugar libre» sale una de cada tres.
 - En una pregunta, la primera respuesta es la correcta y `l` es la línea que lo dice; el juego las mezcla. Se contestan leyendo, no por descarte.
-- Las palabras que antes solo se leían y ahora se arman están en el grupo `repaso` de `0-palabras.js`; no salen solas, solo cuando Fude las pide. `wa:'には'` (o にも, では) es un segundo pegamento encima del primero.
+- Las palabras que antes solo se leían y ahora se arman están en el grupo `repaso` de `0-palabras.js`; no salen solas, solo cuando Sensei las pide. `wa:'には'` (o にも, では) es un segundo pegamento encima del primero.
 - Palabras nuevas: se agregan en `src/js/historias/0-palabras.js` (tabla); `src/js/palabras.js` las conjuga y las traduce. Sin dibujo aprobado salen como sticker de texto y no se pintan.
 - El rumbo es el N5, en 21 cuentos: `docs/plan-n5.md` y `docs/n5-palabras.csv` dicen qué trae cada cuento. Meta por cuento: 32 a 40 palabras, 16 a 22 en el muro.
 - Tono: cuentos inquietantes, casi literales, con diálogos cortos de japonés real. Cada uno cierra con su propia duda; no hay un hilo común entre cuentos.
