@@ -2,7 +2,7 @@
 // n: frases libres antes de este momento (2 si falta) · dice: [quién, texto] al terminar
 const CUENTOS={};let CU,NP,PARA,EXAMEN;
 CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
- llega:['Llegaste. Soy Sensei, maestro de yokai.','Un yokai es algo que un día abrió los ojos. Un árbol, un paraguas, un plato. Están en todas partes.','Cada uno vive de su nombre. Pero los nombres se están borrando, y un yokai sin nombre se apaga.','Son muchos, y yo solo no alcanzo. Aprende sus palabras: con ellas, despiertan.','Este se apaga ahora mismo. Se llama 木, árbol. Escríbelo.'],
+ llega:['Llegaste. Soy Sensei, maestro de los kanju.','Un kanju es algo que un día abrió los ojos. Un árbol, un paraguas, un plato. Están en todas partes.','Cada uno vive de su nombre. Pero los nombres se están borrando, y un kanju sin nombre se apaga.','Son muchos, y yo solo no alcanzo. Aprende sus palabras: con ellas, despiertan.','Este se apaga ahora mismo. Se llama 木, árbol. Escríbelo.'],
  trazos:['Ya tiene línea.','Volvió, pero sin color.','Falta un trazo.',''],tierra:'#93BE42',kgc:'#C46A00',apag:['#E2B03A','#D3A02C'],
  kg:m=>m>=6?'森':m>=5?'林':'木',
  fig:(f,m)=>{if(m>=6)pone(f,'Y3',0,34,88,48);else if(m>=5)pone(f,'Y2',2,34,82,44);else pone(f,'Y1',4,34,76,44);if(S.aw.includes('ねこ'))pone(f,'CAT',62,36,33,15,4);if(S.aw.includes('あめ')&&m<5)pone(f,'AME',52,68,44,22)},
@@ -28,7 +28,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
   {q:'¿Qué cosa hay?',r:['みず が ある','木 が いる','木 が ねる'],l:1,si:'Una cosa no te mira.'},
   {q:'¿Qué pregunta alguien?',r:['「いる？」','「ある？」','「ねる？」'],l:2,si:'Nadie contesta. Todavía.'}]},
  {t:'Viene un gato',s:[['ねこ','くる','さかな'],,['たべる','いく']],re:[
-  {v:'いる',s:'木',a:'ひとりで',es:'El árbol está solo',ini:['Las tiras de papel no son yokai: dicen cómo pasa algo. «ひとりで» es «solo». «いつも» es «siempre».','Van antes de la acción y sin pegamento: ひとりで ねる, dormir solo.']},
+  {v:'いる',s:'木',a:'ひとりで',es:'El árbol está solo',ini:['Las tiras de papel no son kanju: dicen cómo pasa algo. «ひとりで» es «solo». «いつも» es «siempre».','Van antes de la acción y sin pegamento: ひとりで ねる, dormir solo.']},
   {v:'ねる',s:'木',a:'いつも',es:'El árbol siempre duerme'},
   {v:'ねる',s:'木',a:'ひとりで',es:'El árbol duerme solo'}],b:[
   {v:'くる',s:'ねこ',dice:['Ki','Un gato. Justo lo que no pedí. …¿Se queda?'],es:'El gato viene',n:0},

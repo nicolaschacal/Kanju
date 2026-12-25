@@ -5,7 +5,7 @@
 - El guía es Sensei (先生, el del cuento 11): da los sobres y pide las frases. Su dibujo es `GUIA` (`SENSEI` mirando hacia el otro lado) y lleva 先生 en el papel del pecho desde la primera pantalla. Es la única excepción a «una palabra es solo texto hasta que se pinta su kanji», y vale solo para él: es una decisión del autor del juego. La palabra せんせい, en el muro y en el diario, sigue la regla.
 - Sensei pide frases literales. Cada explicación aparece una sola vez. Español neutro, de tú.
 - El diario es uno solo para todas las historias (`S.w`, `S.aw`, `S.ph`…). Por historia solo se guarda por dónde vas y qué elegiste (`S.hs`).
-- El juego se llama Kanju y vive en https://kanju.chaccal.com.
+- El juego se llama Kanju y vive en https://kanju.chaccal.com. Dentro del juego, las criaturas se llaman «kanju» (un kanju, los kanju), nunca «yokai»: es decisión del dueño. En estas reglas y en el código, «yokai» es solo el estilo de dibujo.
 - No cambiar las claves de `localStorage` (`kanjuu-cuento`, `kanjuu-cuenta`): ahí está el avance de la gente.
 - Al servidor no se manda correo ni nombre de la cuenta. Si cambia lo que se guarda, actualizar `src/paginas/privacidad.html`.
 - `https://kanju.chaccal.com/?todo` abre una partida con todo desbloqueado, para mirar. No toca el avance guardado.
