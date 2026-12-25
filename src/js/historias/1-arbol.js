@@ -34,7 +34,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
   {v:'くる',s:'ねこ',dice:['Ki','Un gato. Justo lo que no pedí. …¿Se queda?'],es:'El gato viene',n:0},
   {v:'ある',s:'さかな',dice:['Sensei','El pescado va con «ある»: ya es cena. Una silla, una piedra y él, todos «ある». Ninguno te mira.'],es:'Hay un pescado',n:0},
   {v:'たべる',s:'ねこ',o:'さかな',dice:['Sensei','Come rápido. Come mirando para atrás.'],es:'El gato se come el pescado',n:1},
-  {v:'いく',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va',dice:['Neko','No es por ti, árbol. Es por lo que tienes detrás.'],n:0,ini:['«は» dice de quién hablamos. Se lee «wa».','«もう» es «ya».']}],
+  {v:'いく',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va',dice:['Neko','No es por ti, árbol. Es por lo que tienes detrás.'],n:0,ini:['«もう» es «ya».','«は» dice de quién hablamos. Se lee «wa».']}],
   pr:['ねこ が くる|Viene un gato','ねこ は さかな を たべる|El gato se come un pescado','ねこ は いく|El gato se va','「もう いく？」|«¿Ya te vas?»','木 は 、いつも ひとりで いる|El árbol siempre está solo'],
   qs:[
   {q:'¿Quién come?',r:['ねこ が たべる','木 が たべる','さかな が たべる'],l:1,si:'No quedaron ni las espinas.'},
@@ -42,7 +42,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
   {q:'¿Qué pasa con el árbol al final?',r:['木 は いつも ひとりで いる','木 は もう ねる','木 は もう いく'],l:4,si:'Ya conoce esa parte.'}]},
  {t:'No para de llover',s:[['あめ','ふる'],['みず','のむ']],re:[
   {v:'たべる',s:'ねこ',o:'さかな',a:'いつも',con:'は',es:'El gato siempre come pescado'},
-  {v:'ねる',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va a dormir'},
+  {v:'ねる',s:'ねこ',a:'もう',con:'は',es:'El gato ya se duerme'},
   {v:'ねる',s:'木',a:'いつも',con:'は',ab:'でも',es:'Pero el árbol siempre duerme',ini:['«でも» es «pero». Se usa para objetar.']}],b:[
   {v:'ふる',s:'あめ',dice:['Sensei','Con la lluvia no se oye si alguien viene. Tampoco si alguien se va.'],es:'Llueve',n:0},
   {v:'のむ',s:'木',o:'みず',dice:['Ki','Qué rico. Bueno, ya. Ya está. …¿Alguien más está bebiendo? Se oyen dos.'],es:'El árbol bebe agua',n:0},
