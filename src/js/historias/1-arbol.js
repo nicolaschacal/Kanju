@@ -19,7 +19,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
   {jp:'ねこ は にわ に いかない',r:['El gato no va al jardín','El gato va al jardín','El gato no está en el jardín'],pi:'Mira el final: ahí está el «no».',si:'No estaba en el cuento. Y la leíste.'},
   {jp:'ちいさい ねこ は 、いつも さかな を たべる',r:['El gato pequeño siempre come pescado','El gato siempre come un pescado pequeño','El gato pequeño ya no come pescado'],pi:'¿Delante de quién va «ちいさい»?',si:'Otro gato. Uno que no conoces.'}],
  pts:[
- {t:'Alguien despierta',s:[['いる'],['みず','ある'],['ねる']],nota:'Los corchetes 「 」 son como las comillas: dentro va lo que alguien dice en voz alta.',b:[
+ {t:'Alguien despierta',s:[['いる'],['みず','ある'],['ねる']],nota:'Los corchetes 「 」 son como las comillas: dentro va lo que alguien dice.',b:[
   {v:'いる',s:'木',dice:['Ki','Hay un árbol. Ese soy yo. …¿Y no hay nadie más?'],es:'Hay un árbol',n:0,ini:['Toca las piezas en orden: primero quién, después «が» y al final qué pasa. Luego, «Decir».']},
   {v:'ある',s:'みず',dice:['Ki','Agua. El agua no conversa. Ya probé.'],es:'Hay agua',n:0},
   {v:'ねる',s:'木',dice:['Sensei','Duerme con el ojo a medio cerrar. No le gusta estar solo.'],es:'El árbol duerme',n:0}],
