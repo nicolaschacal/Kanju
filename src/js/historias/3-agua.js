@@ -34,7 +34,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
   {q:'¿Cómo sale el agua de la casa?',r:['ゆっくり でる','すぐ でる','火 と でる'],l:6,si:'Nadie oyó la puerta.'},
   {q:'Al final, ¿qué hace el fuego?',r:['みず を まつ','ごはん を つくる','いえ を でる'],l:7,si:'Él dice que no la espera.'}]},
  {t:'Un boleto de ida',s:[['でんしゃ','えき'],['のる','おりる']],re:[
-  {v:'いう',s:'だれも',f:1,ab:'でも',antes:'だれか が いる|Hay alguien',es:'Pero nadie lo dice'},
+  {v:'いう',s:'だれも',f:1,ab:'でも',es:'Pero nadie lo dice'},
   {v:'くる',s:'ねこ',d:'いえ',a:'あした',es:'Mañana el gato viene a casa'},
   {v:'すき',s:'いえ',md:{いえ:{a:'くらい'}},es:'Me gusta la casa oscura',ini:['«すき» es «gustar». Lo que gusta lleva «が»; a quién le gusta, «は».','Si se entiende quién es, no hace falta decirlo.']}],b:[
   {v:'くる',s:'でんしゃ',d:'えき',a:'ときどき',es:'A veces el tren viene a la estación',dice:['El tren','Suban. El último vagón va vacío. Siempre. No miren el último vagón.'],n:0},
@@ -51,7 +51,7 @@ CUENTOS.agua={t:'El agua que se iba siempre',k:'みず',muro:1,pasado:5,fila:3,t
  {t:'Arriba no llegan',s:[['なる'],['のぼる','おちる','ゆれる'],,,['はな','あう']],re:[
   {v:'おりる',s:'だれか',p:'えき',es:'Alguien se baja en la estación'},
   {v:'のる',s:'木',d:'でんしゃ',a:'きょう',con:'は',es:'Hoy el árbol se sube al tren'},
-  {v:'ふく',s:'かぜ',md:{かぜ:{a:'つめたい'}},ab:'そのとき',antes:'でんしゃ が いく|El tren se va',es:'En ese momento sopla un viento frío'}],b:[
+  {v:'ふく',s:'かぜ',md:{かぜ:{a:'つめたい'}},ab:'そのとき',es:'En ese momento sopla un viento frío'}],b:[
   {v:'なる',s:'みず',cu:'ちいさい',con:'は',dice:['Mizu','Siempre me voy con menos de lo que traje. ¿Nadie lo nota? Yo lo noto.'],es:'El agua se vuelve pequeña',n:0},
   {v:'のぼる',s:'みず',d:'うえ',po:{うえ:'木'},es:'El agua se sube a lo alto del árbol',dice:['Ki','¿Qué haces ahí arriba? Baja. …No te voy a hacer nada. Baja.'],n:0},
   {v:'ゆれる',s:'木',dice:['Ki','Yo no fui. Fue el viento. Yo solo lo aproveché.'],es:'El árbol se sacude',n:1},

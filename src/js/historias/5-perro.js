@@ -62,7 +62,7 @@ CUENTOS.perro={t:'El perro que llegaba tarde',k:'いぬ',muro:1,pasado:0,tierra:
   {q:'¿Qué dice el gato del ruido?',r:['「いぬ じゃない」','「いぬ だ」','「だれも いない」'],l:4,si:'El gato sabe contar patas.'}]},
  {t:'Las siete, siempre',s:[['とけい','しちじ','まいにち'],,['おそい','はじまる'],['まだ']],re:[
   {sal:['ねこ','は','おなか','が','すいた'],es:'El gato tiene hambre',ini:['«おなか» es la panza; «すいた», que se vació. Juntas: tener hambre.']},
-  {sal:['どうして','ゆき','は','しろい','のかな'],es:'¿Por qué será blanca la nieve?',ini:['«どうして» es «por qué». Va antes de lo que preguntas.']},
+  {sal:['どうして','ゆき','は','しろい','のかな'],es:'¿Por qué será blanca la nieve?',ini:['«どうして» es «por qué». Abre la frase.']},
   {v:'たべる',s:'木',o:'ばんごはん',p:'そと',con:'は',f:10,te:1,es:'El árbol está comiendo la cena afuera'}],b:[
   {v:'とまる',s:'とけい',h:'しちじ',a:'まいにち',dice:['El reloj','No estoy roto. A esta hora escucho, y no puedo hacer las dos cosas.'],es:'Todos los días el reloj se para a las siete',n:0,ini:['«まいにち» va sola, sin pegamento.']},
   {v:'いる',s:'ねこ',d:'まえ',po:{まえ:'とけい'},es:'El gato está delante del reloj',dice:['Neko','Se paró. Ayer también. No me gusta que él oiga algo que yo no oigo.'],n:0,ini:['«まえ» es delante. Se usa como «そば»: とけい の まえ, delante del reloj.']},
