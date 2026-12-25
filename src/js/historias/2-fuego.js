@@ -24,7 +24,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'くる',s:'ともだち',f:1,ab:'でも',con:'は',es:'Pero el amigo no viene',antes:'ねこ が くる|El gato viene'}],b:[
   {v:'いう',s:'火',es:'El fuego dice',dice:['Hi','¡¿QUÉ?! ¡¿NUNCA VISTE UN FUEGO?!'],n:0,ini:['En estos cuentos, lo que alguien dice viene después de «いう», entre 「 」.']},
   {v:'あかい',s:'火',con:'は',dice:['Hi','¡NO ESTOY ROJO! ¡ES MI COLOR!'],es:'El fuego es rojo',n:0},
-  {v:'あかるい',s:'火',con:'は',ab:'そして',es:'Y el fuego es luminoso',dice:['Hi','¡ALUMBRO! ¡Y NO ME GUSTA LO QUE SE VE! …¿Quién anda ahí?'],n:1,ini:['«そして» suma algo más: «y». Abre la frase, igual que «でも».']},
+  {v:'あかるい',s:'火',con:'は',ab:'そして',es:'Y el fuego es luminoso',dice:['Hi','¡ALUMBRO! ¡Y NO ME GUSTA LO QUE SE VE! …¿Quién anda ahí?'],n:1,ini:['«そして» suma algo más: «y». Une dos frases, igual que «でも».']},
   {v:'くる',s:'木',d:'そこ',es:'Ahí viene el árbol',dice:['Ki','Hola, vecino. Vine a… uy. ¿No hace un poquito de calor?'],n:0,ini:['«そこ» es «ahí». Es un lugar: lleva «に».']},
   {v:'あつい',s:'火',con:'は',dice:['Sensei','Ki ya no está. No sabía que los árboles corrían.'],es:'El fuego está caliente',n:1},
   {v:'まつ',s:'火',o:'木',con:'は',dice:['Hi','¡NO LO ESTOY ESPERANDO! ¡ESTOY PARADO AQUÍ, SOLO, DE NOCHE, PORQUE QUIERO!'],es:'El fuego espera al árbol',n:0}],
@@ -71,7 +71,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {v:'おいしい',s:'ごはん',a:'とても',con:'は',dice:['Neko','No fui yo. Yo tengo la boca llena.'],es:'La comida está muy rica',n:0},
   {v:'つくる',s:'火',o:'ごはん',po:{ごはん:'ねこ'},ini:['Otro pegamento: «の». Une dos palabras: primero el dueño, después lo suyo.','ねこのごはん: la comida del gato. Al revés que en español.'],dice:['Hi','¡ESTE ES EL PLATO DEL GATO! ¡Y NO LO PIERDAN DE VISTA!'],es:'El fuego prepara la comida del gato',n:1},
   {v:'たべる',s:'だれか',o:'ごはん',po:{ごはん:'ねこ'},dice:['Neko','Lo estaba mirando. Yo siempre miro el plato. Parpadeé una vez.'],es:'Alguien se come la comida del gato',n:0},
-  {v:'ねる',s:'火',f:1,con:'は',ab:'だから',es:'Por eso el fuego no duerme',dice:['Hi','¡HOY HAGO GUARDIA YO! ¡TODA LA NOCHE! ¡CON LOS DOS OJOS!'],n:1,ini:['«だから» es «por eso». Abre la frase.']}],
+  {v:'ねる',s:'火',f:1,con:'は',ab:'だから',es:'Por eso el fuego no duerme',dice:['Hi','¡HOY HAGO GUARDIA YO! ¡TODA LA NOCHE! ¡CON LOS DOS OJOS!'],n:1,ini:['«だから» es «por eso». Une lo que pasa con la frase de antes, que es el motivo.']}],
   pr:['きょう の ごはん は とても おいしい|La comida de hoy está muy rica','火 は ねこ の ごはん も つくる|El fuego prepara también la comida del gato','でも 、ねこ は すこし まつ|Pero el gato espera un poco','そして 、だいどころ が くらく なる|Y la cocina se oscurece','そこ に 、また あかい め が ある|Ahí está otra vez el ojo rojo','ねこ の ごはん が 、もう ない|La comida del gato ya no está','だれか が いう 。「おいしい」|Alguien dice: «Qué rico»','火 が いう 。「だれか いる？」|El fuego dice: «¿Hay alguien?»','でも 、だれも いない|Pero no hay nadie','だから 、火 は ねない|Por eso el fuego no duerme'],
   qs:[
   {q:'¿Qué comida ya no está?',r:['ねこ の ごはん','火 の ごはん','木 の ごはん'],l:5,si:'El plato quedó limpio.'},
@@ -80,7 +80,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
  {t:'Lo que pasó anoche',s:[,,['まど','あける','でる']],re:[
   {v:'たべる',s:'ねこ',a:'すぐ',con:'は',ab:'だから',es:'Por eso el gato come enseguida',antes:'ごはん は おいしい|La comida está rica'},
   {v:'いる',s:'だれも',d:'そば',po:{そば:'いえ'},f:1,es:'No hay nadie al lado de la casa',ini:['«そば», al lado, se usa como un lugar. Antes va de qué: いえ の そば, al lado de la casa.']},
-  {v:'なる',s:'だいどころ',cu:'くらい',ab:'そのとき',es:'En ese momento, la cocina se oscurece',antes:'火 が ごはん を つくる|El fuego prepara comida',ini:['«そのとき» es «en ese momento». Abre la frase.']}],b:[
+  {v:'なる',s:'だいどころ',cu:'くらい',ab:'そのとき',es:'En ese momento, la cocina se oscurece',antes:'火 が ごはん を つくる|El fuego prepara comida',ini:['«そのとき» es «en ese momento»: el de la frase de antes.']}],b:[
   {v:'ねる',s:'火',f:2,con:'は',fr:2,a:'きのう',es:'Ayer el fuego durmió',dice:['Hi','¿Yo? ¿Dormir? ¡DESCANSÉ LOS OJOS! ¡UN SEGUNDO! ¡OCHO HORAS!'],ini:['Es de mañana, y todo esto ya pasó. En japonés, lo que ya pasó termina en た.','Pon la acción y toca su terminación. Hay una fila nueva: Pasado.'],n:0},
   {v:'たべる',s:'だれか',o:'さかな',f:2,fr:2,dice:['Neko','Por primera vez en mi vida, no fui yo. Odio cómo suena.'],es:'Alguien se comió el pescado',n:0},
   {v:'あける',s:'だれか',o:'まど',f:2,fr:2,dice:['La casa','Hacía calor. Digo… no sé quién fue.'],es:'Alguien abrió la ventana',n:1},

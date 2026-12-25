@@ -38,7 +38,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',tierra:'#93BE42',
  {t:'No para de llover',s:[['あめ','ふる'],['みず','のむ']],re:[
   {v:'たべる',s:'ねこ',o:'さかな',a:'いつも',con:'は',es:'El gato siempre come pescado'},
   {v:'ねる',s:'ねこ',a:'もう',con:'は',es:'El gato ya se va a dormir'},
-  {v:'ねる',s:'木',a:'いつも',con:'は',ab:'でも',es:'Pero el árbol siempre duerme',antes:'ねこ が くる|El gato viene',ini:['«でも» es «pero». Va al principio de todo.']}],b:[
+  {v:'ねる',s:'木',a:'いつも',con:'は',ab:'でも',es:'Pero el árbol siempre duerme',antes:'ねこ が くる|El gato viene',ini:['«でも» es «pero». Une dos frases: termina la primera, y la segunda empieza con «でも». La primera ya está escrita arriba.']}],b:[
   {v:'ふる',s:'あめ',dice:['Sensei','Con la lluvia no se oye si alguien viene. Tampoco si alguien se va.'],es:'Llueve',n:0},
   {v:'のむ',s:'木',o:'みず',dice:['Ki','Qué rico. Bueno, ya. Ya está. …¿Alguien más está bebiendo? Se oyen dos.'],es:'El árbol bebe agua',n:0},
   {v:'くる',s:'ねこ',f:1,ini:['Hoy aprendes a decir que no. En japonés, el «no» no va suelto: va pegado al final.','Pon la acción y toca su terminación. る es que pasa. ない es que no pasa.','Ojo con «くる»: para decir que no, se vuelve こない. Es así de caprichoso.'],dice:['Ki','No lo estoy esperando. Miro el camino porque me gusta el camino.'],es:'El gato no viene',n:1},

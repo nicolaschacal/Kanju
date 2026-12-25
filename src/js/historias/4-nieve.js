@@ -43,7 +43,7 @@ CUENTOS.nieve={t:'Alguien con frío',k:'ゆき',muro:1,cortes:1,pasado:99,fila:4
   {v:'とける',s:'ゆき',f:6,fr:4,dice:['Yuki','No es nada. Era solo un hombro. Tengo otro.'],es:'La nieve se derrite, con cortesía',n:0},
   {v:'いく',s:'火',f:6,fr:4,d:'とおく',he:1,es:'El fuego se va lejos, con cortesía',dice:['Hi','¡YO SOLO QUERÍA…! …Perdón. Voy a estar ahí. Lejos. Cuidándote de mí.'],n:0},
   {v:'あたたかい',s:'いえ',f:6,con:'は',fr:4,dice:['La casa','Gracias. …Ah. No era un elogio. Era un problema.'],es:'La casa está cálida, con cortesía',n:1},
-  {v:'ねる',s:'ゆき',p:'れいぞうこ',f:6,con:'は',fr:4,ab:'それから',antes:'ゆき が いえ に はいります|La nieve entra a la casa',es:'Después, la nieve duerme en el refrigerador, con cortesía',dice:['La casa','Cerró la puerta desde adentro. No sabía que se podía.'],n:0,ini:['«それから» es «después». Abre la frase.']},
+  {v:'ねる',s:'ゆき',p:'れいぞうこ',f:6,con:'は',fr:4,ab:'それから',antes:'ゆき が いえ に はいります|La nieve entra a la casa',es:'Después, la nieve duerme en el refrigerador, con cortesía',dice:['La casa','Cerró la puerta desde adentro. No sabía que se podía.'],n:0,ini:['«それから» es «después»: lo que viene detrás de la frase de antes.']},
   {v:'ねる',s:'ねこ',f:7,con:'は',fr:4,dice:['Neko','Se oye algo en el refrigerador. Repite siempre lo mismo. Muy bajito.'],es:'El gato no duerme, con cortesía',n:1}],
   pr:['火 は とても あついです|El fuego está muy caliente','ゆき は すこし とけます|La nieve se derrite un poco','だから 、火 は とおく へ いきます|Por eso el fuego se va lejos','それから 、ゆき は いえ に はいります|Después, la nieve entra a la casa','でも 、いえ は あたたかいです|Pero la casa está cálida','ゆき が いいます 。「とけます」|La nieve dice: «Me derrito»','ゆき は れいぞうこ で ねます|La nieve duerme en el refrigerador','よる 、れいぞうこ の なか で 、ゆき が いいます|De noche, adentro del refrigerador, la nieve dice','「あいたい」|«Quiero verlo»'],
   qs:[

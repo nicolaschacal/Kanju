@@ -363,7 +363,7 @@ if(CJ[v]&&(v!=='のぼる'||f||solo||d==='やま')){let t;const [pr,q,inf]=CJ[v]
 let SINS=0;
 function parse(T1){const [T0,wa]=doble(T1);if(!wa)return parse9(T0);const F=FR;FR=T0;try{const m=parse9(T0);return m.err||m.call?m:MI?.wa?{...m,wa}:{err:`Se puede decir, pero aquí con «${wa[0]}» alcanza. Despega el «${wa[1]}».`}}finally{FR=F}}
 function parse9(T0){const er=m=>({err:m}),ab=T0.length>1&&ABRE.includes(T0[0])?T0[0]:'',c=cola(T0),T=sinCola(ab?T0.slice(1):T0),q=T.find(w=>ESP.includes(w));
-  if(q)return er(ABRE.includes(q)?T0.length>1?`«${q}» abre la frase. Va antes de todo.`:`«${q}» abre la frase. ¿Y después?`:JUNTA.includes(q)?'Con una unión alcanza.':q===PORQUE?'Hoy «から» va al final de todo.':`«${suena(q)}» cierra la frase. Va detrás de todo.`);if(!T.length)return er('Pega al menos una palabra.');
+  if(q)return er(ABRE.includes(q)?T0.length>1?`Aquí «${q}» va primero: une esta frase con la de arriba.`:`«${q}», ¿y después?`:JUNTA.includes(q)?'Con una unión alcanza.':q===PORQUE?'Hoy «から» va al final de todo.':`«${suena(q)}» cierra la frase. Va detrás de todo.`);if(!T.length)return er('Pega al menos una palabra.');
   SINS=!quienes(T)&&!T.includes('だれも')&&(c==='か'||T[T.length-1]==='ましょう'||!!MI?.sin);const m=parse0(T);SINS=0;if(m.err)return m;if(m.call)return ab||c?er('Falta qué pasa. Pega una acción o una cualidad.'):m;const f=efe(),pre=PREG.find(w=>T.includes(w));
   if(c==='か'&&!(f>5&&f<10||[12,14,17,18,23,24].includes(f)))return er(`Para preguntar así, la frase va en «ます» o «です». Toca la terminación y elige la fila Cortés.`);
   if(c==='か'&&f===24)return er('«ましょうか» también existe: es «¿lo hacemos?». Aquí va sin «か».');if(c===PORQUE&&[13,22,24].includes(f))return er(`Un pedido no es una razón. Despega «${auxDe(T)}» y cambia la terminación.`);
