@@ -411,7 +411,7 @@ muro:[
  {w:'だれ',kj:'誰',c:'n',es:'quién',g:'m',ind:'quién',tipo:'ser',parte:5,sube:1,art:''}],
 // Palabras que antes solo se leían y ahora también se arman, en las frases que abren cada parte. Entran cuando Fude las pide
 repaso:[
- {w:'ひとりで',kj:'一人で',c:'d',es:'solo, sin nadie más',parte:2,ini:0,sube:1},
+ {w:'ひとりで',kj:'一人で',c:'d',es:'solo',parte:2,ini:0,sube:1},
  {w:'いつも',c:'d',es:'siempre',parte:2,sube:1},
  {w:'ひとり',kj:'一人',c:'n',es:'solo',g:'m',ind:'una persona',tipo:'ser',parte:5,art:'',nm:'solo; una persona',sube:1},
  {w:'ともだち',kj:'友達',c:'n',es:'amigo',g:'m',ind:'un amigo',tipo:'ser',parte:1,sube:1},

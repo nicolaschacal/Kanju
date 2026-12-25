@@ -28,7 +28,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
   {q:'¿Qué cosa hay?',r:['みず が ある','木 が いる','木 が ねる'],l:1,si:'Una cosa no te mira.'},
   {q:'¿Qué pregunta alguien?',r:['「いる？」','「ある？」','「ねる？」'],l:2,si:'Nadie contesta. Todavía.'}]},
  {t:'Viene un gato',s:[['ねこ','くる','さかな'],,['たべる','いく']],re:[
-  {v:'いる',s:'木',a:'ひとりで',es:'El árbol está solo',ini:['«ひとりで» dice cómo pasa algo: a solas. Va sin pegamento, antes de la acción.']},
+  {v:'いる',s:'木',a:'ひとりで',es:'El árbol está solo',ini:['Las tiras de papel no son yokai: dicen cómo pasa algo. «ひとりで» es «solo». «いつも» es «siempre».','Van antes de la acción y sin pegamento: ひとりで ねる, dormir solo.']},
   {v:'ねる',s:'木',a:'いつも',es:'El árbol siempre duerme'},
   {v:'ねる',s:'木',a:'ひとりで',es:'El árbol duerme solo'}],b:[
   {v:'くる',s:'ねこ',dice:['Ki','Un gato. Justo lo que no pedí. …¿Se queda?'],es:'El gato viene',n:0},
