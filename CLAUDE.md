@@ -38,7 +38,9 @@
 - Lo que pide un cuento está revisado a mano: `pedida()` lo deja pasar aunque la lista de lo que combina (que cuida las frases libres) diga que no.
 - Con `?todo`, «Jugar desde el principio» deja ese cuento como recién llegado: sabe las palabras de los anteriores y ninguna del suyo.
 - Estilo de los yokai y molde de los siete días de la semana: `docs/guia-yokai.md`.
-- Fuera de una partida manda `src/js/casa.js`: portada, comienzo, inicio (un recuadro por cuento, con el vecino asomando) y partes. Usa las tapas, los colores y los yokai del juego; no lleva dibujos propios. Sin menú fijo mientras se juega.
+- Fuera de una partida manda `src/js/casa.js`: portada, inicio (un recuadro por cuento, con el vecino asomando) y partes. Usa las tapas, los colores y los yokai del juego; no lleva dibujos propios. Sin menú fijo mientras se juega.
 - «Repaso» pide frases de todos los cuentos hasta donde llegó la persona; «Jugar libre», al final de las partes de un cuento, solo con lo suyo. Ninguno mueve el avance (`src/js/repaso.js`).
-- El comienzo termina con la parte 1 hecha y enseña 木, ある, いる y ねる. «くる» llega en el sobre del gato.
+- La primera vez, Sensei se presenta (`llega` del cuento 1) y pide escribir 木. La parte 1 se juega como todas las demás: sobres, muro, lectura y preguntas. Enseña いる, ある, みず y ねる.
+- «いる» es «hay» o «está» para quien está vivo; «ある», para las cosas. Los árboles del juego son yokai: siempre van con «いる» (decisión del dueño, para no confundir). Que fuera de los cuentos llevan «ある» se dice una sola vez, en la lección `aru`.
+- Si un pedido no sale, el juego dice siempre por qué: si la frase está bien pero no es la pedida, «te pedí otra», y las piezas se quedan.
 - La voz es una sola, la del viejo, grabada (`src/js/voz.js` y `src/voz/`: por cuento, `mN.mp3` con las palabras del muro que estrena y `lN.mp3` con su lectura). La clave de cada audio es cómo suena, en kana: si cambia un texto, eso lo dice la voz del teléfono hasta grabarlo. Todo lo que habla pasa por `speak()`. Las piezas de una frase se unen con `SEP` (invisible), no con `''`: así la voz sabe dónde cortar. `voces.json` y los mp3 van siempre juntos; no se editan a mano.

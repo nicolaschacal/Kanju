@@ -35,7 +35,7 @@ CUENTOS.fuego={t:'El fuego que gritaba',k:'火',muro:1,pasado:4,tierra:'#D9603F'
   {q:'¿Vuelve el árbol?',r:['木 は こない','木 は いつも くる','木 は もう いる'],l:8,si:'Y entonces llueve.'}]},
  {t:'La casa sin nadie',s:[['いえ','ふるい','くらい'],,['はいる','でんき','つける']],re:[
   {v:'まつ',s:'木',o:'ともだち',a:'まいばん',con:'は',es:'El árbol espera al amigo todas las noches',ini:['«まいばん» va sin pegamento. «きょう» y «きのう», también.']},
-  {v:'ある',s:'木',d:'そこ',md:{木:{a:'あかい'}},es:'Ahí hay un árbol rojo'},
+  {v:'いる',s:'木',d:'そこ',md:{木:{a:'あかい'}},es:'Ahí hay un árbol rojo'},
   {v:'ねる',s:'ねこ',a:'また',ab:'そして',con:'は',es:'Y el gato duerme otra vez'}],b:[
   {v:'ある',s:'いえ',md:{いえ:{a:'ふるい'}},dice:['Sensei','Ahí no vive nadie. Eso dicen. Pero todas las noches, desde lejos, se ve una luz.'],es:'Hay una casa vieja',n:0},
   {v:'くらい',s:'いえ',con:'は',dice:['La casa','Estoy durmiendo. Con el ojo abierto, sí. Es una costumbre.'],es:'La casa está oscura',n:0},

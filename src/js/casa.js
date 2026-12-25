@@ -15,10 +15,6 @@ const JUEGO=(()=>{
     parrafo(h,p,luego){abre(h);lector([p],luego,{sig:'Listo'})},
     repite(h,p){abre(h);repetir(p)},
     desdeCero(h){abre(h);desdeCero()},
-    // El comienzo terminado deja lo mismo que dejaba la parte 1. A quien ya tenía avance no le quita nada
-    empieza(){if(S.h!=='arbol')pon('arbol');S.k='木';if(!S.kana)S.kana='トモダチ';if(S.nv===undefined)S.nv=0;
-      ['木','ある','いる','ねる'].forEach(w=>{if(!S.w.includes(w))S.w.push(w);S.u[w]=Math.max(S.u[w]||0,w==='木'?3:1)});['ある','いる','ねる'].forEach(v=>S.ph[key({v,s:'木'})]??=['木','が',v]);
-      if(S.mx<1)Object.assign(S,{mx:1,p:1,b:0,fb:0,bk:null});S.done=1;HAND=[];FR=[];MI=null;save()},
     // Dónde sigue: el cuento que tienes entre manos o, si ya está completo, el primero sin terminar
     actual(){const h=leida(S.h)?ORDEN.find(h=>!leida(h)):S.h,i=ORDEN.indexOf(h);return i<0?ORDEN.length-1:i},
     lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,le:leida(h),ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
@@ -84,30 +80,6 @@ const suelo=c=>document.documentElement.style.setProperty('--sue',c);
 function escena(f){JUEGO.limpia();modo('solo');suelo(NO);actual=f;const id=++run;esc?.remove();esc=document.createElement('div');esc.style.cssText='position:absolute;inset:0;z-index:1';st.append(esc);
   const viva=async p=>{const r=await p;return id===run?r:new Promise(()=>{})};return{e:esc,viva,sigue:()=>id===run}}
 
-// ---------- Stickers ----------
-const ancho=w=>w==='が'?50:w.length*28+44;
-const cara=(w,sub)=>{const a=ancho(w);if(w==='が')return`<rect y="6" width="50" height="58" rx="15" fill="#17130F" opacity=".22"/><rect y="3" width="50" height="58" rx="15" fill="${CR}"/>`+tx('が',25,35,25,{c:NO,po:1})+tx('ga',25,52,12.5,{c:'#5E5145'});return`<rect y="4" width="${a}" height="64" rx="18" fill="#17130F" opacity=".22"/><rect width="${a}" height="64" rx="18" fill="#fff"/><rect x="5" y="5" width="${a-10}" height="54" rx="13" fill="${COL[w]}"/>`+(sub?tx(w,a/2,35,27,{po:1})+tx(ROM[w],a/2,52,13):tx(w,a/2,42,28,{po:1}))};
-const sticker=(p,w,x,y,q={})=>{const e=pon(p,{x:x-ancho(w)/2,y,w:ancho(w),h:64,cls:'stm',btn:`${w}, ${ROM[w]}`,r:-2,...q},cara(w,1));e.w=w;return e};
-// La frase: piezas pegadas y huecos
-function frase(p,y,L){const an=t=>t==='木'?66:t==='が'?50:t[0]==='_'?ancho(t.slice(1)):ancho(t),G=10,tot=L.reduce((s,t)=>s+an(t),0)+G*(L.length-1);let x=(W-tot)/2;const H_=[];
-  L.forEach(t=>{const w=an(t);if(t==='木'){const e=pon(p,{x,y:y-8,w,h:82});e.ki=pon(e,{x:0,y:0,w,h:66});ki(e.ki,'cosa');pon(e,{x:14,y:62,w:38,h:22},`<rect width="38" height="22" rx="8" fill="${CR}"/>`+tx('き',19,16.500,15,{c:NO}));H_.ki=e.ki}
-    else if(t==='が')pon(p,{x,y:y+3,w,h:58,r:1.5},`<rect y="3" width="50" height="58" rx="15" fill="#17130F" opacity=".22"/><rect width="50" height="58" rx="15" fill="${CR}"/>`+tx('が',25,32,25,{c:NO,po:1})+tx('ga',25,49,12.5,{c:'#5E5145'}));
-    else if(t[0]==='_'){const e=pon(p,{x,y,w,h:64},`<rect x="1" y="1" width="${w-2}" height="62" rx="18" fill="${CR}" opacity=".45"/><rect class="late" x="1.500" y="1.500" width="${w-3}" height="61" rx="17.500" fill="none" stroke="${NO}" stroke-width="2" stroke-dasharray="7 7"/>`);H_.push({e,w:t.slice(1),cx:x+w/2,cy:y+32})}
-    else pon(p,{x,y,w,h:64,r:-2},cara(t,1));x+=w+G});return H_}
-// Arrastrar o tocar. Resuelve cuando un sticker queda pegado en un hueco que lo acepta.
-function pegar(S,huecos,vale=()=>true,mal){return new Promise(res=>{let listo=0;
-  const suelta=async(e,h)=>{if(listo||e.pegado)return;if(!h||!vale(e.w,h)){son(h?'mal':'despega');if(h)mal?.();await mueve(e,{dx:0,dy:0,s:1,r:-2},280,REB);return}
-    listo=1;e.pegado=1;S.forEach(x=>{x.onpointerdown=x.onclick=null});const cx=e.o.x+e.o.w/2,cy=e.o.y+32;son('vuela',0,.5);await mueve(e,{dx:h.cx-cx,dy:h.cy-cy,s:1.06,r:-3},160,PEGA);son(Math.random()<.5?'pega':'pega2');h.lleno=e.w;mueve(e,{s:1},120,PEGA);try{navigator.vibrate?.(10)}catch(x){}res({w:e.w,e,h})};
-  const libre=e=>huecos.find(h=>!h.fijo&&vale(e.w,h))||huecos.find(h=>!h.fijo);
-  S.forEach(e=>{let g=null,ya=0;e.onpointerdown=v=>{if(listo||e.pegado)return;g=[v.clientX,v.clientY];ya=0;e.style.zIndex=20;try{e.setPointerCapture(v.pointerId)}catch(x){}};
-    e.onpointermove=v=>{if(!g)return;const dx=(v.clientX-g[0])/k,dy=(v.clientY-g[1])/k;if(!ya&&Math.hypot(dx,dy)<8)return;ya=1;Object.assign(e._,{dx,dy,s:1.06});pinta(e)};
-    e.onpointerup=e.onpointercancel=()=>{if(!g)return;g=null;if(!ya)return;const cx=e.o.x+e.o.w/2+e._.dx,cy=e.o.y+32+e._.dy,h=huecos.filter(h=>!h.fijo).map(h=>[Math.hypot(h.cx-cx,h.cy-cy),h]).sort((a,b)=>a[0]-b[0])[0];suelta(e,h&&h[0]<95?h[1]:null)};
-    e.onclick=()=>{if(ya){ya=0;return}suelta(e,libre(e))}})})}
-const entran=S=>S.forEach((e,i)=>{Object.assign(e._,{dy:150,r:12,a:0});mueve(e,{dy:0,r:i%2?2:-2,a:1},420,SAL,i*70);setTimeout(()=>son('vuela',0,.6),i*70)});
-const medidas=()=>{const base=H-sB-22,ban=base-66,lin=ban-96;return{base,ban,lin,cap:lin-96,arr:sT+54}};
-// El árbol de la escena, parado justo encima del texto
-function arbol(p,et,{cap}=medidas()){const alto=Math.min(cap-sT-34,372),an=alto*352/346;const e=pon(p,{x:(W-an)/2,y:cap-alto-4,w:an,h:alto,og:'50% 100%'});ki(e,et);return e}
-
 // ---------- 1. Portada ----------
 const OJOS=[[14,16,'#9CC744',.3,-9],[58,30,'#F2542D',.42,9],[24,49,'#58B7E8',.72,-7]].map(([x,y,c,l,t])=>({x,y,c,h:eye(0,0,30,30,0,4,{lid:l,tilt:t,c,cut:-140})}));
 function portada(){const{e,viva}=escena(portada),nuevo=!(S.k&&(S.done||S.mx));portada.link=null;const O=OJOS.map((o,i)=>{const n=pon(e,{x:o.x/100*W,y:sT+(H-sT)*o.y/100*.98,w:101,h:101});n.innerHTML=`<svg class="cr mira pes" viewBox="-40 -40 80 80" aria-hidden="true">${unico(o.h)}</svg>`;const s=n.firstChild;s.style.animationDelay=-i*1.7+'s';s.querySelectorAll('.bl').forEach(b=>b.style.animationDelay=-i*1.7+'s');n._.a=0;pinta(n);mueve(n,{a:1},260,SAL,350+i*420);return n});
@@ -116,108 +88,11 @@ function portada(){const{e,viva}=escena(portada),nuevo=!(S.k&&(S.done||S.mx));po
   pon(e,{x:0,y:0,w:W,h:H,btn:'Toca la oscuridad',fn:async v=>{v.currentTarget.remove();son('trazo');son('bien',.1,.5);fuera(p);fuera(t,300);if(portada.link)fuera(portada.link);if(!nuevo){await viva(espera(200));return parpadeo(()=>inicio(ACT(),{entra:1}))}await viva(espera(260));
     O.slice(1).forEach((n,i)=>{const s=n.firstChild;s.classList.remove('pes');setTimeout(()=>{parpado(s,1);son('toca');mueve(n,{a:0},200,PEGA,260)},i*160)});await viva(espera(520));
     const g=O[0],s=g.firstChild;s.classList.remove('pes');await viva(mueve(g,{dx:W/2-g.o.x-50.500,dy:H*.4-g.o.y-50.500,s:3.300},520,'cubic-bezier(.32,.72,0,1)'));await viva(espera(520));son('baja');parpado(s,1);await viva(espera(330));
-    await parpadeo(()=>nombre())}});portada.pie=p;ofrece()}
+    await parpadeo(comienzo)}});portada.pie=p;ofrece()}
 // «Ya tengo avance guardado», solo para quien llega sin nada y si hay con qué entrar. El aviso puede llegar después
 function ofrece(){if(actual!==portada||portada.link||S.k||CT.token||!(NUBE.google||NUBE.apple))return;mueve(portada.pie,{dy:-24},260);portada.link=enlace(esc,'Ya tengo avance guardado',H-sB-54,()=>entraCuenta(),{x:75,w:240})}
 
-// ---------- 2. Su nombre: cuatro trazos ----------
-async function nombre(){const{e,viva}=escena(nombre);const P=Math.min(300,(H-sT-sB)*.4),py=H-sB-P-34,alto=Math.min(py-sT-140,330),an=alto*352/346;
-  const t=pon(e,{x:(W-an)/2+48,y:py-alto-22,w:an,h:alto,og:'50% 100%'});ki(t,0);
-  const fu=pon(e,{x:2,y:py-154,w:184,h:176,dx:-240,dy:30,cls:'mudo'});dibuja(fu,'GUIA').classList.add('vive');
-  const g=letras(e,{x:0,y:sT+58,w:W,a:0},[['¡Se está borrando!',30,{po:1}],['¡Rápido, escribe 木!',20,{i:1.5}]]);g._.r=-3;pinta(g);
-  const nota=pon(e,{x:0,y:H-sB-34,w:W,h:28},''),pad=pon(e,{x:(W-P)/2,y:py,w:P,h:P});pad.classList.remove('mudo');pad.style.touchAction='none';
-  setTimeout(()=>son('tiembla'),200);mueve(fu,{dx:0,dy:0},460,SAL,240);mueve(g,{a:1},220,SAL,420);let ido=0;
-  await viva(traza(pad,P,n=>{if(!ido){ido=1;mueve(fu,{dx:-260,r:-8},420,CAE).then(()=>fu.remove());fuera(g,260)}ki(t,n<4?n:3);t._.s=1.05;pinta(t);mueve(t,{s:1},260,REB);avisa(['','Ya tiene línea.','Volvió, pero sin color.','Falta su nombre.',''][n])},m=>avisa(m)));
-  function avisa(m){nota.innerHTML=m?`<svg viewBox="0 0 ${W} 28" aria-hidden="true">${tx(m,W/2,20,16,{c:AP})}</svg>`:'';if(m)di(m)}
-  // los trazos viajan al papelito de su pecho
-  const px=t.o.x+an*.5,pyy=t.o.y+alto*(298/346);await viva(mueve(pad,{dx:px-W/2,dy:pyy-(py+P/2),s:.13,r:-5},340,'cubic-bezier(.5,0,.2,1)'));pad.remove();ki(t,'cosa');son('pega');son('premio',.08);t._.s=1.09;pinta(t);mueve(t,{s:1},320,REB);
-  letras(e,{x:0,y:t.o.y+alto+26,w:W,a:1},[['木',54,{po:1}],['き · ki · árbol',19,{c:AP,i:1.5}]]);await viva(espera(1500));
-  const q=pon(e,{x:0,y:0,w:W,h:H,btn:'Seguir',fn:()=>sobre(['ある','いる','が','ねる'],muro)});await viva(espera(500));q.click()}
-
-const muestra=(d,n=20)=>{const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',d);const L=p.getTotalLength();return Array.from({length:n},(_,j)=>{const q=p.getPointAtLength(L*j/(n-1));return[q.x,q.y]})};
-function traza(pad,P,cb,aviso){return new Promise(res=>{const D=STROKES['木'];let i=0,mal=0,pts=null;const L=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
-  const dib=(nk='')=>{let h=`<rect x="-3" y="-3" width="115" height="115" fill="${NO}" opacity="0"/>`;D.forEach((d,j)=>{if(j>i)h+=L(d,'#3A3028',9)});if(i<D.length){h+=L(D[i],'#6A5B4C',9)+L(D[i],ROJO,2.4,'stroke-dasharray="1 5"');const[x,y]=muestra(D[i],2)[0];h+=`<circle class="late" cx="${x}" cy="${y}" r="8" fill="${ROJO}" opacity=".4"/><circle cx="${x}" cy="${y}" r="4.6" fill="${ROJO}"/>`}D.forEach((d,j)=>{if(j<i)h+=L(d,CR,9)});pad.innerHTML=`<svg viewBox="0 0 109 109" aria-hidden="true">${h}${L(nk,CR,8,'id="tinta"')}</svg>`};dib();
-  const pos=v=>{const r=pad.getBoundingClientRect();return[(v.clientX-r.x)/r.width*109,(v.clientY-r.y)/r.height*109]},dist=(a,b)=>Math.hypot(a[0]-b[0],a[1]-b[1]);
-  const pareja=(p,n=20)=>{const a=[0];for(let j=1;j<p.length;j++)a.push(a[j-1]+dist(p[j],p[j-1]));const T=a[a.length-1]||1;let q=1;return Array.from({length:n},(_,j)=>{const t=T*j/(n-1);while(q<p.length-1&&a[q]<t)q++;const u=(t-a[q-1])/((a[q]-a[q-1])||1);return[p[q-1][0]+(p[q][0]-p[q-1][0])*u,p[q-1][1]+(p[q][1]-p[q-1][1])*u]})};
-  pad.onpointerdown=v=>{if(i>=D.length)return;v.preventDefault();try{pad.setPointerCapture(v.pointerId)}catch(x){}pts=[pos(v)]};
-  pad.onpointermove=v=>{if(!pts)return;pts.push(pos(v));pad.querySelector('#tinta').setAttribute('d','M'+pts.map(p=>p.map(z=>z.toFixed(1))).join('L'))};pad.onpointercancel=()=>{pts=null;dib()};
-  pad.onpointerup=()=>{if(!pts)return;const p=pts;pts=null;if(p.length<2)return dib();const a=pareja(p),b=muestra(D[i]),m=a.reduce((z,q,j)=>z+dist(q,b[j]),0)/20,f=mal>1?1.6:1;
-    if(m<14*f&&dist(a[0],b[0])<23*f&&dist(a[19],b[19])<25*f){i++;mal=0;dib();son(i%2?'trazo':'trazo2');cb(i);if(i===D.length)setTimeout(res,450)}
-    else{mal++;son('mal');aviso(dist(a[0],b[19])<18&&dist(a[19],b[0])<18?'Al revés: empieza en el punto rojo.':mal>1?'Sigue la línea roja, sin apuro.':'Casi. Empieza en el punto rojo.');dib()}}})}
-
-// ---------- 3. El sobre ----------
-async function sobre(ws,luego){const{e,viva}=escena(()=>sobre(ws,luego));const pw=208,ph=300,x=(W-pw)/2,y=Math.max(sT+130,(H-ph)/2-8);
-  const cap=letras(e,{x:0,y:y-74,w:W},[['Un sobre de Sensei',26,{po:1}]]);cap._.r=-2;pinta(cap);
-  const s=pon(e,{x,y,w:pw,h:ph,dy:H,r:-14});
-  const cuerpo=pon(s,{x:0,y:40,w:pw,h:ph-40},`<path d="M0,0H${pw}V${ph-52}q0,12 -12,12H12q-12,0 -12,-12Z" fill="#fff"/><path d="M8,0H${pw-8}V${ph-54}q0,6 -6,6H14q-6,0 -6,-6Z" fill="${ROJO}"/>`+tx('Kanju',pw/2,ph-66,30,{po:1}));const f=pon(cuerpo,{x:26,y:8,w:156,h:176});dibuja(f,'GUIA').classList.remove('mira');
-  let R='';for(let i=0;i<14;i++)R+=`<rect x="${8+i*13.72}" y="8" width="6.9" height="32" fill="#B32C1E"/>`;const tira=pon(s,{x:0,y:0,w:pw,h:40,og:'0 100%'},`<path d="M0,40V10q0,-10 10,-10H${pw-10}q10,0 10,10V40Z" fill="#fff"/><rect x="8" y="8" width="${pw-16}" height="32" fill="${ROJO}"/>${R}`);
-  const linea=pon(s,{x:0,y:36,w:pw,h:8},`<path d="M0,4H${pw}" stroke="${CR}" stroke-width="4" stroke-dasharray="9 7"/><rect id="tajo" y="1" width="0" height="6" rx="3" fill="${CR}"/>`);
-  const dedo=pon(s,{x:-15,y:25,w:30,h:30},`<circle cx="15" cy="15" r="11" fill="${CR}"/><circle cx="15" cy="15" r="14" fill="none" stroke="${CR}" stroke-width="1.500" opacity=".5"/>`);
-  const pie=pon(e,{x:0,y:y+ph+26,w:W,h:30},tx('Pasa el dedo por la línea para cortarlo',W/2,20,16,{c:AP}));
-  const zona=pon(e,{x:x-46,y:y-18,w:pw+92,h:130,btn:'Cortar el sobre',z:5});zona.style.touchAction='none';son('vuela');mueve(s,{dy:0,r:-2},520,SAL);
-  if(dedo.animate&&!RED())dedo.animate([{transform:'translate(0,0)',opacity:0},{opacity:1,offset:.15},{transform:`translate(${pw}px,0)`,opacity:1,offset:.8},{transform:`translate(${pw}px,0)`,opacity:0}],{duration:1900,iterations:Infinity,easing:'ease-in-out'});
-  await viva(new Promise(res=>{let lo=null,hi=0,on=0,ult=0,ya=0;const abre=()=>{if(ya)return;ya=1;zona.remove();res()};
-    const mv=v=>{if(!on||ya)return;const r=s.getBoundingClientRect(),q=Math.max(0,Math.min(1,(v.clientX-r.x)/r.width));if(lo===null){lo=hi=q;dedo.style.visibility='hidden'}lo=Math.min(lo,q);hi=Math.max(hi,q);const j=linea.querySelector('#tajo');j.setAttribute('x',lo*pw);j.setAttribute('width',(hi-lo)*pw);if(hi-lo-ult>.06){ult=hi-lo;son('rasga')}if(hi-lo>.82)abre()};
-    zona.onpointerdown=v=>{on=1;try{zona.setPointerCapture(v.pointerId)}catch(x){}mv(v)};zona.onpointermove=mv;zona.onpointerup=zona.onpointercancel=()=>{on=0};zona.onkeydown=v=>{if(v.key==='Enter'||v.key===' ')abre()}}));
-  dedo.remove();linea.remove();son('corte');mueve(tira,{dx:60,dy:-190,r:44,a:0},620,SAL);fuera(cap);fuera(pie);await viva(espera(140));
-  const tot=ws.reduce((s,w)=>s+ancho(w)+12,-12),F=Math.min(1,(W-44)/tot);let cx=(W-tot*F)/2;const S=ws.map(w=>{const a=ancho(w),q=sticker(e,w,cx+a*F/2,y+110,{s:.3,a:0,z:3});q.classList.add('mudo');q.tabIndex=-1;cx+=(a+12)*F;return q});
-  S.forEach((q,i)=>{mueve(q,{s:F,a:1,dy:-40+Math.abs(i-(S.length-1)/2)*12,r:(i-(S.length-1)/2)*7},460,SAL,i*150);setTimeout(()=>{son('vuela');son('pega',.2)},i*150)});
-  mueve(s,{dy:H*.9,r:10},700,'cubic-bezier(.5,0,.8,.4)',260);await viva(espera(560+ws.length*150));
-  letras(e,{x:0,y:y+214,w:W},[['Palabras nuevas',26,{po:1}],['Todavía son solo texto.',17,{c:AP,i:1.6}]]);await viva(espera(1500));son('vuela');S.forEach((q,i)=>mueve(q,{dy:H*.6,a:0},340,CAE,i*50));await viva(espera(430));luego()}
-
-// ---------- 4. El muro: la primera frase ----------
-const panel=(e,m)=>caja(pon(e,{x:14,y:m.lin-13,w:W-28,h:90}),'rgba(255,248,230,.38)',24);
-async function muro(){const{e,viva}=escena(muro),m=medidas();papelDe(e,AMA);panel(e,m);const t=arbol(e,'cosa',m),h=frase(e,m.lin,['木','が','_ある']);
-  let c=letras(e,{x:0,y:m.cap+12,w:W},[['Este es tu muro.',24,{po:1,c:NO}],['Arrastra el sticker, o tócalo.',17,{c:'#4F3E14',i:1.6}]]);let S=[sticker(e,'ある',W/2,m.ban)];entran(S);
-  await viva(pegar(S,h));await fuera(c,120);c=letras(e,{x:0,y:m.cap+8,w:W},[['Hay un árbol.',32,{po:1,c:NO}],['«ある» quiere decir «hay».',17,{c:'#4F3E14',i:1.7}]]);
-  await viva(espera(2300));const enc=[sticker(e,'いる',W/2,m.ban)];entran(enc);await viva(espera(300));await fuera(c,140);c=letras(e,{x:0,y:m.cap+34,w:W},[['Ahora pega este encima.',17,{c:'#4F3E14'}]]);
-  await viva(pegar(enc,h));await fuera(c,60);await viva(espera(240));await despierta(e,t,h,m);await viva(espera(1900));
-  [...e.children].forEach(x=>{if(x!==t)fuera(x,200)});await viva(espera(200));explica({pie:t.o.y+t.o.h,alto:t.o.h*t._.s})}
-// El momento: silencio, un parpadeo solo en la escena, y te mira
-async function despierta(e,t,h,m){const Z=Math.min(1.1,(m.cap-sT-14)/t.o.h);await parpadeo(()=>{ki(t,'vivo');if(h.ki)ki(h.ki,'vivo').classList.remove('vive');t._.s=Z+.05;pinta(t)},{c:NO,h:m.lin-18,negro:320});son('golpe');mueve(t,{s:Z},700,SAL);
-  const a=letras(e,{x:0,y:m.cap-12,w:W,s:1.5,a:0,r:-1,cls:'golpe',z:4},[['Hay un árbol.',22,{c:NO}]]),b=letras(e,{x:0,y:m.cap+16,w:W,s:1.8,a:0,r:-4,cls:'golpe',z:4},[['Es alguien.',46,{po:1,c:NO}]]);[a,b].forEach(borde);mueve(a,{s:1,a:1},160,PEGA,60);mueve(b,{s:1,a:1},180,PEGA,420);setTimeout(()=>son('sello'),540);di('Hay un árbol. Es alguien.')}
-const borde=e=>e.querySelectorAll('text').forEach(t=>{t.setAttribute('stroke',AMA);t.setAttribute('stroke-width',9);t.setAttribute('stroke-linejoin','round');t.setAttribute('paint-order','stroke')});
-
-// ---------- 5. Ki explica «ある» e «いる». Textos aprobados por la autora, la revisora y el lingüista ----------
-const habla=()=>[1,1.2,.9].forEach((v,i)=>son('habla',i*.12,1,v));
-async function explica(de){const{e,viva}=escena(()=>explica());papelDe(e,AMA);const by=H-sB-80,re=by-76,fh=142,fy=re-fh-6,ti=fy-44,alto=Math.min(ti-sT-30,372),an=alto*352/346;
-  const t=pon(e,{x:(W-an)/2,y:ti-alto,w:an,h:alto,og:'50% 100%',...(de?{dy:de.pie-ti,s:de.alto/alto}:{})});ki(t,'vivo');mueve(t,{dy:0,s:1},460,SAL);
-  const c=letras(e,{x:0,y:ti+4,w:W,a:0},[['Las dos dicen «hay» o «está».',21,{c:NO}]]);mueve(c,{a:1},260,SAL,200);habla();
-  [['ある','Cosas y plantas','Una silla.','Un árbol cualquiera.'],['いる','Personas y animales','Tú. Un gato.','Yo.']].forEach(([w,q,a,b],i)=>{const f=pon(e,{x:18+i*180,y:fy,w:174,h:fh,a:0,dy:26,r:i?1.5:-1.5},`<rect y="4" width="174" height="${fh-4}" rx="20" fill="${NO}" opacity=".14"/><rect width="174" height="${fh-4}" rx="20" fill="${CR}"/><g transform="translate(${87-ancho(w)*.4} 10) scale(.8)">${cara(w,1)}</g>`+tx(q,87,84,15.500,{c:NO,w:900})+tx(a,87,105,14.500,{c:'#4F3E14'})+tx(b,87,124,14.500,{c:'#4F3E14'}));mueve(f,{a:1,dy:0},420,SAL,500+i*520);setTimeout(()=>son('pega',0,.7),560+i*520)});
-  await viva(espera(1900));habla();const r=letras(e,{x:0,y:re+4,w:W,a:0},[['¿Se mueve porque quiere? «いる».',18,{c:NO}],['Soy un árbol. Y me muevo.',18,{c:NO,i:1.5}]]);mueve(r,{a:1},260);
-  mueve(t,{r:-5},160,PEGA,900).then(()=>mueve(t,{r:0},300,REB));di('Las dos dicen «hay» o «está». «ある»: cosas y plantas. Una silla. Un árbol cualquiera. «いる»: personas y animales. Tú. Un gato. Yo. ¿Se mueve porque quiere? «いる». Soy un árbol. Y me muevo.');
-  const b=boton(e,'Seguir',by,()=>parpadeo(()=>elige()),{c:NO,f:CR});b._.a=0;mueve(b,{a:1},260,SAL,300)}
-// Tres veces, los mismos dos stickers. Si no es, dice por qué y se intenta de nuevo
-const ELIGE=[['cosa',1,'ある',['Un árbol de la calle.','¿Cuál va?'],['Las plantas van con «ある».','Ya lo llamé. No contesta.']],
-  ['vivo',1,'いる',['','¿Y yo?'],['Eso es para cosas y plantas.','¿Una planta te mira así?']],
-  ['vivo',0,'いる',['','¿Y tú?'],['Tú te mueves porque quieres.','Te estoy viendo.']]];
-async function elige(i=0){const{e,viva}=escena(()=>elige(i)),m=medidas(),[et,arb,ok,q,no]=ELIGE[i];papelDe(e,AMA);panel(e,m);const t=arbol(e,et,m),h=frase(e,m.lin,[...(arb?['木','が']:[]),'_'+ok]);if(et==='vivo'&&h.ki)ki(h.ki,'vivo').classList.remove('vive');
-  const dice=([a,b],g)=>letras(e,{x:0,y:m.cap+(g&&!a?18:8),w:W},g&&!a?[[b,34,{po:1,c:NO}]]:[[a,20,{c:NO}],[b,20,{c:NO,i:1.45}]]);let c=dice(q,1);if(et==='vivo')habla();
-  const S=['ある','いる'].map((w,j)=>sticker(e,w,W/2+(j?62:-62),m.ban));entran(S);
-  const p=await viva(pegar(S,h,w=>w===ok,()=>{c.remove();c=dice(no);habla()}));S.forEach(x=>x!==p.e&&fuera(x,160));fuera(c,120);son('bien',.1,.6);
-  if(i<2){await viva(espera(620));return i?elige(2):parpadeo(()=>elige(1))}
-  await viva(espera(260));letras(e,{x:0,y:m.cap+22,w:W},[['Que no se te olvide.',24,{po:1,c:NO}]]);habla();await viva(espera(1700));premio()}
-
-// ---------- 6. Primera recompensa: todo el color de golpe ----------
-async function premio(){const{e,viva}=escena(premio);const AM='#F6C445',cy=H*.4;papelDe(e,AM);son('gran');
-  const kj=pon(e,{x:-70,y:sT+20,w:520,h:520,r:-9,a:0},`<g transform="scale(4.77)">${STROKES['木'].map(d=>`<path d="${d}" fill="none" stroke="#EAB02C" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/>`).join('')}</g>`);mueve(kj,{a:1,r:-6},500,SAL);
-  const al=Math.min(H*.48,390),an=al*352/346,t=pon(e,{x:(W-an)/2+22,y:Math.max(sT+66,H*.13),w:an,h:al,s:1.7,r:9,a:0,og:'50% 60%'});ki(t,'vivo');mueve(t,{s:1,r:2,a:1},240,PEGA,120).then(()=>{son('pega');son('sello')});
-  const y=Math.max(sT+66,H*.13)+al,n=letras(e,{x:24,y:y+2,w:340,a:0,dx:-60,r:-5},[['Ki',84,{po:1,c:NO,a:'start',i:1.05}]]);mueve(n,{dx:0,a:1},320,SAL,420);
-  const q=letras(e,{x:132,y:y+34,w:240,a:0,dx:50},[['木 · き · árbol',21,{c:NO,a:'start'}],['Tu primer yokai',17,{c:NO,a:'start',i:1.5,w:500}]]);mueve(q,{dx:0,a:1},320,SAL,520);
-  const b=boton(e,'Seguir',H-sB-84,()=>parpadeo(()=>cierre()),{c:NO,f:CR});b._.a=0;mueve(b,{a:1},260,SAL,900)}
-
-// ---------- 7. Es de noche ----------
-async function cierre(){const{e,viva}=escena(cierre),m=medidas();papelDe(e,AMA);panel(e,m);const t=arbol(e,'vivo',m),h=frase(e,m.lin,['木','が','_ねる']);ki(h.ki,'vivo').classList.remove('vive');
-  let c=letras(e,{x:0,y:m.cap+10,w:W},[['Es de noche y Ki sigue solo.',19,{c:NO}],['¿Qué hace?',19,{i:1.4,c:NO}]]);const S=[sticker(e,'ねる',W/2,m.ban)];entran(S);await viva(pegar(S,h));await fuera(c,120);
-  son('ronca');parpado(t.firstChild,1);parpado(h.ki.firstChild,1);t.firstChild.classList.replace('vive','duerme');c=letras(e,{x:0,y:m.cap+8,w:W},[['El árbol duerme.',32,{po:1,c:NO}],['«が» señala quién o qué: el árbol.',17,{c:'#4F3E14',i:1.7}]]);await viva(espera(2600));
-  leer()}
-// Lo que armaste, junto: el primer párrafo. Después, se hace de día y aparece el inicio
-async function leer(){JUEGO.empieza();const{e,viva}=escena(leer);papelDe(e);const L=[['木がある。','Hay un árbol.'],['木がいる。','Hay un árbol. Es alguien.'],['木がねる。','El árbol duerme.']],y0=Math.max(sT+140,H*.23),P=Math.min(96,(H-sB-120-y0)/3);
-  const c=letras(e,{x:28,y:y0-78,w:334,a:0},[['Alguien despierta',28,{po:1,a:'start',c:NO}],['Lo escribiste tú. Toca una línea si te trabas.',15.500,{a:'start',c:'#4F3E14',i:1.7}]]);mueve(c,{a:1},300);
-  L.forEach(([j,s],i)=>{let ab=0;const b=pon(e,{x:28,y:y0+i*P,w:334,h:P-6,a:0,dy:14,btn:j,fn:()=>{ab=!ab;son('toca');b.querySelector('.es').style.opacity=ab?1:0;if(ab)di(s)}},tx(j,0,42,39,{po:1,a:'start',c:NO})+`<g class="es" style="opacity:0;transition:opacity .2s">${tx(s,2,67,16.500,{a:'start',c:NO})}</g>`);mueve(b,{a:1,dy:0},420,SAL,250+i*520);setTimeout(()=>son(i%2?'trazo2':'trazo',0,.7),250+i*520)});
-  await viva(espera(2000));const b=boton(e,'Seguir',H-sB-84,()=>parpadeo(()=>inicio(0,{entra:1})),{c:NO,f:CR});b._.a=0;mueve(b,{a:1},260,SAL,200)}
-
-// ---------- 7. La casa: los colores, las tapas y los botones de la web ----------
+// ---------- 2. La casa: los colores, las tapas y los botones de la web ----------
 const PAP='#FFF1CF',GR='#6B5E48',AMA='#F6C445';document.documentElement.style.setProperty('--pap',PAP);
 // dos renglones parejos, sin dejar una palabra sola
 const parejo=(t,n)=>{if(t.length<=n)return[t];const p=t.split(' ');let m=null;for(let i=1;i<p.length;i++){const a=p.slice(0,i).join(' '),b=p.slice(i).join(' '),z=Math.max(a.length,b.length)+(a.endsWith(',')?-4:0)+(/(^| )(de|la|el|los|las|a|en|un|una|por|al|del|y|que|no|se)$/i.test(a)?3:0);if(!m||z<m.z)m={z,l:[a,b]}}return m.l};
@@ -336,9 +211,10 @@ async function aparece_(f,dir){const v=saca();hace(f);const n=nueva();if(!v)retu
 
 // El juego pasa al frente. Si se llega al muro desde el diario, al salir se vuelve al inicio
 const juego=muro=>{if(enHoja){if(muro){const c={x:W/2,y:H/2};atras=()=>encoge(()=>inicio(foco),c)}esc?.remove();esc=null}modo('juego')};
-const comienzo=()=>S.k&&(S.done||S.mx)?muro():nombre();
+// La primera vez: Sensei se presenta y te lleva al primer cuento, que se juega como todos
+const comienzo=()=>{S.k='木';if(!S.kana)S.kana='トモダチ';S.nv??=0;save();JUEGO.seguir('arbol')};
 
 mide();
 const abre=()=>Promise.race([Promise.all(['Kanju','あるいるねるくるねこがき木火水雪犬写店皿服図本声週'].map(t=>document.fonts?.load('40px "Potta One"',t))).catch(()=>{}),espera(1600)]).then(portada);
-return{abre,salir,juego,comienzo,ofrece};
+return{abre,salir,juego,ofrece};
 })();

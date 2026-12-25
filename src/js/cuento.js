@@ -1,6 +1,6 @@
 // El diario es uno solo; de cada historia se guarda aparte solo por dónde vas
 const ORDEN=['arbol','fuego','agua','nieve','perro','foto','tienda','plato','ropa','mapa','libro','voz','semana'],prog=h=>h===S.h?Math.max(S.mx,0):S.hs[h]?.mx||0,lista=h=>prog(h)>=CUENTOS[h].pts.length,leida=h=>lista(h)&&(!CUENTOS[h].fin||(h===S.h?S.vi:S.hs[h]?.vi||[]).includes('F')),abierta=h=>{const i=ORDEN.indexOf(h);return i<1||leida(ORDEN[i-1])||prog(h)>0};
-const carga=()=>{if(!CUENTOS[S.h])S.h='arbol';CU=CUENTOS[S.h];NP=CU.pts.length;PARA=CU.para;EXAMEN=CU.ex;if(S.h!=='arbol'){S.k=CU.k;['木'].forEach(w=>{if(!S.aw.includes(w))S.aw.push(w)})}};
+const carga=()=>{if(!CUENTOS[S.h])S.h='arbol';if(S.h==='arbol'&&S.w.includes('木')&&!S.aw.includes('木'))S.aw.push('木');CU=CUENTOS[S.h];NP=CU.pts.length;PARA=CU.para;EXAMEN=CU.ex;if(S.h!=='arbol'){S.k=CU.k;['木'].forEach(w=>{if(!S.aw.includes(w))S.aw.push(w)})}};
 function pon(h){if(h===S.h)return;S.hs[S.h]={p:S.p,b:S.b,fb:S.fb,mx:S.mx,vi:S.vi,bk:S.bk,el:S.el};const q=S.hs[h]||{};Object.assign(S,{p:q.p|0,b:q.b|0,fb:q.fb|0,mx:q.mx|0,vi:q.vi||[],bk:q.bk||null,el:q.el||{}});delete S.hs[h];if(S.h==='arbol'&&!S.aw.includes(S.k))S.aw.push(S.k);S.h=h;S.k=CUENTOS[h].k;S.ld='';MI=null;FOCO='';HAND=[];vBaja(h);carga();save()}
 const leidas=()=>ORDEN.flatMap(h=>CUENTOS[h].para.slice(0,prog(h)).flat()).filter(w=>!WD[w]);
 // Todo lo que una parte lleva al muro: sus sobres, y lo que piden sus frases de repaso y sus pedidos
@@ -8,7 +8,7 @@ const pideP=L=>L.flatMap(b=>b.op||b.une||[b]).filter(b=>b.v||b.sal).flatMap(usaP
 // Lo que se lee en una parte, según lo que elegiste
 const prs=p=>CU.pts[p].pr.map(q=>q.k?q.o[S.el[q.k]||0]:q);
 const soloLee=w=>!WD[w]&&!ESP.includes(w);
-const parte=()=>CU.pts[S.p],enHilo=()=>!LIBRE&&S.p<NP&&(S.p>0||!!CU.muro);
+const parte=()=>CU.pts[S.p],enHilo=()=>!LIBRE&&S.p<NP;
 const EXT={ひとり:'solo',だ:'es, está',でも:'pero',もう:'ya',じゃない:'no es, no está',こない:'no viene',ちいさくない:'no es pequeño',そして:'y entonces',きのう:'ayer',みんな:'todos',また:'otra vez',よる:'de noche',あさ:'a la mañana',いつも:'siempre',そこ:'ahí',まだ:'todavía',おひさま:'el sol, con cariño',あります:'hay, con cortesía',じゃないです:'no es, no está, con cortesía'};
 Object.values(PAL).flat().forEach(q=>{if(q.c==='l')EXT[q.w]=q.es});Object.entries(FOR).forEach(([w,q])=>{if(!EXT[w]&&(!TAB[w]||TAB[w].c==='l'))EXT[w]=q.es});
 const indef={火:'un fuego',ほのお:'una llama',木:'un árbol',ねこ:'un gato',さかな:'un pescado',みず:'agua',あめ:'lluvia',ゆき:'nieve',ごはん:'comida',いえ:'una casa',にわ:'un jardín',でんしゃ:'un tren',はやし:'una arboleda',もり:'un bosque',やま:'una montaña',つき:'una luna',ひ:'un sol',あかり:'una luz'};
@@ -30,17 +30,17 @@ async function avanza(b){const id=run;busy=1;if(b.rep){b.rep===2?(S.rp--,VIEJA=n
 async function finParte(){busy=1;const p=S.p;S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;S.done=1;save();const id=run;jin(523,659,784,1047,1175);await wait(700);busy=0;if(id!==run)return;
   const L=()=>lector([p],()=>S.p===p+1&&p+1<NP?carta(p+1):p+1>=NP?lector([...CU.pts.keys()],inicio,{fin:1}):inicio(),{fin:1});PARA[p].some(soloLee)&&!S.vi.includes('L'+p)?openPack(PARA[p].filter(soloLee),()=>{S.vi.push('L'+p);save();L()}):L()}
 function carta(p){const id=scr('',`<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 24px"><p style="margin:0;font-weight:900">Parte ${p+1}</p><h1 class="po pop" style="margin:0;font-size:46px;line-height:1.12;font-weight:400">${CU.pts[p].t}</h1></div>`,'');color(KJ[S.k].bg,KJ[S.k].fg);
-  btn(foot,'Empezar',()=>home(p===1&&!nPh()));if(S.nv===2||!p)btn(foot,'Saltar al cuento',saltar,'go cl');const v=btn(foot,'Ahora no',inicio,'link');v.style.color='inherit'}
-function jugar(p=S.p){LIBRE='';CASA.juego();if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();p===0&&!CU.muro?CASA.comienzo():S.b||S.fb?home():carta(p)}
+  btn(foot,'Empezar',()=>home(S.h==='arbol'&&!p&&!nPh()));if(S.nv===2||!p&&S.h!=='arbol')btn(foot,'Saltar al cuento',saltar,'go cl');const v=btn(foot,'Ahora no',inicio,'link');v.style.color='inherit'}
+function jugar(p=S.p){LIBRE='';CASA.juego();if(CU.muro&&!S.aw.includes(S.k))return despierta();if(p>=NP)return home();S.b||S.fb?home():carta(p)}
 // Un yokai que llega con su propia historia: primero lo escribes
 async function despierta(){LIBRE='';CASA.juego();const k=S.k,d=KJ[k];TALE=1;color('#17130F','#FFF8E6');const id=scr('',scene());world(k);const a=$('act');a.classList.add('w0');$('kj').style.opacity=0;
-  const kj=me().k;await dice('Sensei',CU.llega||['¿Ves mi frasco? Vacío. Con el bosque se me fue toda la tinta.','La tinta se hace con hollín. Y el hollín, con fuego. Así que… respira hondo.',`Escribe ${k}. Cuatro trazos. Si grita, es normal.`]);if(id!==run)return;$('kj').style.opacity='';color(d.bg,d.fg);
+  const kj=me().k;let G=null;if(S.h==='arbol'){/* la presentación: el maestro, en persona */G=document.createElement('div');G.className='pop maestro';stage.append(G);mount(G,'GUIA')}await dice('Sensei',CU.llega||['¿Ves mi frasco? Vacío. Con el bosque se me fue toda la tinta.','La tinta se hace con hollín. Y el hollín, con fuego. Así que… respira hondo.',`Escribe ${k}. Cuatro trazos. Si grita, es normal.`]);if(id!==run)return;G?.remove();$('kj').style.opacity='';color(d.bg,d.fg);
   const pinta=n=>{a.classList.remove('w'+(n-1));if(n<4)a.classList.add('w'+n);$('kj').classList.remove('pop');void $('kj').offsetWidth;$('kj').classList.add('pop')},N=nst(kj);let q=0;
   if(kj.length>1)await wrall(kj,i=>{const n=i>=N?4:Math.floor(i*4/N);while(q<n){pinta(++q);if(CU.trazos[q-1])$('es').textContent=CU.trazos[q-1]}});else await write(kj,3,pinta,CU.trazos||['Una chispa.','Dos chispas. Ya se queja.','Tápate los oídos.','']);if(id!==run)return;
   [S.w,S.aw].forEach(L=>L.includes(k)||L.push(k));save();jin(523,659,784,1047);fx('hap',900);hop();speak(k);pf(d.r);await talk(d.n,[d.hi],a,d.v);if(id===run)carta(0)}
 // Si su protagonista ya estaba pintado, no se vuelve a escribir: solo se saludan
 async function saluda(){LIBRE='';CASA.juego();const d=KJ[S.k],id=scr('',wallScene(),'');color(d.bg,d.fg);mundo();S.vi.push('hola');save();for(const [q,t] of CU.ya){await dice(q,t);if(id!==run)return}carta(0)}
-function repetir(p){if(S.h==='arbol'&&!p)return CASA.comienzo();if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
+function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
 
 // Fusión: un sticker encima de otro, sin pegamento
 function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)return awake(falta1);const [x,y,r]=b.fus,R=KIN[r],id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',`<div id="fz"></div>`,`<p class="ped">${b.pide}</p><div id="zona"><i class="a"></i><i class="b"></i></div><p id="es">${b.tx}</p>`);top_.firstChild.onclick=inicio;puntos();
@@ -84,7 +84,7 @@ function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F')
   A.querySelectorAll('.or').forEach((s,i)=>{const all=ps.flatMap(prs);[...s.querySelectorAll('button')].forEach((b,j)=>b.k=vozO(all[i].split('|')[0].split(' ')[j]))});
   const r=document.createElement('div');r.className='row';F.append(r);const e=document.createElement('button');e.className='ear';e.setAttribute('aria-label','Escuchar todo');e.innerHTML=EAR;e.onclick=oir;r.append(e);
   const fin=()=>{vCalla();l.remove();luego?.()};l.querySelector('.xx').onclick=o.antes?()=>{l.remove();o.no()}:fin;const QS=o.fin?todo?CU.fin?.map(q=>({...q,l:q.jp?-1:ps.slice(0,q.p).reduce((n,p)=>n+prs(p).length,0)+q.l})):CU.pts[ps[0]].qs:null,g=btn(r,o.antes?'Lo entendí':QS?'Ya lo leí':o.sig||(luego===null?'Listo':'Seguir'),()=>QS?preguntas():fin());g.style.flex='1';
-  if(o.fin&&!todo&&(ps[0]>0||CU.muro))btn(F,'Practicar otra vez',()=>{vCalla();l.remove();repetir(ps[0])},'link').style.color='inherit';
+  if(o.fin&&!todo)btn(F,'Practicar otra vez',()=>{vCalla();l.remove();repetir(ps[0])},'link').style.color='inherit';
   // El texto es la prueba: preguntas con la página a la vista. Si fallas, se marca dónde mirar y vuelves a elegir
   function preguntas(k=0){const q=QS[k],or=A.querySelectorAll('.or'),marca=i=>{act?.forEach(x=>x.classList.remove('on','pal'));act=null;or.forEach((s,j)=>s.classList.toggle('on',j===i));if(i>=0)or[i].scrollIntoView({block:'center',behavior:'smooth'})};marca(-1);F.classList.add('pre');
     gl.innerHTML=`<p class="pg"></p><div class="ops2"></div><p role="status">Pregunta ${k+1} de ${QS.length}. Puedes volver a mirar el texto.</p>`;const G=gl.querySelector('.pg');/* frase nueva: no está en el cuento, solo se puede leer */if(q.jp){G.innerHTML='Esta frase es nueva. ¿Qué dice?<button class="jpn po" lang="ja"></button>';G.lastChild.textContent=jpLinea(q.jp)+'。';G.lastChild.onclick=()=>speak(vozO(q.jp))}else G.textContent=q.q;const O=gl.querySelector('.ops2'),D=gl.lastChild;let ya=0;
@@ -165,7 +165,7 @@ function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h
 // Con todo abierto, un cuento se juega entero como si recién llegaras: sabes lo de los anteriores y nada del suyo
 function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>palP(p)).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
   Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:i>2?4:i>1?3:i+1,te:i>4?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;
-  if(!i)return CASA.comienzo();carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
+  carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
 if(TODO)abreTodo();carga();
 // Lo que ya se había leído en su sobre y ahora se arma, pasa al muro sin otro sobre. Quien terminó un cuento antes de las preguntas lo conserva terminado
 if(S.k&&!TODO)ORDEN.forEach(h=>{const n=prog(h);n&&S.w.push(...[...new Set([...CUENTOS[h].para.slice(0,n).flat(),...CUENTOS[h].pts.slice(0,n).flatMap(palP)])].filter(w=>WD[w]&&APARTE.includes(w)&&!S.w.includes(w)));if(!S.v2&&lista(h)){const v=h===S.h?S.vi:S.hs[h].vi??=[];v.includes('F')||v.push('F')}});if(!S.v2)S.v2=1;

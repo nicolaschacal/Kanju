@@ -8,11 +8,11 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 
 **1. Alguien despierta**
 
-木がある。  
+木がいる。  
 *Hay un árbol*
 
-木がいる。  
-*Hay un árbol, y es alguien*
+水がある。  
+*Hay agua*
 
 「いる？」  
 *«¿Hay alguien?»*
@@ -71,7 +71,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 猫は、魚を食べない。  
 *El gato no come pescado*
 
-庭に、小さい木がある。  
+庭に、小さい木がいる。  
 *En el jardín hay un árbol pequeño*
 
 雨がふる。  
@@ -84,7 +84,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 **5. Otro árbol**
 
 庭に小さい木がいる。  
-*En el jardín hay un árbol pequeño, y es alguien*
+*En el jardín hay un árbol pequeño*
 
 小さい木は、いつも一人だ。  
 *El árbol pequeño siempre está solo*
@@ -119,7 +119,7 @@ Así se lee cada cuento al terminarlo. Las líneas con · cambian según lo que 
 猫は寝る。  
 *El gato duerme*
 
-森に、小さい木がある。  
+森に、小さい木がいる。  
 *En el bosque hay un árbol pequeño*
 
 
