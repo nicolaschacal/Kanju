@@ -3,7 +3,7 @@
 // voces.json dice, por paquete, dónde empieza cada audio y cuánto mide. La clave es cómo suena la pieza, en kana; con «。» detrás, la que cierra una frase; con «L:» delante, una línea leída.
 // Si falta un audio, habla la voz del teléfono.
 const VOZ={k:null,p:new Map(),c:new Map(),n:[],id:0,h:''};
-VOZ.ya=fetch('voz/voces.json').then(r=>r.ok?r.json():Promise.reject()).then(i=>{const m=new Map();for(const p in i)for(const k in i[p])m.set(k,[p,...i[p][k]]);VOZ.k=m}).catch(()=>{VOZ.k=new Map()});
+VOZ.ya=fetch('voz/voces.json').then(r=>r.ok?r.json():Promise.reject()).then(i=>{const m=new Map();for(const p in i)for(const k in i[p])m.set(k,[p,...i[p][k]]);MALAS.forEach(k=>m.delete(k));VOZ.k=m}).catch(()=>{VOZ.k=new Map()});
 const vPaq=p=>{if(!VOZ.p.has(p))VOZ.p.set(p,fetch('voz/'+p+'.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).catch(e=>{VOZ.p.delete(p);throw e}));return VOZ.p.get(p)};
 // Primero lo del cuento abierto; después, de a uno, las palabras de los anteriores
 const vBaja=async h=>{if(VOZ.h===h||S.off.voz)return;VOZ.h=h;await VOZ.ya;const n=ORDEN.indexOf(h)+1,hay=new Set([...VOZ.k.values()].map(v=>v[0]));for(const p of['m'+n,'l'+n,...Array.from({length:n-1},(_,i)=>'m'+(n-1-i))])if(hay.has(p)){if(VOZ.h!==h)return;await vPaq(p).catch(()=>{})}};
@@ -14,7 +14,9 @@ async function vToca(ks,id){const L=await Promise.all(ks.map(k=>k==='、'?null:v
   const t0=ac.currentTime+.03;let t=t0;for(const q of L){if(!q){t+=.22;continue}const s=ac.createBufferSource(),g=ac.createGain(),du=q.f-q.o,v=1.5;s.buffer=q.b;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.setValueAtTime(v,t+du-.012);g.gain.linearRampToValueAtTime(0,t+du);s.connect(g).connect(ac.sal);s.start(t,q.o,du);VOZ.n.push(s);t+=du+.03}return t-t0}
 // Junta los pedazos de una frase en las piezas más largas que haya: «ねこ·わ» es una sola, «たべて·いる» también
 const vUne=(T,fin)=>{const n=T.length,B=[[]];for(let j=1;j<=n;j++)for(let i=Math.max(0,j-5);i<j;i++){if(!B[i])continue;let k=T.slice(i,j).join('');if(j===n&&fin&&VOZ.k.has(k+'。'))k+='。';if(VOZ.k.has(k)&&(!B[j]||B[i].length+1<B[j].length))B[j]=[...B[i],k]}return B[n]};
-const vPiezas=t0=>{const S1=t=>[...suena(t)].map(c=>c===S.k?me().r:RD[c]||c).join(''),todo=S1(t0);if(!document.querySelector('.lee')||!VOZ.k.has('L:'+todo)){
+const vPiezas=t0=>{const S1=t=>[...suena(t)].map(c=>c===S.k?me().r:RD[c]||c).join(''),todo=S1(t0).replaceAll('、','');if(!document.querySelector('.lee')||!VOZ.k.has('L:'+todo)){
   const H=t0.split('、').filter(Boolean).map((h,i,a)=>{const T=h.split(SEP).map(S1).filter(Boolean);return vUne(T.length>1||a.length>1?T.map(w=>w==='は'?'わ':w==='へ'?'え':w):T,i===a.length-1)});if(H.length&&H.every(Boolean))return H.flatMap((h,i)=>i?['、',...h]:h)}
   return VOZ.k.has('L:'+todo)?['L:'+todo]:null};
+// Líneas que quedaron mal grabadas (ahí 木 suena «chi»): se arman con sus palabras
+const MALAS=['L:きがいる'];
 const speak=t=>{if(S.off.voz||!suena(t))return;vCalla();const id=VOZ.id;return VOZ.ya.then(()=>{if(id!==VOZ.id)return 0;const P=sBus()&&vPiezas(t);if(!P)return speakTel(t);return vToca(P,id).catch(()=>id===VOZ.id?speakTel(t):0)})};

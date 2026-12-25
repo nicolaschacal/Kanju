@@ -85,4 +85,6 @@ let TALE=0;/* en las historias el starter siempre va en su primera forma */const
 // En los datos se escribe «ふく2»; el conversor pone la marca. No se ve ni se oye.
 // SEP separa las piezas de una frase para la voz. Tampoco se ve ni se oye.
 const MARCA='\u2060',SEP='\u200b',suena=t=>t.replaceAll(MARCA,'').replaceAll(SEP,'');
+// iPhone solo deja hablar a la voz del teléfono si la primera vez sale de un toque
+addEventListener('pointerup',()=>{try{const u=new SpeechSynthesisUtterance(' ');u.volume=0;speechSynthesis.speak(u)}catch(e){}},{once:true});
 const speakTel=t0=>{const t=suena(t0);if(!hasS||S.off.voz)return;try{const u=new SpeechSynthesisUtterance([...t].map(c=>c===S.k?me().r:RD[c]||c).join(''));u.lang='ja-JP';if(voice)u.voice=voice;u.rate=.8;u.pitch=S.k==='火'?.7:S.k==='木'?1.4:1;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(e){}};
