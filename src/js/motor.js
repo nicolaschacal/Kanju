@@ -516,7 +516,7 @@ const HNN=()=>enHilo()?6:HN;
 const sleepy=()=>enHilo()&&(S.tot||0)<(S.ul||0)+2&&S.ul?undefined:[...Object.keys(VS).filter(w=>VS[w].k),'はやく',...NN].find(n=>S.w.includes(n)&&KIN[n]&&!wk(n)&&(S.u[n]||0)>=(VS[n]||ADV[n]?2:3));
 async function home(first,llevar){CASA.juego(LIBRE);nuevoDia();TALE=0;busy=0;const k=S.k,d=KJ[k];initW();save();const id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',wallScene(),'');color(d.bg,d.fg);top_.firstChild.onclick=inicio;puntos();mundo();
   if(first&&!S.w.includes('ねこ')){await talk('Sensei',['Este es tu muro. Aquí pegas palabras, y lo que pegas pasa de verdad.'],null);if(id!==run)return}
-  const B=enHilo()&&(repasa()||parte().b[S.b]);if(B?.fr)S.fr=Math.max(S.fr,B.fr);if(B?.te&&!S.te){S.te=1;save()}if(B?.ini&&(B.rep||S.fb>=(B.n??2))&&!S.vi.includes(visto())&&!((B.rep||S.h==='arbol')&&sobre()/* primero la palabra, después su explicación */)){await dice('Sensei',B.ini);if(id!==run)return;S.vi.push(visto());save()}
+  const B=enHilo()&&(repasa()||parte().b[S.b]);if(B?.fr)S.fr=Math.max(S.fr,B.fr);if(B?.te&&!S.te){S.te=1;save()}if(B?.ini&&(B.rep||S.fb>=(B.n??2))&&!S.vi.includes(visto())&&!(sobre()/* primero la palabra, después su explicación */)){await dice('Sensei',B.ini);if(id!==run)return;S.vi.push(visto());save()}
   foot.innerHTML='<div class="arr"><p id="say" role="status"></p><div id="mis"></div></div><div id="ln" aria-label="Tu frase"></div><div id="tray" aria-label="Tus stickers"></div><div id="bot"></div>';foot.className='muro';avisa($('say'));
   btn($('bot'),'Decir',sayIt);FR=[];V1=0;MI=null;FOCO=llevar||FOCO;ui(0,llevar?[llevar]:[])}
 // Lo que pasó se lee en el lugar del pedido y se va solo

@@ -6,7 +6,7 @@ const JUEGO=(()=>{
   const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l;if(h)vBaja(S.h)};
   return{limpia,
     // «Seguir» en un cuento: donde quedó. Si su protagonista ya estaba pintado, primero se saludan
-    seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();jugar()},
+    seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();if(debe(S.h)){CASA.juego();color(KJ[S.k].bg,KJ[S.k].fg);return leeParte(S.mx-1)}jugar()},
     repaso(){abre('','todo');MI=null;home()},
     libre(h){abre(h,h);MI=null;home()},
     diario(){abre('','todo');diario()},
@@ -17,7 +17,7 @@ const JUEGO=(()=>{
     desdeCero(h){abre(h);desdeCero()},
     // Dónde sigue: el cuento que tienes entre manos o, si ya está completo, el primero sin terminar
     actual(){const h=leida(S.h)?ORDEN.find(h=>!leida(h)):S.h,i=ORDEN.indexOf(h);return i<0?ORDEN.length-1:i},
-    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,le:leida(h),ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
+    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h)-debe(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,le:leida(h),ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:debe(h)?1:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
     hayRepaso,
     // Quién sale en la tapa, y dónde, según lo que ya jugaste
     tapa(h){const f=document.createElement('div');CUENTOS[h].fig(f,prog(h));return[...f.children].map(i=>i.tapa)},
