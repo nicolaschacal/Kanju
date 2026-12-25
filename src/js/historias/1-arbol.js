@@ -69,7 +69,7 @@ CUENTOS.arbol={t:'El árbol que no quería estar solo',k:'木',muro:1,
  {t:'Otro árbol',s:[,['おおきい']],re:[
   {v:'いる',s:'ねこ',d:'にわ',a:'もう',f:1,con:'は',es:'El gato ya no está en el jardín'},
   {v:'のむ',s:'ねこ',o:'みず',md:{ねこ:{a:'ちいさい'}},es:'Un gato pequeño bebe agua'},
-  {v:'ちいさい',s:'さかな',con:'は',ab:'でも',es:'Pero el pescado es pequeño',ini:['Una cualidad también puede cerrar la frase. Entonces no hace falta ninguna acción.']}],b:[
+  {v:'ちいさい',s:'さかな',con:'は',ab:'でも',es:'Pero el pescado es pequeño',ini:['La misma tira también puede ir al final: ねこは ちいさい, el gato es pequeño. Ahí no hace falta ninguna acción.']}],b:[
   {v:'ある',s:'みず',d:'にわ',dice:['El arbolito','…¿Hola?'],es:'Hay agua en el jardín',n:0},
   {v:'だ',s:'木',nb:'ひとり',con:'は',md:{木:{a:'ちいさい'}},es:'El árbol pequeño está solo',dice:['Ki','Eras tú el que bebía anoche. …¿Solo? Yo no te pregunté nada. Yo también.'],n:0,ini:['Para decir qué es alguien, o que está solo, la palabra va al final con «だ»: ひとり だ.']},
   {v:'おおきい',s:'木',con:'は',dice:['El arbolito','Crecí. Es que me estabas mirando. Nunca me había mirado nadie.'],es:'El árbol es grande',n:1},
