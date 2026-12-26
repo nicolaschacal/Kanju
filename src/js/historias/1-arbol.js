@@ -19,14 +19,14 @@ CUENTOS.arbol={t:'El árbol tiene orejas',k:'木',muro:1,fx:1,
   {jp:'ねこ は にわ に いない',r:['El gato no está en el jardín','El gato está en el jardín','El gato no va al jardín'],pi:'Mira el final: いない. ¿Hay alguien o no?',si:'No estaba en el cuento. Y la leíste.'},
   {jp:'それ は ちいさい みみ です',r:['Eso es una oreja pequeña','Esto es una oreja pequeña','Eso es un árbol pequeño'],pi:'«それ» es lo que tiene cerca el otro.',si:'¿De quién será?'}],
  pts:[
- {t:'Alguien en el jardín',fx:{1:'viene'},s:[['いる'],['にわ'],['ねこ','くる'],['わたし'],,['あなた','だれ'],['みみ','ある']],b:[
-  {v:'いる',s:'木',es:'Hay un árbol',n:0,dice:['Sensei','No lo mires tanto. Se da cuenta.'],ini:['Toca las piezas en orden: primero quién, después «が» y al final qué pasa. Luego, «Decir».']},
-  {v:'いる',s:'木',d:'にわ',es:'En el jardín hay un árbol',n:0,ini:['El lugar va delante, con «に». Después, quién hay.']},
+ {t:'Alguien en el jardín',nota:'Lo que vas aprendiendo queda anotado en el diario.',fx:{1:'viene'},s:[['いる'],['にわ'],['ねこ','くる'],['わたし'],,['あなた','だれ'],['みみ','ある']],b:[
+  {v:'いる',s:'木',es:'Hay un árbol',n:0,dice:['Sensei','No lo mires tanto. Se da cuenta.'],ini:['En japonés, la acción va al final.','Pega primero quién, después su pegamento, «が», y al final qué pasa. Luego, «Decir».']},
+  {v:'いる',s:'木',d:'にわ',es:'En el jardín hay un árbol',n:0},
   {v:'くる',s:'ねこ',es:'Viene un gato',n:0,dice:['Neko','Tengo hambre. Es lo único que vine a decir.']},
-  {v:'だ',s:'わたし',nb:'木',f:6,con:'は',es:'Yo soy un árbol',n:0,ini:['«A は B です» es «A es B». «は» dice de quién hablamos. Se lee «wa».']},
+  {v:'だ',s:'わたし',nb:'木',f:6,con:'は',es:'Yo soy un árbol',n:0,ini:['Para decir qué es algo: la cosa, su pegamento, lo que es y «です» al final.']},
   {v:'だ',s:'わたし',nb:'ねこ',f:6,con:'は',es:'Yo soy un gato',n:0},
-  {sal:['あなた','は','だれ'],es:'¿Tú quién eres?',n:0,dice:['Ki','Llevo aquí mucho tiempo. Nadie me lo había preguntado.'],ini:['Aquí, al preguntar, «です» se cae. Basta con subir el tono al final.']},
-  {v:'ある',s:'みみ',d:'木',es:'El árbol tiene orejas',n:0,dice:['Sensei','Los árboles no tienen orejas. Baja la voz.'],ini:['ねこに みみが ある: el gato tiene orejas. Palabra por palabra, «en el gato hay orejas».']}],
+  {sal:['あなた','は','だれ'],es:'¿Tú quién eres?',n:0,dice:['Ki','Llevo aquí mucho tiempo. Nadie me lo había preguntado.']},
+  {v:'ある',s:'みみ',d:'木',es:'El árbol tiene orejas',n:0,dice:['Sensei','Los árboles no tienen orejas. Baja la voz.'],ini:['ねこに みみが ある: el gato tiene orejas. Ahora, lo mismo con el árbol.']}],
   pr:['にわ に 木 が いる|En el jardín hay un árbol','ねこ が くる|Viene un gato','—あなた は だれ？|¿Tú quién eres?','—わたし は 木 です|Yo soy un árbol','—わたし は ねこ です|Yo soy un gato','木 に みみ が ある|El árbol tiene orejas'],
   qs:[
   {q:'¿Quién viene?',r:['ねこ が くる','木 が くる','みみ が くる'],l:1,si:'Con hambre.'},
@@ -36,20 +36,20 @@ CUENTOS.arbol={t:'El árbol tiene orejas',k:'木',muro:1,fx:1,
   {v:'だ',s:'あなた',nb:'ねこ',f:6,con:'は',es:'Tú eres un gato'}],b:[
   {sal:['さかな','は','ある'],es:'¿Hay pescado?',n:0},
   {v:'ある',s:'さかな',d:'もり',es:'En el bosque hay pescado',n:0,dice:['Ki','Hay mucho. Ve tranquilo.']},
-  {v:'いく',s:'ねこ',d:'もり',con:'は',es:'El gato va al bosque',n:0,dice:['Sensei','Entró sin mirar atrás.'],ini:['Con «いく», «に» dice adónde. Y al gato ya lo conoces: va con «は», no con «が».']},
-  {v:'だ',s:'わたし',nb:'ねこ',f:6,tb:1,con:'も',es:'Yo también soy un gato',n:0,dice:['Neko','¿También? No veo otro gato.'],ini:['わたしは: yo. わたしも: yo también.']},
-  {v:'いる',s:'ねこ',f:1,con:'は',es:'El gato no está',n:0,ini:['El «no» va pegado al final. Toca la terminación de «いる»: る es que sí, ない es que no.']}],
+  {v:'いく',s:'ねこ',d:'もり',con:'は',es:'El gato va al bosque',n:0,dice:['Sensei','Entró sin mirar atrás.']},
+  {v:'だ',s:'わたし',nb:'ねこ',f:6,tb:1,con:'も',es:'Yo también soy un gato',n:0,dice:['Neko','¿También? No veo otro gato.']},
+  {v:'いる',s:'ねこ',f:1,con:'は',es:'El gato no está',n:0,ini:['Pega «いる» y tócalo en la frase: ahí cambias el sí por el no.']}],
   pr:['—さかな は ある？|¿Hay pescado?','—もり に さかな が ある|En el bosque hay pescado','ねこ は もり に いく|El gato va al bosque','木 が いる 。木 が いる 。木 が いる|Hay un árbol. Hay otro. Hay otro','—あなた は だれ？|¿Tú quién eres?','—わたし も ねこ です|Yo también soy un gato','ねこ は いない 。木 が いる|No hay ningún gato. Hay un árbol'],
   qs:[
   {q:'¿Dónde hay pescado?',r:['もり に ある','にわ に ある','木 に ある'],l:1,si:'Eso le dijeron.'},
   {q:'¿Qué contesta alguien en el bosque?',r:['わたし も ねこ です','わたし は 木 です','わたし は さかな です'],l:5,si:'Lo dijo muy cerca.'},
   {q:'¿Qué ve el gato a su alrededor?',r:['木 が いる','ねこ が いる','さかな が ある'],l:6,si:'Entonces, ¿quién habló?'}]},
- {t:'Esto también',nota:'みみです: si ya se sabe de qué hablan, no hace falta repetirlo.',s:[,['これ'],,['それ','なに']],re:[
+ {t:'Esto también',s:[,['これ'],,['それ','なに']],re:[
   {v:'ある',s:'みみ',d:'ねこ',es:'El gato tiene orejas'}],b:[
   {v:'いる',s:'ねこ',d:'もり',con:'は',es:'El gato está en el bosque',n:0,dice:['Sensei','Ahí no entra la luz. La voz, sí.']},
   {v:'だ',s:'これ',nb:'さかな',f:6,con:'は',es:'Esto es un pescado',n:0,dice:['Neko','Se movió.']},
   {v:'だ',s:'これ',nb:'みみ',f:6,tb:1,con:'も',es:'Esto también es una oreja',n:0},
-  {sal:['それ','は','なに'],es:'¿Qué es eso?',n:0,ini:['«これ» es lo que tengo cerca yo: esto. «それ», lo que tienes cerca tú: eso.']},
+  {sal:['それ','は','なに'],es:'¿Qué es eso?',n:0},
   {v:'だ',s:'それ',nb:'みみ',f:6,con:'は',es:'Eso es una oreja',n:0}],
   pr:['ねこ は もり に いる|El gato está en el bosque','—これ は さかな？|¿Esto es un pescado?','—みみ です|Es una oreja','—それ は なに？|¿Qué es eso?','—これ も みみ です 。これ も みみ です|Esto también es una oreja. Esto también'],
   qs:[
