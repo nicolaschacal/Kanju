@@ -146,7 +146,7 @@ foto:[
  {w:'とる',kj:'撮る',c:'v',grupo:1,es:'sacar',pres:'saca',pas:'sacó',ger:'sacando',rige:'を',sujetos:['ちち','あに','はは','いもうと','ねこ','つき'],objetos:['しゃしん'],efecto:'foto',parte:3,nm:'sacar una foto'},
  {w:'よにん',kj:'四人',c:'l',es:'cuatro personas',parte:1},
  {w:'となり',kj:'隣',c:'l',es:'al lado',parte:3},
- {w:'いす',kj:'椅子',c:'n',es:'silla',g:'f',ind:'una silla',tipo:'cosa',parte:4},
+ {w:'いす',c:'n',es:'silla',g:'f',ind:'una silla',tipo:'cosa',parte:4},
  {w:'すわる',kj:'座る',c:'v',grupo:1,es:'sentarse',pres:'se sienta',pas:'se sentó',ger:'sentándose',rige:'に',sujetos:['いもうと','ねこ','木','だれか','いぬ','ゆき','にちようび'],objetos:['いす'],efecto:'pone',parte:4,est:'está sentado',d:'en'},
  {w:'もういちど',kj:'もう一度',c:'d',es:'una vez más',parte:4,ini:0},
  {w:'じぶん',kj:'自分',c:'l',es:'uno mismo',parte:4},
@@ -301,7 +301,7 @@ mapa:[
 libro:[
  {w:'がっこう',kj:'学校',c:'n',es:'escuela',g:'f',ind:'una escuela',tipo:'lugar',parte:1},
  {w:'きょうしつ',kj:'教室',c:'n',es:'aula',g:'f',ind:'un aula',tipo:'lugar',parte:1,art:'el'},
- {w:'つくえ',kj:'机',c:'n',es:'mesa',g:'f',ind:'una mesa',tipo:'cosa',parte:1},
+ {w:'つくえ',kj:'机',c:'n',es:'escritorio',g:'m',ind:'un escritorio',tipo:'cosa',parte:1},
  {w:'ほん',kj:'本',c:'n',es:'libro',g:'m',ind:'un libro',tipo:'ser',parte:1},
  {w:'せんせい',kj:'先生',c:'n',es:'profesor',g:'m',ind:'un profesor',tipo:'ser',parte:1,nm:'profesor, profesora'},
  {w:'もいい',c:'x',es:'se puede',parte:1,nm:'se puede'},

@@ -6,81 +6,82 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
  kg:()=>'火',
  fig:(f,m)=>{if(m<4)pone(f,'IE',47,38,52,32);pone(f,'F1',4,33,72,43);if(m<4)pone(f,'CAT',64,36,31,14,4)},
  mini:()=>'F1',
- pw:['いえ','ひ','つくえ','いえ','ひ','あめ'],sk:['#A9C4DC','#FFD27A','#FFC65A','#F0855A','#CDBFE0','#A9C4DC'],
- ar:[[['F1',33,28,34,40]],[['F1',22,18,56,62]],[['TSUKUE',12,16,76,64]],[['IE',10,8,80,80]],[['F1',8,8,84,84]],[['AME',42,40,54,54],['F1',12,8,34,36]]],
+ pw:['いえ','いぬ','いす','テーブル','いえ','あめ'],sk:['#FFE08A','#A9C4DC','#FFD27A','#FFC65A','#F0855A','#A9C4DC'],
+ ar:[[['IE',10,8,80,80]],[['CAT',6,8,52,62],['INU',46,8,50,58]],[['ISU',18,8,64,78]],[['TEBURU',9,14,82,64]],[['F1',8,8,84,84]],[['AME',42,40,54,54],['F1',12,8,34,36]]],
  para:[[],[],[],[],[],[]],
- ex:[{v:'さむい',s:'いえ',con:'は',es:'La casa está fría'},{v:'だ',s:'ここ',nb:'にわ',f:7,con:'は',es:'Este lugar no es el jardín'},{v:'だ',s:'これ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos'},{v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla'},{v:'くる',s:'だれも',f:1,es:'No viene nadie'}],
+ ex:[{v:'だ',s:'ここ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos'},{v:'さむい',s:'いえ',con:'は',es:'La casa está fría'},{v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla'},{v:'おおきい',s:'火',con:'は',es:'El fuego es grande'},{v:'くる',s:'だれも',f:1,es:'No viene nadie'}],
  base:['火'],
  fin:[
-  {q:'¿Qué come primero el fuego?',r:['いす を たべる','つくえ を たべる','いえ を たべる'],p:1,l:0,si:'Era la más chica.'},
-  {q:'¿De quién era la casa?',r:['みんな の いえ です','ねこ の いえ です','さかな の いえ です'],p:3,l:0,si:'También suya.'},
-  {q:'Al final, ¿quién viene?',r:['だれも こない','ねこ が くる','木 が くる'],p:5,l:2,si:'Él sigue preguntando.'},
-  {jp:'ねこ は つくえ を たべない',r:['El gato no come la mesa','El gato come la mesa','La mesa no es del gato'],pi:'«を» va detrás de lo que se come. Y mira el final: ない.',si:'El fuego, sí.'},
-  {jp:'これ は ねこ の つくえ です',r:['Esta es la mesa del gato','Este es el gato de la mesa','Esta no es la mesa del gato'],pi:'«の»: primero el dueño, después lo suyo.',si:'Era de todos, en realidad.'}],
+  {q:'¿De quién era la casa?',r:['みんな の いえ です','ねこ の いえ です','いぬ の いえ です'],p:0,l:3,si:'También suya.'},
+  {q:'¿Qué come primero el fuego?',r:['いす を たべる','テーブル を たべる','いえ を たべる'],p:2,l:0,si:'Era lo que había más cerca.'},
+  {q:'Al final, ¿quién viene?',r:['だれも こない','ねこ が くる','いぬ が くる'],p:5,l:3,si:'Él sigue preguntando.'},
+  {jp:'ねこ は テーブル を たべない',r:['El gato no come la mesa','El gato come la mesa','La mesa no es del gato'],pi:'«を» va detrás de lo que se come. Y mira el final: ない.',si:'Le gustaba dormir debajo.'},
+  {jp:'これ は ねこ の いす です',r:['Esta es la silla del gato','Este es el gato de la silla','Esta no es la silla del gato'],pi:'«の»: primero el dueño, después lo suyo.',si:'Ahí se sentaba.'}],
  pts:[
- {t:'La casa fría',s:[['いえ'],,,['さむい']],re:[
-  {v:'だ',s:'わたし',nb:'木',f:7,con:'は',es:'Yo no soy un árbol'}],b:[
-  {v:'いる',s:'火',d:'いえ',es:'En la casa hay un fuego',n:0},
-  {v:'ちいさい',s:'火',con:'は',es:'El fuego es pequeño',n:0,ini:['«ちいさい» también puede ir al final.','Ahí ya dice «es pequeño»: no necesita «です».'],dice:['Hi','Quepo en una mano. Nadie ha querido probar.']},
-  {v:'いる',s:'木',tb:1,con:'も',es:'También está el árbol',n:0,dice:['Ki','Entré un día. Nadie me pidió que saliera.']},
-  {v:'さむい',s:'いえ',con:'は',es:'La casa está fría',n:0},
-  {sal:['ねこ','は','さむい'],es:'Gato, ¿tienes frío?',n:0,ini:['«さむい» sirve para un lugar frío y para quien tiene frío.']},
-  {sal:['木','は','さむい'],es:'Árbol, ¿tienes frío?',n:0}],
-  pr:['いえ に 火 が いる 。火 は ちいさい|En la casa hay un fuego. El fuego es pequeño','ねこ も いる 。木 も いる|También está el gato. También está el árbol','—ねこ は さむい？|Gato, ¿tienes frío?','—さむい|Tengo frío','—木 は さむい？|Árbol, ¿tienes frío?','—さむい|Tengo frío'],
+ {t:'La casa de todos',s:[['いえ'],['いぬ'],['ここ','みんな']],re:[
+  {v:'だ',s:'わたし',nb:'ねこ',f:7,con:'は',es:'Yo no soy un gato'}],b:[
+  {v:'いる',s:'火',d:'いえ',es:'En la casa hay un fuego',n:0,dice:['Hi','Quepo en una mano. Nadie ha querido probar.']},
+  {v:'いる',s:'いぬ',tb:1,con:'も',es:'También está el perro',n:0},
+  {v:'だ',s:'ここ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos',n:0,ini:['«の» dice de quién es algo. Primero el dueño:','みんなの いえ, la casa de todos.']},
+  {sal:['みんな','の','いえ','に','火','が','いる'],es:'En la casa de todos hay un fuego',n:0},
+  {v:'だ',s:'これ',nb:'さかな',po:{さかな:'ねこ'},f:6,con:'は',es:'Este es el pescado del gato',n:0,dice:['Neko','No se toca.']}],
+  pr:['みんな の いえ に 火 が いる|En la casa de todos hay un fuego','ねこ も いる|También está el gato','いぬ も いる|También está el perro','—ここ は みんな の いえ です|Esta es la casa de todos'],
   qs:[
-  {q:'¿Quién está en la casa con el fuego?',r:['ねこ が いる','さかな が ある','だれ が いる'],l:1,si:'Y el árbol.'},
-  {q:'¿Qué contesta el árbol?',r:['さむい','ちいさい','ねない'],l:5,si:'Tiembla hasta la última hoja.'}]},
+  {q:'¿De quién es la casa?',r:['みんな の いえ です','ねこ の いえ です','わたし の いえ です'],l:3,si:'Y entran todos.'},
+  {q:'¿Quién más está en la casa?',r:['いぬ が いる','木 が いる','さかな が ある'],l:2,si:'Duerme cerca del fuego.'}]},
+ {t:'Una noche fría',s:[,['さむい'],,,,['あたたかい']],re:[
+  {v:'だ',s:'ここ',nb:'にわ',f:7,con:'は',es:'Este lugar no es el jardín'}],b:[
+  {v:'ちいさい',s:'火',con:'は',es:'El fuego es pequeño',n:0,ini:['«ちいさい» también puede ir al final.','Ahí ya dice «es pequeño»: no necesita «です».']},
+  {v:'さむい',s:'いえ',con:'は',es:'La casa está fría',n:0,ini:['«さむい» sirve para un lugar frío y para quien tiene frío.']},
+  {sal:['ねこ','は','さむい'],es:'Gato, ¿tienes frío?',n:0},
+  {sal:['いぬ','は','さむい'],es:'Perro, ¿tienes frío?',n:0},
+  {v:'さむい',s:'わたし',tb:1,con:'も',es:'Yo también tengo frío',n:0,dice:['Neko','Pero yo lo dije primero.']},
+  {v:'あたたかい',s:'わたし',con:'は',es:'Yo soy cálido',n:0,dice:['Hi','Para eso estoy.']}],
+  pr:['火 は ちいさい|El fuego es pequeño','いえ は さむい|La casa está fría','—ねこ は さむい？|Gato, ¿tienes frío?','—さむい|Tengo frío','—いぬ は さむい？|Perro, ¿tienes frío?','—さむい|Tengo frío','—わたし は あたたかい|Yo soy cálido'],
+  qs:[
+  {q:'¿Cómo está la casa?',r:['いえ は さむい','いえ は あたたかい','いえ は ちいさい'],l:1,si:'Es invierno.'},
+  {q:'¿Qué dice el fuego de sí mismo?',r:['わたし は あたたかい','わたし は さむい','わたし は ねない'],l:6,si:'Y quiere compartirlo.'}]},
  {t:'La silla',s:[['いす'],['おおきい']],re:[
-  {v:'だ',s:'木',nb:'ねこ',f:7,con:'は',es:'El árbol no es un gato'}],b:[
+  {v:'だ',s:'ここ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos'}],b:[
   {v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla',n:0,ini:['«を» es otro pegamento. Suena «o».','Va detrás de lo que comes: いすを たべる.'],dice:['Hi','Ya van a estar mejor.']},
   {v:'おおきい',s:'火',con:'は',es:'El fuego es grande',n:0},
-  {v:'たべる',s:'ねこ',o:'いす',f:1,con:'は',es:'El gato no come la silla',n:0,dice:['Neko','Me sentaba ahí.']},
-  {v:'たべる',s:'火',o:'さかな',f:1,con:'は',es:'El fuego no come el pescado',n:0},
-  {v:'さむい',s:'わたし',tb:1,con:'も',es:'Yo también tengo frío',n:0,dice:['Ki','Todavía.']}],
-  pr:['火 は いす を たべる|El fuego come la silla','火 は おおきい|El fuego es grande','—ねこ は さむい？|Gato, ¿tienes frío?','—さむい|Tengo frío','—木 は さむい？|Árbol, ¿tienes frío?','—さむい|Tengo frío'],
+  {v:'たべる',s:'ねこ',o:'いす',f:1,con:'は',es:'El gato no come la silla',n:0,dice:['Neko','Me sentaba ahí. No importa.']},
+  {v:'あたたかい',s:'いえ',con:'は',es:'La casa está cálida',n:0},
+  {sal:['ここ','も','あたたかい'],es:'Aquí también está cálido',n:0}],
+  pr:['火 は いす を たべる|El fuego come la silla','火 は おおきい|El fuego es grande','—ねこ は さむい？|Gato, ¿tienes frío?','—あたたかい|Estoy calentito','—いぬ は さむい？|Perro, ¿tienes frío?','—あたたかい|Estoy calentito'],
   qs:[
   {q:'¿Qué hace el fuego?',r:['いす を たべる','さかな を たべる','いえ を たべる'],l:0,si:'Lo hace por ellos.'},
-  {q:'¿Cómo es ahora el fuego?',r:['火 は おおきい','火 は ちいさい','火 は さむい'],l:1,si:'Se esfuerza.'}]},
- {t:'La mesa',s:[['つくえ'],['そこ'],['ここ'],['\u2060あつい']],re:[
+  {q:'¿Qué contesta el perro?',r:['あたたかい','さむい','ちいさい'],l:5,si:'Ya nadie tiene frío.'}]},
+ {t:'La mesa',s:[['テーブル'],,['そこ'],,['\u2060あつい']],re:[
   {v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla'}],b:[
-  {v:'たべる',s:'火',o:'つくえ',con:'は',es:'El fuego come la mesa',n:0,dice:['Hi','Por ellos, lo que sea.']},
-  {sal:['ねこ','は','そこ','に','いる'],es:'Gato, ¿estás ahí?',n:0,ini:['«そこ» es ahí, cerca de ti.','Empieza igual que «それ».']},
-  {sal:['ここ','に','いる'],es:'Estoy aquí',n:0,ini:['«ここ» es aquí, cerca de mí. Como «これ».']},
-  {sal:['ここ','は','\u2060あつい'],es:'Aquí hace calor',n:0,dice:['Neko','Por fin.']},
-  {sal:['木','は','そこ','に','いる'],es:'Árbol, ¿estás ahí?',n:0},
-  {sal:['ここ','も','\u2060あつい'],es:'Aquí también hace calor',n:0}],
-  pr:['火 は つくえ を たべる|El fuego come la mesa','—ねこ は そこ に いる？|Gato, ¿estás ahí?','—ここ に いる 。ここ は \u2060あつい|Estoy aquí. Aquí hace calor','—木 は そこ に いる？|Árbol, ¿estás ahí?','—ここ に いる 。ここ も \u2060あつい|Estoy aquí. Aquí también hace calor'],
+  {v:'たべる',s:'火',o:'テーブル',con:'は',es:'El fuego come la mesa',n:0,dice:['Hi','Por ellos, lo que sea.']},
+  {v:'たべる',s:'いぬ',o:'テーブル',f:1,con:'は',es:'El perro no come la mesa',n:0},
+  {sal:['ねこ','は','そこ','に','いる'],es:'Gato, ¿estás ahí?',n:0,ini:['«そこ» es ahí, cerca de ti. «ここ», aquí, cerca de mí.','Igual que «それ» y «これ».']},
+  {sal:['ここ','に','いる'],es:'Estoy aquí',n:0},
+  {sal:['ここ','は','\u2060あつい'],es:'Aquí hace calor',n:0},
+  {sal:['いぬ','は','そこ','に','いる'],es:'Perro, ¿estás ahí?',n:0}],
+  pr:['火 は テーブル を たべる|El fuego come la mesa','—ねこ は そこ に いる？|Gato, ¿estás ahí?','—ここ に いる 。ここ は \u2060あつい|Estoy aquí. Aquí hace calor','—いぬ は そこ に いる？|Perro, ¿estás ahí?'],
   qs:[
-  {q:'¿Qué come ahora el fuego?',r:['つくえ を たべる','いす を たべる','さかな を たべる'],l:0,si:'La silla ya no estaba.'},
-  {q:'¿Qué contesta el árbol?',r:['ここ も \u2060あつい','ここ は さむい','ここ は ちいさい'],l:4,si:'Ya nadie tiene frío.'}]},
- {t:'La casa de todos',s:[['みんな']],re:[
-  {v:'だ',s:'ここ',nb:'にわ',f:7,con:'は',es:'Este lugar no es el jardín'}],b:[
-  {v:'だ',s:'これ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos',n:0,ini:['«の» dice de quién es algo. Primero el dueño:','みんなの いえ, la casa de todos.']},
-  {v:'だ',s:'これ',nb:'つくえ',po:{つくえ:'わたし'},f:6,con:'は',es:'Esta es mi mesa',n:0},
+  {q:'¿Qué come ahora el fuego?',r:['テーブル を たべる','いす を たべる','さかな を たべる'],l:0,si:'La silla ya no estaba.'},
+  {q:'¿Qué contesta el gato?',r:['ここ は \u2060あつい','ここ は さむい','ここ は ちいさい'],l:2,si:'Siempre contesta primero.'}]},
+ {t:'El fuego pregunta',s:[,['だれも'],,['まつ']],re:[
+  {v:'たべる',s:'火',o:'テーブル',con:'は',es:'El fuego come la mesa'}],b:[
   {sal:['火','は','みんな','の','いえ','を','たべる'],es:'El fuego come la casa de todos',n:0},
-  {sal:['ねこ','は','\u2060あつい'],es:'Gato, ¿tienes calor?',n:0},
-  {sal:['木','は','\u2060あつい'],es:'Árbol, ¿tienes calor?',n:0}],
-  pr:['火 は みんな の いえ を たべる|El fuego come la casa de todos','火 は おおきい|El fuego es grande','—ねこ は \u2060あつい？|Gato, ¿tienes calor?','—\u2060あつい|Tengo calor','—木 は \u2060あつい？|Árbol, ¿tienes calor?'],
-  qs:[
-  {q:'¿Qué come ahora el fuego?',r:['みんな の いえ を たべる','ねこ の いす を たべる','わたし の つくえ を たべる'],l:0,si:'Era lo que quedaba.'},
-  {q:'¿Qué contesta el gato?',r:['\u2060あつい','さむい','ちいさい'],l:3,si:'Una sola palabra.'}]},
- {t:'El fuego espera',s:[['まつ'],,['だれも']],re:[
-  {v:'だ',s:'これ',nb:'いす',po:{いす:'ねこ'},f:6,con:'は',es:'Esta es la silla del gato'}],b:[
-  {v:'まつ',s:'火',o:'みんな',con:'は',es:'El fuego espera a todos',n:0,dice:['Hi','No tengo apuro.']},
-  {sal:['木','は','そこ','に','いる'],es:'Árbol, ¿estás ahí?',n:0},
   {v:'いる',s:'だれも',f:1,es:'No hay nadie',n:0,ini:['«だれも» es «nadie». Va sin pegamento, y el verbo, en «No».']},
-  {v:'ねる',s:'だれも',f:1,es:'Nadie duerme',n:0}],
-  pr:['火 は みんな を まつ|El fuego espera a todos','—木 は そこ に いる？ ねこ は そこ に いる？|Árbol, ¿estás ahí? Gato, ¿estás ahí?','だれも いない|No hay nadie'],
+  {sal:['いえ','は','\u2060あつい'],es:'En la casa hace calor',n:0},
+  {v:'まつ',s:'火',o:'いぬ',con:'は',es:'El fuego espera al perro',n:0,dice:['Hi','Ya contestará.']},
+  {sal:['いぬ','は','そこ','に','いる'],es:'Perro, ¿estás ahí?',n:0}],
+  pr:['火 は みんな の いえ を たべる|El fuego come la casa de todos','—ねこ は さむい？|Gato, ¿tienes frío?','だれも いない|No hay nadie'],
   qs:[
-  {q:'¿Qué hace el fuego?',r:['みんな を まつ','いす を たべる','つくえ を まつ'],l:0,si:'Tiene paciencia.'},
-  {q:'¿Quién está ahí?',r:['だれも いない','ねこ が いる','木 が いる'],l:2,si:'Y él espera.'}]},
+  {q:'¿Qué come ahora el fuego?',r:['みんな の いえ を たべる','ねこ の いす を たべる','みんな の テーブル を たべる'],l:0,si:'Quiere que nadie pase frío.'},
+  {q:'¿Quién está ahí?',r:['だれも いない','ねこ が いる','いぬ が いる'],l:2,si:'Habrán salido.'}]},
  {t:'Lluvia',re:[
   {v:'おおきい',s:'火',con:'は',es:'El fuego es grande'}],b:[
   {sal:['みんな','の','いえ','に','あめ','が','ふる'],es:'Llueve sobre la casa de todos',n:0,dice:['Sensei','Escribe despacio.']},
   {v:'ちいさい',s:'火',con:'は',es:'El fuego es pequeño',n:0},
   {v:'まつ',s:'火',o:'みんな',con:'は',es:'El fuego espera a todos',n:0},
   {v:'くる',s:'だれも',f:1,es:'No viene nadie',n:0}],
-  pr:['みんな の いえ に あめ が ふる|Llueve sobre la casa de todos','火 は ちいさい|El fuego es pequeño','だれも こない|No viene nadie','—ねこ は さむい？ 木 は さむい？ わたし も さむい|Gato, ¿tienes frío? Árbol, ¿tienes frío? Yo también tengo frío'],
+  pr:['みんな の いえ に あめ が ふる|Llueve sobre la casa de todos','火 は ちいさい|El fuego es pequeño','火 は みんな を まつ|El fuego espera a todos','だれも こない|No viene nadie','—ねこ は さむい？|Gato, ¿tienes frío?','_いぬ は さむい？|Perro, ¿tienes frío?','_わたし も さむい|Yo también tengo frío'],
   qs:[
   {q:'Llueve. ¿Y el fuego?',r:['火 は ちいさい','火 は おおきい','火 は いない'],l:1,si:'Otra vez.'},
-  {q:'¿Qué dice el fuego al final?',r:['わたし も さむい','わたし は \u2060あつい','わたし は ねない'],l:3,si:'Los entiende.'}]}]};
+  {q:'¿Qué dice el fuego al final?',r:['わたし も さむい','わたし は あたたかい','わたし は ねない'],l:6,si:'Los entiende.'}]}]};

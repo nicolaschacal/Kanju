@@ -65,7 +65,7 @@ CUENTOS.voz={t:'La voz que contestaba primero',k:'こえ',muro:1,pasado:0,fila:5
   {sal:['さあ','わかる'],f:7,es:'Quién sabe, no lo sé, con cortesía',fr:4},
   {une:[{v:'ちいさい',s:'にほん',con:'は'},{v:'きれい',s:'にほん'}],es:'Japón es pequeño, pero bonito'}],b:[
   {une:[{v:'よむ',s:'はな',con:'は',o:'ぶんしょう',f:20},{v:'かく',s:'はな',o:'さくぶん',f:10}],te:1,es:'La flor lee un texto y está escribiendo una redacción',dice:['La flor','Tema: «Mi nueva casa». Puse que es tranquila. Lo voy a tachar.'],n:0},
-  {v:'ある',s:'じしょ',d:'つくえ',dice:['La flor','Es grueso y nadie lo pidió nunca. Lo abrí y estaba tibio.'],es:'En la mesa hay un diccionario',n:0},
+  {v:'ある',s:'じしょ',d:'つくえ',dice:['La flor','Es grueso y nadie lo pidió nunca. Lo abrí y estaba tibio.'],es:'En el escritorio hay un diccionario',n:0},
   {v:'ある',s:'こたえ',d:'じしょ',es:'En el diccionario hay respuestas',dice:['Sensei','Todas. También las que todavía no te hicieron falta.'],n:1},
   {v:'こたえる',s:'こえ',d:'はな',con:'は',dice:['La voz','Porque tiene hambre. …No, no es para ti. Bueno. Es para ti.'],es:'La voz le responde a la flor',n:0},
   {v:'ある',s:'しつもん',d:'ノート',f:1,con:'は',dice:['La flor','Cuatro respuestas y ninguna pregunta. Es como un examen, pero del otro lado.'],es:'En el cuaderno no hay preguntas',n:1}],
