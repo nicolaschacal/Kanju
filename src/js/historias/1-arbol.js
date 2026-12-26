@@ -20,8 +20,8 @@ CUENTOS.arbol={t:'El árbol tiene orejas',k:'木',muro:1,fx:1,
   {jp:'それ は ちいさい みみ です',r:['Eso es una oreja pequeña','Esto es una oreja pequeña','Eso es un árbol pequeño'],pi:'«それ» es lo que tiene cerca el otro.',si:'¿De quién será?'}],
  pts:[
  {t:'Alguien en el jardín',nota:'Lo que vas aprendiendo queda anotado en el diario.',fx:{1:'viene'},s:[['いる'],['にわ'],['ねこ','くる'],['わたし'],,['あなた','だれ'],['みみ','ある']],b:[
-  {v:'いる',s:'木',es:'Hay un árbol',n:0,dice:['Sensei','No lo mires tanto. Se da cuenta.'],ini:['En japonés, la acción va al final.','Pega quién, luego «が» y al final la acción. Después, «Decir».']},
-  {v:'いる',s:'木',d:'にわ',es:'En el jardín hay un árbol',n:0},
+  {v:'いる',s:'木',es:'Hay un árbol',n:0,dice:['Sensei','No lo mires tanto. Se da cuenta.'],ini:['En japonés, la acción va al final.','Pega quién, «が» y la acción. Después, «Decir».']},
+  {v:'いる',s:'木',d:'にわ',es:'En el jardín hay un árbol',n:0,ini:['El japonés usa partículas. Aquí las llamamos pegamentos.','Van detrás de su palabra: «が» dice quién; «に», dónde.']},
   {v:'くる',s:'ねこ',es:'Viene un gato',n:0,dice:['Neko','Tengo hambre. Es lo único que vine a decir.']},
   {v:'だ',s:'わたし',nb:'木',f:6,con:'は',es:'Yo soy un árbol',n:0,ini:['Para decir qué es algo: la cosa, «は», lo que es y «です» al final.']},
   {v:'だ',s:'わたし',nb:'ねこ',f:6,con:'は',es:'Yo soy un gato',n:0},
