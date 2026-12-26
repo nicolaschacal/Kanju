@@ -259,7 +259,7 @@ ropa:[
  {w:'さす',kj:'差す',c:'v',grupo:1,es:'llevar abierto',pres:'lleva abierto',pas:'llevó abierto',ger:'llevando abierto',rige:'を',sujetos:['ひと'],objetos:['かさ'],efecto:'otro',parte:5,est:'lleva abierto',nm:'llevar abierto'},
  {w:'ぬぐ',kj:'脱ぐ',c:'v',grupo:1,es:'quitarse',pres:'se quita',pas:'se quitó',ger:'quitándose',rige:'を',sujetos:['木','\u2060ふく','いぬ'],objetos:['ぼうし','\u2060ふく','木','くつ'],efecto:'otro',parte:6,nm:'quitarse (ropa)'},
  {w:'ポケット',c:'n',es:'bolsillo',g:'m',ind:'un bolsillo',tipo:'cosa',parte:6},
- {w:'\u2060あつい',kj:'暑い',c:'a',na:0,es_m:'caluroso',es_f:'calurosa',ser:'es',de:['にわ','えき','としょかん'],parte:7,nm:'caluroso (clima)'},
+ {w:'\u2060あつい',kj:'暑い',c:'a',na:0,es_m:'caluroso',es_f:'calurosa',ser:'es',de:['にわ','えき','としょかん'],parte:7,nm:'calor'},
  {w:'なつ',kj:'夏',c:'l',es:'verano',parte:7},
  {w:'はれる',kj:'晴れる',c:'l',es:'despejarse',parte:4},
  {w:'くろ',kj:'黒',c:'l',es:'negro (el color)',parte:2}],
@@ -301,7 +301,7 @@ mapa:[
 libro:[
  {w:'がっこう',kj:'学校',c:'n',es:'escuela',g:'f',ind:'una escuela',tipo:'lugar',parte:1},
  {w:'きょうしつ',kj:'教室',c:'n',es:'aula',g:'f',ind:'un aula',tipo:'lugar',parte:1,art:'el'},
- {w:'つくえ',kj:'机',c:'n',es:'escritorio',g:'m',ind:'un escritorio',tipo:'cosa',parte:1},
+ {w:'つくえ',kj:'机',c:'n',es:'mesa',g:'f',ind:'una mesa',tipo:'cosa',parte:1},
  {w:'ほん',kj:'本',c:'n',es:'libro',g:'m',ind:'un libro',tipo:'ser',parte:1},
  {w:'せんせい',kj:'先生',c:'n',es:'profesor',g:'m',ind:'un profesor',tipo:'ser',parte:1,nm:'profesor, profesora'},
  {w:'もいい',c:'x',es:'se puede',parte:1,nm:'se puede'},
