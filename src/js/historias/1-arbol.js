@@ -26,7 +26,7 @@ CUENTOS.arbol={t:'El árbol tiene orejas',k:'木',muro:1,
   {v:'だ',s:'わたし',nb:'木',con:'は',es:'Yo soy un árbol',n:0,ini:['«A は B だ» es «A es B». «は» dice de quién hablamos. Se lee «wa».','Después pega lo que es. El «だ» sale solo.']},
   {v:'だ',s:'わたし',nb:'ねこ',con:'は',es:'Yo soy un gato',n:0},
   {sal:['あなた','は','だれ'],es:'¿Tú quién eres?',n:0,dice:['Ki','Llevo aquí mucho tiempo. Nadie me lo había preguntado.'],ini:['«あなた» es «tú». En la vida real se usa poco: mejor el nombre.','Al preguntar, el «だ» se cae. Basta con subir el tono al final.']},
-  {v:'ある',s:'みみ',d:'ねこ',es:'El gato tiene orejas',n:0,ini:['Para decir «el gato tiene orejas», se dice «en el gato hay orejas».']},
+  {v:'ある',s:'みみ',d:'ねこ',es:'En el gato hay orejas',n:0,ini:['En japonés, «el gato tiene orejas» se dice «en el gato hay orejas».','El gato va con «に», como el jardín: ねこに みみが ある.']},
   {v:'ある',s:'みみ',d:'木',es:'El árbol tiene orejas',n:0,dice:['Sensei','Los árboles no tienen orejas. Baja la voz.']}],
   pr:['にわ に 木 が いる|En el jardín hay un árbol','ねこ が くる|Viene un gato','—あなた は だれ？|¿Tú quién eres?','—わたし は 木 だ|Yo soy un árbol','—わたし は ねこ だ|Yo soy un gato','木 に みみ が ある|El árbol tiene orejas'],
   qs:[
