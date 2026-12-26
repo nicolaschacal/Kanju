@@ -44,7 +44,7 @@
 - La primera vez, Sensei se presenta (`llega` del cuento 1) y pide escribir 木. La parte 1 se juega como todas las demás: sobres, muro, lectura y preguntas.
 - «いる» es «hay» o «está» para quien está vivo; «ある», para las cosas. Los árboles del juego son yokai: siempre van con «いる» (decisión del dueño, para no confundir). Que en el mundo real llevan «ある» se dice una sola vez, muy por encima, en el sobre de «ある».
 - Cuento 1, «El árbol tiene orejas» (aprobado por el dueño, no tocar su texto): es la unidad 1 y será el único gratis. Enseña «A は B だ», preguntar sin «か», «no es», «también», y los verbos de siempre y con cortesía. Diálogos con raya (—), sin comillas.
-- En «A は B だ», «だ» y «です» son dos piezas y las pega el jugador; no salen solas (regla del dueño, en todos los cuentos: `DA`, `ponDa`). Se enseñan juntas en la parte 1 del cuento 1. El cuento 1 se lee con «だ» y recién en la parte 5 alguien dice «です».
+- «だ» es un sticker que se comporta igual que un verbo (regla del dueño, en todos los cuentos: `DA`, `ponDa`): va en la bandeja, el jugador lo pega al final y lo toca para abrir el menú (だ, じゃない, です, じゃありません). Nunca sale solo y nunca es pegamento. «だ» y «です» se enseñan en la parte 1 del cuento 1. El cuento 1 se lee con «だ» y recién en la parte 5 alguien dice «です».
 - En el cuento 1 la terminación aparece con el primer «no» (parte 2) y tiene dos filas: Ahora y Cortés (`S.co`). Ahí el «no» cortés de «だ» es «じゃありません»; en los demás todavía es «じゃないです».
 - La lectura de un cuento es solo texto: sin dibujos. Los kanju van en la tapa de cada parte y en el muro.
 - Si la frase no es la pedida, no se aprueba aunque esté bien dicha (decisión del dueño): se corrige en el momento, sin animación ni voz, y las piezas se quedan (`corrige()`).
