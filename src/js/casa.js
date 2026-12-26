@@ -3,7 +3,7 @@
 const JUEGO=(()=>{
   // el escenario queda vacío y nada de lo anterior sigue hablando
   const limpia=()=>{++run;JU.querySelectorAll('.pan,.hoja,.sheet,.lay,.drag,.fly').forEach(e=>e.remove());top_.innerHTML=stage.innerHTML=foot.innerHTML='';vCalla()};
-  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l;if(h)vBaja(S.h)};
+  const abre=(h,l='')=>{limpia();if(h&&h!==S.h)pon(h);LIBRE=l;if(h){vBaja(S.h);if(CU.fx)fxCarga()}};
   return{limpia,
     // «Seguir» en un cuento: donde quedó. Si su protagonista ya estaba pintado, primero se saludan
     seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();if(debe(S.h)){CASA.juego();color(KJ[S.k].bg,KJ[S.k].fg);return leeParte(S.mx-1)}jugar()},

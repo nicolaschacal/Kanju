@@ -71,7 +71,7 @@ const FX={
  ねる(){fx('zz',3000);if(N.cat!=='off')nap();pf('ぐう',62,80);son('ronca')},
  ゆれる(){again($('cre'),'shk',1100);again($('cat'),'shk',1100);son('tiembla')},
  おちる(){if(N.cat==='head')catFall();else{again($('cre'),'fallen',1500);fx('wow',1500);son('baja')}}};
-const chomp=()=>[0,.17,.34,.5].forEach(d=>son(alt('muerde','muerde2'),d));
+const chomp=()=>hayFx()?FXN.come():[0,.17,.34,.5].forEach(d=>son(alt('muerde','muerde2'),d));
 const nap=()=>{N.zc=1;const n=N;setTimeout(()=>{n.zc=0;if(n===N)paintW()},3200)};
 const catFall=()=>{N.cat='fall';N.zc=0;const n=N;setTimeout(()=>{n.cat='near';if(n===N){paintW();boing()}},800);son('baja')};
 const act=w=>{FX[w]?.();paintW()};
@@ -211,7 +211,7 @@ const fxa=(w,c,t)=>again(ain(w),c,t);
 const say2=(w,t)=>{const a=CA[w];if(!a)return;const p=document.createElement('b');p.className='pf po';p.textContent=t;const W=stage.clientWidth,H=stage.clientHeight;p.style.cssText=`left:${Math.max(4,Math.min(W-t.length*32-6,a.px-t.length*15))}px;bottom:${Math.min(H*.78,a.b/100*H+a.ph*.86)}px;z-index:8`;stage.append(p);setTimeout(()=>p.remove(),1300)};
 const go2=(w,q,ms)=>{const a=CA[w];if(!a)return;if(ms)a.e.style.transitionDuration=ms+'ms';put1(w,{x:a.x,b:a.b,h:a.h,z:a.z,mw:a.mw,...q},a.m);if(ms)setTimeout(()=>a.e.style.transitionDuration='',ms+60)};
 const jump0=(w,q)=>{const a=CA[w];if(!a)return;a.e.style.transition='none';put1(w,{x:a.x,b:a.b,h:a.h,z:a.z,mw:a.mw,...q},a.m);void a.e.offsetWidth;a.e.style.transition=''};
-const walk=(w,t)=>{const h=ain(w);if(!h)return;pasos(Math.round(t/190),.19);h.classList.add('wlk');setTimeout(()=>h.classList.remove('wlk'),t)};
+const walk=(w,t)=>{const h=ain(w);if(!h)return;hayFx()?pisa(Math.max(3,Math.round(t/300)),.3,1,1):pasos(Math.round(t/190),.19);h.classList.add('wlk');setTimeout(()=>h.classList.remove('wlk'),t)};
 let RO;const relay=()=>{if($('sc'))Object.keys(CA).forEach(w=>{const a=CA[w];put1(w,{x:a.x,b:a.b,h:a.h,z:a.z,mw:a.mw},a.m)})};
 function mundo(){CA={};C0={};$('sc').innerHTML='';if(!RO&&window.ResizeObserver){RO=new ResizeObserver(relay);RO.observe(stage)}$('rain').innerHTML=Array.from({length:26},(_,i)=>`<i style="left:${i*4}%;animation-delay:${-Math.random()}s"></i>`).join('');cast({s:front()})}
 // Mientras armas la frase, entran a escena los que vas pegando
@@ -241,15 +241,15 @@ function perform({v,s,o,d,p,q:co,de,a_,f=0,a,md={},ka,nb,cu}){if(ka){setTimeout(
   if(f>5)lt(()=>jin(523,659),1300);
   lt(()=>{const A=CA[s];if(!A)return;
    if(v==='くる'||v==='いく'){const tr=p==='でんしゃ',T=Math.round(1000*K),end=D&&isPl(d)?{x:tr?64:54}:{};if(tr){son('campana');for(let i=0;i<6;i++)son('tren',.1+i*.16,i%2?.6:.9)}
-     if(v==='くる'){[s,...(tr?[p]:[])].forEach(w=>{const q=CA[w];if(!q)return;const x=q.x,b=q.b;jump0(w,{x:-60,out:1});if(!tr)walk(w,T);go2(w,{x:D&&isPl(d)?Math.max(x,tr?x:44):x,b,out:0},T)});lt(()=>{s==='ねこ'?meow():boing();fxa(s,'hop',1100)},T)}
-     else if(D&&isPl(d)){if(tr){go2(p,{x:44},T);go2(s,{x:33},T);lt(()=>{go2(s,{x:64,b:1,h:30,z:3},500);boing()},T)}else{walk(s,T);go2(s,{x:47,b:1,h:A.h*.62,z:3},T)}lt(()=>{fxa(d,'hop',600);fxa(s,'hap',900);boing()},T+(tr?450:0))}
+     if(v==='くる'){[s,...(tr?[p]:[])].forEach(w=>{const q=CA[w];if(!q)return;const x=q.x,b=q.b;jump0(w,{x:-60,out:1});if(!tr)walk(w,T);go2(w,{x:D&&isPl(d)?Math.max(x,tr?x:44):x,b,out:0},T)});lt(()=>{hayFx()||(s==='ねこ'?meow():boing());fxa(s,'hop',1100)},T)}
+     else if(D&&isPl(d)){if(tr){go2(p,{x:44},T);go2(s,{x:33},T);lt(()=>{go2(s,{x:64,b:1,h:30,z:3},500);boing()},T)}else{walk(s,T);go2(s,{x:47,b:1,h:A.h*.62,z:3},T)}lt(()=>{fxa(d,'hop',600);fxa(s,'hap',900);hayFx()||boing()},T+(tr?450:0))}
      else{const g=[s,...(tr?[p]:[])];if(!tr)walk(s,T);g.forEach(w=>go2(w,{x:160,out:1},T));lt(()=>g.forEach(w=>jump0(w,{x:-60,out:1})),T+500);lt(()=>{const q=plan(c);g.forEach(w=>q[w]&&go2(w,{...q[w],out:0},700))},T+650)}}
    if(co&&CA[co])lt(()=>fxa(co,'hap',1500),500);
    if(TAB[vv])efecto(vv,af,s,o||co||(d&&!isPl(d)?d:''),D&&isPl(d)?d:p);if(TAB[vv]&&!ALI[af])return;
    if(v==='ある'){fxa(s,'pop',500);if(s===S.k&&!md[s]){say2(s,'！');fxa(s,'buz',1300);son('golpe')}else{ain(s).classList.add('zz');son('toca');say2(s,'…');lt(()=>ain(s)?.classList.remove('zz'),3400)}if(D)lt(()=>fxa(d,'hop',600),300)}
    if(v==='とける'){son('vapor',0,.5);[0,.4,.8].forEach(t=>son('plop',.3+t,.5));say2(s,'とろ…');fxa(s,'wow',1500);go2(s,{h:A.h*.58},1100)}
    if(v==='みる'){fxa(s,'hop',900);say2(s,'じー');if(CA[o])lt(()=>{fxa(o,'pop',500);stars(o);fxa(s,'hap',1300);jin(659,880)},700)}
-   if(v==='ふる'){if(sky(s,v)){for(let i=0;i<10;i++)son('plop',i*.15,.3+Math.random()*.4,1.1+Math.random()*.7);fxa(s,'hop',1100);if(CA[S.k]){if(S.k==='火'){fxa(S.k,'wow',1500);say2(S.k,'じゅう');son('vapor',.3);lt(()=>go2(S.k,{h:CA[S.k].h*.6},900),500)}else fxa(S.k,'hap',2200)}if(D)lt(()=>fxa(d,'hop',900),700)}else{ael(s).style.opacity=0;const W=stage.clientWidth,H=stage.clientHeight;for(let i=0;i<8;i++){const x=document.createElement('div');x.className='cae';x.style.cssText=`left:${(i*37)%78}%;animation-delay:${i*.16}s`;stage.append(x);wk(s)?mount(x,face(s).a,14):x.innerHTML=cartel(s);setTimeout(()=>x.remove(),3200);son('golpe',.7+i*.16,.4,1.2)}s==='ねこ'&&meow();lt(()=>{const e=ael(s);if(e)e.style.opacity=''},2700)}}
+   if(v==='ふる'){if(sky(s,v)){if(hayFx())FXN.llueve();else for(let i=0;i<10;i++)son('plop',i*.15,.3+Math.random()*.4,1.1+Math.random()*.7);fxa(s,'hop',1100);if(CA[S.k]){if(S.k==='火'){fxa(S.k,'wow',1500);say2(S.k,'じゅう');son('vapor',.3);lt(()=>go2(S.k,{h:CA[S.k].h*.6},900),500)}else fxa(S.k,'hap',2200)}if(D)lt(()=>fxa(d,'hop',900),700)}else{ael(s).style.opacity=0;const W=stage.clientWidth,H=stage.clientHeight;for(let i=0;i<8;i++){const x=document.createElement('div');x.className='cae';x.style.cssText=`left:${(i*37)%78}%;animation-delay:${i*.16}s`;stage.append(x);wk(s)?mount(x,face(s).a,14):x.innerHTML=cartel(s);setTimeout(()=>x.remove(),3200);son('golpe',.7+i*.16,.4,1.2)}s==='ねこ'&&meow();lt(()=>{const e=ael(s);if(e)e.style.opacity=''},2700)}}
    if(v==='いる'){fxa(s,'pop',500);say2(s,'いる');fxa(s,'hap',1200);if(D)lt(()=>fxa(d,'hop',600),300);jin(523,659)}
    if(v==='つくる'){const q=CA[o];if(q)q.e.style.opacity=0;[0,.35,.7].forEach(t=>son('martillo',t));again($('vb'),'maz',1100);fxa(s,'hop',1100);lt(()=>{const w=o||s;if(q)q.e.style.opacity='';fxa(w,'pop',500);stars(w);jin(659,784,988);fxa(s,'hap',1200)},1150)}
    if(v==='ねる'){say2(s,'ぐう');son('ronca');ain(s).classList.add('zz');lt(()=>ain(s)?.classList.remove('zz'),3400)}
