@@ -538,7 +538,9 @@ repaso:[
  {w:'ひる',kj:'昼',c:'n',es:'mediodía',g:'m',ind:'un mediodía',tipo:'cosa',dia:1,adv:'al mediodía',parte:6,sube:1},
  {w:'らいしゅう',kj:'来週',c:'d',es:'la semana que viene',parte:7,sube:1},
  {w:'いちにち',kj:'一日',c:'d',es:'un día entero',parte:7,sube:1},
- {w:'くじ',kj:'九時',c:'n',es:'nueve',g:'f',ind:'las nueve',tipo:'hora',parte:3,art:'las',sube:1}]};
+ {w:'くじ',kj:'九時',c:'n',es:'nueve',g:'f',ind:'las nueve',tipo:'hora',parte:3,art:'las',sube:1},
+ {w:'あなた',c:'n',es:'tú',g:'m',ind:'tú',tipo:'ser',parte:1,art:'',sube:1},
+ {w:'みみ',kj:'耳',c:'n',es:'oreja',g:'f',ind:'una oreja',tipo:'cosa',parte:1,sube:1}]};
 // Formas que solo salen al leer: [kanji, qué dice]
 const FOR={'こない':{kj:'来ない',es:'no viene'},
  'ねない':{kj:'寝ない',es:'no duerme'},
