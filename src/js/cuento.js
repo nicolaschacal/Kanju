@@ -170,7 +170,7 @@ function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h
   Object.assign(S,fin('arbol'),{dia:hoy(),h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>palP(p)).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
 // Con todo abierto, un cuento se juega entero como si recién llegaras: sabes lo de los anteriores y nada del suyo
 function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>palP(p)).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
-  Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:i>2?4:i>1?3:i+1,te:i>4?1:0,co:i?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;
+  Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:i>2?4:i>1?3:i+1,te:i>4?1:0,co:i?2:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;
   carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
 if(TODO)abreTodo();carga();
 // Lo que ya se había leído en su sobre y ahora se arma, pasa al muro sin otro sobre. Quien terminó un cuento antes de las preguntas lo conserva terminado
