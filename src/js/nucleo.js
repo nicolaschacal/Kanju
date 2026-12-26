@@ -45,7 +45,7 @@ Object.defineProperty(KJ,'しゃしん',{value:{a:'SHASHIN',kk:'写真',r:'し�
 Object.defineProperty(KJ,'みせ',{value:{a:'MISE',kk:'店',r:'みせ',n:'Mise',m:'tienda',bg:'#D9B98A',fg:'#17130F',v:250,hi:'Pasa, pasa. Mira todo lo que quieras. Es una sola cosa, así que no vas a tardar.'}});
 Object.defineProperty(KJ,'さら',{value:{a:'SARA',kk:'皿',r:'さら',n:'Sara',m:'plato',bg:'#A9BACB',fg:'#17130F',v:260,hi:'Bienvenidos. Siéntense, por favor. ¿Son dos? Yo cuento otra vez, no se molesten.'}});
 Object.defineProperty(KJ,'ゆき',{value:{a:'YUKI',kk:'雪',r:'ゆき',n:'Yuki',m:'nieve',bg:'#BFD8EC',fg:'#17130F',v:270,hi:'Buenas noches. Soy Yuki. Si molesto, me derrito. Es un chiste. Más o menos.'}});
-const G={が:'quién',は:'tema',を:'a qué',に:'a/en',へ:'hacia',で:'en/con',ある:'hay',の:'de',と:'con',も:'también',から:'desde',まで:'hasta'};
+const G={が:'quién',は:'hablo de',を:'a qué',に:'a/en',へ:'hacia',で:'en/con',ある:'hay',の:'de',と:'con',も:'también',から:'desde',まで:'hasta'};
 // w: palabras · es: traducción · do: efectos · get: sticker nuevo · ask/ok/no: momento de usar un sticker
 const ST={
  火:[{w:['火','が','ある'],es:'Hay un fuego.',get:'火'},
