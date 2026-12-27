@@ -35,6 +35,8 @@ Cada criatura lleva su kanji en un papel blanco con una línea roja arriba (`ofu
 - Se mueven solo dos o tres partes chicas (`arm`, `tail`, `fl`, `mo`), con `piv()`.
 
 ## 6. Los verbos
+**Ya no se dibujan** (regla del dueño, 27 dic 2026): son stickers con su kanji. Lo que sigue explica los que ya están hechos.
+
 Son objetos que cobraron vida. `verbo(kanji, dibujo)` arma los cuatro gestos y no se suman más:
 - **sí:** la acción, con el cuerpo entero.
 - **no:** la boca atada con una soga de santuario.

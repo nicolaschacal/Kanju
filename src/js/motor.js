@@ -137,8 +137,8 @@ Object.assign(VS,{おおきい:{st:'おおき',ka:'大き',tail:'き',k:'大',c:
 ['おおきい','ちいさい','あかい','あつい','おいしい'].forEach(a=>VS[a].e=['い','くない','かった','くなかった',,,'いです','くないです','かったです','くなかったです']);
 VS.さむい={st:'さむ',ka:'寒',tail:'',k:'寒',c:'#2F6384',e:VS.あつい.e};VS.みる={st:'み',ka:'見',tail:'',k:'見',c:'#2F4A86',e:RU};VS.とける={st:'とけ',ka:'とけ',tail:'',c:'#2C6480',e:RU};
 ['げんき','しずか','きれい'].forEach((a,i)=>VS[a]={st:a,ka:['元気','静か','きれい'][i],tail:['','か',''][i],k:['元気','静',''][i],c:['#8A5A08','#3F5590','#8A3A6E'][i],e:['だ','じゃない','だった','じゃなかった',,,'です','じゃないです','でした','じゃなかったです']});
-VS.くる={st:'く',ka:'く',tail:'',c:'#2C5E56',e:RU};VS.ふる={st:'ふ',ka:'ふ',tail:'',c:'#1F5C8C',e:VS.つくる.e};VS.のぼる={st:'のぼ',ka:'のぼ',tail:'',c:'#6E441C',e:VS.つくる.e};
-const sF=(w,f=0)=>w==='する'?f?'し':'す':w==='くる'?f?f===1||f===3?'こ':'き':'く':w==='きる'&&f?MARCA+'き':w==='ある'&&(f===1||f===3)?'':vs(w).st,kF=(w,f=0)=>w==='する'||w==='くる'||w==='ある'?sF(w,f):vs(w).ka;const negOK=()=>S.h!=='arbol'||S.mx>1||S.mx===1&&S.b>3;
+VS.くる={st:'く',ka:'来',k:'来',tail:'',c:'#2C5E56',e:RU};VS.ふる={st:'ふ',ka:'降',k:'降',tail:'',c:'#1F5C8C',e:VS.つくる.e};VS.のぼる={st:'のぼ',ka:'のぼ',tail:'',c:'#6E441C',e:VS.つくる.e};
+const sF=(w,f=0)=>w==='する'?f?'し':'す':w==='くる'?f?f===1||f===3?'こ':'き':'く':w==='きる'&&f?MARCA+'き':w==='ある'&&(f===1||f===3)?'':vs(w).st,kF=(w,f=0)=>w==='する'||w==='ある'?sF(w,f):vs(w).ka;const negOK=()=>S.h!=='arbol'||S.mx>1||S.mx===1&&S.b>3;
 const VERB=['たべる','のむ','ねる','いく','つくる','いる','くる','ふる','みる','とける','のぼる'],VERBK=VERB.filter(v=>VS[v].k);
 // Adverbios: papelitos sin pegamento. とても se pega a una cualidad; los otros, a la acción. No cambian de forma.
 // «subir» cambia de terminación desde la historia del agua; ゆれる y おちる, nunca
@@ -165,7 +165,7 @@ function sheet(v,k){if(k!==undefined)return sheet2(v,fn=>mitad(k,fn),k);sheet2(v
 const teDeV=v=>VERB.includes(v)?[TE,...(sabe('naide')||MI?.f===22?[NAI]:[])]:AA.includes(v)&&(sabe('kute')||MI?.une&&MI.une[0].v===v)?[TE]:[];
 function sheet2(v,en,k){document.querySelector('.sheet')?.remove();const s=document.createElement('div');s.className='sheet';s.setAttribute('role','dialog');s.setAttribute('aria-label','Formas');s.style.setProperty('--v',isN(v)?DC:vs(v).c);
   const ax=en(()=>auxDe(FR))===v,cual=()=>en(()=>ax?AF:VF);
-  const te=teDeV(v),cell=f=>vs(v).e[f]===undefined?'<span></span>':`<button data-f="${f}" lang="ja" aria-pressed="${f===cual()}">${isN(v)?'':kF(v,f)}<b>${vs(v).e[f]}</b></button>`;
+  const te=teDeV(v),cell=f=>vs(v).e[f]===undefined?'<span></span>':`<button data-f="${f}" lang="ja" aria-pressed="${f===cual()}">${isN(v)?'':(wk(v)||S.nv===2?kF:sF)(v,f)}<b>${vs(v).e[f]}</b></button>`;
   s.innerHTML=`<div class="gr${v==='おいしい'?' lg':''}"><i></i><strong>Sí</strong><strong>No</strong>${ROWS.map((r,i)=>i===5?filaOn(5)&&!ax&&te.length?`<span>${r}</span>${te[1]?te.map(cell).join(''):cell(TE).replace('<button','<button class="an"')}`:'':vs(v).e[i*2]===undefined||ax&&i===2?'':filaOn(i,v)?`<span>${CORTO()?'Ahora':r}</span>${cell(i*2)}${cell(i*2+1)}${CORTO()&&!ax?'<span>?</span><em>Más formas, próximamente</em>':''}`:i===S.fr&&!ax&&!LIVIANO()?`<span>?</span><em>Se gana usando formas</em>`:'').join('')}</div><p role="status"></p>`;
   const tell=()=>s.querySelector('p').textContent=en(()=>{const T=sinCola(FR);return ax?es({v:T[T.length-2],s:S.k,f:efe(),solo:1}):VF===NAI?`${es({v,s:S.k,f:1,solo:1})}… Falta «ください» detrás`:VF===TE?k===0||MI?.une&&k===undefined?`${es({v,s:S.k,f:0,solo:1})} y… Sigue después de la coma`:`Falta algo detrás: pega ${tras()}`:!VS[v]?es({v:'だ',nb:v,s:S.k,f:VF,solo:1}):es({v,s:S.k,f:VF,solo:1})});tell();
   s.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{en(()=>ax?AF=+b.dataset.f:VF=+b.dataset.f);s.querySelectorAll('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));tell();line();en(()=>speak(isN(v)?vs(v).e[VF]:kana2(v,ax?AF:VF)));boing()});
