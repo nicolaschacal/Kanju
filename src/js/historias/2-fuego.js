@@ -46,7 +46,7 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
   {q:'¿Cómo está la casa?',r:['いえ は さむい','いえ は あたたかい','いえ は ちいさい'],l:1,si:'Es invierno.'},
   {q:'¿Qué dice el fuego de sí mismo?',r:['わたし は あたたかい','わたし は さむい','わたし は ねない'],l:6,si:'Y quiere compartirlo.'}]},
  {t:'La silla',
-  amb:{cama:{n:'fuego-chico',v:0.2,ci:0.15,cf:8.75,r:0.94},pausa:{1:1.2},ev:[{l:0,n:'madera-cerca',v:0.2,d:0.2,fin:1,r:0.9}]},
+  amb:{cama:{n:'fuego-chico',v:0.2,ci:0.15,cf:8.75,r:0.94},pausa:{1:1.2},ev:[{l:0,n:'madera-cerca',v:0.2,d:0.2,fin:1,r:0.9},{l:0,n:'arde-silla',v:0.3,d:0.4,fin:1}]},
   s:[['いす'],['おおきい']],re:[
   {v:'だ',s:'ここ',nb:'いえ',po:{いえ:'みんな'},f:6,con:'は',es:'Esta es la casa de todos'}],b:[
   {v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla',n:0,ini:['«を» es otro pegamento. Suena «o».','Va detrás de lo que comes: いすを たべる.'],dice:['Hi','Ya van a estar mejor.']},
@@ -59,7 +59,7 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
   {q:'¿Qué hace el fuego?',r:['いす を たべる','さかな を たべる','いえ を たべる'],l:0,si:'Lo hace por ellos.'},
   {q:'¿Qué contesta el perro?',r:['あたたかい','さむい','ちいさい'],l:5,si:'Ya nadie tiene frío.'}]},
  {t:'La mesa',
-  amb:{cama:{n:'fuego-grande',v:0.18,ci:0.15,cf:9.5},calla:{3:600},pausa:{3:0.6}},
+  amb:{cama:{n:'fuego-grande',v:0.18,ci:0.15,cf:9.5},calla:{3:600},pausa:{1:1.2,3:0.6},ev:[{l:0,n:'arde-mesa',v:0.36,d:0.1,fin:1}]},
   s:[['テーブル'],,['そこ'],,['\u2060あつい']],re:[
   {v:'たべる',s:'火',o:'いす',con:'は',es:'El fuego come la silla'}],b:[
   {v:'たべる',s:'火',o:'テーブル',con:'は',es:'El fuego come la mesa',n:0,dice:['Hi','Por ellos, lo que sea.']},
@@ -73,7 +73,7 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
   {q:'¿Qué come ahora el fuego?',r:['テーブル を たべる','いす を たべる','さかな を たべる'],l:0,si:'La silla ya no estaba.'},
   {q:'¿Qué contesta el gato?',r:['ここ は \u2060あつい','ここ は さむい','ここ は ちいさい'],l:2,si:'Siempre contesta primero.'}]},
  {t:'El fuego pregunta',
-  amb:{cama:{n:'fuego-grande',v:0.21,ci:0.15,cf:9.5,r:0.92},calla:{2:600},pausa:{2:2.5}},
+  amb:{cama:{n:'fuego-grande',v:0.21,ci:0.15,cf:9.5,r:0.92},calla:{2:600},pausa:{1:2.4,2:2.5},ev:[{l:0,n:'arde-casa',v:0.42,d:0.1,fin:1}]},
   s:[,['だれも'],,['まつ']],re:[
   {v:'たべる',s:'火',o:'テーブル',con:'は',es:'El fuego come la mesa'}],b:[
   {sal:['火','は','みんな','の','いえ','を','たべる'],es:'El fuego come la casa de todos',n:0},
