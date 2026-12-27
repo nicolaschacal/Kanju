@@ -6,14 +6,14 @@ Narración y diálogos en です/ます, por primera vez en todo el cuento. Los 
 Frase hecha: «おなかが すいています» (tener hambre), una sola pieza; て いる se enseña más adelante.
 El saludo de la parte 6 es idéntico al de la parte 1, también en español.
 (Corregido con la autora, la revisora y la lingüista. Falta que lo apruebe el dueño.)
-Avisos: 1 おおきいです dice lo mismo que おおきい, más formal. 2 Lo que te gusta lleva «が». 3 どうして pregunta por qué; から va al final de la razón. 4 きれい y しずか llevan な delante de un nombre.
+Avisos: 1 おおきいです dice lo mismo que おおきい, más formal. 2 Lo que te gusta lleva «が». 3 どうして pregunta por qué; から va al final de la razón. 4 きれい y しずか llevan な delante de un nombre. 5 La hora en que pasa algo lleva «に» (しちじに); para decir qué hora es, no (しちじです). «から/まで» con horas queda para más adelante: aquí から ya es «porque».
 Nuevo (Minna no Nihongo 4, 8 y 9): las horas (〜じです), adjetivo + です, な de きれい y しずか, とても, すき con が, どうして, から.
 No enseñado todavía: て, て いる, た corta, でも, だ, まえ, contadores, もう, まだ, とき.
-Palabras nuevas: がっこう がくせい ともだち おんなのこ あたらしい はちじ よじ ごじ ろくじ しちじ きれい しずか くらい とても すき どうして から なる おなか すいています はいる あさ.
+Palabras nuevas: がっこう がくせい ともだち おんなのこ あたらしい はちじ よじ ろくじ しちじ きれい しずか くらい とても すき どうして から なる おなか すいています はいる ごぜん ごご はん (よじはん).
 Ya se saben (cuentos 1 a 5): 木 いる ある くる ねる もり にわ ねこ わたし あなた だれ みみ さかな いく これ それ なに あめ ふる たべる ちいさい 火 いえ いぬ ここ みんな さむい あたたかい いす おおきい テーブル そこ あつい だれも まつ こども えき よる おんなのひと でんしゃ こんばんは この その のる まど そと みる どこ あそこ なか あれ とまる うみ いいえ やま はしる こたえる あかり おおかみ かえる だれか はい あける ひとり ごはん みず のむ て さがす くつ はく おかあさん おとうさん おにいさん おばあさん いもうと きょうだい かぞく へや だいどころ ドア しゃしん はな さら あそぶ つくる おく しめる つける かくれる きのう となり ただいま おかえり おはよう おやすみ; が は に も を の へ か で と; です じゃないです ます ません ました ませんでした ましょう.
 
 ## 1. Las ocho
-はちじです。あたらしい がくせいが がっこうに きます。| Son las ocho. Un estudiante nuevo llega a la escuela.
+ごぜん はちじです。あたらしい がくせいが がっこうに きます。| Son las ocho de la mañana. Un estudiante nuevo llega a la escuela.
 がっこうは おおきいです。とても きれいです。| La escuela es grande. Es muy bonita.
 がくせいは ひとりです。| El estudiante está solo.
 おんなのこが がくせいを みます。| Una chica mira al estudiante.
@@ -21,30 +21,30 @@ Ya se saben (cuentos 1 a 5): 木 いる ある くる ねる もり にわ ね�
 —はい。| (él) Sí.
 
 ## 2. Las cuatro
-よじです。みんなは いえに かえります。| Son las cuatro. Todos vuelven a casa.
+ごご よじです。みんなは いえに かえります。| Son las cuatro de la tarde. Todos vuelven a casa.
 おんなのこは かえりません。| La chica no vuelve.
 がくせいは おんなのこを みます。| El estudiante mira a la chica.
 —いえに かえりますか。| (él) ¿Vuelves a casa?
 —いいえ。がっこうが すきです。| (ella) No. Me gusta la escuela.
 
-## 3. Las cinco
-ごじです。がくせいと おんなのこは がっこうに います。| Son las cinco. El estudiante y la chica están en la escuela.
+## 3. Las cuatro y media
+ごご よじはんです。がくせいと おんなのこは がっこうに います。| Son las cuatro y media de la tarde. El estudiante y la chica están en la escuela.
 —いえも すきですか。| (él) ¿También te gusta tu casa?
 —いいえ。すきじゃないです。| (ella) No. No me gusta.
 —どうしてですか。| (él) ¿Por qué?
 —とても しずかですから。| (ella) Porque es muy silenciosa.
 
-## 4. Las seis
-ろくじです。そとは くらいです。しずかな がっこうです。| Son las seis. Afuera está oscuro. Es una escuela silenciosa.
+## 4. Las seis y media
+ごご ろくじはんです。そとは くらいです。がっこうは しずかです。| Son las seis y media de la tarde. Afuera está oscuro. La escuela está en silencio.
 —おかあさんは いえに いますか。| (él) ¿Tu mamá está en casa?
-—はい。ひとりです。| (ella) Sí. Está sola.
+—はい。おかあさんは しちじに ごはんを たべます。| (ella) Sí. Mamá come a las siete.
 —どうして かえりませんか。| (él) ¿Por qué no vuelves?
-—おかあさんは おなかが すいていますから。いえに ごはんが ありません。| (ella) Porque mamá tiene hambre. En casa no hay comida.
+—いえに ごはんが ありませんから。おかあさんは おなかが すいています。| (ella) Porque en casa no hay comida. Mamá tiene hambre.
 —いえへ いきましょう。ごはんを つくりましょう。| (él) Vamos a tu casa. Preparemos comida.
 —はい。| (ella) Sí.
 
 ## 5. Las siete
-しちじです。がくせいは おんなのこの いえへ いきます。| Son las siete. El estudiante va a la casa de la chica.
+ごご しちじに がくせいは おんなのこの いえへ いきます。| A las siete de la tarde, el estudiante va a la casa de la chica.
 きれいな いえです。とても しずかです。| Es una casa bonita. Es muy silenciosa.
 がくせいは おんなのこを みます。| El estudiante mira a la chica.
 —わたしも おなかが すいています。| (él) Yo también tengo hambre.
@@ -55,7 +55,7 @@ Ya se saben (cuentos 1 a 5): 木 いる ある くる ねる もり にわ ね�
 おんなのこは ドアを しめます。| La chica cierra la puerta.
 
 ## 6. Las ocho
-あさです。はちじです。みんなは がっこうに きます。| Es de mañana. Son las ocho. Todos llegan a la escuela.
+ごぜん はちじです。みんなは がっこうに きます。| Son las ocho de la mañana. Todos llegan a la escuela.
 きのうの がくせいの いすに だれも いません。| En la silla del estudiante de ayer no hay nadie.
 あたらしい がくせいが がっこうに きます。| Un estudiante nuevo llega a la escuela.
 おんなのこが がくせいを みます。| Una chica mira al estudiante.
