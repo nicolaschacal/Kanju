@@ -4,7 +4,8 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
  llega:['Este papel está tibio. Aquí vive alguien, y tiene amigos.','Se llama 火, fuego. Escríbelo.'],
  trazos:['Una chispa.','Otra chispa.','Ya da calor.',''],
  kg:()=>'火',
- fig:(f,m)=>{if(m<4)pone(f,'IE',47,38,52,32);pone(f,'F1',4,33,72,43);if(m<4)pone(f,'CAT',64,36,31,14,4)},
+ // La portada va siempre completa: están todos, también al terminar (pedido del dueño)
+ fig:f=>{pone(f,'IE',42,46,56,36);pone(f,'F1',2,37,70,42);pone(f,'INU',52,25,45,25);pone(f,'CAT',7,26,36,16,-3)},
  mini:()=>'F1',
  pw:['いえ','いぬ','いす','テーブル','いえ','あめ'],sk:['#FFE08A','#A9C4DC','#FFD27A','#FFC65A','#F0855A','#A9C4DC'],
  ar:[[['IE',10,8,80,80]],[['CAT',6,8,52,62],['INU',46,8,50,58]],[['ISU',18,8,64,78]],[['TEBURU',9,14,82,64]],[['F1',8,8,84,84]],[['AME',42,40,54,54],['F1',12,8,34,36]]],

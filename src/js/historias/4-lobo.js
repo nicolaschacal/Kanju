@@ -6,7 +6,8 @@ CUENTOS.nieve={t:'¿Estás?',k:'やま',muro:1,fx:1,tierra:'#5F6F94',kgc:'#2B325
  llega:['Este papel huele a perro mojado. Bajó rodando de allá arriba.','Se escribe 山, montaña. Escríbelo.'],
  trazos:['La punta.','Un lado.','El otro lado. Desde aquí parece cerca.',''],
  kg:()=>'山',
- fig:(f,m)=>{pone(f,'YAMA',30,40,68,40);if(m<6)pone(f,'IE',2,34,40,30);if(m<1)pone(f,'INU',44,32,26,14)},
+ // El niño y el lobo, con la montaña de fondo (pedido del dueño). Siempre completa
+ fig:f=>{pone(f,'YAMA',1,40,98,47);pone(f,'OOKAMI',42,24,56,41);pone(f,'KO',5,24,40,29)},
  mini:()=>'YAMA',
  pw:['いる','いぬ','ねる','ごはん','くつ','まど'],sk:['#8E87C2','#A9C4DC','#CDBFE0','#FFD27A','#CFE38A','#8E87C2'],
  ar:[[['INU',6,8,56,62],['MADO',52,30,46,60]],[['AME',4,46,44,48],['MADO',34,8,60,66]],[['OOKAMI',10,6,80,86]],[['GOHAN',10,8,80,76]],[['KUTSU',8,8,84,70]],[['MADO',10,8,80,84]]],
