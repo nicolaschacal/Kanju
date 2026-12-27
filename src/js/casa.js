@@ -13,11 +13,12 @@ const JUEGO=(()=>{
     usuario(){abre('','todo');usuario()},
     lee(h,luego){abre(h);lector([...CU.pts.keys()],luego,leida(h)?{sig:'Listo'}:{fin:1})},
     parrafo(h,p,luego){abre(h);lector([p],luego,{sig:'Listo'})},
-    repite(h,p){abre(h);repetir(p)},
+    repite(h,p){abre(h);delete S.vu[h];repetir(p)},
+    vuelta(h){abre(h);otraVuelta()},
     desdeCero(h){abre(h);desdeCero()},
     // Dónde sigue: el cuento que tienes entre manos o, si ya está completo, el primero sin terminar
     actual(){const h=leida(S.h)?ORDEN.find(h=>!leida(h)):S.h,i=ORDEN.indexOf(h);return i<0?ORDEN.length-1:i},
-    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h)-debe(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,le:leida(h),ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:debe(h)?1:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
+    lista:()=>ORDEN.map(h=>{const C=CUENTOS[h],m=prog(h)-debe(h),d=KJ[C.k];return{h,t:C.t,n:C.pts.length,mx:m,le:leida(h),vu:S.vu[h],nv:leida(h)?balance(h).nivel:0,ab:abierta(h),bg:d.bg,fg:d.fg,tierra:C.tierra,kgc:C.kgc,kg:C.kg(m),parte:C.pts[m]?.t,b:debe(h)?1:h===S.h?S.b:S.hs[h]?.b|0,partes:C.pts.map((p,i)=>({t:p.t,sk:C.sk[i],ar:C.ar[i]}))}}),
     hayRepaso,
     // Quién sale en la tapa, y dónde, según lo que ya jugaste
     tapa(h){const f=document.createElement('div');CUENTOS[h].fig(f,prog(h));return[...f.children].map(i=>i.tapa)},
@@ -167,6 +168,8 @@ function cuento(i){const{e}=escena(()=>cuento(i)),O=LISTA(),o=O[i],antes=cuento.
   // y después, el cuento que viene
   // con algo ya jugado, el muro de este cuento, solo con lo suyo
   if(o.mx){const yl=y+4;caja(pon(r,{x:(W-196)/2,y:y+4,w:196,h:52,btn:'Jugar libre',cls:'pre',fn:()=>{son('toca');const c={x:(W-196)/2,y:yl-r.scrollTop,w:196,h:52,r:26};atras=()=>encoge(()=>cuento(i),c);crece(()=>{JUEGO.libre(o.h);modo('juego')},c)}},tx('Jugar libre',98,32.500,17.500,{c:NO,w:900})),CR,26,1);y+=78}
+  // cuento terminado: cuánto sabes de él, y jugarlo otra vez entero
+  if(o.le){y-=4;letras(r,{x:0,y,w:W},[[`Tu nivel en este cuento: ${o.nv} %`,15,{c:F,w:900}]]);y+=28;const yl=y,w=o.vu===undefined?216:282,x=(W-w)/2;caja(pon(r,{x,y,w,h:52,btn:o.vu===undefined?'Volver a jugarlo':'Seguir la vuelta',cls:'pre',fn:()=>{son('toca');const c={x,y:yl-r.scrollTop,w,h:52,r:26};atras=()=>encoge(()=>cuento(i),c);crece(()=>{JUEGO.vuelta(o.h);modo('juego')},c)}},tx(o.vu===undefined?'Volver a jugarlo':`Seguir jugándolo: parte ${o.vu+1} de ${o.n}`,w/2,32.500,o.vu===undefined?17.500:16,{c:CR,w:900})),NO,26,1);y+=78}
   // con ?todo, el cuento se puede jugar como recién llegado
   if(TODO){const yl=y-10;enlace(r,'Jugar desde el principio',yl,()=>{atras=()=>encoge(()=>cuento(i),{x:W/2,y:H/2});crece(()=>JUEGO.desdeCero(o.h),{x:W/2,y:H/2})},{x:75,w:240,c:F});y+=52}
   if(O[i+1]){const p=O[i+1],ce=!p.ab,w=150,h=w/.664;letras(r,{x:0,y:y+14,w:W},[['Siguiente cuento',15,{c:F}]]);y+=52;const b=pon(r,{x:(W-w)/2,y,w,h,r:-2,btn:p.t+(ce?', cerrado':''),cls:'pre',fn:()=>{son('toca');aparece(()=>inicio(i+1),-1)}});caja(b,'none',18,2);const c=tapa(b,p,{w,h},ce);c.caja.r=18;c.style.borderRadius='18px';y+=h+16;const l=parejo(p.t,18);letras(r,{x:0,y,w:W},l.map(t=>[t,21,{po:1,c:F,i:1.16}]));y+=l.length*25}

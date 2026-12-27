@@ -78,12 +78,12 @@ const act=w=>{FX[w]?.();paintW()};
 // Un sticker. Si la palabra ya despertó, el sticker es el yokai. Solo despiertan los sustantivos: un verbo es siempre sticker, y al pintarlo lleva su kanji.
 const esV=w=>!!VS[w]&&!PA[w];
 function chip(w,h,small){const b=document.createElement('button'),yo=wk(w)&&!esV(w);b.lang='ja';b.dataset.w=w;
-  if(PA[w])return pap(b,w,h);const n=S.u[w]||0;b.className=(yo?'yo':'stk po')+(n>=6&&!yo?' holo':'')+(small?' sm':'')+(yo&&n>=7?' solo':'');
-  if(yo){const a=w===S.k?me().a:KIN[w][1],i=document.createElement('i');mount(i,a,BRD[a]?BRD[a]*1.5:a[0]==='V'?26:24);b.append(i);const t=document.createElement('span');t.textContent=w===S.k?me().r:KIN[w][2];if(S.nv===2)b.classList.add('solo');if(S.nv===0&&n<8&&h){const z=document.createElement('small');z.lang='es';z.textContent=roma(t.textContent);t.append(z)}b.append(t);b.setAttribute('aria-label',(w===S.k?me().k:KIN[w][0]));return b}
+  if(PA[w])return pap(b,w,h);const n=S.u[w]||0;b.className=(yo?'yo':'stk po')+(n>=brillo(w)?' holo':'')+(small?' sm':'')+(yo&&n>=7?' solo':'');
+  if(yo){const a=w===S.k?me().a:KIN[w][1],i=document.createElement('i');mount(i,a,BRD[a]?BRD[a]*1.5:a[0]==='V'?26:24);if(n>=brillo(w))irisa(i.firstChild);b.append(i);const t=document.createElement('span');t.textContent=w===S.k?me().r:KIN[w][2];if(S.nv===2)b.classList.add('solo');if(S.nv===0&&n<8&&h){const z=document.createElement('small');z.lang='es';z.textContent=roma(t.textContent);t.append(z)}b.append(t);b.setAttribute('aria-label',(w===S.k?me().k:KIN[w][0]));return b}
   b.style.setProperty('--c',WD[w][1]);if(esV(w)&&wk(w)){b.append(kF(w)+VS[w].e[0]);const s=document.createElement('span');s.textContent=txt(w);if(S.nv!==2)b.append(s);return b}b.append(txt(w));ayuda(b,w,h,n);return b}
 function ayuda(b,w,h,n){const t=[S.nv===0&&n<6?roma(w):'',n<3&&S.nv!==2?WD[w][0]:''].filter(Boolean).join(' · ');if(h&&t){const s=document.createElement('span');s.lang='es';s.textContent=t;b.append(s)}}
 // Adjetivos y adverbios: tiras de papel, no criaturas. Al aprender su kanji, la tira lo lleva escrito.
-function pap(b,w,h){const v=VS[w],kj=wk(w);b.className='pap po'+(ADV[w]?' adv':'');b.style.setProperty('--p',PA[w][1]);const t=document.createElement('b');t.textContent=kj||S.nv===2&&KIN[w]?(v?v.ka+(isNa(w)?'':'い'):KIN[w][3]):w;b.append(t);if(h){if(S.nv===2)0;else if(kj&&(S.u[w]||0)>=3){const s=document.createElement('span');s.textContent=w;b.append(s)}else ayuda(b,w,h,S.u[w]||0)}b.setAttribute('aria-label',w);return b}
+function pap(b,w,h){const v=VS[w],kj=wk(w);b.className='pap po'+(ADV[w]?' adv':'')+((S.u[w]||0)>=brillo(w)?' holo':'');b.style.setProperty('--p',PA[w][1]);const t=document.createElement('b');t.textContent=kj||S.nv===2&&KIN[w]?(v?v.ka+(isNa(w)?'':'い'):KIN[w][3]):w;b.append(t);if(h){if(S.nv===2)0;else if(kj&&(S.u[w]||0)>=3){const s=document.createElement('span');s.textContent=w;b.append(s)}else ayuda(b,w,h,S.u[w]||0)}b.setAttribute('aria-label',w);return b}
 // la palabra vuela y se pega
 function throwAt(b,w){const r=b.getBoundingClientRect(),t=$('cre').getBoundingClientRect(),c=b.cloneNode(true);c.classList.add('fly');c.style.cssText+=`left:${r.x}px;top:${r.y}px;width:${r.width}px`;JU.append(c);void c.offsetWidth;c.style.transform=`translate(${t.x+t.width/2-r.x-r.width/2}px,${t.y+t.height*.55-r.y-r.height/2}px) rotate(-9deg) scale(1.25)`;son('vuela');speak(w);setTimeout(()=>{act(w);pegar()},400);setTimeout(()=>c.remove(),1250)}
 
@@ -531,8 +531,8 @@ const nPh=()=>Object.keys(S.ph).length,nK=()=>Object.keys(S.ph).filter(k=>k.spli
 // Un sobre cada cinco frases nuevas; el primero, a las tres
 const pkN=()=>5,packReady=()=>enHilo()?!!sobre():LIBRE?!!nextPack():!!deben()||!!nextPack()&&nPh()>=S.lp+pkN();
 const HNN=()=>enHilo()?6:HN;
-// Cuántas veces se usa una palabra antes de pintarla. La noche sale una sola vez en su cuento
-const usos=w=>w==='よる'?1:VS[w]||ADV[w]?2:3;
+// Cuántas veces se usa una palabra antes de pintarla
+const usos=w=>VS[w]||ADV[w]?2:3;
 const sleepy=()=>enHilo()&&(S.tot||0)<(S.ul||0)+2&&S.ul?undefined:[...Object.keys(VS).filter(w=>VS[w].k),'はやく',...NN].find(n=>S.w.includes(n)&&KIN[n]&&!wk(n)&&(S.u[n]||0)>=usos(n));
 async function home(first,llevar){CASA.juego(LIBRE);nuevoDia();TALE=0;busy=0;const k=S.k,d=KJ[k];initW();save();const id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',wallScene(),'');color(d.bg,d.fg);top_.firstChild.onclick=inicio;puntos();mundo();
   if(first&&!S.w.includes('ねこ')){await talk('Sensei',['Este es tu muro. Aquí pegas palabras, y lo que pegas pasa de verdad.'],null);if(id!==run)return}
