@@ -31,4 +31,4 @@ Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igua
 2. En el Services ID, configurar «Sign in with Apple»: el dominio del juego y, como Return URL, la dirección completa con barra final.
 
 ## Créditos
-Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Los del cuento (`src/sonidos`) son grabaciones de Freesound, CC0, tomadas de ESC-50: pisadas, MentalSanityOff (218304); lluvia, yzhamua (188655); comer, marcjunker (204114). Voz: hecha con Qwen3-TTS, Apache 2.0. Letras: Potta One y Zen Maru Gothic, OFL.
+Trazos de los kanji: KanjiVG, de Ulrich Apel, CC BY-SA 3.0. Sonidos: Kenney, CC0. Los del cuento (`src/sonidos`) son grabaciones de Freesound, CC0, tomadas de ESC-50: pisadas, MentalSanityOff (218304); lluvia, yzhamua (188655); comer, marcjunker (204114); grillos, Znalac (163697); viento y lluvia del bosque, klangfabrik (117504 y 157149); madera, morosopher (191497); respiración, harleto (207116); mosca, galeku (46938). Voz: hecha con Qwen3-TTS, Apache 2.0. Letras: Potta One y Zen Maru Gothic, OFL.

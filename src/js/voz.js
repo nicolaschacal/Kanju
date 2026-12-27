@@ -19,4 +19,5 @@ const vPiezas=t0=>{const S1=t=>[...suena(t)].map(c=>c===S.k?me().r:RD[c]||c).joi
   return VOZ.k.has('L:'+todo)?['L:'+todo]:null};
 // Líneas que quedaron mal grabadas (ahí 木 suena «chi»): se arman con sus palabras
 const MALAS=['L:きがいる'];
-const speak=t=>{if(S.off.voz||!suena(t))return;vCalla();const id=VOZ.id;return VOZ.ya.then(()=>{if(id!==VOZ.id)return 0;const P=sBus()&&vPiezas(t);if(!P)return speakTel(t);return vToca(P,id).catch(()=>id===VOZ.id?speakTel(t):0)})};
+// k: una línea leída que tiene su propia grabación, con la voz de quien habla («V:cuento.parte.línea»)
+const speak=(t,k)=>{if(S.off.voz||!suena(t))return;vCalla();const id=VOZ.id;return VOZ.ya.then(()=>{if(id!==VOZ.id)return 0;const P=sBus()&&(k&&VOZ.k.has(k)?[k]:vPiezas(t));if(!P)return speakTel(t);return vToca(P,id).catch(()=>id===VOZ.id?speakTel(t):0)})};
