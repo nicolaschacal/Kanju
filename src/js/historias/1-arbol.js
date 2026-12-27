@@ -20,7 +20,7 @@ CUENTOS.arbol={t:'El árbol tiene orejas',k:'木',muro:1,fx:1,
   {jp:'それ は ちいさい みみ です',r:['Eso es una oreja pequeña','Esto es una oreja pequeña','Eso es un árbol pequeño'],pi:'«それ» es lo que tiene cerca el otro.',si:'¿De quién será?'}],
  pts:[
  {t:'Alguien en el jardín',
-  amb:{cama:{n:'grillos-noche',v:0.176,ci:0.15,cf:11.01},calla:{2:5,5:600},pausa:{3:1,5:0.8}},
+  amb:{cama:{n:'grillos-noche',v:0.176,ci:0.15,cf:11.01},calla:{2:7.5,5:600},pausa:{3:1,5:0.8}},
   nota:'Lo que vas aprendiendo queda anotado en el diario.',fx:{1:'viene'},s:[['いる'],['にわ'],['ねこ','くる'],['わたし'],,['あなた','だれ'],['みみ','ある']],b:[
   {v:'いる',s:'木',es:'Hay un árbol',n:0,dice:['Sensei','No lo mires tanto. Se da cuenta.'],ini:['En japonés, la acción va al final.','Pega quién, «が» y la acción. Después, «Decir».']},
   {v:'いる',s:'木',d:'にわ',es:'En el jardín hay un árbol',n:0,ini:['El japonés usa partículas. Aquí las llamamos pegamentos.','Van detrás de su palabra: «が» dice quién; «に», dónde.']},
