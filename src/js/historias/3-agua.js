@@ -21,7 +21,7 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
  {t:'La estación',
   amb:{cama:{n:'viento-bosque',v:0.17,ci:0.15,cf:8.15},calla:{2:600},pausa:{3:4.4},ev:[{l:2,n:'tren-llega',v:0.36,d:0.1,fin:1},{l:5,n:'tren-sale',v:0.32,d:0.3,fin:1}]},
   s:[['えき','よる'],['おんなのひと'],['でんしゃ'],['こんばんは'],,['この'],['のる']],re:[
-  {v:'だ',s:'ここ',nb:'いえ',f:7,con:'は',es:'Este lugar no es una casa'}],b:[
+  {v:'だ',s:'ここ',nb:'いえ',f:7,con:'は',es:'Aquí no es una casa'}],b:[
   {sal:['よる','えき','に','こども','が','いる'],es:'De noche, en la estación hay un niño',n:0},
   {v:'いる',s:'おんなのひと',tb:1,con:'も',es:'También hay una mujer',n:0},
   {v:'くる',s:'でんしゃ',d:'えき',es:'Un tren llega a la estación',n:0},

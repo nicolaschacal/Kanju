@@ -34,7 +34,7 @@ CUENTOS.fuego={t:'¿Tienes frío?',k:'火',muro:1,tierra:'#D9603F',kgc:'#A32A10'
  {t:'Una noche fría',
   amb:{cama:{n:'viento-bosque',v:0.18,ci:0.15,cf:8.15},calla:{6:600},pausa:{6:0.8}},
   s:[,['さむい'],,,,['あたたかい']],re:[
-  {v:'だ',s:'ここ',nb:'にわ',f:7,con:'は',es:'Este lugar no es el jardín'}],b:[
+  {v:'だ',s:'ここ',nb:'にわ',f:7,con:'は',es:'Aquí no es el jardín'}],b:[
   {v:'ちいさい',s:'火',con:'は',es:'El fuego es pequeño',n:0,ini:['«ちいさい» también puede ir al final.','Ahí ya dice «es pequeño»: no necesita «です».']},
   {v:'さむい',s:'いえ',con:'は',es:'La casa está fría',n:0,ini:['«さむい» sirve para un lugar frío y para quien tiene frío.']},
   {sal:['ねこ','は','さむい'],es:'Gato, ¿tienes frío?',n:0},
