@@ -46,11 +46,13 @@ async function saluda(){LIBRE='';CASA.juego();const d=KJ[S.k],id=scr('',wallScen
 // Las palabras que un cuento estrena, y cuántas veces salen en él
 const nuevasDe=h=>[...new Set([...CUENTOS[h].base,...CUENTOS[h].pts.flatMap(p=>(p.s||[]).flat())])].filter(w=>WD[w]);
 let VECES=null;const veces=w=>{if(!VECES){VECES={};ORDEN.forEach(h=>{const n={};CUENTOS[h].pts.forEach(p=>[...(p.re||[]),...(p.b||[])].forEach(b=>{if(!b.fus)new Set(usaPal(b.op?.[0]||b)).forEach(w=>n[w]=(n[w]||0)+1)}));nuevasDe(h).forEach(w=>VECES[w]??=n[w]||0)})}return VECES[w]};
-// Una palabra brilla (borde de colores) a los seis usos. Las que su cuento usa una sola vez, a los tres: con tres vueltas, brilla todo
-const brillo=w=>veces(w)===1?3:6;
+// Una palabra brilla (borde de colores) cuando se usó bien seis veces, en tres días distintos. `S.bn`: por palabra, [veces, días, último día]
+const BIEN=6,DIAS=3,bn=w=>S.bn[w]||[0,0,0],brilla=w=>bn(w)[0]>=BIEN&&bn(w)[1]>=DIAS,sumaHoy=w=>!brilla(w)&&(bn(w)[0]<BIEN||bn(w)[2]!==hoy());
+// Solo cuenta la frase que sale bien a la primera. Si Sensei tuvo que corregir, se aprueba igual, pero no suma para brillar
+let FALLO='';const cual=()=>MI?MI.es||MI.k||key(MI):'',fallo=()=>{FALLO=cual()},usaBien=T=>{if(!FALLO||FALLO!==cual())new Set(T).forEach(w=>{if(!WD[w])return;const [n,d,u]=bn(w),h=hoy();S.bn[w]=[n+1,d+(u!==h),h]});FALLO=''};
 // Cuánto sabes de un cuento: lo que falta pintar, lo que falta brillar y cuántas preguntas del final contestaste a la primera
-function balance(h){const W=nuevasDe(h).filter(veces),pin=W.filter(w=>wk(w)&&KIN[w]||falta(w)!==null),fp=pin.filter(w=>!wk(w)).length,fb=W.filter(w=>(S.u[w]||0)<brillo(w)).length,q=CUENTOS[h].fin?.length||0,ok=Math.min(q,S.pf[h]|0),listo=!fp&&!fb&&ok===q;
-  const n=(pin.length?1-fp/pin.length:1)+W.reduce((a,w)=>a+Math.min(1,(S.u[w]||0)/brillo(w)),0)/(W.length||1)+(q?ok/q:1);return{fp,fb,q,ok,listo,nivel:listo?100:Math.min(99,Math.floor(n/3*100))}}
+function balance(h){const W=nuevasDe(h).filter(veces),pin=W.filter(w=>wk(w)&&KIN[w]||falta(w)!==null),fp=pin.filter(w=>!wk(w)).length,fb=W.filter(w=>!brilla(w)).length,q=CUENTOS[h].fin?.length||0,ok=Math.min(q,S.pf[h]|0),listo=!fp&&!fb&&ok===q;
+  const n=(pin.length?1-fp/pin.length:1)+W.reduce((a,w)=>a+(Math.min(1,bn(w)[0]/BIEN)+Math.min(1,bn(w)[1]/DIAS))/2,0)/(W.length||1)+(q?ok/q:1);return{fp,fb,q,ok,listo,mañana:!fp&&fb&&ok===q&&!W.some(sumaHoy),nivel:listo?100:Math.min(99,Math.floor(n/3*100))}}
 // La vuelta va de la parte 1 a la última; `S.vu` guarda por qué parte va, para seguirla otro día
 function otraVuelta(){S.vu[S.h]??=0;save();repetir(S.vu[S.h])}
 function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
@@ -109,9 +111,9 @@ function lector(ps,luego,o={}){const todo=ps.length>1,l=pan('#FFF1CF','#17130F')
       ya=1;if(!todo&&k+1===QS.length&&S.vi.includes('P'+ps[0])){S.vi=S.vi.filter(x=>x!=='P'+ps[0]);save()}b.classList.add('si');O.classList.add('ya');jin(784,988,1175);D.className='box';D.innerHTML='<small>Sensei</small><span></span>';D.lastChild.textContent=q.si;const n=btn(gl,k+1<QS.length?'Siguiente':'Listo',()=>{if(k+1<QS.length)return preguntas(k+1);if(todo){S.pf[S.h]=Math.max(S.pf[S.h]|0,QS.length-mal);if(!S.vi.includes('F'))S.vi.push('F');save();return cuenta()}mal>1?consejo():fin()},'go');n.focus?.({preventScroll:true})};O.append(b)})}
   // Al terminar el cuento, Sensei dice cuánto falta y ofrece jugarlo otra vez
   function cuenta(){marcaN();const B=balance(S.h),n=(k,a,b)=>k===1?a:b,L=[B.fp&&`${B.fp} kanji por pintar`,B.fb&&`${B.fb} ${n(B.fb,'palabra','palabras')} por hacer brillar`].filter(Boolean);
-    gl.innerHTML='<p class="box" role="status"><small>Sensei</small><span></span></p><div class="niv"><b></b><i><u></u></i></div>';gl.querySelector('span').textContent=B.listo?'No te falta nada en este cuento. Es tuyo.':(L.length?`En este cuento te ${(B.fp||B.fb)===1?'falta':'faltan'} ${L.join(' y ')}.`:`Ya pintaste todo y todas tus palabras brillan. Te falta contestar las ${B.q} preguntas sin fallar.`)+(B.fb&&!S.br?' Una palabra brilla cuando la usas mucho.':'')+' ¿Quieres volver a jugarlo?';
+    gl.innerHTML='<p class="box" role="status"><small>Sensei</small><span></span></p><div class="niv"><b></b><i><u></u></i></div>';gl.querySelector('span').textContent=B.listo?'No te falta nada en este cuento. Es tuyo.':(L.length?`En este cuento te ${(B.fp||B.fb)===1?'falta':'faltan'} ${L.join(' y ')}.`:`Ya pintaste todo y todas tus palabras brillan. Te falta contestar las ${B.q} preguntas sin fallar.`)+(B.fb&&!S.br?` Una palabra brilla cuando la usas bien ${BIEN} veces, en ${DIAS} días distintos.`:'')+(B.listo?'':B.mañana?' Por hoy ya está: vuelve otro día.':' ¿Quieres volver a jugarlo?');
     if(B.fb&&!S.br){S.br=1;save()}gl.querySelector('.niv b').textContent=`Tu nivel en este cuento: ${B.nivel} %`;const u=gl.querySelector('.niv u');requestAnimationFrame(()=>requestAnimationFrame(()=>u.style.width=B.nivel+'%'));
-    if(B.listo){jin(523,659,784,1047,1319);btn(gl,'Seguir',fin,'go')}else{btn(gl,'Volver a jugarlo',()=>{vCalla();l.remove();otraVuelta()},'go');btn(gl,'Ahora no',fin,'link').style.color='inherit'}}
+    if(B.listo){jin(523,659,784,1047,1319);btn(gl,'Seguir',fin,'go')}else if(B.mañana)btn(gl,'Seguir',fin,'go');else{btn(gl,'Volver a jugarlo',()=>{vCalla();l.remove();otraVuelta()},'go');btn(gl,'Ahora no',fin,'link').style.color='inherit'}}
   const marcaN=()=>{act?.forEach(x=>x.classList.remove('on','pal'));act=null;A.querySelectorAll('.or').forEach(s=>s.classList.remove('on'))};
   // Con dos falladas o más, Sensei aconseja repetir. Es un consejo: se puede seguir igual
   function consejo(){gl.innerHTML='<p class="box" role="status"><small>Sensei</small><span></span></p>';gl.querySelector('span').textContent=`Fallaste ${mal} de ${QS.length}. Te recomiendo repetir esta parte antes de seguir.`;btn(gl,'Repetir la parte',()=>{vCalla();l.remove();repetir(ps[0])},'go');btn(gl,'Seguir igual',fin,'link').style.color='inherit'}
@@ -133,7 +135,7 @@ const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)).map(q=>q.w);
 const ZK=[['Kanju',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n').filter(w=>KIN[w]),'すき']]];
 const KT=[['Nombres',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n')]],['Verbos',['ある','いる','くる','いく','たべる','のむ','ねる','ふる','つくる','のぼる','ゆれる','おちる','みる','とける',...deT('v','x')]],['Adjetivos',['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい',...deT('a')]],['Adverbios',['とても','ゆっくり','はやく',...deT('d')]],['Para leer',['でも','ひとり','そして','きのう','みんな','いつも','また','そこ','よる','おひさま','あさ',...deT('l')]]];
 // El mismo sticker y el mismo papelito del muro; al pintarla, el sticker pasa a su kanji
-function ficha1(w){if(PA[w])return chip(w,1);const b=document.createElement('button'),n=S.u[w]||0;b.lang='ja';  if(!wk(w)&&WD[w])return chip(w,1);b.className='stk po'+(n>=brillo(w)?' holo':'');b.style.setProperty('--c',WD[w]?.[1]||'#7A6A55');b.append(wk(w)?escr(w,1):w);const s=document.createElement('span');s.textContent=wk(w)?leeK(w):EXT[w];b.append(s);return b}
+function ficha1(w){if(PA[w])return chip(w,1);const b=document.createElement('button');b.lang='ja';if(!wk(w)&&WD[w])return chip(w,1);b.className='stk po'+(brilla(w)?' holo':'');b.style.setProperty('--c',WD[w]?.[1]||'#7A6A55');b.append(wk(w)?escr(w,1):w);const s=document.createElement('span');s.textContent=wk(w)?leeK(w):EXT[w];b.append(s);return b}
 // Cuánto falta para pintar una palabra (0: ya se puede; null: no tiene kanji que pintar o ya despertó)
 const falta=w=>wk(w)||!KIN[w]||PA[w]&&!PA[w][0]?null:Math.max(0,usos(w)-(S.u[w]||0));
 // Quién era cada uno antes de que lo escribieras
@@ -148,7 +150,7 @@ function diario(tab=0){document.querySelector('.dia')?.remove();const e=pan('#2C
   const h2=(t,n,id)=>C.insertAdjacentHTML('beforeend',`<h2${id?` data-s="${id}"`:''}><span>${t}</span><em>${n}</em></h2>`),box=k=>{const d=document.createElement('div');d.className=k;C.append(d);return d};
   const ver=t=>{C.innerHTML='';C.scrollTop=0;B.forEach((b,i)=>b.setAttribute('aria-selected',i===t));[zukan,kotoba,apuntes][t]()};B.forEach((b,i)=>b.onclick=()=>{son('toca');ver(i)});
   function zukan(){ZK.forEach(([t,L])=>{h2(t,`${L.filter(wk).length} de ${L.length}`);const g=box('g3');L.forEach(w=>{const o=wk(w),d=document.createElement('button');d.innerHTML='<i></i><span lang="ja"></span>';g.append(d);if(!o){d.className='no';d.setAttribute('aria-label','Por descubrir');d.onclick=()=>son('mal');return}
-      d.lastChild.textContent=escr(w,1);mount(d.firstChild,w===S.k?KJ[w].a:KIN[w][1],BRD[KIN[w]?.[1]]||17);if((S.u[w]||0)>=brillo(w))irisa(d.firstChild.firstChild);d.onclick=()=>quien(w)})})}
+      d.lastChild.textContent=escr(w,1);mount(d.firstChild,w===S.k?KJ[w].a:KIN[w][1],BRD[KIN[w]?.[1]]||17);if(brilla(w))irisa(d.firstChild.firstChild);d.onclick=()=>quien(w)})})}
   // Las palabras: primero en kana; cuando las pintas, pasan a su kanji
   function kotoba(){const lee=leidas(),has=w=>w===S.k||S.w.includes(w)||lee.includes(w);KT.forEach(([t,L])=>{h2(t,`${L.filter(has).length} de ${L.length}`);const g=box('pl');L.forEach(w=>{if(!has(w))return g.insertAdjacentHTML('beforeend',`<div class="hue ${PA[w]||t==='Adverbios'?'p':''}" style="width:${22+w.length*14}px"></div>`);
       const f=falta(w),b=ficha1(w);if(f===0)b.classList.add('lista');if(b.textContent.length>14&&!PA[w])b.style.setProperty('--r',g.children.length%2?'1.5deg':'-1.5deg');/* las largas, menos inclinadas: no tocan a la de al lado */g.append(b);
@@ -189,7 +191,7 @@ function abreTodo(){const fin=h=>({p:CUENTOS[h].pts.length,b:0,fb:0,mx:CUENTOS[h
   Object.assign(S,fin('arbol'),{dia:hoy(),h:'arbol',k:'木',kana:'ゲスト',nom:'Invitado',nv:1,done:1,ins:1,fr:5,te:1,hs:Object.fromEntries(ORDEN.slice(1).map(h=>[h,fin(h)])),aw:[...new Set(['木','火',...Object.keys(KIN)])],w:[...new Set(['木','火',...ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap(p=>palP(p)).concat(CUENTOS[h].base)),...Object.keys(KIN)])].filter(w=>w&&WD[w])});S.w.forEach(w=>S.u[w]=3)}
 // Con todo abierto, un cuento se juega entero como si recién llegaras: sabes lo de los anteriores y nada del suyo
 function desdeCero(){const h=S.h,i=ORDEN.indexOf(h),ws=[...new Set(['木',...ORDEN.slice(0,i).flatMap(x=>CUENTOS[x].pts.flatMap(p=>palP(p)).concat(CUENTOS[x].base))])].filter(w=>w&&WD[w]);
-  Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:1,te:i>4?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;S.vu={};S.pf={};S.br=0;
+  Object.assign(S,{p:0,b:0,fb:0,mx:0,vi:[],bk:null,el:{},ph:{},ld:'',tot:0,ul:0,lt:0,lp:0,fr:i>3?5:1,te:i>4?1:0,les:i>3?LES.map(l=>l.id):[],w:i?ws:[],aw:i?ws.filter(w=>KIN[w]):[],u:Object.fromEntries(ws.map(w=>[w,4]))});MI=null;FOCO='';HAND=[];ritmo=-1;saltos=0;S.vu={};S.pf={};S.br=0;S.bn={};
   carga();CU.ya&&S.aw.includes(S.k)?saluda():jugar()}
 if(TODO)abreTodo();carga();
 // Lo que ya se había leído en su sobre y ahora se arma, pasa al muro sin otro sobre. Quien terminó un cuento antes de las preguntas lo conserva terminado
