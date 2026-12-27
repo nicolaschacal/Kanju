@@ -18,7 +18,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   {jp:'この でんしゃ は うみ に いく',r:['Este tren va al mar','Ese tren viene del mar','El mar está en este tren'],pi:'«この» va antes del nombre. «に» dice a dónde.',si:'Y todos van adentro.'},
   {jp:'いえ の なか に ねこ が いる',r:['Adentro de la casa hay un gato','Afuera de la casa hay un gato','La casa del gato está adentro'],pi:'«なか» es adentro. Primero el lugar, después «の».',si:'Otro gato.'}],
  pts:[
- {t:'La estación',s:[['えき','よる'],['おんなのひと'],['でんしゃ'],['こんばんは'],,['この'],['のる']],re:[
+ {t:'La estación',
+  amb:{cama:{n:'viento-bosque',v:0.17,ci:0.15,cf:8.15},calla:{2:600},pausa:{3:4.4},ev:[{l:2,n:'tren-llega',v:0.36,d:0.1,fin:1},{l:5,n:'tren-sale',v:0.32,d:0.3,fin:1}]},
+  s:[['えき','よる'],['おんなのひと'],['でんしゃ'],['こんばんは'],,['この'],['のる']],re:[
   {v:'だ',s:'ここ',nb:'いえ',f:7,con:'は',es:'Este lugar no es una casa'}],b:[
   {sal:['よる','えき','に','こども','が','いる'],es:'De noche, en la estación hay un niño',n:0},
   {v:'いる',s:'おんなのひと',tb:1,con:'も',es:'También hay una mujer',n:0},
@@ -31,7 +33,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   qs:[
   {q:'¿A dónde va el tren?',r:['いえ に いく','もり に いく','にわ に いく'],l:4,si:'Todos querían ir a casa.'},
   {q:'¿Quién sube?',r:['みんな のる','さかな が のる','木 が のる'],l:5,si:'Era tarde y hacía frío.'}]},
- {t:'El bosque',s:[['まど','そと','みる'],,['どこ'],['あそこ']],re:[
+ {t:'El bosque',
+  amb:{cama:{n:'tren-dentro',v:0.2,ci:0.15,cf:8.55}},
+  s:[['まど','そと','みる'],,['どこ'],['あそこ']],re:[
   {v:'のる',s:'こども',d:'でんしゃ',con:'は',es:'El niño sube al tren'}],b:[
   {sal:['こども','は','まど','の','そと','を','みる'],es:'El niño mira afuera de la ventana',n:0,ini:['El mismo «の» de みんなの いえ sirve para un lugar:','まどの そと, el afuera de la ventana.']},
   {sal:['まど','の','そと','に','もり','が','ある'],es:'Afuera de la ventana hay un bosque',n:0},
@@ -42,7 +46,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   qs:[
   {q:'¿Qué hay afuera de la ventana?',r:['もり が ある','うみ が ある','えき が ある'],l:0,si:'Muy oscuro.'},
   {q:'¿Qué contesta el tren?',r:['いえ は あそこ です','いえ は ここ です','いえ は もり です'],l:2,si:'A los dos, lo mismo.'}]},
- {t:'La casa',s:[,['なか'],['あれ'],,['とまる']],re:[
+ {t:'La casa',
+  amb:{cama:{n:'tren-dentro',v:0.2,ci:0.15,cf:8.55},calla:{3:3.4},pausa:{3:0.7,4:1.2}},
+  s:[,['なか'],['あれ'],,['とまる']],re:[
   {sal:['ねこ','は','どこ'],es:'¿Dónde está el gato?'}],b:[
   {sal:['まど','の','そと','に','いえ','が','ある'],es:'Afuera de la ventana hay una casa',n:0},
   {sal:['いえ','の','なか','に','ちいさい','火','が','いる'],es:'Adentro de la casa hay un fuego pequeño',n:0},
@@ -53,7 +59,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   qs:[
   {q:'¿Qué hay adentro de la casa?',r:['火 が いる','ねこ が いる','だれも いない'],l:1,si:'Alguien lo espera despierto.'},
   {q:'¿Qué hace el tren?',r:['とまらない','とまる','えき に いく'],l:4,si:'La casa ya quedó atrás.'}]},
- {t:'El mar',s:[['うみ']],re:[
+ {t:'El mar',
+  amb:{cama:{n:'tren-mar',v:0.21,ci:0.15,cf:7.75},calla:{4:600},ev:[{l:4,n:'tren-hunde',v:0.38,d:0.1,fin:1}]},
+  s:[['うみ']],re:[
   {v:'だ',s:'あれ',nb:'もり',f:7,con:'は',es:'Aquello no es el bosque'}],b:[
   {sal:['まど','の','そと','に','うみ','が','ある'],es:'Afuera de la ventana está el mar',n:0},
   {v:'だ',s:'いえ',po:{いえ:'わたし'},nb:'あそこ',f:7,con:'は',es:'Mi casa no está allá',n:0},
@@ -64,7 +72,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   qs:[
   {q:'¿Qué hay ahora afuera?',r:['うみ が ある','もり が ある','えき が ある'],l:0,si:'No se ve la otra orilla.'},
   {q:'¿A dónde va el tren al final?',r:['うみ の なか に いく','もり の なか に いく','えき に いく'],l:4,si:'Sin frenar.'}]},
- {t:'Adentro del mar',nota:'«その さかな» es «ese pez»: el que acabas de ver.',s:[,['その']],re:[
+ {t:'Adentro del mar',
+  amb:{cama:{n:'bajo-agua',v:0.22,ci:0.15,cf:7.75},pausa:{0:4,2:2.4},ev:[{l:1,n:'metal-hondo',v:0.3,d:0.2,fin:1}]},
+  nota:'«その さかな» es «ese pez»: el que acabas de ver.',s:[,['その']],re:[
   {sal:['こども','は','うみ','を','みる'],es:'El niño mira el mar'}],b:[
   {sal:['まど','の','そと','に','おおきい','さかな','が','いる'],es:'Afuera de la ventana hay un pez grande',n:0,ini:['El pescado del bosque iba con «ある»: era comida.','Este va con «いる».']},
   {sal:['その','さかな','は','こども','を','みる'],es:'Ese pez mira al niño',n:0},
@@ -76,7 +86,9 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
   qs:[
   {q:'¿Qué hay afuera de la ventana?',r:['おおきい さかな が いる','ちいさい さかな が いる','おおきい いえ が ある'],l:0,si:'Más grande que la ventana.'},
   {q:'¿Quién no duerme?',r:['こども は ねない','ねこ は ねない','おんなのひと は ねない'],l:4,si:'Es el único.'}]},
- {t:'La llegada',s:[,,['いいえ']],re:[
+ {t:'La llegada',
+  amb:{cama:{n:'bajo-agua',v:0.22,ci:0.15,cf:7.75},calla:{0:600},pausa:{1:3.2,2:1.8,4:0.8},ev:[{l:0,n:'tren-para',v:0.36,d:0.1,fin:1},{l:1,n:'gota',v:0.3,d:0.5,fin:1},{l:4,n:'gota',v:0.26,d:1.4,fin:1,r:0.85}]},
+  s:[,,['いいえ']],re:[
   {sal:['その','でんしゃ','は','どこ','に','いく'],es:'¿A dónde va ese tren?'}],b:[
   {v:'とまる',s:'でんしゃ',con:'は',es:'El tren se detiene',n:0},
   {sal:['まど','の','そと','に','だれも','いる'],f:1,es:'Afuera de la ventana no hay nadie',n:0},
