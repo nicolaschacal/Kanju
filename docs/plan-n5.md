@@ -66,6 +66,8 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 山月白高見聞話書読
 - Palabras: 雪 · 白い · 寒い · 冬 · 夜 · 近く · とける · 冷蔵庫 · 暖かい · それから · 遠く · 山 · 高い · 見る · 一番 · 初めて · 月 · きれい · 話す · 聞く · 光 · 日 · 手紙 · 書く · お日さま · 家族 · 春 · 起きる · 読む · 貸す · まだ · 明かり
 
+**5. Mi familia (母)**: rehecho en dic 2026, ver CLAUDE.md. Las horas pasan al 6. Lo que sigue es el plan anterior.
+
 **5. El perro que llegaba tarde (犬)** (32 palabras). Un perro corre todo el día detrás de un reloj que atrasa.
 - Campos: horas, comidas del día, números 1 a 10
 - Gramática: に con hora, ている (acción en curso), から/まで con horas y lugares, números hasta 十

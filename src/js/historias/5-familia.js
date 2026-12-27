@@ -26,7 +26,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {v:'いる',s:'かぞく',d:'いえ',es:'En la casa está mi familia',n:0},
   {v:'いる',s:'おかあさん',d:'だいどころ',con:'は',es:'Mamá está en la cocina',n:0,dice:['Neko','Huele a pescado. Me gusta esta casa.']},
   {v:'つくる',s:'おかあさん',o:'ごはん',con:'は',es:'Mamá prepara la comida',n:0},
-  {v:'つくる',s:'おかあさん',o:'ごはん',p:'だいどころ',con:'は',es:'Mamá prepara la comida en la cocina',n:0,ini:['«で» dice dónde haces algo.','«に», en cambio, dice dónde está alguien. Mamá está: だいどころに. Mamá cocina: だいどころで.']},
+  {v:'つくる',s:'おかあさん',o:'ごはん',p:'だいどころ',con:'は',es:'Mamá prepara la comida en la cocina',n:0,ini:['«で» dice dónde haces algo.','«に», en cambio, dice dónde está alguien o algo. Mamá está: だいどころに. Mamá cocina: だいどころで.']},
   {v:'みる',s:'おばあさん',o:'にわ',con:'は',es:'La abuela mira el jardín',n:0},
   {v:'あける',s:'おにいさん',o:'ドア',es:'Mi hermano mayor abre la puerta',n:0},
   {sal:['ただいま'],es:'Ya llegué',n:0},
@@ -40,15 +40,15 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   s:[['さら'],['\u2060おく'],['おはよう'],['しめる'],['いもうと'],['しゃしん']],re:[
   {v:'たべる',s:'かぞく',o:'ごはん',p:'だいどころ',con:'は',es:'Mi familia come en la cocina'}],b:[
   {sal:['みんな','の','さら','が','ある'],es:'Están los platos de todos',n:0},
-  {v:'\u2060おく',s:'おかあさん',o:'さら',d:'テーブル',con:'は',es:'Mamá pone los platos en la mesa',n:0},
+  {v:'\u2060おく',s:'おかあさん',o:'さら',d:'テーブル',con:'は',es:'Mamá pone los platos en la mesa',n:0,ini:['Con «\u2060おく», «に» dice dónde queda la cosa: テーブルに.']},
   {sal:['おはよう','おかあさん'],es:'Buenos días, mamá',n:0},
   {v:'しめる',s:'おかあさん',o:'まど',con:'は',es:'Mamá cierra la ventana',n:0},
-  {v:'たべる',s:'おにいさん',o:'ごはん',q:'いもうと',con:'は',es:'Mi hermano mayor come con mi hermana menor',n:0,ini:['«と» dice con quién. Va detrás de esa persona: いもうとと, con mi hermana menor.'],dice:['Neko','Se le cayó un poquito. Gracias.']},
+  {v:'たべる',s:'おにいさん',o:'ごはん',q:'いもうと',con:'は',es:'Mi hermano mayor come con mi hermana menor',n:0,ini:['«と» dice con quién. Va detrás de esa persona: いもうとと, con mi hermana menor.','Son dos «と»: la primera es parte de la palabra; la segunda, el pegamento.'],dice:['Neko','Se le cayó un poquito. Gracias.']},
   {v:'ある',s:'しゃしん',d:'だいどころ',es:'En la cocina hay fotos',n:0}],
   pr:['おかあさん は テーブル に さら を \u2060おく 。みんな の さら が ある|Mamá pone los platos en la mesa. Están los platos de todos','—おはよう 、おかあさん|Buenos días, mamá','おかあさん は まど を あける|Mamá abre la ventana','—さむい|Tengo frío','おかあさん は まど を しめる|Mamá cierra la ventana','おにいさん は いもうと と ごはん を たべる 。だいどころ に しゃしん が ある|Mi hermano mayor come con mi hermana menor. En la cocina hay fotos'],
   qs:[
   {q:'¿Qué pone mamá en la mesa?',r:['さら を \u2060おく','くつ を \u2060おく','しゃしん を \u2060おく'],l:0,si:'Uno por uno.'},
-  {q:'Hace frío. ¿Qué hace mamá?',r:['まど を しめる','まど を あける','ドア を あける'],l:4,si:'Enseguida.'},
+  {q:'La niña tiene frío. ¿Qué hace mamá entonces?',r:['まど を しめる','まど を あける','ドア を あける'],l:4,si:'Enseguida.'},
   {q:'¿Con quién come el hermano mayor?',r:['いもうと と たべる','おかあさん と たべる','ねこ と たべる'],l:5,si:'Ella come despacio.'}]},
  {t:'Ayer',nota:'Uno se esconde en un lugar con «に», no con «で»: へやに かくれる. Es porque ahí se queda.',
   s:[['あそぶ','きょうだい'],['きのう'],['へや','かくれる']],re:[
@@ -64,7 +64,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   qs:[
   {q:'¿Dónde se escondió la niña?',r:['へや に かくれました','にわ に かくれました','だいどころ に かくれました'],l:0,si:'Es buena para eso.'},
   {q:'El hermano pregunta. ¿Qué hizo ella?',r:['こたえませんでした','こたえました','いきました'],l:3,si:'Así es el juego.'},
-  {q:'¿Quién la miró?',r:['いもうと が みました','おにいさん が みました','だれも みませんでした'],l:4,si:'Y no dijo nada.'}]},
+  {q:'¿Quién la miró?',r:['いもうと が みました','おにいさん が みました','おとうさん が みました'],l:4,si:'Le guardó el secreto.'}]},
  {t:'La luz',
   amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{3:1}},
   s:[['おとうさん'],['つける'],['おやすみ']],re:[
@@ -74,11 +74,11 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {sal:['おやすみ','おとうさん'],es:'Buenas noches, papá',n:0},
   {v:'まつ',s:'おとうさん',p:'いす',con:'は',es:'Papá espera en la silla',n:0},
   {sal:['おとうさん','は','きのう','も','まつ'],f:8,es:'Papá también esperó ayer, con cortesía',n:0},
-  {v:'ねる',s:'おかあさん',a:'きのう',f:9,con:'は',es:'Ayer mamá no durmió, con cortesía',n:0,dice:['Neko','Me hizo un lugar en la cama.']}],
+  {v:'ねる',s:'いもうと',a:'きのう',f:9,con:'は',es:'Ayer mi hermana menor no durmió, con cortesía',n:0,dice:['Neko','Me tiró de la cola toda la noche.']}],
   pr:['よる 、おとうさん が わたし の へや に くる 。あかり を つける|De noche, papá viene a mi cuarto. Enciende la luz','—おやすみ|Buenas noches','—おやすみ 、おとうさん|Buenas noches, papá','おとうさん は いす で まつ 。わたし は ねる|Papá espera en la silla. Yo duermo','おとうさん は きのう も まちました|Papá también esperó ayer'],
   qs:[
   {q:'¿Quién enciende la luz?',r:['おとうさん','おかあさん','おにいさん'],l:0,si:'Todas las noches.'},
-  {q:'¿Quién duerme?',r:['わたし は ねる','おとうさん は ねる','だれも ねない'],l:3,si:'Con la luz encendida.'},
+  {q:'¿Quién duerme?',r:['わたし が ねる','おとうさん が ねる','だれも ねない'],l:3,si:'Con la luz encendida.'},
   {q:'¿Qué hizo papá ayer?',r:['まちました','まちませんでした','あそびました'],l:4,si:'En la misma silla.'}]},
  {t:'La abuela',
   s:[],re:[
@@ -102,7 +102,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {sal:['となり','の','しゃしん','は','ちいさい'],es:'La foto de al lado es pequeña',n:0},
   {v:'いく',s:'わたし',d:'にわ',he:1,q:'おばあさん',con:'は',es:'Yo voy al jardín con la abuela',n:0},
   {sal:['いえ','の','なか','を','みる'],es:'Miro adentro de la casa',n:0},
-  {sal:['この','しゃしん','の','なか','に','いもうと','が','いる'],es:'En esta foto está mi hermana menor',n:0},
+  {sal:['この','しゃしん','の','なか','に','おばあさん','が','いる'],es:'En esta foto está la abuela',n:0},
   {sal:['テーブル','に','わたし','の','さら','が','ある'],es:'En la mesa está mi plato',n:0,dice:['Neko','Lleno.']},
   {v:'みる',s:'おかあさん',o:'ドア',con:'は',es:'Mamá mira la puerta',n:0}],
   pr:['わたし は おばあさん と にわ へ いく 。いえ の なか を みる|Voy al jardín con la abuela. Miro adentro de la casa','おかあさん は だいどころ に はな を \u2060おく 。そこ に しゃしん が ある|Mamá pone flores en la cocina. Ahí hay fotos','この しゃしん の なか に おばあさん が いる|En esta foto está la abuela','となり の しゃしん の なか に わたし が いる|En la foto de al lado estoy yo','テーブル に わたし の さら が ある 。わたし は ドア を あける|En la mesa está mi plato. Abro la puerta','—ただいま|Ya llegué','おかあさん は ドア を みる|Mamá mira la puerta','—おかえり|Qué bueno que volviste'],
