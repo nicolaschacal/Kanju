@@ -1,6 +1,6 @@
 # Cuento 8: ここのつの さら / Nueve platos
 
-Historia aprobada por el dueño (28 dic 2026). Texto con los arreglos de los tres revisores; falta que el dueño lo apruebe. Lo cuenta Sensei. Todo en です/ます. Personajes: el gato, el perro, un plato grande que atiende el comedor, un hombre.
+Historia aprobada por el dueño (28 dic 2026). Texto con los arreglos de los tres revisores; aprobado por el dueño (28 dic 2026): no se cambia nada. «Sal» y «huevo» se suman solo en el muro. En el juego: `src/js/historias/8-platos.js`. Lo cuenta Sensei. Todo en です/ます. Personajes: el gato, el perro, un plato grande que atiende el comedor, un hombre.
 
 **Lo que nadie dice nunca:** los platos de la mesa fueron clientes, y el gato es el décimo. Todos lo ven y a nadie le importa.
 

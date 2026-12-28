@@ -13,7 +13,7 @@ VS.いる.e=conTe([...RU],'て');VERB.push('おちる');VS.おちる={st:'おち
 ['たべる','ねる','みる','とける','くる','ゆれる','おちる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
 // «No hay» es ない, entero: no queda nada de あ
 VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る','ない','った','なかった',,,'ります','りません','りました','りませんでした']};
-APARTE.push(...[...PAL.repaso.filter(q=>!q.suelta),...[...PAL.familia,...PAL.amiga,...PAL.cuerpo].filter(q=>q.aparte)].map(q=>q.w));
+APARTE.push(...[...PAL.repaso.filter(q=>!q.suelta),...[...PAL.familia,...PAL.amiga,...PAL.cuerpo,...PAL.mesa].filter(q=>q.aparte)].map(q=>q.w));
 const AJ={};
 // くて y で: una cualidad que se une con otra
 [...new Set(AA.map(a=>VS[a].e))].forEach(e=>e[20]=e[0]==='だ'?'で':'くて');
@@ -25,6 +25,8 @@ Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sub
   if(q.c==='r'){AA.push(w);RE.push(w);PA[w]=['',PAPEL[i%PAPEL.length]];AJ[w]=[q.es_m,q.es_f];WD[w][0]=q.nm||q.es_m}
   // c: x es ください: no es terminación ni nombre. Se pega detrás de una acción en て
   if(q.c==='d'){ADV[w]=q.es;PA[w]=['',PAPEL[i%PAPEL.length]]}});
+// «いい» en las demás formas es «よ»
+VS.いい={...VS.いい,st:'',ka:'',e:VS.あつい.e.map((x,i)=>typeof x!=='string'?x:i===0||i===6?'い'+x:'よ'+x)};
 // «する» cambia de raíz: す, し
 if(VS.する)Object.assign(VS.する,{st:'す',ka:'す',e:conTe(['る',...RU.slice(1)],'て')});
 // En el cuento 5 habla Sensei de una familia que no es la tuya: «la», no «mi»

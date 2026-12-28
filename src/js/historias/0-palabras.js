@@ -66,7 +66,7 @@ agua:[
 nieve:[
  {w:'おおかみ',kj:'狼',c:'n',es:'lobo',g:'m',ind:'un lobo',tipo:'ser',parte:1},
  {w:'はい',c:'n',es:'sí',g:'m',ind:'sí',tipo:'cosa',art:'',nm:'sí (respuesta)',parte:2,sube:1},
- {w:'しろい',kj:'白い',c:'a',na:0,es_m:'blanco',es_f:'blanca',ser:'es',de:['ゆき','くも','つき','はな','て'],parte:1},
+ {w:'しろい',kj:'白い',c:'a',na:0,es_m:'blanco',es_f:'blanca',ser:'es',de:['しっぽ','さら','ゆき','くも','つき','はな','て'],parte:1},
  {w:'ふゆ',kj:'冬',c:'l',es:'invierno',parte:1},
  {w:'よる',kj:'夜',c:'l',es:'de noche',parte:1},
  {w:'ちかく',kj:'近く',c:'l',es:'cerca',parte:1},
@@ -204,7 +204,7 @@ plato:[
  {w:'ください',c:'x',es:'por favor',nm:'por favor',parte:1,sube:1},
  {w:'いらっしゃいませ',c:'l',es:'bienvenidos (en un negocio)',parte:1},
  {w:'すみません',c:'l',es:'disculpe; perdón',parte:1},
- {w:'まるい',kj:'丸い',c:'a',na:0,es_m:'redondo',es_f:'redonda',ser:'es',de:['さら','ねこ'],parte:2},
+ {w:'まるい',kj:'丸い',c:'a',na:0,es_m:'redondo',es_f:'redonda',ser:'es',de:['おなか','さら','ねこ'],parte:2},
  {w:'テーブル',c:'n',es:'mesa',g:'f',ind:'una mesa',tipo:'cosa',parte:2},
  {w:'て',kj:'手',c:'n',es:'mano',g:'f',ind:'una mano',tipo:'cosa',parte:2},
  {w:'あらう',kj:'洗う',c:'v',grupo:1,es:'lavar',pres:'lava',pas:'lavó',ger:'lavando',rige:'を',sujetos:['ねこ','さら','いぬ','いえ','はは'],objetos:['て','さら','シャツ','\u2060ふく','くつ'],efecto:'otro',parte:2},
@@ -583,7 +583,20 @@ cuerpo:[
  {w:'つぎ',kj:'次',c:'n',es:'siguiente',g:'m',ind:'el siguiente',tipo:'nada',art:'',parte:2,sube:1,aparte:1,nm:'el siguiente'},
  {w:'いたい',kj:'痛い',c:'a',na:0,es_m:'dolorido',es_f:'dolorida',ser:'está',de:['あたま','おなか','あし'],parte:4,sube:1,nm:'doler'},
  {w:'いりません',kj:'要りません',c:'d',es:'no hace falta',parte:5,sube:1,aparte:1},
- {w:'どうぞ',c:'d',es:'toma; adelante',parte:5,sube:1,aparte:1}]};
+ {w:'どうぞ',c:'d',es:'toma; adelante',parte:5,sube:1,aparte:1}],
+// Cuento 8: el comedor
+mesa:[
+ {w:'うえ',kj:'上',c:'n',es:'parte de arriba',g:'f',ind:'encima',tipo:'nada',parte:1,sube:1,aparte:1,nm:'encima, arriba'},
+ {w:'まえ',kj:'前',c:'n',es:'parte de delante',g:'f',ind:'delante',tipo:'nada',parte:1,sube:1,aparte:1,nm:'delante'},
+ {w:'うしろ',kj:'後ろ',c:'n',es:'parte de atrás',g:'f',ind:'detrás',tipo:'nada',parte:3,sube:1,aparte:1,nm:'detrás, atrás'},
+ {w:'あげる',c:'v',grupo:2,es:'dar',pres:'da',pas:'dio',ger:'dando',rige:'を',sujetos:['さら','おとこのひと','おんなのひと','おかあさん','いぬ','ともだち'],objetos:['パン','にく','おちゃ','ごはん','りんご','たまご','みず','さかな'],efecto:'da',parte:2},
+ {w:'もらう',c:'v',grupo:1,es:'recibir',pres:'recibe',pas:'recibió',ger:'recibiendo',rige:'を',sujetos:['おとこのひと','おんなのひと','こども','いぬ','ねこ','ともだち'],objetos:['おちゃ','パン','にく','りんご','たまご','みず'],efecto:'compra',parte:3},
+ {w:'いただきます',c:'d',es:'gracias por la comida',parte:2,sube:1,aparte:1},
+ {w:'もっと',c:'d',es:'más',parte:2,sube:1,aparte:1},
+ {w:'だいじょうぶ',kj:'大丈夫',c:'d',es:'bien, sin problema',parte:5,sube:1,aparte:1},
+ {w:'ねこさん',kj:'猫さん',c:'d',es:'señor gato',parte:6,sube:1,aparte:1},
+ {w:'いい',c:'a',na:0,es_m:'bueno',es_f:'buena',ser:'es',de:['さら','いす','みせ','くつ','ぼうし'],parte:3},
+ {w:'しっぽ',c:'n',es:'cola',g:'f',ind:'una cola',tipo:'cosa',parte:5,sube:1}]};
 
 // Formas que solo salen al leer: [kanji, qué dice]
 const FOR={'こない':{kj:'来ない',es:'no viene'},
