@@ -1,6 +1,6 @@
 # Cuento 10: ごかい / El quinto piso
 
-Historia del dueño (28 dic 2026). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
+Texto aprobado por el dueño (28 dic 2026). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
 
 **Lo que nadie dice nunca:** quien atiende la recepción no puede irse hasta que otra persona ocupa su lugar. Ella firma, espera y contesta por educación.
 
