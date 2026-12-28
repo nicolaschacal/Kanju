@@ -82,11 +82,29 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 人男女子父母名
 - Palabras: 写真 · 父 · 母 · 人 · 兄 · 妹 · 私 · おじいさん · 五人 · 女 · 子 · 笑う · かわいい · 左 · 右 · 二人 · 顔 · お母さん · カメラ · 持つ · 並ぶ · 撮る · 四人 · 隣 · 椅子 · 座る · もう一度 · 自分 · 立つ · 呼ぶ · 名前 · 子ども · お父さん
 
+**7. Qué bonitas orejas (店)**: rehecho en dic 2026, ver CLAUDE.md. Lo que sigue es el plan anterior.
+
 **7. La tienda que vendía de a uno (店)** (34 palabras). Una tienda yokai vende una sola cosa por día para que mañana vuelva alguien.
 - Campos: compras, precios, contadores, これ/それ/あれ
 - Gramática: これ/この, contadores ひとつ a みっつ; solo leer: ください, いくら, がほしい
 - Kanji N5: 百円買安店
 - Palabras: 店 · りんご · 売る · 買う · お客さん · だけ · いくら · 百 · 円 · これ · それ · あれ · 何 · 知らない · 欲しい · 奥 · この · その · あの · かばん · 重い · お金 · ください · 一つ · 二つ · 三つ · 財布 · 忘れる · 箱 · 全部 · ドア · 閉める · 入れる · 返す
+
+### Reparto de la gramática desde el 7 (dic 2026)
+
+Lo propusieron tres especialistas (agentes) comparando con Minna no Nihongo, Genki y listas del N5. Falta que lo apruebe el dueño, cuento por cuento. Reemplaza el orden de gramática de la tabla de abajo.
+
+- 7 Tienda y cuerpo (hecho): precios, contar hasta tres, ください, A は B が, が いたい, から entre dos ideas.
+- 8 Comedor: contar hasta diez, posiciones, で de medio, dar y recibir, が (pero), そして y でも.
+- 9 Ropa: pasado de las cualidades, ほしい y たい, より, いちばん.
+- 10 Mapa: desde y hasta, transporte, ませんか, に いく, てください.
+- 11 Escuela: ている, てもいい, てはいけない.
+- 12 Voz: A て、B; くて; てから.
+- 13 Semana: días, fechas, まえに, もう y まだ.
+- 14 (libre: el cuerpo pasó al 7): ないで ください, なければ.
+- 15 Habitación: ことが できる, のが すき, や. 16 Canción: た, たことが ある, たり. 17 Viaje: だ y la forma corta, と おもう. 18 Mercado: oración delante del nombre. 19 Trabajo: とき, つもり, ほうが いい. 20 Cocina: ので, けど, でしょう. 21 Fiesta: んです, すぎる, repaso.
+
+Medido al terminar el 6: 102 palabras de las 742 de la lista (14 %). Con unas 28 por cuento, cerca del 70 % al llegar al 21. Falta en todo el juego: entender solo de oído, katakana, textos que no sean cuentos y distinguir kanji parecidos.
 
 ### Reparto de los cuentos 8 a 21
 

@@ -1,6 +1,12 @@
 // ---------- Frases para practicar lo que cada cuento estrena ----------
 // t: tema (ver TEMA en uniones.js). Escritas y revisadas; el formato es el de los pedidos de los cuentos
 const NUEVAS=[
+{t:'pues',por:1,une:[{v:'ふる',s:'あめ',con:'が',f:6},{v:'いく',sin:1,f:7}],es:'Llueve, así que no voy, con cortesía'},
+{t:'pues',por:1,une:[{v:'くる',s:'でんしゃ',con:'が',f:7},{v:'かえる',sin:1,f:6}],es:'El tren no viene, así que vuelvo, con cortesía'},
+{t:'pues',por:1,une:[{v:'ある',s:'ごはん',con:'が',f:7},{v:'かう',o:'パン',sin:1,f:6}],es:'No hay comida, así que compro pan, con cortesía'},
+{t:'pues',por:1,une:[{v:'いる',s:'いぬ',con:'が',f:7},{v:'さがす',sin:1,f:6}],es:'El perro no está, así que lo busco, con cortesía'},
+{t:'pues',por:1,une:[{v:'いたい',s:'おなか',con:'が',f:6},{v:'たべる',sin:1,f:7}],es:'Me duele la barriga, así que no como, con cortesía'},
+{t:'pues',por:1,une:[{v:'ある',s:'おかね',con:'が',f:6},{v:'かう',o:'りんご',sin:1,f:6}],es:'Tengo dinero, así que compro manzanas, con cortesía'},
 {t:'cu',v:'なる',cu:'つめたい',s:'みず',f:0,es:'El agua se vuelve fría'},
 {t:'cu',v:'なる',cu:'くらい',s:'にわ',f:2,fr:2,es:'El jardín se volvió oscuro'},
 {t:'cu',v:'なる',cu:'おおきい',s:'くも',f:6,fr:4,es:'La nube se vuelve grande, con cortesía'},

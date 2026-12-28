@@ -73,7 +73,7 @@ const VALE={},UNES={};UNIR.forEach(({a,b,q,e})=>{[a,b].forEach(m=>m.o&&(VALE[m.v
 Object.values(CUENTOS).forEach(c=>c.pts.forEach(p=>p.re?.forEach(b=>b.o&&(VALE[b.v]??=[]).push(b.o))));
 // ---------- Lo que ya enseñó la historia ----------
 // Cada tema se practica libre recién cuando se armó en un cuento. La lista está en nuevas.js
-const TEMA={te:b=>b.une?.[0].f===TE&&VERB.includes(b.une[0].v),kute:b=>b.une?.[0].f===TE&&AA.includes(b.une[0].v),ga:b=>b.une&&b.une[0].f!==TE,ka:b=>b.ka&&!b.sin,masenka:b=>b.sin&&b.f===7&&b.ka,mashou:b=>b.f===24,kara:b=>b.kara,naide:b=>b.f===22,moiika:b=>b.f===23&&b.ka,itsu:b=>b.a==='いつ',cu:b=>b.cu,mada:b=>b.a==='まだ',mou:b=>b.a==='もう',da:b=>b.v==='だ',dakara:b=>b.ab==='だから',demo:b=>b.ab==='でも',daremo:b=>b.s==='だれも',nanimo:b=>b.o==='なにも'};
+const TEMA={te:b=>b.une?.[0].f===TE&&VERB.includes(b.une[0].v),kute:b=>b.une?.[0].f===TE&&AA.includes(b.une[0].v),ga:b=>b.une&&!b.por&&b.une[0].f!==TE,pues:b=>b.por,ka:b=>b.ka&&!b.sin,masenka:b=>b.sin&&b.f===7&&b.ka,mashou:b=>b.f===24,kara:b=>b.kara,naide:b=>b.f===22,moiika:b=>b.f===23&&b.ka,itsu:b=>b.a==='いつ',cu:b=>b.cu,mada:b=>b.a==='まだ',mou:b=>b.a==='もう',da:b=>b.v==='だ',dakara:b=>b.ab==='だから',demo:b=>b.ab==='でも',daremo:b=>b.s==='だれも',nanimo:b=>b.o==='なにも'};
 // Con ?todo, un cuento jugado desde el principio solo cuenta lo de los anteriores
 const vistos=()=>TODO&&S.p<NP?ORDEN.slice(0,ORDEN.indexOf(S.h)+1):ORDEN,armo=(t,h)=>CUENTOS[h].pts.some((q,i)=>q.b?.some((b,j)=>(i<prog(h)||h===S.h&&i===S.p&&j<S.b)&&TEMA[t](b))||i<prog(h)&&q.re?.some(b=>TEMA[t](b))),sabe=t=>vistos().some(h=>armo(t,h));
 // Palabras que un cuento ya terminado reparte y a esta persona todavía no le llegaron
