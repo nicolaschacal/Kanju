@@ -14,9 +14,9 @@ Idea: dónde está (うえ, まえ), y cuántos hay (la cantidad va antes de あ
 6. ねこと いぬは すわります。| El gato y el perro se sientan
 
 ## 2. La comida
-Idea: dar. «に» es a quién se lo das. Palabras: あげる, にく, いただきます, たくさん, おいしい, もっと.
+Idea: dar. «に» es a quién se lo das. Palabras: あげる, そして, にく, いただきます, たくさん, おいしい, もっと.
 1. おおきい さらは いぬに パンを あげます。| El plato grande le da pan al perro
-2. ねこに にくを あげます。| Le da carne al gato
+2. そして、ねこに にくを あげます。| Y le da carne al gato
 3. —いただきます。| Gracias por la comida
 4. ねこは たくさん たべます。| El gato come mucho
 5. —おいしいですか。| ¿Está rico?
@@ -42,7 +42,7 @@ Idea: contar del cuatro al diez. Palabras: かぞえる, よっつ, いつつ, �
 6. —いいですね。| Qué bien
 
 ## 5. La mañana
-Idea: repaso de «pero» y de cómo es alguien. Palabras: あさ, まるい, しっぽ, しろい, だいじょうぶ.
+Idea: repaso de «pero» y de cómo es alguien. Palabras: あさ, まるい, しっぽ, しろい, だいじょうぶ, でも.
 1. あさです。ねこは おなかが まるいです。| Es de mañana. El gato tiene la barriga redonda
 2. てと しっぽが しろいです。| Tiene las manos y la cola blancas
 3. いぬは ねこを みます。| El perro mira al gato
@@ -50,7 +50,7 @@ Idea: repaso de «pero» y de cómo es alguien. Palabras: あさ, まるい, し
 5. —だいじょうぶですが、さむいです。| Estoy bien, pero tengo frío
 6. おおきい さらは ねこに ごはんを あげます。| El plato grande le da comida al gato
 7. —もっと どうぞ。| Más, adelante
-8. いぬは いえに かえります。ねこは かえりません。| El perro vuelve a casa. El gato no vuelve
+8. いぬは いえに かえります。でも、ねこは かえりません。| El perro vuelve a casa. Pero el gato no vuelve
 
 ## 6. Diez
 Nada nuevo salvo «さん».
@@ -59,7 +59,7 @@ Nada nuevo salvo «さん».
 3. ちいさい さらは しろいです。しっぽが あります。| El plato pequeño es blanco. Tiene cola
 4. いぬは その さらの まえに すわります。| El perro se sienta delante de ese plato
 5. —こんばんは、ねこさん。| Buenas noches, señor gato
-6. いぬは にくを もらいます。ねこに おちゃを あげます。| El perro recibe carne. Le da té al gato
+6. いぬは にくを もらいます。そして、ねこに おちゃを あげます。| El perro recibe carne. Y le da té al gato
 7. —いただきます。| Gracias por la comida
 8. _とても おいしいです。| Está muy rico
 
