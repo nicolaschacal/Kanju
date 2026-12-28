@@ -1,7 +1,7 @@
 // ================= Séptimo cuento: la tienda y el cuerpo =================
 // Lo cuenta Sensei. La persona de la tienda elogia una parte del cuerpo y la noche siguiente la tiene ella. Nadie lo dice nunca: ni la lectura, ni Sensei, ni el gato, ni las preguntas. Cada cosa tiene una explicación corriente, y a nadie le duele lo que perdió.
 // La clave sigue siendo «tienda»: ahí está el avance guardado. El cuento anterior está en docs/cuentos/7-tienda-anterior.js
-CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#8E6BB0',kgc:'#3A2458',apag:['#BBA6CC','#A48FB8'],una:'#CDBBDD',
+CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',kgc:'#40260F',apag:['#B9A48A','#A48D70'],una:'#CDBBA2',
  llega:['Es de noche y hay una luz encendida. Es una tienda.','Se escribe 店, tienda. Escríbelo.'],
  trazos:['Un techo. Cruje.','Se movió la cortina.','El mostrador.','Ya está abierta.'],
  kg:()=>'店',
