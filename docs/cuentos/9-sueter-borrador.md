@@ -1,6 +1,6 @@
 # Cuento 9: おばあさんの セーター / El suéter de la abuela
 
-Historia del dueño (28 dic 2026). No se cambia ni se le suman detalles. Lo cuenta Sensei, todo en です/ます.
+Texto aprobado por el dueño (28 dic 2026, «está perfecto»). No se cambia ni se le suman detalles. Lo cuenta Sensei, todo en です/ます.
 
 **Lo que nadie dice nunca:** con qué teje la abuela. El hombre que tomó té no vuelve, y su pez está en la manga; después entra el estudiante, y en primavera ella teje un gorro.
 
