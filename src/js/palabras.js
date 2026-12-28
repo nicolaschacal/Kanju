@@ -27,3 +27,5 @@ Object.values(PAL).flat().forEach((q,i)=>{const w=q.w;if((TAB[w]||WD[w])&&!q.sub
   if(q.c==='d'){ADV[w]=q.es;PA[w]=['',PAPEL[i%PAPEL.length]]}});
 // «する» cambia de raíz: す, し
 if(VS.する)Object.assign(VS.する,{st:'す',ka:'す',e:conTe(['る',...RU.slice(1)],'て')});
+// En el cuento 5 habla Sensei de una familia que no es la tuya: «la», no «mi»
+{const de5=(w,t)=>{const a=ES[w];ES[w]=()=>S.h==='perro'?[t,'f']:a()};de5('いもうと','la hermana menor');de5('かぞく','la familia')}

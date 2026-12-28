@@ -2,7 +2,7 @@
 // Los audios van en paquetes que se bajan al abrir un cuento: m1.mp3 trae las palabras del muro que estrena el cuento 1; l1.mp3, su lectura.
 // voces.json dice, por paquete, dónde empieza cada audio y cuánto mide. La clave es cómo suena la pieza, en kana; con «。» detrás, la que cierra una frase; con «L:» delante, una línea leída.
 // Los paquetes que empiezan con «s» son de ElevenLabs: s1, s2… las palabras que dice Sensei en el muro (cada cuento usa las de antes y suma las suyas); sl1, sl2… la lectura, con sus personajes. En los cuentos que no están en SEN sigue el viejo.
-const SEN={arbol:['s1','sl1'],fuego:['s1','s2','sl2'],agua:['s1','s2','s3','sl3'],nieve:['s1','s2','s3','s4','sl4'],perro:['s1','s2','s3','s4','s5','sl5']};
+const SEN={arbol:['s1','sl1'],fuego:['s1','s2','sl2'],agua:['s1','s2','s3','sl3'],nieve:['s1','s2','s3','s4','sl4'],perro:['s1','s2','s3','s4','s5','s5b','sl5']};
 // Si falta un audio, habla la voz del teléfono.
 const VOZ={k:null,b:null,s:{},de:'',p:new Map(),c:new Map(),n:[],id:0,h:''};
 VOZ.ya=fetch('voz/voces.json').then(r=>r.ok?r.json():Promise.reject()).then(i=>{const m=new Map();for(const p in i)if(p[0]!=='s')for(const k in i[p])m.set(k,[p,...i[p][k]]);MALAS.forEach(k=>m.delete(k));VOZ.k=VOZ.b=m;for(const h in SEN){const s=new Map();SEN[h].forEach(p=>{for(const k in i[p]||{})s.set(k,[p,...i[p][k]])});VOZ.s[h]=new Map([...[...m].filter(([k])=>!k.startsWith('L:')&&!s.has(k.replace('。',''))),...s])}}).catch(()=>{VOZ.k=VOZ.b=new Map()});
