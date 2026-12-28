@@ -34,7 +34,7 @@ Palabras: かみ (clave かみ2), ながい, ひとつ, みっつ, さんびゃ�
 1. おんなのひとが みせに きます。かみが ながいです。| Una mujer viene a la tienda. Tiene el pelo largo
 2. —りんごを みっつ ください。| Deme tres manzanas, por favor
 3. —さんびゃくえんです。| Son trescientos yenes
-4. おんなのひとは おかねを おきます。| La mujer pone el dinero
+4. おんなのひとは テーブルに おかねを おきます。| La mujer pone el dinero en la mesa
 5. みせの ひとは おんなのひとの かみを みます。| La persona de la tienda mira el pelo de la mujer
 6. —きれいな かみですね。| Qué bonito pelo
 
@@ -57,10 +57,12 @@ Palabras: いりません, どうぞ.
 2. —おかねが ありませんから、かいません。| No tengo dinero, así que no compro
 3. —おかねは いりません。どうぞ。きれいな みみですね。| No hace falta dinero. Toma. Qué bonitas orejas
 4. こどもは へやで りんごを たべます。| El niño come la manzana en su cuarto
-5. おかあさんは ごはんを つくります。—ごはんです。| Mamá prepara la comida. —La comida
-6. こどもは こたえません。| El niño no contesta
-7. おかあさんが へやに きます。—ごはんです。| Mamá viene al cuarto. —La comida
-8. こどもは こたえません。りんごを たべます。| El niño no contesta. Come la manzana
+5. おかあさんは ごはんを つくります。| Mamá prepara la comida
+6. —ごはんです。| Es la comida
+7. こどもは こたえません。| El niño no contesta
+8. おかあさんが へやに きます。| Mamá viene al cuarto
+9. —ごはんです。| Es la comida
+10. こどもは こたえません。りんごを たべます。| El niño no contesta. Come la manzana
 
 ## 6. Otra noche
 Nada nuevo. Repite la frase unida.
