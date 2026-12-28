@@ -1,6 +1,6 @@
 # Cuento 11: ねこの べんきょう / El gato estudia
 
-Historia del dueño (28 dic 2026, versión de siete partes). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
+Texto aprobado por el dueño (28 dic 2026). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
 
 **Lo que nadie dice nunca:** el gato se queda con la voz de la mujer, y a ella le queda la de él. El último «ニャー» es de ella. La parte 6 repite la 1 con los papeles cambiados. Cada parte termina con una línea corriente que deja una pregunta.
 
@@ -9,7 +9,7 @@ Ya se conoce (cuentos 1 a 10), entre otras: ねこ おんなのひと いえ い
 
 ## 1. La cena
 1. おんなのひとが ねこと すんでいます。| Una mujer vive con un gato
-2. おんなのひとは いすに すわって、ばんごはんを たべます。| La mujer se sienta en la silla y come la cena
+2. おんなのひとは いすに すわって、ごはんを たべます。| La mujer se sienta en la silla y come
 3. ねこは テーブルの したに います。| El gato está debajo de la mesa
 4. —ニャー。| Miau
 5. よるです。おんなのひとは でんきを けして、ねます。| Es de noche. La mujer apaga la luz y se duerme
@@ -46,7 +46,7 @@ Ya se conoce (cuentos 1 a 10), entre otras: ねこ おんなのひと いえ い
 ## 6. La voz
 1. ねこの こえは おんなのひとの こえと おなじです。| La voz del gato es igual a la voz de la mujer
 2. おんなのひとは くちを あけます。なにも いいません。| La mujer abre la boca. No dice nada
-3. ねこは いすに すわって、ばんごはんを たべます。| El gato se sienta en la silla y come la cena
+3. ねこは いすに すわって、ごはんを たべます。| El gato se sienta en la silla y come
 4. おんなのひとは テーブルの したに います。| La mujer está debajo de la mesa
 
 ## 7. El vecino
@@ -64,4 +64,4 @@ Ya se conoce (cuentos 1 a 10), entre otras: ねこ おんなのひと いえ い
 Los tres arreglos de los revisores están puestos: «が» en la primera línea, «ドアの むこうから» y «habla poco».
 Nuevas por parte: 7, 9 (ほん se escribe al empezar: 8 sobres), 4, 3, 6, 2, 2 (ノックする, むこう). Solo en el muro: へた (4), いつも (6), ときどき (7). Total, 36.
 Avisos: て que une (primero cada acción sola, después juntas; pegada:2 y luego pegada:1); しずか + に; くらい → くらくて; わかる y じょうず con が; あまり con «no». Armar antes de leer: すんでいます (vive), «」, と おなじ, こえが します (se oye), きて de くる. Armar しずかで en el muro.
-Dibujos nuevos: した, でんき, としょかん, ばんごはん.
+Dibujos nuevos: した, でんき, としょかん. «Cena» pasó a ごはん, que ya se conoce (el dueño, 28 dic): 37 palabras, contando «libro» y las piezas する y なにも.

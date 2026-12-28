@@ -47,7 +47,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 | 8 Nueve platos | comedor | dónde está, dar y recibir | が (pero), でも, そして, contar hasta 10, さん | 7, 8, 10, 11 |
 | 9 El suéter de la abuela | ropa y estaciones | forma て con ています: hacer ahora y llevar puesto | だから, それから | 14, 15 |
 | 10 El quinto piso | una oficina y direcciones | てください; から〜まで | で de medio, cuánto se tarda | 4, 5, 7, 11, 14 |
-| 11 | biblioteca de noche | unir acciones con て; くて / で | わかる, じょうず, frecuencia | 9, 16 |
+| 11 El gato estudia | biblioteca de noche | unir acciones con て; くて / で | わかる, じょうず, frecuencia | 9, 16 |
 | 12 | la ciudad en taxi, teléfono (idea: «Un lugar, por favor») | てもいい / てはいけません; てから | もう, まだ | 7, 15, 16 |
 | 13 | hospital | たい, ほしい; ir a hacer algo (に いく) | días de la semana, ませんか / ましょうか | 4, 6, 13, 14 |
 | 14 | un muñeco de nieve | pasado de las cualidades; より, いちばん | meses y fechas, く なる | 4, 12, 19 |
