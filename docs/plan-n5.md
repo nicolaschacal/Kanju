@@ -68,7 +68,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 | Cuentos | Partes | Palabras nuevas |
 |---|---|---|
 | 8 | 6 | 33 |
-| 9 | 8 | unas 32 |
+| 9 | 7 | 32 |
 | 10 a 12 | 7 u 8 | unas 34 |
 | 13 a 16 | 8 | unas 36 |
 | 17 a 21 | 8 | unas 38 |
