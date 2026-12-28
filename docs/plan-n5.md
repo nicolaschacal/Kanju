@@ -45,7 +45,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 | 6 Mi amiga | escuela | cualidad + です, すき | な, どうして / から, hora | 4, 8, 9 |
 | 7 Qué bonitas orejas | tienda y cuerpo | は〜が, から entre dos ideas | precios, contar hasta 3, ください, いたい, ね | 3, 9, 11, 16 |
 | 8 Nueve platos | comedor | dónde está, dar y recibir | が (pero), でも, そして, contar hasta 10, さん | 7, 8, 10, 11 |
-| 9 | ropa, un parque | forma て con ています: hacer ahora y llevar puesto | だから, それから | 14, 15 |
+| 9 El suéter de la abuela | ropa y estaciones | forma て con ています: hacer ahora y llevar puesto | だから, それから | 14, 15 |
 | 10 | un taxi y un mapa | てください; から〜まで | で de medio, cuánto se tarda | 4, 5, 7, 11, 14 |
 | 11 | biblioteca de noche | unir acciones con て; くて / で | わかる, じょうず, frecuencia | 9, 16 |
 | 12 | oficina y teléfono | てもいい / てはいけません; てから | もう, まだ | 7, 15, 16 |
@@ -63,10 +63,21 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 - **Fijo:** gramática, orden, tema y tope de palabras. Si una historia no admite su gramática, cambia la historia.
 - **Libre:** trama, personajes y hasta seis palabras.
 - **Se revisa dos veces:** al terminar el 12 y al terminar el 16. Las ideas que aparezcan antes se anotan abajo y esperan.
-- **Palabras por cuento:** unas 24 nuevas; hasta 28 si hay una familia (números, días). Y al menos 12 de cuentos anteriores, elegidas entre las que menos volvieron.
+- **Palabras y partes (pedido del dueño, 28 dic 2026): van subiendo.** Lo que sube es la cantidad de partes, no el peso de cada una: 4 o 5 palabras nuevas por parte, como hoy. Además, al menos 12 palabras de cuentos anteriores, las que menos volvieron.
+
+| Cuentos | Partes | Palabras nuevas |
+|---|---|---|
+| 8 | 6 | 31 |
+| 9 | 8 | unas 32 |
+| 10 a 12 | 7 u 8 | unas 34 |
+| 13 a 16 | 8 | unas 36 |
+| 17 a 21 | 8 | unas 38 |
+| 22 en adelante, sin gramática nueva | 6 a 8 | unas 34 |
+
+  Si al revisar el 12 los aciertos a la primera bajan del 70 %, no se sube más.
 - Del 9 al 16, algún personaje habla corto, solo con formas ya vistas, para no olvidar lo de los cuentos 1 a 5.
 - Una idea de gramática por parte. Lo que un cuento enseña vuelve en los dos siguientes.
-- El 21 no llega a todo el vocabulario: a este ritmo, cerca del 60 % de la lista propia. Se promete la gramática habitual del N5, no el examen.
+- Vocabulario: a este ritmo, cerca del 77 % de la lista propia en el 21; el resto entra en unos cinco o seis cuentos más, por temas y sin gramática nueva (unos 27 en total). El examen pide además escuchar, distinguir kanji y responder con tiempo.
 
 ### Qué medir
 1. Palabras nuevas que vuelven en los dos cuentos siguientes. Meta: 80 %. Hoy, de 69 palabras de los cuentos 2 a 5, 33 no vuelven (en pedidos ni lectura; sin contar «Repaso» ni las frases libres).
