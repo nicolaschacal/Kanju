@@ -24,3 +24,15 @@ Premisa que trajo el dueño (28 dic, 13:31): el taxi no cobra dinero, cobra luga
 5. **El puente.** «Un lugar más, por favor». «El puente». El taxi sigue derecho. No hay puente. No hay río. Cinco minutos.
 6. **El último.** El mapa está blanco. Hay una sola casa. «Un lugar más, por favor». «Mi casa». «Muchas gracias».
 7. **La llegada.** El taxi se detiene. «Llegamos. Baje, por favor». El perro se baja. El taxi se va. Viene otro taxi. «¿Adónde va?» El perro no contesta.
+
+## C. El quinto piso (la que eligió el dueño, 28 dic, 13:51; guion pendiente de que lo apruebe)
+Premisa del dueño (hecha con Gemini, «El último piso»): alguien nuevo pregunta cómo llegar al quinto piso, siempre vuelve a la misma recepción y termina atendiendo ella. Mezcla oficina y direcciones. Quitado por explicar demasiado o por nivel: la advertencia, la fila de gente sentada, los nombres tachados, el apagón y el cuerpo que no obedece. El intercambio pasa con dos pedidos corrientes: «escriba su nombre» y «espere aquí».
+
+1. **El primer día.** Son las ocho de la mañana. Una mujer llega a la oficina. Es una empleada nueva. En la recepción hay un hombre. «Disculpe. ¿Cómo se va desde el primer piso hasta el quinto?» «Siga derecho, por favor. Doble a la derecha, por favor».
+2. **El ascensor.** Va en ascensor hasta el quinto piso. La puerta se abre. Hay una recepción. Hay un hombre. «¿Es el quinto piso?» «No. Es el primero. Siga derecho, por favor. Doble a la derecha, por favor».
+3. **La escalera.** «¿Dónde está la escalera?» «A la izquierda». Sube caminando. Segundo, tercero, cuarto, quinto. Abre la puerta. Hay una recepción. Hay un hombre.
+4. **El reloj.** Mira el reloj. Son las ocho. «¿Cuánto se tarda hasta el quinto piso?» «Cinco minutos». El hombre está cansado.
+5. **El cuaderno.** «Escriba su nombre aquí, por favor». En el cuaderno hay muchos nombres. La mujer escribe el suyo. «Muchas gracias».
+6. **La silla.** El hombre se pone de pie. «Espere aquí, por favor». Sigue derecho. Dobla a la derecha. La mujer espera.
+7. **La recepción.** El hombre no vuelve. La mujer se sienta en la silla. Mira el reloj. Son las ocho.
+8. **El primer día.** Un hombre llega a la oficina. Es un empleado nuevo. «Disculpe. ¿Cómo se va desde el primer piso hasta el quinto?» «Siga derecho, por favor. Doble a la derecha, por favor».
