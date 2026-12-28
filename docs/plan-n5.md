@@ -74,6 +74,8 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento) ni consulté Minna no
 - Kanji N5: 一二三四五六七八九十時分半午
 - Palabras: 犬 · 六時 · しっぽ · 長い · 歩く · 後ろ · 道 · 音 · ぺた · 大丈夫 · 止まる · 急ぐ · 鳴く · 怖い · ちょっと · 十分 · 今 · 晩ご飯 · 休む · 前 · ごろ · どうして · 外 · 時計 · 七時 · 毎日 · 遅い · 始まる · 終わる · お腹 · 八時 · 着く
 
+**6. Mi amiga (友)**: rehecho en dic 2026, ver CLAUDE.md. Lo que sigue es el plan anterior.
+
 **6. La foto donde faltaba uno (女+子=好)** (33 palabras). Una familia se saca la foto y siempre falta alguien distinto: quien la saca.
 - Campos: familia, personas, edad
 - Gramática: 父/お父さん, ませんでした, が好き, contar personas

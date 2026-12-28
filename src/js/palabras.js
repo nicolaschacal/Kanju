@@ -13,7 +13,7 @@ VS.いる.e=conTe([...RU],'て');VERB.push('おちる');VS.おちる={st:'おち
 ['たべる','ねる','みる','とける','くる','ゆれる','おちる'].forEach(w=>VS[w].e=colas(w,2));GOD.forEach(w=>VS[w].e=colas(w,1));
 // «No hay» es ない, entero: no queda nada de あ
 VS.ある={st:'あ',ka:'あ',tail:'',c:'#6B5228',e:['る','ない','った','なかった',,,'ります','りません','りました','りませんでした']};
-APARTE.push(...[...PAL.repaso.filter(q=>!q.suelta),...PAL.familia.filter(q=>q.aparte)].map(q=>q.w));
+APARTE.push(...[...PAL.repaso.filter(q=>!q.suelta),...[...PAL.familia,...PAL.amiga].filter(q=>q.aparte)].map(q=>q.w));
 const AJ={};
 // くて y で: una cualidad que se une con otra
 [...new Set(AA.map(a=>VS[a].e))].forEach(e=>e[20]=e[0]==='だ'?'で':'くて');

@@ -14,7 +14,7 @@ fuego:[
  {w:'そして',c:'l',es:'y entonces',parte:1},
  {w:'ふるい',kj:'古い',c:'a',na:0,es_m:'viejo',es_f:'vieja',ser:'es',de:['いえ','だいどころ','まど','でんき','これ','しょくどう','ちず'],parte:2},
  {w:'くらい',kj:'暗い',c:'a',na:0,es_m:'oscuro',es_f:'oscura',ser:'está',de:['いえ','だいどころ','もり','にわ','まど','きょうしつ','がっこう','としょかん'],parte:2},
- {w:'はいる',kj:'入る',c:'v',grupo:1,es:'entrar',pres:'entra',pas:'entró',ger:'entrando',rige:'に',sujetos:['火','ねこ','木','みず','いぬ','ゆき'],objetos:['いえ','だいどころ','もり','にわ','かわ','コップ','しょくどう','くつ','きょうしつ'],efecto:'mueve',parte:2,est:'está adentro'},
+ {w:'はいる',kj:'入る',c:'v',grupo:1,es:'entrar',pres:'entra',pas:'entró',ger:'entrando',rige:'に',sujetos:['がくせい','ともだち','おんなのこ','火','ねこ','木','みず','いぬ','ゆき'],objetos:['がっこう','へや','いえ','だいどころ','もり','にわ','かわ','コップ','しょくどう','くつ','きょうしつ'],efecto:'mueve',parte:2,est:'está adentro'},
  {w:'でんき',kj:'電気',c:'n',es:'luz',g:'f',ind:'una luz',tipo:'cosa',parte:2,nm:'luz eléctrica, lámpara'},
  {w:'つける',c:'v',grupo:2,es:'prender',pres:'prende',pas:'prendió',ger:'prendiendo',rige:'を',sujetos:['おかあさん','おとうさん','おばあさん','いえ','木','ねこ','火','ゆき'],objetos:['あかり','でんき'],efecto:'prende',parte:2},
  {w:'だれも',kj:'誰も',c:'l',es:'nadie',parte:2},
@@ -29,7 +29,7 @@ fuego:[
  {w:'すこし',kj:'少し',c:'l',es:'un poco',parte:3},
  {w:'だから',c:'l',es:'por eso',parte:4},
  {w:'まど',kj:'窓',c:'n',es:'ventana',g:'f',ind:'una ventana',tipo:'cosa',parte:5},
- {w:'あける',kj:'開ける',c:'v',grupo:2,es:'abrir',pres:'abre',pas:'abrió',ger:'abriendo',rige:'を',sujetos:['おかあさん','おとうさん','おにいさん','おばあさん','わたし','ねこ','いえ','木','だれか','ちち','あに','みせ','火','はな','ちち','はは','あに','いもうと','こども','おんなのひと'],objetos:['ドア','まど','れいぞうこ','はこ','じしょ','れいぞうこ','てがみ'],efecto:'abre',parte:5},
+ {w:'あける',kj:'開ける',c:'v',grupo:2,es:'abrir',pres:'abre',pas:'abrió',ger:'abriendo',rige:'を',sujetos:['がくせい','おんなのこ','おかあさん','おとうさん','おにいさん','おばあさん','わたし','ねこ','いえ','木','だれか','ちち','あに','みせ','火','はな','ちち','はは','あに','いもうと','こども','おんなのひと'],objetos:['ドア','まど','れいぞうこ','はこ','じしょ','れいぞうこ','てがみ'],efecto:'abre',parte:5},
  {w:'でる',kj:'出る',c:'v',grupo:2,es:'salir',pres:'sale',pas:'salió',ger:'saliendo',rige:'を',sujetos:['ねこ','火','みず','木','いぬ','\u2060ふく','ゆき'],objetos:['いえ','だいどころ','もり','にわ'],efecto:'mueve',parte:5,ob:'de'},
  {w:'きのう',kj:'昨日',c:'l',es:'ayer',parte:5},
  {w:'そば',c:'l',es:'al lado',parte:5},
@@ -59,7 +59,7 @@ agua:[
  {w:'たくさん',c:'l',es:'mucho',parte:4},
  {w:'うみ',kj:'海',c:'n',es:'mar',g:'m',ind:'un mar',tipo:'lugar',parte:5},
  {w:'とおい',kj:'遠い',c:'a',na:0,es_m:'lejano',es_f:'lejana',ser:'está',de:['うみ','いえ','もり','えき','くに'],parte:5,pred:'lejos'},
- {w:'かえる',kj:'帰る',c:'v',grupo:1,es:'volver',pres:'vuelve',pas:'volvió',ger:'volviendo',rige:'に',sujetos:['みず','ねこ','木','火','いぬ','あに','ちず','ゆき','いもうと','ちち','にちようび','こども','おんなのひと','でんしゃ'],objetos:['いえ','もり','うみ','にわ'],efecto:'mueve',parte:5},
+ {w:'かえる',kj:'帰る',c:'v',grupo:1,es:'volver',pres:'vuelve',pas:'volvió',ger:'volviendo',rige:'に',sujetos:['がくせい','みんな','みず','ねこ','木','火','いぬ','あに','ちず','ゆき','いもうと','ちち','にちようび','こども','おんなのひと','でんしゃ'],objetos:['いえ','もり','うみ','にわ'],efecto:'mueve',parte:5},
  {w:'そら',kj:'空',c:'l',es:'cielo',parte:5},
  {w:'くも',kj:'雲',c:'n',es:'nube',g:'f',ind:'una nube',tipo:'cosa',parte:6},
  {w:'コップ',c:'n',es:'vaso',g:'m',ind:'un vaso',tipo:'cosa',parte:8}],
@@ -160,7 +160,7 @@ foto:[
  {w:'なまえ',kj:'名前',c:'l',es:'nombre',parte:5},
  {w:'こども',kj:'子ども',c:'l',es:'niño, hijo',parte:2},
  {w:'おとうさん',kj:'お父さん',c:'l',es:'papá (al llamarlo, o el de otro)',parte:5},
- {w:'すき',kj:'好き',c:'a',na:1,es_m:'querido',es_f:'querida',ser:'es',de:[],parte:6,sube:1,nm:'gustar'}],
+ {w:'すき',kj:'好き',c:'a',na:1,es_m:'querido',es_f:'querida',ser:'es',de:['がっこう','いえ','ねこ','ともだち'],parte:6,sube:1,nm:'gustar'}],
 tienda:[
 
  {w:'みせ',kj:'店',c:'n',es:'tienda',g:'f',ind:'una tienda',tipo:'lugar',parte:1},
@@ -194,7 +194,7 @@ tienda:[
  {w:'はこ',kj:'箱',c:'n',es:'caja',g:'f',ind:'una caja',tipo:'cosa',parte:4},
  {w:'ぜんぶ',kj:'全部',c:'l',es:'todo',parte:4},
  {w:'ドア',c:'n',es:'puerta',g:'f',ind:'una puerta',tipo:'cosa',parte:5},
- {w:'しめる',kj:'閉める',c:'v',grupo:2,es:'cerrar',pres:'cierra',pas:'cerró',ger:'cerrando',rige:'を',sujetos:['おかあさん','おとうさん','おにいさん','おばあさん','みせ','あに','はな'],objetos:['ドア','まど'],efecto:'cierra',parte:5},
+ {w:'しめる',kj:'閉める',c:'v',grupo:2,es:'cerrar',pres:'cierra',pas:'cerró',ger:'cerrando',rige:'を',sujetos:['がくせい','おんなのこ','おかあさん','おとうさん','おにいさん','おばあさん','みせ','あに','はな'],objetos:['ドア','まど'],efecto:'cierra',parte:5},
  {w:'いれる',kj:'入れる',c:'v',grupo:2,es:'meter',pres:'mete',pas:'metió',ger:'metiendo',rige:'を',sujetos:['みせ','ねこ'],objetos:['さいふ','しお'],efecto:'pone',parte:5,d:'en'},
  {w:'かえす',kj:'返す',c:'v',grupo:1,es:'devolver',pres:'devuelve',pas:'devolvió',ger:'devolviendo',rige:'を',sujetos:['みせ','いぬ','あに'],objetos:['さいふ','さら','ちず'],efecto:'da',parte:7}],
 plato:[
@@ -331,7 +331,7 @@ libro:[
  {w:'しつもん',kj:'質問',c:'l',es:'pregunta',parte:4},
  {w:'ノート',c:'n',es:'cuaderno',g:'m',ind:'un cuaderno',tipo:'cosa',parte:5},
  {w:'おしえる',kj:'教える',c:'v',grupo:2,es:'enseñar',pres:'enseña',pas:'enseñó',ger:'enseñando',rige:'を',sujetos:['ほん','はは','こえ','はな'],objetos:['なまえ','ことば','しつもん','えいご'],efecto:'enseña',parte:5,nm:'enseñar, decir',le:1},
- {w:'こたえる',kj:'答える',c:'v',grupo:2,es:'responder',pres:'responde',pas:'respondió',ger:'respondiendo',rige:'に',sujetos:['わたし','おかあさん','おにいさん','がくせい','ゆき','こえ','こども','いぬ'],objetos:['せんせい','はな'],efecto:'responde',parte:5,le:1},
+ {w:'こたえる',kj:'答える',c:'v',grupo:2,es:'responder',pres:'responde',pas:'respondió',ger:'respondiendo',rige:'に',sujetos:['ともだち','おんなのこ','わたし','おかあさん','おにいさん','がくせい','ゆき','こえ','こども','いぬ'],objetos:['せんせい','はな'],efecto:'responde',parte:5,le:1},
  {w:'し',kj:'四',c:'l',es:'cuatro (el otro nombre)',parte:5},
  {w:'しち',kj:'七',c:'l',es:'siete (el otro nombre)',parte:5},
  {w:'く',kj:'九',c:'l',es:'nueve (el otro nombre)',parte:5},
@@ -419,7 +419,7 @@ repaso:[
  {w:'ひとりで',kj:'一人で',c:'d',es:'solo',parte:2,ini:0,sube:1},
  {w:'いつも',c:'d',es:'siempre',parte:2,sube:1},
  {w:'ひとり',kj:'一人',c:'n',es:'solo',g:'m',ind:'una persona',tipo:'ser',parte:5,art:'',nm:'solo; una persona',sube:1},
- {w:'ともだち',kj:'友達',c:'n',es:'amigo',g:'m',ind:'un amigo',tipo:'ser',parte:1,sube:1},
+ {w:'ともだち',kj:'友達',c:'n',es:'amigo',g:'m',ind:'un amigo',tipo:'ser',parte:1,sube:1,suelta:1},
  {w:'まいばん',kj:'毎晩',c:'d',es:'todas las noches',parte:2,ini:0,sube:1},
  {w:'そこ',c:'n',es:'ahí',g:'m',ind:'ahí',tipo:'lugar',parte:1,art:'',sube:1},
  {w:'また',c:'d',es:'otra vez',parte:2,ini:0,sube:1},
@@ -479,7 +479,7 @@ repaso:[
  {w:'なまえ',kj:'名前',c:'n',es:'nombre',g:'m',ind:'un nombre',tipo:'cosa',parte:5,sube:1},
  {w:'ろくにん',kj:'六人',c:'d',es:'seis personas',parte:8,sube:1},
  {w:'ななにん',kj:'七人',c:'d',es:'siete personas',parte:8,sube:1},
- {w:'あたらしい',kj:'新しい',c:'a',na:0,es_m:'nuevo',es_f:'nueva',ser:'es',de:['しゃしん', 'カメラ', 'いす'],parte:8,sube:1},
+ {w:'あたらしい',kj:'新しい',c:'a',na:0,es_m:'nuevo',es_f:'nueva',ser:'es',de:['がくせい','ともだち','がっこう','いえ','ドア','しゃしん', 'カメラ', 'いす'],parte:8,sube:1,suelta:1},
  {w:'おきゃくさん',kj:'お客さん',c:'n',es:'cliente',g:'m',ind:'un cliente',tipo:'ser',parte:1,sube:1},
  {w:'いくら',c:'n',es:'cuánto cuesta',g:'m',ind:'cuánto cuesta',tipo:'nada',parte:1,art:'',sube:1},
  {w:'おく',kj:'奥',c:'n',es:'fondo',g:'m',ind:'el fondo',tipo:'lugar',parte:2,sube:1},
@@ -557,7 +557,16 @@ familia:[
  {w:'ただいま',c:'n',es:'ya llegué',g:'m',ind:'ya llegué',tipo:'cosa',art:'',nm:'ya llegué (al volver a casa)',parte:1,sube:1,aparte:1},
  {w:'おかえり',c:'n',es:'qué bueno que volviste',g:'m',ind:'qué bueno que volviste',tipo:'cosa',art:'',nm:'qué bueno que volviste',parte:1,sube:1,aparte:1},
  {w:'おはよう',c:'n',es:'buenos días',g:'m',ind:'buenos días',tipo:'cosa',art:'',parte:2,sube:1,aparte:1},
- {w:'おやすみ',c:'n',es:'buenas noches',g:'m',ind:'buenas noches',tipo:'cosa',art:'',nm:'buenas noches (al ir a dormir)',parte:4,sube:1,aparte:1}]};
+ {w:'おやすみ',c:'n',es:'buenas noches',g:'m',ind:'buenas noches',tipo:'cosa',art:'',nm:'buenas noches (al ir a dormir)',parte:4,sube:1,aparte:1}],
+// Cuento 6: la escuela y las horas
+amiga:[
+ {w:'おんなのこ',kj:'女の子',c:'n',es:'chica',g:'f',ind:'una chica',tipo:'ser',parte:1,sube:1},
+ {w:'よじ',kj:'四時',c:'n',es:'cuatro',g:'f',ind:'las cuatro',tipo:'hora',parte:2,art:'las',sube:1},
+ {w:'ごぜん',kj:'午前',c:'d',es:'de la mañana',parte:1,sube:1,aparte:1},
+ {w:'ごご',kj:'午後',c:'d',es:'de la tarde',parte:2,sube:1,aparte:1},
+ {w:'はん',kj:'半',c:'d',es:'y media',parte:3,sube:1,aparte:1},
+ {w:'どうして',c:'d',es:'por qué',parte:3,sube:1,aparte:1}]};
+
 // Formas que solo salen al leer: [kanji, qué dice]
 const FOR={'こない':{kj:'来ない',es:'no viene'},
  'ねない':{kj:'寝ない',es:'no duerme'},
