@@ -21,6 +21,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {jp:'おとうさん は へや に いませんでした 。だいどころ で まちました',r:['Papá no estaba en el cuarto. Esperó en la cocina','Papá estaba en el cuarto. No esperó','Papá no estaba en la cocina. Esperó en el cuarto'],pi:'«に» dice dónde estaba. «で», dónde esperó.',si:'Con la luz prendida.'}],
  pts:[
  {t:'La casa',
+  amb:{cama:{n:'reloj',v:0.037,ci:0.35,cf:4.364},pausa:{3:1.2,4:0.4},ev:[{l:2,n:'puerta',v:0.1,d:0.1,fin:1},{l:2,n:'pisada1',v:0.07,d:0.7,fin:1},{l:2,n:'pisada3',v:0.09,d:1.15,fin:1},{l:2,n:'pisada2',v:0.1,d:1.6,fin:1}]},
   s:[['きょうだい'],['だいどころ'],['つくる'],,['おねえさん','ドア'],['おとうと'],['ただいま'],['おかえり']],re:[
   {v:'ある',s:'テーブル',d:'いえ',es:'En la casa hay una mesa'}],b:[
   {v:'だ',s:'これ',nb:'いえ',po:{いえ:'きょうだい'},f:6,con:'は',es:'Esta es la casa de los hermanos',n:0},
@@ -37,6 +38,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {q:'¿Quién abre la puerta?',r:['おねえさん','おとうと','おかあさん'],l:2,si:'Tiene la llave.'},
   {q:'Alguien vuelve a casa. ¿Qué le contestan?',r:['おかえり','こんばんは','いいえ'],l:5,si:'Eso es una casa.'}]},
  {t:'La mañana',
+  amb:{cama:{n:'pajaros',v:0.045,ci:0.15,cf:4.9},pausa:{4:0.5},ev:[{l:5,n:'madera-lejos',v:0.2,d:0.1,fin:1}]},
   s:[['さら'],['\u2060おく'],['おにいさん','いもうと'],['となり'],['おはよう'],['しめる']],re:[
   {v:'たべる',s:'おねえさん',o:'ごはん',p:'だいどころ',con:'は',es:'La hermana mayor come en la cocina'}],b:[
   {sal:['みんな','の','さら','が','ある'],es:'Están los platos de todos',n:0},
@@ -51,6 +53,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {q:'¿Con quién come el hermano mayor?',r:['いもうと と たべる','おかあさん と たべる','ねこ と たべる'],l:1,si:'Ella come despacio.'},
   {q:'Hace frío. ¿Qué hace mamá?',r:['まど を しめる','まど を あける','ドア を あける'],l:5,si:'Enseguida.'}]},
  {t:'El juego',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},calla:{3:600},pausa:{3:0.4,4:1.9,5:0.7},ev:[{l:1,n:'madera-lejos',v:0.2,d:0.3,fin:1},{l:4,n:'madera-lejos',v:0.16,d:0.6,fin:1}]},
   s:[['あそぶ'],['きのう'],['へや','かくれる']],re:[
   {v:'あける',s:'いもうと',o:'まど',f:6,con:'は',es:'La hermana menor abre la ventana, con cortesía'}],b:[
   {v:'あそぶ',s:'きょうだい',p:'いえ',f:6,con:'は',es:'Los hermanos juegan en la casa, con cortesía',n:0},
@@ -66,7 +69,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {q:'La hermana mayor pregunta. ¿Qué hizo él?',r:['こたえませんでした','こたえました','いきました'],l:4,si:'Así es el juego.'},
   {q:'¿Quién lo miró?',r:['いもうと が みました','おねえさん が みました','おにいさん が みました'],l:5,si:'Le guardó el secreto.'}]},
  {t:'La luz',
-  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{3:1}},
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{3:1},ev:[{l:0,n:'madera-lejos',v:0.16,d:0.1,fin:1}]},
   s:[['おとうさん'],['つける'],['おやすみ']],re:[
   {v:'あそぶ',s:'いもうと',p:'へや',a:'きのう',f:8,con:'は',es:'Ayer la hermana menor jugó en el cuarto, con cortesía'}],b:[
   {v:'くる',s:'おとうさん',d:'へや',po:{へや:'おとうと'},es:'Papá viene al cuarto del hermano menor',n:0},
@@ -81,6 +84,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {q:'¿Quién duerme?',r:['おとうと が ねる','おとうさん が ねる','だれも ねない'],l:3,si:'Con la luz prendida.'},
   {q:'¿Qué hizo papá ayer?',r:['まちました','まちませんでした','あそびました'],l:4,si:'En la misma silla.'}]},
  {t:'La abuela',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:1.6},ev:[{l:0,n:'puerta',v:0.1,d:0.05,fin:1}]},
   s:[['おばあさん']],re:[
   {v:'さがす',s:'おにいさん',o:'くつ',a:'きのう',f:9,con:'は',es:'Ayer el hermano mayor no buscó los zapatos, con cortesía'}],b:[
   {v:'いる',s:'おばあさん',d:'そと',po:{そと:'ドア'},con:'は',es:'La abuela está afuera de la puerta',n:0},
@@ -95,7 +99,7 @@ CUENTOS.perro={t:'Mi familia',k:'おかあさん',muro:1,fx:1,tierra:'#C98A6E',k
   {q:'Él no quiere ir. ¿Qué dice que espera?',r:['ごはん','でんしゃ','おにいさん'],l:2,si:'Mamá cocina muy bien.'},
   {q:'¿Qué hace la abuela al final?',r:['おとうと と まつ','にわ へ いく','いえ に かえる'],l:4,si:'No tiene prisa.'}]},
  {t:'Las fotos',
-  amb:{calla:{3:600},pausa:{3:1.2,4:1.4,5:1.2,6:1.4,7:2.4,8:2.4}},
+  amb:{cama:{n:'reloj',v:0.037,ci:0.35,cf:4.364},calla:{3:600},pausa:{3:1.2,4:1.4,5:1.8,6:1.4,7:2.4,8:2.4},ev:[{l:4,n:'puerta',v:0.1,d:0.1,fin:1}]},
   s:[['しゃしん'],['かぞく'],['はな']],re:[
   {v:'たべる',o:'ごはん',sin:1,f:24,es:'Comamos la comida'}],b:[
   {v:'ある',s:'しゃしん',d:'だいどころ',es:'En la cocina hay fotos',n:0},
