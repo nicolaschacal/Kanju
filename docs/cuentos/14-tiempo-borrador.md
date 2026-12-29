@@ -27,3 +27,28 @@ Afuera de la casa es «abajo» desde la primera línea. La mujer nunca miente: d
 **6.** 5 de enero. El tío no volvió. La sala se vuelve más calurosa. La nieta toca la ventana. Está caliente. —Abuelo, hace mucho calor. —Es invierno —dice el abuelo. Se pone otro suéter. —Antes hacía más calor.
 **7.** 1 de febrero. El tío vuelve. No tiene el abrigo. Tiene la cara roja y nieve en la cabeza. —¿Hacía frío? —No. Nevaba, y hacía mucho calor. Nadie se ríe.
 **8.** 2 de febrero. La nieta abre la ventana. En la televisión, en la casa de abajo, se abre una ventana. Una niña mira hacia afuera. —Abajo, mañana va a hacer más calor que hoy —dice la mujer—. En la ciudad, buen tiempo. —Cierra la ventana —dice el abuelo—. Entra calor. En la televisión, la ventana se cierra.
+
+# Versión final en español: 7 partes (dueño, 29 dic 2026: fuera la 6; falta su visto bueno a los retoques)
+Sale de la variación B. Todo en です/ます.
+
+**1.** Es una noche de invierno. El abuelo, el tío y la niña miran la televisión en la sala. La ventana está cerrada. Una mujer habla del tiempo. —En la ciudad, ayer hizo frío. Hoy hace más frío que ayer. —Abajo nevó. Hizo mucho calor. —¿Nieve y calor? —dice el tío. El abuelo se ríe.
+**2.** 10 de diciembre. —Abajo está nublado. En la televisión, el río de abajo está rojo. —Abuelo, ¿dónde es «abajo»? —Lejos. El abuelo toma té. Es el té de ayer. Todavía está caliente.
+**3.** 20 de diciembre. —Hoy fue el día más caluroso del año, abajo. En la televisión hay una calle y una casa. La ventana está cerrada. —Esa casa es más vieja que esta —dice el abuelo.
+**4.** 4 de enero. —En la ciudad, hoy se puso más frío —dice la mujer. El tío se pone el abrigo. —Voy a comprar pan. El tío sale y cierra la puerta. En la televisión, abajo, se abre una puerta.
+**5.** Un hombre camina por la calle de abajo. Se quita el abrigo. —¿Es el tío? —pregunta la niña. —No. El tío es más alto —dice el abuelo.
+**6.** 1 de febrero. El tío vuelve. No tiene el abrigo. Tiene la cara roja y nieve en la cabeza. Trae el pan. El pan está negro. —¿Hacía frío? —No. Nevaba, y hacía mucho calor. Nadie se ríe.
+**7.** 2 de febrero. La niña abre la ventana. En la televisión, en la casa de abajo, se abre una ventana. Una niña mira hacia afuera. —Abajo, mañana se pone más caluroso —dice la mujer—. En la ciudad, buen tiempo. —Cierra la ventana —dice el abuelo—. Entra calor. En la televisión, la ventana se cierra.
+
+| Parte | Idea nueva | Palabras nuevas (* solo en el muro) |
+|---|---|---|
+| 1 | cómo estuvo: さむかったです; más que: より | televisión, sala, abuelo, tío, tiempo |
+| 2 | cómo estuvo, con «no»: さむくなかったです; meses y días | diciembre, día 10, nublado, río, caliente (熱い) |
+| 3 | el más: いちばん | día 20, viejo, nuevo*, este año, el año pasado* |
+| 4 | se vuelve: さむく なる | enero, día 4, viento*, soplar*, salir (de casa)* |
+| 5 | repaso de より, con el cuerpo | alto, bajo*, fuerte*, débil*, joven* |
+| 6 | cómo estuvo, con las de な: しずかでした | febrero, día 1, frío al tacto*, traer |
+| 7 | nada nuevo | día 2, sol*, nube*, despejado*, fresco* |
+
+33 palabras. «Nieta» no se enseña: es «la niña», que ya existe.
+Vuelven del 12 y el 13: ciudad, lejano, camino, caminar, todavía, enseguida, auto, hospital, parque, banco, comisaría, bicicleta, peligroso, teléfono, llave, hoy, otra vez, luna, cama, cuerpo, cortina, angosto, amable, juntos, contento, los días. Y de las que nunca volvieron: invierno, verano, primavera, otoño, prender, sal, cabeza, sombrero, pelo, largo, dinero. Contar al terminar: meta 80 %.
+Dibujos por elegir (docs/dibujos/cuento-14-propuestas.js): abuelo, tío, televisión, tiempo. Viento va como sticker de texto. Hechos: sala, sol, río, nube.
