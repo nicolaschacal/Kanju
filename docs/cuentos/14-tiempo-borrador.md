@@ -52,3 +52,4 @@ Sale de la variación B. Todo en です/ます.
 34 palabras. «Nieta» no se enseña: es «la niña», que ya existe.
 Vuelven del 12 y el 13: ciudad, lejano, camino, caminar, todavía, enseguida, auto, hospital, parque, banco, comisaría, bicicleta, peligroso, teléfono, llave, hoy, otra vez, luna, cama, cuerpo, cortina, angosto, amable, juntos, contento, los días. Y de las que nunca volvieron: invierno, verano, primavera, otoño, prender, sal, cabeza, sombrero, pelo, largo, dinero. Contar al terminar: meta 80 %.
 Dibujos por elegir (docs/dibujos/cuento-14-propuestas.js): abuelo, tío, televisión, tiempo. Viento va como sticker de texto. Hechos: sala, sol, río, nube.
+Dibujos elegidos por el dueño (29 dic 2026): tío A, televisión A, tiempo A. Abuelo A sin taza y con otros ojos: elige entre JII_C y JII_D.
