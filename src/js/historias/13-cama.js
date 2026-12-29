@@ -5,7 +5,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
  llega:['Es lunes. En el hospital hay una cama libre.','Se escribe 医者, médico. Escríbelo.'],
  trazos:['El techo del hospital.','Alguien llega.','Se acuesta.','La cama es larga.','Una pierna.','La otra.','Y se cierra la cortina.','Una raya.','Otra, que la cruza.','Un paso más.','El médico viene de lado.','Trae una caja.','La abre.','Mira adentro.','Y la cierra. Ya está.'],
  kg:()=>'医',
- fig:f=>{pone(f,'BYOSHITSU',4,30,62,50);pone(f,'ISHA',60,42,36,42)},
+ fig:f=>{pone(f,'BYOSHITSU',3,42,82,46);pone(f,'ISHA',47,24,50,39)},
  mini:()=>'ISHA',
  pw:['いしゃ','カーテン','りんご','ゆき','かんごしさん','つき','びょうしつ','ベッド'],sk:['#BFE3EA','#6F7FB0','#F9BFA0','#BFC9F2','#CFE38A','#3F4A86','#CDBFE0','#FFE08A'],
  ar:[[['ISHA',10,8,80,82]],[['KATEN',8,10,84,78]],[['RINGO',12,12,76,76]],[['YUKI',8,8,84,82]],[['KANGO',8,8,84,82]],[['TSUKI',8,8,84,82]],[['BYOSHITSU',4,14,92,72]],[['BED',6,14,88,70]]],

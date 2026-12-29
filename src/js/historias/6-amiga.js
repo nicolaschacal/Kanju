@@ -6,7 +6,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
  trazos:['Una mano que se estira.','Alguien que se acerca.','La otra mano.','Ya la tiene.'],
  kg:()=>'友',
  // Portada: la escuela y la chica, siempre completa
- fig:f=>{pone(f,'GAKKO',24,28,74,48);pone(f,'ONNANOKO',2,34,46,36)},
+ fig:f=>{pone(f,'GAKKO',22,42,76,46);pone(f,'ONNANOKO',3,24,50,37)},
  mini:()=>'TOMODACHI',
  pw:['がっこう','がくせい','いす','おんなのこ','ドア','ともだち'],sk:['#BFE3EA','#FFE08A','#F9BFA0','#8E87C2','#F6D9C6','#CFE38A'],
  ar:[[['GAKKO',8,6,84,88]],[['GAKUSEI',12,6,76,88]],[['ISU',14,8,72,84]],[['ONNANOKO',12,6,76,88]],[['DOA',14,6,72,88]],[['TOMODACHI',10,6,80,88]]],

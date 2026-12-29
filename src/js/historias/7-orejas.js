@@ -6,7 +6,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
  trazos:['Un techo. Cruje.','Se movió la cortina.','El mostrador.','Ya está abierta.'],
  kg:()=>'店',
  // Portada: la tienda y quien la atiende, siempre completa
- fig:f=>{pone(f,'MISE',24,28,74,48);pone(f,'HITO',2,34,46,38)},
+ fig:f=>{pone(f,'MISE',18,42,80,46);pone(f,'HITO',3,24,50,38)},
  mini:()=>'MISE',
  pw:['みせ','くち','\u2060かみ','あたま','みみ','て'],sk:['#BFC9F2','#F9BFA0','#F6C9E8','#CFE38A','#FFE08A','#BFE3EA'],
  ar:[[['HITO',12,6,76,88]],[['OTOKO',10,8,80,84]],[['KAMI2',10,8,80,84]],[['BOUSHI',8,14,84,72]],[['RINGO',14,6,72,88]],[['MISE',8,8,84,82]]],
