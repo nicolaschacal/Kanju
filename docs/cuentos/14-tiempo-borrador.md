@@ -49,6 +49,6 @@ Sale de la variación B. Todo en です/ます.
 | 6 | cómo estuvo, con las de な: しずかでした | febrero, día 1, frío al tacto*, traer |
 | 7 | nada nuevo | día 2, sol*, nube*, despejado*, fresco* |
 
-33 palabras. «Nieta» no se enseña: es «la niña», que ya existe.
+34 palabras. «Nieta» no se enseña: es «la niña», que ya existe.
 Vuelven del 12 y el 13: ciudad, lejano, camino, caminar, todavía, enseguida, auto, hospital, parque, banco, comisaría, bicicleta, peligroso, teléfono, llave, hoy, otra vez, luna, cama, cuerpo, cortina, angosto, amable, juntos, contento, los días. Y de las que nunca volvieron: invierno, verano, primavera, otoño, prender, sal, cabeza, sombrero, pelo, largo, dinero. Contar al terminar: meta 80 %.
 Dibujos por elegir (docs/dibujos/cuento-14-propuestas.js): abuelo, tío, televisión, tiempo. Viento va como sticker de texto. Hechos: sala, sol, río, nube.
