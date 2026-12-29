@@ -20,6 +20,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {jp:'えき から がっこう まで じゅっぷん かかります',r:['Desde la estación hasta la escuela se tarda diez minutos','Desde la escuela hasta la estación se tarda diez minutos','Desde la estación hasta la escuela se tarda cinco minutos'],pi:'«から» va detrás de donde empieza; «まで», detrás de donde termina. «じゅっぷん» son diez minutos.',si:'Caminando rápido.'}],
  pts:[
  {t:'El primer día',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:0.6,2:0.6,3:0.9}},
   s:[['かいしゃいん'],['うけつけ'],['ごかい'],['いっかい'],['すみません'],['どうやって'],['まっすぐ'],['まがる']],re:[
   {v:'もつ',s:'おとこのひと',o:'かさ',con:'は',f:12,te:1,es:'El hombre tiene un paraguas, con cortesía'}],b:[
   {v:'くる',s:'かいしゃいん',d:'かいしゃ',f:6,es:'Una trabajadora viene a la oficina, con cortesía',n:0},
@@ -36,6 +37,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Quién está en la recepción?',r:['おとこのひと が います','おんなのひと が います','だれも いません'],l:2,si:'Es muy amable.'},
   {q:'¿Hacia dónde hay que doblar?',r:['みぎ','ひだり'],l:4,si:'No es difícil.'}]},
  {t:'El ascensor',
+  amb:{pausa:{1:1,2:0.8,3:0.8,4:1},ev:[{l:1,n:'puerta-abre',v:0.043,d:0.05,fin:1}]},
   s:[['エレベーター'],['ボタン','おす'],['あく'],,['おなじ']],re:[
   {v:'まがる',d:'ひだり',sin:1,f:13,te:1,es:'Doble a la izquierda, por favor'}],b:[
   {v:'いく',s:'おんなのひと',p:'エレベーター',d:'ごかい',con:'は',f:6,es:'La mujer va al quinto piso en ascensor, con cortesía',n:0,ini:['«で» también dice en qué vas: エレベーターで いきます, voy en ascensor.']},
@@ -51,6 +53,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'La puerta se abre. ¿Quién está?',r:['おなじ おとこのひと','あたらしい おとこのひと','おんなのこ'],l:2,si:'La saluda igual que antes.'},
   {q:'Según el hombre, ¿qué piso es?',r:['いっかい です','ごかい です','にかい です'],l:4,si:'Lo dice muy seguro.'}]},
  {t:'La escalera',
+  amb:{pausa:{2:0.8,3:1.4,4:1.2,5:1},ev:[{l:2,n:'pisada1',v:0.058,d:0.2,fin:1},{l:2,n:'pisada3',v:0.06,d:0.75,fin:1},{l:2,n:'pisada2',v:0.054,d:1.3,fin:1},{l:4,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['かいだん'],,['のぼる'],['にかい'],['さんがい'],['よんかい']],re:[
   {v:'ある',s:'ボタン',d:'エレベーター',f:6,es:'En el ascensor hay un botón, con cortesía'}],b:[
   {sal:['かいだん','は','どこ','です','か'],es:'¿Dónde está la escalera?',n:0},
@@ -66,6 +69,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Hasta qué piso sube la mujer?',r:['ごかい まで','さんがい まで','にかい まで'],l:3,si:'Los contó uno por uno.'},
   {q:'La mujer abre la puerta. ¿Qué hay?',r:['うけつけ が あります','エレベーター が あります','かいだん が あります'],l:4,si:'Está muy ordenada.'}]},
  {t:'El reloj',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1,2:0.9,3:1}},
   s:[['とけい'],,['どのくらい','かかる'],['ごふん'],['つかれる']],re:[
   {v:'のぼる',o:'かいだん',sin:1,f:13,te:1,es:'Suba la escalera, por favor'}],b:[
   {v:'みる',s:'おんなのひと',o:'とけい',con:'は',f:6,es:'La mujer mira el reloj, con cortesía',n:0},
@@ -80,6 +84,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Cuánto se tarda hasta el quinto piso?',r:['ごふん です','はちじ です'],l:2,si:'No es nada.'},
   {q:'¿Cómo está el hombre?',r:['つかれています','まっています'],l:3,si:'Empezó temprano.'}]},
  {t:'El cuaderno',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:0.8,3:0.8}},
   s:[['ノート'],['なまえ'],['かく'],,['ありがとうございます']],re:[
   {v:'つかれる',s:'おかあさん',con:'は',f:12,te:1,es:'Mamá está cansada, con cortesía'}],b:[
   {v:'みせる',s:'おとこのひと',o:'ノート',con:'は',f:6,es:'El hombre muestra un cuaderno, con cortesía',n:0},
@@ -93,6 +98,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Qué hay en el cuaderno?',r:['なまえ が たくさん あります','え が たくさん あります','なまえ が ひとつ あります'],l:0,si:'Una hoja entera.'},
   {q:'¿Qué hace la mujer?',r:['なまえ を かきます','ノート を かいます','ドア を あけます'],l:2,si:'Debajo del último.'}]},
  {t:'La silla',
+  amb:{pausa:{1:0.9,2:1,3:1.8},ev:[{l:2,n:'pisada1',v:0.065,d:0.2,fin:1},{l:2,n:'pisada2',v:0.054,d:0.75,fin:1},{l:2,n:'pisada3',v:0.038,d:1.3,fin:1},{l:2,n:'pisada1',v:0.026,d:1.85,fin:1}]},
   s:[['たつ'],,,['つくえ','ろうか'],['かど']],re:[
   {v:'かく',s:'こども',o:'なまえ',con:'は',f:12,te:1,es:'El niño está escribiendo su nombre, con cortesía'}],b:[
   {sal:['おとこのひと','は','いす','から','たつ'],f:6,es:'El hombre se levanta de la silla, con cortesía',n:0},
@@ -107,6 +113,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Hacia dónde dobla el hombre?',r:['みぎ','ひだり'],l:2,si:'Se sabe el camino.'},
   {q:'¿Qué hace la mujer?',r:['まっています','つかれています','はしっています'],l:3,si:'Tiene paciencia.'}]},
  {t:'La recepción',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},calla:{2:600},pausa:{1:1.2,2:1.6}},
   s:[,,['ちず'],['いりぐち']],re:[
   {sal:['かど','まで','どのくらい','かかる','か'],f:6,es:'¿Cuánto se tarda hasta la esquina?, con cortesía'}],b:[
   {v:'くる',s:'おとこのひと',con:'は',f:7,es:'El hombre no viene, con cortesía',n:0},
@@ -121,6 +128,7 @@ CUENTOS.mapa={t:'El quinto piso',k:'かいしゃ',muro:1,fx:1,tierra:'#8E97A6',k
   {q:'¿Dónde se sienta la mujer?',r:['うけつけ の いす に','ろうか の いす に','へや の いす に'],l:1,si:'Está tibia.'},
   {q:'¿Qué hora es?',r:['はちじ です','しちじ です','よじ です'],l:2,si:'Todavía es temprano.'}]},
  {t:'El primer día',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:0.6,2:0.6,3:0.9}},
   s:[],re:[
   {v:'あく',s:'まど',con:'は',f:7,es:'La ventana no se abre, con cortesía'}],b:[
   {v:'くる',s:'かいしゃいん',d:'かいしゃ',md:{かいしゃ:{a:'あたらしい'}},f:6,es:'Un trabajador viene a la oficina nueva, con cortesía',n:0},
