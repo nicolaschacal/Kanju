@@ -148,4 +148,18 @@ const NUEVAS=[
 {t:'itsu',v:'かう',s:'あに',o:'なに',con:'は',f:8,ka:1,fr:5,es:'¿Qué compró mi hermano mayor?'},
 {t:'itsu',v:'たべる',s:'だれ',o:'さかな',f:8,ka:1,fr:5,es:'¿Quién se comió el pescado?'},
 {t:'itsu',v:'いる',d:'うしろ',s:'だれ',f:6,ka:1,fr:4,es:'¿Quién está atrás?'},
-{t:'itsu',v:'くる',s:'だれ',f:9,ka:1,fr:5,es:'¿Quién no vino?'}];
+{t:'itsu',v:'くる',s:'だれ',f:9,ka:1,fr:5,es:'¿Quién no vino?'},
+// Desde el cuento 12
+{t:'tekara',une:[{v:'たべる',s:'おかあさん',con:'は',o:'ごはん',f:20},{v:'のむ',s:'おかあさん',o:'おちゃ',f:6}],tras:1,te:1,es:'Después de comer la comida, mamá bebe té, con cortesía'},
+{t:'tekara',une:[{v:'よむ',s:'がくせい',con:'は',o:'ほん',f:20},{v:'ねる',s:'がくせい',f:6}],tras:1,te:1,es:'Después de leer un libro, el estudiante se duerme, con cortesía'},
+{t:'tekara',une:[{v:'のむ',s:'おとこのひと',con:'は',o:'おちゃ',f:20},{v:'かえる',s:'おとこのひと',d:'いえ',f:6}],tras:1,te:1,es:'Después de beber té, el hombre vuelve a casa, con cortesía'},
+{t:'tekara',une:[{v:'わたる',s:'おんなのひと',con:'は',o:'はし',f:20},{v:'のる',s:'おんなのひと',d:'バス',f:6}],tras:1,te:1,es:'Después de cruzar el puente, la mujer se sube al autobús, con cortesía'},
+{t:'ikemasen',v:'すわる',d:'テーブル',sin:1,f:25,te:1,es:'No puede sentarse en la mesa'},
+{t:'ikemasen',v:'あける',o:'ドア',sin:1,f:25,te:1,es:'No se puede abrir la puerta'},
+{t:'ikemasen',v:'ねる',p:'としょかん',sin:1,f:25,te:1,es:'No se puede dormir en la biblioteca'},
+{t:'ikemasen',v:'のむ',o:'みず',p:'としょかん',sin:1,f:25,te:1,es:'No se puede beber agua en la biblioteca'},
+{t:'moiika',v:'のる',d:'タクシー',f:23,sin:1,ka:1,te:1,es:'¿Puedo subirme al taxi?'},
+{t:'moiika',v:'つかう',o:'でんわ',f:23,sin:1,ka:1,te:1,es:'¿Puedo usar el teléfono?'},
+{t:'mou',v:'かえる',s:'おまわりさん',a:'もう',d:'いえ',con:'は',f:8,es:'El policía ya volvió a casa, con cortesía'},
+{t:'mada',v:'いる',s:'おんなのひと',a:'まだ',d:'かいしゃ',con:'は',f:6,es:'La mujer todavía está en la oficina, con cortesía'},
+{t:'shiru',v:'しる',s:'がくせい',o:'みち',con:'は',f:12,te:1,es:'El estudiante sabe el camino, con cortesía'}];
