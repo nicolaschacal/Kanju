@@ -1,5 +1,5 @@
 # Cuento 15: Las normas del hotel
-Historia aprobada por el dueño (29 dic 2026). Texto revisado por la autora, la revisora y la lingüista, con sus cambios aplicados; falta el visto bueno del dueño.
+Historia aprobada por el dueño (29 dic 2026). Texto revisado por la autora, la revisora y la lingüista, con sus cambios aplicados; aprobado por el dueño con dos cambios suyos (29 dic 2026): la mujer dice que el único huésped es él, para que nadie piense en otro, y no se dice que la hoja sea nueva, porque hacía obvio que hay alguien vivo.
 
 Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): quién escribe las normas, desde dónde mira, ni que la última frase quiere decir que ya está adentro. No preguntar quién escribe, no decir «alguien», ni de quién son los zapatos, ni comentar la última norma. El narrador no miente: «Normas del hotel» va entre comillas, es lo que dice la hoja. La mujer de la recepción tampoco. Todo en です/ます.
 La frase que cierra es la norma de la parte 4, letra por letra: él siempre cierra con llave en su casa.
@@ -8,15 +8,15 @@ Pedido del dueño: oraciones más largas, con dos ideas unidas (nunca tres). Cor
 ## 1. La llegada (だけ)
 - あきの よる、おとこのひとが ホテルに つきました。 | Una noche de otoño, un hombre llegó a un hotel.
 - —きょうから さんぱく、おねがいします。 | —Tres noches, a partir de hoy, por favor.
-- —はい。きょう、おきゃくさんは ひとりだけです。 | —Sí. Hoy hay un solo huésped.
+- —はい。きょうは おきゃくさんだけです。 | —Sí. Hoy el único huésped es usted.
 - おんなのひとは わらって、かぎを わたします。 | La mujer sonríe y le entrega la llave.
 
 ## 2. La hoja (ないで ください)
 - おとこのひとは にもつを もって、さんがいの へやに いきます。 | El hombre lleva su equipaje y va al cuarto del tercer piso.
+- ホテルは ふるいですが、へやは きれいです。 | El hotel es viejo, pero el cuarto es bonito.
 - ドアを しめて、にもつを おきます。 | Cierra la puerta y deja el equipaje.
 - つくえの うえに、かみが いちまい あります。「ホテルの ルール」です。ルールは みっつ あります。 | Encima del escritorio hay una hoja: «Normas del hotel». Hay tres normas.
 - 「じゅうじから ドアを あけないで ください。」 | «A partir de las diez, no abra la puerta, por favor.»
-- ホテルは ふるいですが、その かみは あたらしいです。 | El hotel es viejo, pero esa hoja es nueva.
 
 ## 3. Las once (なければ なりません)
 - 「じゅういちじに でんきを けさなければ なりません。」 | «A las once debe apagar la luz.»
@@ -72,4 +72,4 @@ Cada forma, en dos partes: falta armar en el muro «ないで» entre dos ideas 
 Claves aparte: かみ papel / pelo; へん raro / zona; にほん dos cosas largas / Japón. わたす y わたる, nunca juntas entre las piezas de sobra.
 
 Repaso (25 o más, del 13 y el 14 primero): ベッド, おちる, せまい, また, ふたり, いっしょに, からだ, カーテン, やさしい, つき, おふろ, ふるい, テレビ, たかい, ひくい, つめたい, かぜ, ふく, すずしい, でかける, くもり, よわい, つよい; y del 10 al 12: うけつけ, さんがい, かぎ, かける, ろうか, でんき, けす, とじる, いつも, もう, つかれる, すぐ.
-Dibujos por elegir: docs/dibujos/cuento-15-propuestas.js (A y B de hotel, huésped, equipaje, norma, almohada, ducha, pantuflas, ruido y salida).
+Dibujos elegidos por el dueño (docs/dibujos/cuento-15-propuestas.js): hotel, equipaje, norma, almohada, ducha y pantuflas, A; ruido y salida, B. Huésped: no quiso A ni B; pidió un hombre con maleta de mano, falta elegir entre C, D y E.
