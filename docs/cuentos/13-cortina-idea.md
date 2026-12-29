@@ -1,13 +1,14 @@
-# Cuento 13, «La cama de al lado» (idea elegida por el dueño, 28 dic 2026; este desarrollo, por aprobar)
+# Cuento 13, «La cama de al lado» (en desarrollo con el dueño, 28 dic 2026; por aprobar)
 
-La voz no miente nunca. No está del otro lado de la cortina: está debajo de la cama del estudiante, y se va con él a su casa. El narrador tampoco miente: nunca dice que la voz venga de la otra cama; es el estudiante quien mira la cortina. Nadie lo explica. El final anterior (dos cortinas y una silla en el medio) no le gustó al dueño: le faltaba impacto.
-Pistas: «estoy aquí desde hace mucho», la manzana en el piso, al señor no le gustan las manzanas, «aquí es angosto», «no hay ventana», la mano pequeña sale de abajo, la maleta pesa.
+Idea del dueño: el estudiante cree que habla con el señor de la otra cama, pero se lo pusieron detrás de la cabeza, como otra cara. Al final, el señor saluda a la madre. Nadie lo explica (ni la lectura, ni Sensei, ni las preguntas), sin sangre y sin decir «cosido».
+Hasta el miércoles, el señor está de verdad en la otra cama. El jueves cambia. Desde ahí la voz se oye más cerca. Descartados: dos cortinas con una silla; la voz debajo de la cama; alguien en la espalda.
+Pistas: «quiero caminar otra vez», «quiero conocer a su madre», «tome esta medicina y duerma», la voz que se oye mejor, mirar hacia la puerta para que el otro vea la luna, «el señor de al lado ya no está».
 
-1. Lunes. Un estudiante se cayó de la bicicleta y le duele mucho la pierna, así que está en el hospital. «No puede caminar. Descanse aquí hasta el domingo», dice el médico. El cuarto es blanco y tranquilo. Hay dos camas, pero la cortina está cerrada. Apaga la luz. «Buenas noches», dice una voz. El estudiante mira la cortina.
-2. Es tarde, pero no duerme, porque le duele la pierna. «¿Todavía está despierto?» «Sí. Me duele mucho. ¿Y a usted?» «A mí no me duele nada. Estoy aquí desde hace mucho». Hablan de la escuela y de la familia. La voz es amable y pregunta mucho.
-3. Martes. La madre viene a verlo y le trae manzanas y un suéter. Después de comer, él deja una manzana en el piso, al lado de la cortina. «¿No quiere una?» «Gracias. Quiero comer algo dulce». A la mañana, la manzana ya no está.
-4. Miércoles. La enfermera trae el desayuno. «¿Al señor de al lado le gustan las manzanas?» «No, no le gustan. Nunca come fruta». Se ríe y se va. El estudiante mira la cortina.
-5. Jueves. Llueve todo el día. «Aquí es angosto y hace frío». «¿Quiere un suéter? Tengo uno». Lo deja en el piso. De abajo sale una mano pequeña, toma el suéter y vuelve a entrar.
-6. Viernes. Ya no llueve, y la luna está muy linda. «Yo también quiero verla, pero aquí no hay ventana». «¿Abro la cortina?» «No, está bien. ¿No quiere venir aquí?» «¿Hay lugar?» «Es angosto, pero para dos está bien».
-7. Sábado. «Ya puede caminar. Mañana puede volver a casa», dice el médico. De noche, guarda su ropa en la maleta. «Mañana vuelvo a casa. Gracias por todo». La voz no contesta. Apaga la luz. Después de un rato, la oye. «Yo también quiero ir a su casa».
-8. Domingo. El estudiante se levanta y abre la cortina. Un señor lee el periódico. «Buenos días. Hablamos todas las noches. Muchas gracias». «¿De noche? De noche tomo una medicina y duermo». La madre viene a buscarlo. «Qué pesada está la maleta», dice, y se ríe. De noche, el estudiante está en su cuarto. Aquí no hay cortina. Apaga la luz y se acuesta. «Buenas noches», dice una voz. Viene de debajo de la cama. «Es angosto, pero para dos está bien».
+1. Lunes. Un estudiante se cayó de la bicicleta y le duele mucho la cabeza, así que está en el hospital. Lleva una venda. En el cuarto hay dos camas, pero la cortina está cerrada. Apaga la luz. «Buenas noches», dice un señor del otro lado. «Buenas noches».
+2. Los dos hablan todas las noches, porque no duermen. «¿Hace mucho que está aquí?» «Sí, mucho. No tengo familia, y nadie viene a verme». «¿Qué quiere hacer?» «Quiero caminar otra vez. Quiero ir a una casa y comer con alguien».
+3. Martes. La madre trae manzanas. Los dos comen y se ríen. De noche: «Su madre es muy amable. Quiero conocerla». «Mañana viene otra vez». «Mañana no. Todavía no».
+4. Miércoles. El médico viene de noche. «Mañana va a estar bien. Tome esta medicina y duerma». Se la toma. Después, el médico va a la otra cama. «Usted también», dice.
+5. Jueves. El estudiante duerme todo el día. Se despierta de noche. Ya no le duele la cabeza, pero la venda es más grande. «Buenas noches. ¿Cómo está?» «Bien. Hoy lo oigo muy bien». «Yo también».
+6. Viernes. La luna está muy linda, y él la mira por la ventana. «Yo también quiero verla. ¿Puede mirar hacia la puerta?» Él mira hacia la puerta. «Gracias. Qué linda».
+7. Sábado. «Mañana puede volver a casa», dice el médico. «Mañana vuelvo a casa. ¿Y usted?» «Yo también». «¡Qué bien!»
+8. Domingo. El estudiante abre la cortina. La cama está vacía. «El señor de al lado ya no está», dice la enfermera. Vuelve a casa con su madre. Los dos cenan. Después de cenar, ella le saca la venda. Está detrás de él. No dice nada. «Buenas noches, señora. Mucho gusto». Es la voz del señor del hospital.
