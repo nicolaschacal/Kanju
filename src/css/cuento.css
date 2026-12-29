@@ -41,7 +41,7 @@
 /* personaje que todavía es solo palabra */
 .spr,.xc{container-type:size}.wd{position:absolute;left:50%;bottom:0;translate:-50% 0;font-weight:400;font-size:calc(74cqw/var(--n));line-height:1.1;padding:.18em .32em .24em;white-space:nowrap;background:var(--c);color:#fff;border:.16em solid #fff;border-radius:.5em;box-shadow:0 3px 0 rgba(23,19,15,.4);transform-origin:50% 100%;animation:idle 1.6s ease-in-out infinite;transition:scale .2s}.wow>.wd{scale:1.2}.zz>.wd{animation-duration:4s;opacity:.7}.ck1>.wd{background:#7A3E1D}
 .glue{width:52px;min-height:52px;border-radius:14px;background:#FFF8E6;color:var(--ink);border:3px solid var(--ink);font-size:23px;line-height:1;flex:none;display:inline-flex;flex-direction:column;align-items:center;justify-content:center;position:relative;z-index:1;transform:rotate(-3deg)}.glue span{font:700 13px/1.1 "Zen Maru Gothic",sans-serif}#ln .glue{width:42px;min-height:42px}#ln .glue span{display:none}
-#bot{display:flex;gap:7px;align-items:center}#bot .glue{flex:1 1 52px;min-width:46px}#bot .go{flex:1.9 1 90px;min-height:56px}
+#bot{display:flex;gap:7px;align-items:center;justify-content:center}#bot:empty{display:none}#bot .glue{flex:1 1 52px;min-width:46px;max-width:88px}
 .drag{position:fixed!important;z-index:20;pointer-events:none;margin:0!important;transform:scale(1.15) rotate(-5deg)!important}
 .stk{white-space:nowrap}.gone{opacity:.25}
 .meter{display:flex;align-items:center;gap:5px;font-size:14px}.meter i{width:13px;height:13px;border-radius:5px;border:3px solid currentColor}.meter .f{background:currentColor}
@@ -96,7 +96,7 @@
 .fly2{position:absolute;width:84px;height:64px;margin:-32px 0 0 -42px;z-index:9;pointer-events:none}.fly2 svg{width:100%;height:100%;overflow:visible;display:block}.fly2.off{animation:peel .95s cubic-bezier(.4,0,.8,1) both}
 #vb{transition:right .4s,width .4s}.pl #vb{right:calc(100cqw - min(34cqw,46cqh) - 2cqw);width:min(34cqw,46cqh)}
 :is(#ln,.ren).xf .yo{width:40px}:is(#ln,.ren).xf .yo i{width:39px;height:38px}:is(#ln,.ren).xf .yo span{font-size:11px;padding:0 3px}:is(#ln,.ren).xf .glue{width:25px;font-size:15px;min-height:36px}:is(#ln,.ren).xf .end{min-width:32px;font-size:13px;padding:3px}:is(#ln,.ren).xf .stk{font-size:14px;padding:3px 4px;border-width:3px}:is(#ln,.ren).full .stk span{display:none}
-#bot.six{gap:5px}#bot.six .glue{flex:1 1 34px;min-width:34px;font-size:21px}#bot.six .glue span{font-size:11.5px;letter-spacing:-.03em;white-space:nowrap}#bot.six .glue:has(span){width:auto;flex-basis:auto;padding:0 4px}#bot.six .go{flex:1 1 74px;padding:0;font-size:17px}
+#bot.six .glue{flex:1 1 34px;min-width:34px}#bot.six .glue span{letter-spacing:-.02em;white-space:nowrap}#bot.six .glue:has(span){width:auto;flex-basis:auto;padding:0 2px}@media(max-width:369px){#bot.six{gap:5px}#bot.six .glue{font-size:21px}#bot.six .glue span{font-size:11.5px;letter-spacing:-.03em}}
 .pap u{text-decoration:none;color:#fff;background:#D43C2A;border-radius:6px;padding:1px 3px;margin:2px 0 0}
 .les{min-height:86vh;display:flex;flex-direction:column;justify-content:center;gap:16px;text-align:center}.les p{margin:0}.dosf{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:19px}.dosf span{text-align:right}.dosf b{text-align:left;font-weight:400}.les .sub{opacity:.85;font-size:15px}.exs{display:grid;gap:10px}.exs button{background:#FFF8E6;color:var(--ink);border-radius:18px;padding:12px 12px 10px;border:4px solid var(--ink)}.exs b{display:block;font-size:23px;line-height:1.5;font-weight:400}.exs i{font-style:normal;background:#D43C2A;color:#fff;border-radius:8px;padding:0 6px 3px;margin:0 1px}.exs s{display:inline-block;width:.18em}.exs span{font-size:15px}
 .regs{display:grid;gap:8px;margin:10px 0 24px}.regs button{text-align:left;min-height:48px;padding:8px 14px;border-radius:14px;border:3px solid currentColor;font-size:16px}
@@ -124,7 +124,7 @@
 .muro #ln{min-height:86px;border-radius:24px}.muro #tray{min-height:114px}
 .glue{border:0;box-shadow:0 2px 0 rgba(23,19,15,.2)}.glue small,.yo small{display:block;font-size:12px;line-height:1.05}.yo small{opacity:.75;margin-top:-1px}.end{border:4px solid #fff}
 .pap b{border:0;outline:4px solid #fff;box-shadow:0 4px 0 4px rgba(23,19,15,.16)}.exs button{border:0}.sheet{border:0;box-shadow:0 14px 50px rgba(23,19,15,.35)}.mix span{display:none}.mix{min-width:46px;border:0;background:rgba(255,248,230,.38)}
-#bot .go{background:#17130F;color:#FFF8E6;border-radius:29px}.go{border-radius:30px}.go:disabled{opacity:.4}.cl{background:rgba(255,248,230,.45);color:inherit}
+#cta{margin-top:2px}#cta .go{background:#17130F;color:#FFF8E6}.go{border-radius:30px}.go:disabled{opacity:.4}.cl{background:rgba(255,248,230,.45);color:inherit}
 .una{mix-blend-mode:luminosity;filter:contrast(.5) brightness(1.2)}.jt{white-space:nowrap}.ac.una.bye{opacity:0}.sil{filter:brightness(0);opacity:.2}
 .cae{position:absolute;top:-34%;width:27%;height:30%;animation:lluv 2s cubic-bezier(.5,0,.8,.6) both;z-index:5}@keyframes lluv{0%{transform:none}48%{transform:translateY(118cqh)}60%{transform:translateY(106cqh)}72%,88%{transform:translateY(116cqh);opacity:1}100%{transform:translateY(116cqh);opacity:0}}
 .rain i{border:0!important}
@@ -166,6 +166,9 @@
 .pg .jpn{display:flex;align-items:center;justify-content:center;width:100%;min-height:76px;margin-top:12px;padding:8px 14px;border-radius:24px;background:color-mix(in srgb,#FFF8E6 45%,transparent);color:inherit;font-size:24px;line-height:1.35}.gl .pg{width:100%}
 .nav button:disabled{opacity:.25}
 @media(max-height:700px){.muro #tray{min-height:104px}.ini footer h1{font-size:27px}.arr{min-height:52px}.muro #mis{font-size:19px}.lee article p{font-size:26px}}
+/* «Decir» va solo, abajo y siempre a la vista: en pantallas bajas se ajustan las piezas y cede la escena */
+@media(max-height:700px){#app:has(>.muro){padding-bottom:calc(12px + var(--saB))}#stage:has(~.muro){min-height:60px}.muro{gap:8px!important}.muro #ln{min-height:80px}#bot .glue{min-height:48px}#cta .go{min-height:50px}}
+@media(max-height:600px){#app:has(>.muro){padding-bottom:calc(10px + var(--saB))}#stage:has(~.muro){min-height:16px}.muro{gap:6px!important}.muro #ln{min-height:74px}#bot .glue{min-height:44px}#cta .go{min-height:46px}#ln>.ren{min-height:52px}#ln>.ren .yo i{height:40px}}
 :is(#ln,.ren).many .stk span{display:none}
 
 .g3 .no i{filter:none;opacity:1;background:rgba(255,248,230,.1);border-radius:20px;inset:6px 6px 24px}.g3 .tx i,#fz{container-type:size}.g3 .tx i{inset:14px 0 22px}.g3 .wd{animation:none;font-size:min(calc(70cqw/var(--n)),44cqh);border-width:3px;bottom:12%}#fz .wd{font-size:min(calc(62cqw/var(--n)),40cqh);bottom:18%}
