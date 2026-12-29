@@ -181,7 +181,7 @@ const NUEVAS=[
 // Desde el cuento 14
 {t:'katta',v:'さむい',s:'へや',con:'は',f:8,es:'El cuarto estaba frío, con cortesía'},
 {t:'katta',v:'おいしい',s:'パン',con:'は',f:8,es:'El pan estaba rico, con cortesía'},
-{t:'katta',v:'おもしろい',s:'ほん',con:'は',f:9,es:'El libro no era interesante, con cortesía'},
+{t:'katta',v:'むずかしい',s:'ほん',con:'は',f:9,es:'El libro no era difícil, con cortesía'},
 {t:'katta',v:'きれい',s:'うみ',con:'は',f:8,es:'El mar estaba bonito, con cortesía'},
 {t:'katta',v:'しずか',s:'みせ',con:'は',f:9,es:'La tienda no estaba tranquila, con cortesía'},
 {t:'yori',sal:['いぬ','は','ねこ','より','おおきい'],f:6,es:'El perro es más grande que el gato, con cortesía'},

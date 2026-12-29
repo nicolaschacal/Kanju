@@ -67,7 +67,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   qs:[
   {q:'¿Cómo fue el día abajo?',r:['ことし で いちばん \u2060あつかった です','ことし で いちばん さむかった です'],l:1,si:'Y eso que hubo otros.'},
   {q:'¿Qué hay en la televisión?',r:['みち と いえ','かわ と はし','うみ と やま'],l:2,si:'No pasa nadie.'},
-  {q:'¿Qué casa es más vieja, según el abuelo?',r:['あの いえ','この いえ'],l:5,si:'Desde su sillón se ve bien.'}]},
+  {q:'¿Qué casa es más vieja, según el abuelo?',r:['あの いえ','この いえ'],l:5,si:'Eso dice él.'}]},
  {t:'El pan',
   s:[['いちがつ','よっか'],,['かぜ','ふく'],,['でかける']],re:[
   {sal:['おとうさん','は','かぞく','で','いちばん','おおきい'],f:6,es:'Papá es el más grande de la familia, con cortesía'}],b:[
@@ -104,10 +104,10 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {sal:['おねえさん','は','いもうと','より','せ','が','たかい'],f:6,es:'La hermana mayor es más alta que la hermana menor, con cortesía'}],b:[
   {sal:['にがつ','ついたち','です'],es:'Es 1 de febrero',n:0},
   {v:'しずか',s:'まち',con:'は',f:8,es:'La ciudad estaba tranquila, con cortesía',n:0,ini:['Las cualidades como しずか y きれい cambian en el «です»: しずかです, しずかでした. Con «no»: しずかじゃなかったです.']},
-  {v:'うれしい',a:'とても',sin:1,f:8,es:'Estaba muy contento, con cortesía',n:0},
+  {v:'うれしい',a:'とても',sin:1,f:8,es:'Yo estaba muy contento, con cortesía',n:0},
   {v:'しずか',s:'こうえん',con:'は',f:9,es:'El parque no estaba tranquilo, con cortesía',n:0},
   {v:'つめたい',s:'みず',con:'は',f:6,es:'El agua está fría, con cortesía',n:0,ini:['«さむい» es el frío que hace. «つめたい», el de algo frío al tocarlo.']},
-  {sal:['おばあさん','は','からだ','が','よわい'],f:6,es:'La abuela tiene el cuerpo débil, con cortesía',n:0},
+  {sal:['おばあさん','は','からだ','が','よわい'],f:6,es:'La abuela es débil de salud, con cortesía',n:0},
   {une:[{v:'もつ',s:'おとうさん',con:'は',o:'かぎ',f:20},{v:'かえる',s:'おとうさん',d:'いえ',f:8}],te:1,es:'Papá volvió a casa con la llave, con cortesía',n:0},
   {v:'きる',s:'おにいさん',o:'シャツ',con:'は',f:14,te:1,es:'El hermano mayor no lleva puesta la camisa, con cortesía',n:0}],
   pr:['にがつ ついたち です 。おじさん が いえ に かえりました|Es 1 de febrero. El tío volvió a casa','コート を \u2060きていません 。かお が あかい です|No lleva puesto el abrigo. Tiene la cara roja','あたま の うえ に ゆき が あります|Tiene nieve en la cabeza','パン を もっています 。パン は くろい です|Trae el pan. El pan está negro','—さむかった です か|¿Hacía frío?','—いいえ 。ゆき が ふりました が 、とても \u2060あつかった です|No. Nevó, pero hizo mucho calor','だれも わらいません|Nadie se ríe'],
