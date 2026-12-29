@@ -1,6 +1,8 @@
-# Cuento 14: ideas (29 dic 2026, falta que el dueño elija)
+# Cuento 14: ideas (29 dic 2026)
 
-Un muñeco de nieve. Gramática: pasado de las cualidades (さむかったです, しずかでした), より, いちばん, くなる; meses y fechas. Unas 30 palabras nuevas y al menos 25 viejas.
+Las tres primeras las descartó el dueño. La segunda tanda está al final.
+
+Un muñeco de nieve. Gramática: pasado de las cualidades (さむかったです, しずかでした), より, いちばん, くなる; meses y fechas. Palabras: lo que dice el plan (unas 36 nuevas; lo del 12 y el 13 vuelve).
 
 ## 1. El más alto (recomendada)
 El muñeco y el niño cambian de lugar. Nadie lo dice.
@@ -11,3 +13,14 @@ El muñeco y el niño cambian de lugar. Nadie lo dice.
 
 ## 3. El concurso
 1. En el pueblo, cada enero, gana el muñeco más lindo. 2. El de un hombre nuevo es el más lindo de todos: parece vivo. 3. El año pasado también ganó, en otro pueblo. 4. El segundo premio se enoja y va a su casa de noche. 5. La casa está muy fría y muy limpia. 6. A la mañana el hombre tiene dos muñecos. 7. El nuevo es más alto que el otro. 8. «El año que viene voy a hacer tres».
+
+# Segunda tanda (falta que el dueño elija; ninguna usa el muñeco de nieve del plan: lo decide él)
+
+## 4. Las marcas de la puerta (recomendada)
+1. 10 de enero. Una familia llega a una casa vieja; era barata y muy tranquila. En el marco de una puerta hay marcas de altura con fechas. La más alta es más alta que el papá. «Qué familia tan alta». 2. 3 de febrero. La mamá mide a la hija y hace una marca. 3. Marzo. Hay otra marca, más baja que la de la hija. El papá cree que fue la mamá; la mamá, que fue el papá. 4. Mayo. La marca nueva es más alta que la hija. 5. Julio. Es más alta que la mamá. Afuera hace calor; la casa se pone cada vez más fría. 6. Septiembre. Es más alta que el papá. El gato ya no duerme en el pasillo. 7. Noviembre. La marca está al lado del techo. «¿Las haces tú?» «Sí. Con la silla». Los papás se ríen, tranquilos. 8. 3 de diciembre. «¿Y a quién mides?» La hija mira detrás del papá, hacia arriba. «Ahora es el más alto de la casa. Dice que antes la casa era más grande».
+
+## 5. El pozo
+Un niño tira una piedra cada mes y cuenta hasta que suena. Enero, cinco. Marzo, cuatro. Mayo, tres. «El agua sube», dice la abuela. Septiembre, una. Octubre: no suena. Noviembre: en su ventana hay nueve piedras. 3 de diciembre: tira otra. Una, dos, tres, cuatro, cinco. El pozo está hondo otra vez.
+
+## 6. El perro del 3 de enero
+Una familia encuentra un perrito en la puerta. Crece rápido: más grande que el gato, que la mesa, que el papá. La calle se vuelve tranquila. En diciembre la hija ve un papel viejo en la estación: «Perro perdido, 3 de enero». En la foto hay un perrito blanco. El de ellos es negro.
