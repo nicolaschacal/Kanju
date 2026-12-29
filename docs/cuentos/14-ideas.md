@@ -38,3 +38,16 @@ Alguien cuenta su cuarto nuevo, con fechas. Está enterrado y no lo sabe; no se 
 ## 9. El cuarto más barato
 Un estudiante alquila el cuarto más barato del edificio. Cada mes es un poco más chico; el de la vecina, un poco más grande.
 1. Enero: era grande y barato. 2. Marzo: la mesa ya no entra. 3. Mayo: la vecina compra una cama grande. 4. Julio: duerme con las piernas dobladas. 5. Septiembre: ella lo invita a tomar té; su cuarto es el más grande del edificio. 6. Noviembre: él ya no puede abrir la puerta. 7. Diciembre: no hay puerta entre los dos cuartos, solo una pared. Ella saluda a la pared. 8. Enero: otro estudiante pregunta por el cuarto más barato.
+
+# Cuarta tanda (29 dic 2026, pedido del dueño: sin hospital, más tenebroso, inframundo con nieve y calor, abuelo y tío, living con televisor, usar dibujos hechos)
+Dibujos hechos que ningún cuento usa: arboleda, llama, sol, río, nube, carta, papel, ropa, profesor, lápiz, país, estudiante extranjero, palabra. Espera cuento: la sala de estar. Habría que dibujar: abuelo, tío y televisor.
+
+## 10. ¿Qué tiempo hace abajo? (recomendada)
+En la sala, el abuelo, el tío y la nieta miran el tiempo en la televisión. Nunca se dice dónde es «abajo» ni que cambiaron de lugar.
+1. 1 de febrero. «Ayer hizo frío. Mañana va a hacer más frío que hoy». Después: «Y abajo nevó. Hizo mucho calor». El abuelo se ríe: «Qué raro». 2. 3 de febrero. En la televisión, abajo, el río está rojo y la nieve no se derrite. 3. 5 de febrero. «Abajo hoy es el día más caluroso». Detrás de la mujer del tiempo hay una sala con tres sillas. 4. 8 de febrero. El tío sale a comprar pan. No vuelve. 5. 9 de febrero. El tío está en la televisión, bajo la nieve, sin abrigo. Sonríe. 6. 10 de febrero. La sala está más calurosa. El té se enfría y vuelve a calentarse solo. 7. 14 de febrero. Tocan la puerta. Es el tío. «Afuera está nevando». Tiene la cara roja de calor. 8. La nieta abre la ventana: nieva y hace mucho calor. La televisión: «Aquí, mañana va a hacer más calor que hoy. Y arriba, buen tiempo».
+
+## 11. El país más tranquilo
+El abuelo se queda dormido en el tren y baja en la última estación. Cae nieve y hace calor; el sol es negro; el río sube la montaña. No hay personas: hay una llama amable que lo recibe. Escribe una carta a su casa cada mes. En cada carta le falta una palabra más. En diciembre, el papel está blanco. Llega otro viajero: «¿Hace calor aquí?» «Antes, a mí también me parecía».
+
+## 12. La silla del abuelo
+El primer cuento, sin hospital: el abuelo y el tío miran televisión todas las noches en la misma sala. Quien se sienta al lado del abuelo envejece y él rejuvenece. El tío era el más joven de la casa. Al final hay un viejo en la silla y un joven le trae té: «Toma, tío». El abuelo mira a la nieta. «¿Te sientas conmigo?»
