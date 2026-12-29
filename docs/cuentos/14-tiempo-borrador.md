@@ -15,3 +15,15 @@ No se dice nunca qué es «abajo» ni que la casa bajó. La mujer de la televisi
 Gramática por parte: 1 pasado de las cualidades y より; 2 pasado con «no» y cualidades de な; 3 いちばん; 4 repaso, fechas; 5 repaso, fechas; 6 くなる; 7 preguntar por el pasado; 8 nada nuevo.
 Dibujos hechos que estrena: sala, sol, río, nube. Vuelven: puerta, calle, té, pan, abrigo, nieve, silla.
 A resolver: «だ» figura «desde el 14» en CLAUDE.md, pero en el plan la forma corta es del 18. Se sigue el plan.
+
+# Variación B: ya estaban ahí y no lo saben (pedida por el dueño el 29 dic 2026; falta que elija)
+Afuera de la casa es «abajo» desde la primera línea. La mujer nunca miente: dice «la ciudad» y «abajo»; ellos creen que viven en la ciudad. No se dice nunca (ni qué pasó con el auto).
+
+**1.** 1 de diciembre. El abuelo, el tío y la nieta miran la televisión en la sala. La ventana está cerrada. Una mujer habla del tiempo. —En la ciudad, ayer hizo frío. Mañana va a hacer más frío que hoy. —Abajo nevó. Hizo mucho calor. —¿Nieve y calor? Qué raro —dice el tío. El abuelo se ríe.
+**2.** 10 de diciembre. En la televisión, el río de abajo está rojo. —Abuelo, ¿dónde es «abajo»? —Lejos. El abuelo toma té. Es el té de ayer. Todavía está caliente.
+**3.** 20 de diciembre. —Hoy fue el día más caluroso de abajo. En la televisión hay una calle y una casa. La ventana está cerrada. —Esa casa es más vieja que la nuestra —dice el abuelo.
+**4.** 4 de enero. —En la ciudad hace frío —dice la mujer. El tío se pone el abrigo. —Voy a comprar pan. El tío sale y cierra la puerta. En la televisión, abajo, se abre una puerta.
+**5.** Un hombre camina por la calle de abajo. Se quita el abrigo. —Se parece al tío —dice la nieta. —El tío es más alto —dice el abuelo.
+**6.** 5 de enero. El tío no volvió. —Abuelo, ¿cuándo vinimos a esta casa? —En invierno. Vinimos en auto. Nevaba mucho. El camino era peligroso. —¿Y después? —Después, miramos la televisión.
+**7.** 1 de febrero. El tío vuelve. No tiene el abrigo. Tiene la cara roja y nieve en la cabeza. —¿Hacía frío? —No. Nevaba, y hacía mucho calor. Nadie se ríe.
+**8.** 2 de febrero. La nieta abre la ventana. En la televisión, en la casa de abajo, se abre una ventana. Una niña mira hacia afuera. —Abajo, mañana va a hacer más calor que hoy —dice la mujer—. En la ciudad, buen tiempo. —Cierra la ventana —dice el abuelo—. Entra calor. En la televisión, la ventana se cierra.
