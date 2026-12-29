@@ -36,7 +36,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 6. —おいしい りんごですね。| Qué manzanas ricas
 
 ## 4. Miércoles
-1. すいようびです。ゆきが ふっていて、とても さむいです。| Es miércoles. Está nevando y hace mucho frío
+1. すいようびです。ゆきが ふっています。とても さむいです。| Es miércoles. Está nevando. Hace mucho frío
 2. がくせいは セーターを きます。こえが します。| El estudiante se pone el suéter. Se oye la voz
 3. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
 
@@ -66,7 +66,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 2. ベッドには だれも いません。| En la cama no hay nadie
 3. —かんごしさん、となりの ひとは どこですか。| Enfermera, ¿dónde está la persona de al lado?
 4. —となりですか。こんしゅうは だれも いませんでした。| ¿Al lado? Esta semana no hubo nadie
-5. がくせいは いえに かえります。おかあさんは とても うれしい かおを しています。| El estudiante vuelve a casa. La mamá tiene cara de muy contenta
+5. がくせいは いえに かえります。おかあさんは とても うれしい かおを しています。| El estudiante vuelve a casa. La mamá tiene cara de estar muy contenta
 6. おかあさんは がくせいの せなかに てを おきます。| La mamá pone la mano en la espalda del estudiante
 7. てが とまります。おかあさんは なにも いいません。| La mano se detiene. La mamá no dice nada
 8. —はじめまして。| Mucho gusto
@@ -87,3 +87,5 @@ Aprobado por autora, revisora y lingüista (IA) con esos arreglos. うれしい 
 7: まだ その ひとの かおを しりません
 8: だいどころには だれも いません · おにいさんは どこですか · まどを しめましょうか · にちようびに いっしょに あそびませんか · こんしゅうは がっこうに いきませんでした · きょうは とても うれしいです · おかあさんは テーブルに てを おきます · とけいが とまります · (うれしい かおを しています)
 Avisos: へやを でます; きく con に; に いく / に くる; たい; ほしい; もう con «no»; ませんか; しりません; ましょうか (abrir en motor.js).
+Última lectura: aprobado por los tres. Muro, además: 4, いま、ゆきが ふっています (en lugar de あめが ふって); 8, いもうとは うれしい かおを しています (en lugar de おにいさんは どこですか).
+Dibujos elegidos por el dueño: cama A, cortina B, médico A, enfermera A, medicina B sin manos, espalda B, cuerpo A, habitación (病室); hospital, la fachada.
