@@ -695,10 +695,34 @@ hospital:[
  {w:'おふろ',kj:'お風呂',c:'n',es:'baño',g:'m',ind:'un baño',tipo:'lugar',parte:5,nm:'baño, bañera'},
  {w:'せなか',kj:'背中',c:'n',es:'espalda',g:'f',ind:'una espalda',tipo:'cosa',parte:5},
  {w:'ほう',kj:'方',c:'n',es:'lado',g:'m',ind:'un lado',tipo:'nada',parte:6,aparte:1,nm:'el lado de, hacia'},
- {w:'うれしい',kj:'嬉しい',c:'a',na:0,es_m:'contento',es_f:'contenta',ser:'está',de:['わたし'],parte:8}]};
+ {w:'うれしい',kj:'嬉しい',c:'a',na:0,es_m:'contento',es_f:'contenta',ser:'está',de:['わたし'],parte:8}],
+// Cuento 14: la sala, la televisión y el tiempo. Los meses y los días del mes van como las horas: un sticker cada uno
+tiempo:[
+ {w:'てんき',kj:'天気',c:'n',es:'tiempo',g:'m',ind:'un tiempo',tipo:'nada',parte:1,sube:1,nm:'tiempo (el clima)'},
+ {w:'テレビ',c:'n',es:'televisión',g:'f',ind:'una televisión',tipo:'cosa',parte:1},
+ {w:'リビング',c:'n',es:'sala',g:'f',ind:'una sala',tipo:'lugar',parte:1,nm:'sala de estar'},
+ {w:'おじいさん',kj:'おじいさん',c:'n',es:'abuelo',g:'m',ind:'un abuelo',tipo:'ser',parte:1,sube:1},
+ {w:'おじさん',kj:'おじさん',c:'n',es:'tío',g:'m',ind:'un tío',tipo:'ser',parte:1},
+ {w:'じゅうにがつ',kj:'十二月',c:'n',es:'diciembre',g:'m',ind:'diciembre',tipo:'hora',art:'',parte:2,dia:1},
+ {w:'とおか',kj:'十日',c:'n',es:'10',g:'m',ind:'el 10',tipo:'hora',parte:2,dia:1,nm:'día 10'},
+ {w:'はつか',kj:'二十日',c:'n',es:'20',g:'m',ind:'el 20',tipo:'hora',parte:3,dia:1,nm:'día 20'},
+ {w:'ことし',kj:'今年',c:'n',es:'este año',g:'m',ind:'este año',tipo:'nada',art:'',parte:3,aparte:1},
+ {w:'いちがつ',kj:'一月',c:'n',es:'enero',g:'m',ind:'enero',tipo:'hora',art:'',parte:4,dia:1},
+ {w:'よっか',kj:'四日',c:'n',es:'4',g:'m',ind:'el 4',tipo:'hora',parte:4,dia:1,nm:'día 4'},
+ {w:'でかける',kj:'出かける',c:'v',grupo:2,es:'salir de casa',pres:'sale de casa',pas:'salió de casa',ger:'saliendo de casa',sujetos:['おとうさん','おかあさん','おじさん','おねえさん','おにいさん','がくせい'],objetos:[],efecto:'mueve',parte:4,est:'está afuera',nm:'salir (de casa)',sube:1},
+ {w:'せ',kj:'背',c:'n',es:'estatura',g:'f',ind:'una estatura',tipo:'nada',parte:5,aparte:1},
+ {w:'ひくい',kj:'低い',c:'a',na:0,es_m:'bajo',es_f:'baja',ser:'es',de:['いす','テーブル','木'],parte:5},
+ {w:'つよい',kj:'強い',c:'a',na:0,es_m:'fuerte',es_f:'fuerte',ser:'es',de:['かぜ','いぬ','おとうさん','おにいさん'],parte:5},
+ {w:'わかい',kj:'若い',c:'a',na:0,es_m:'joven',es_f:'joven',ser:'es',de:['いしゃ','かんごしさん','おまわりさん','おじさん'],parte:5},
+ {w:'にがつ',kj:'二月',c:'n',es:'febrero',g:'m',ind:'febrero',tipo:'hora',art:'',parte:6,dia:1},
+ {w:'ついたち',kj:'一日',c:'n',es:'1',g:'m',ind:'el 1',tipo:'hora',parte:6,dia:1,nm:'día 1 del mes'},
+ {w:'よわい',kj:'弱い',c:'a',na:0,es_m:'débil',es_f:'débil',ser:'es',de:['火','かぜ'],parte:6},
+ {w:'ふつか',kj:'二日',c:'n',es:'2',g:'m',ind:'el 2',tipo:'hora',parte:7,dia:1,nm:'día 2'}]};
 
 // Formas que solo salen al leer: [kanji, qué dice]
-const FOR={'こない':{kj:'来ない',es:'no viene'},
+const FOR={'さむく':{kj:'寒く',es:'frío (cómo queda)'},
+ '\u2060あつく':{kj:'暑く',es:'caluroso (cómo queda)'},
+ 'こない':{kj:'来ない',es:'no viene'},
  'ねない':{kj:'寝ない',es:'no duerme'},
  'たべない':{kj:'食べない',es:'no come'},
  'いかない':{kj:'行かない',es:'no va'},

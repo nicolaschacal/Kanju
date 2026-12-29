@@ -177,4 +177,18 @@ const NUEVAS=[
 {t:'moiika',v:'つかう',o:'でんわ',f:23,sin:1,ka:1,te:1,es:'¿Puedo usar el teléfono?'},
 {t:'mou',v:'かえる',s:'おまわりさん',a:'もう',d:'いえ',con:'は',f:8,es:'El policía ya volvió a casa, con cortesía'},
 {t:'mada',v:'いる',s:'おんなのひと',a:'まだ',d:'かいしゃ',con:'は',f:6,es:'La mujer todavía está en la oficina, con cortesía'},
-{t:'shiru',v:'しる',s:'がくせい',o:'みち',con:'は',f:12,te:1,es:'El estudiante sabe el camino, con cortesía'}];
+{t:'shiru',v:'しる',s:'がくせい',o:'みち',con:'は',f:12,te:1,es:'El estudiante sabe el camino, con cortesía'},
+// Desde el cuento 14
+{t:'katta',v:'さむい',s:'へや',con:'は',f:8,es:'El cuarto estaba frío, con cortesía'},
+{t:'katta',v:'おいしい',s:'パン',con:'は',f:8,es:'El pan estaba rico, con cortesía'},
+{t:'katta',v:'おもしろい',s:'ほん',con:'は',f:9,es:'El libro no era interesante, con cortesía'},
+{t:'katta',v:'きれい',s:'うみ',con:'は',f:8,es:'El mar estaba bonito, con cortesía'},
+{t:'katta',v:'しずか',s:'みせ',con:'は',f:9,es:'La tienda no estaba tranquila, con cortesía'},
+{t:'yori',sal:['いぬ','は','ねこ','より','おおきい'],f:6,es:'El perro es más grande que el gato, con cortesía'},
+{t:'yori',sal:['じてんしゃ','は','くるま','より','ちいさい'],f:6,es:'La bicicleta es más pequeña que el auto, con cortesía'},
+{t:'yori',sal:['としょかん','は','がっこう','より','しずか'],f:6,es:'La biblioteca es más tranquila que la escuela, con cortesía'},
+{t:'yori',sal:['きのう','は','きょう','より','⁠あつい'],f:8,es:'Ayer hizo más calor que hoy, con cortesía'},
+{t:'ichiban',sal:['いもうと','は','かぞく','で','いちばん','ちいさい'],f:6,es:'La hermana menor es la más pequeña de la familia, con cortesía'},
+{t:'ichiban',sal:['この','りんご','は','いちばん','おいしい'],f:6,es:'Esta manzana es la más rica, con cortesía'},
+{t:'cu',v:'なる',cu:'さむい',s:'まち',con:'は',f:8,es:'La ciudad se puso fría, con cortesía'},
+{t:'cu',v:'なる',cu:'つよい',s:'かぜ',f:6,es:'El viento se pone fuerte, con cortesía'}];
