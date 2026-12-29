@@ -181,7 +181,7 @@ const PL=['いえ','にわ','でんしゃ','はやし','もり','やま'],isPl=w
 const sky=(w,v)=>w==='あめ'||w==='ゆき'&&(S.k!=='ゆき'||v==='ふる');
 const CIEL=['ひ','つき'];// viven arriba
 const front=()=>S.ld&&S.aw.includes(S.ld)?S.ld:S.k;
-const BRD={AME:14,IE:16,NIWA:18,DEN:18,Y2:18,Y3:20,YAMA:17,HI2:17,TSUKI:17,AKARI:18};
+const BRD={AME:14,NIWA:18,DEN:18,Y2:18,Y3:20,YAMA:17,HI2:17,TSUKI:17,AKARI:18};
 const wallScene=()=>'<div class="rain" id="rain" hidden></div><div id="sc"></div><div id="vb"></div>';
 let CA={},C0={};// personajes en escena: palabra → {x,h,b,w}; C0: papeles
 const ael=w=>CA[w]?.e,ain=w=>CA[w]?.e.firstChild;

@@ -331,24 +331,6 @@ verbo('立',(kj)=>{limb('#C8322A','#7A1612','#FF8A72');const P=['#D8382C','#8A18
   // y dos pies a estrenar
   pie(-40,10,-1,1.1)+pie(44,12,1,1.1)+ofuda('立',4,-40,36,46,4);return r});
 // ---------- 店: la tienda que mira por debajo de sus propias cortinas ----------
-art.MISE=()=>{limb('#7A5230','#40260F','#B98A5C');const M=['#B87A44','#6B3E18','#E8B47C'],T1=['#3E6E66','#1B3A35','#86BDB2'],N=['#34508C','#182A52','#7E9BD8'];
- const flap=(x,w,h,r)=>at(x,-196,1,`<g transform="rotate(${r})">`+form(`M${-w},0H${w}L${w+2},${h}C${w*.4},${h+7} ${-w*.4},${h-5} ${-w-2},${h}Z`,...N,{dx:-4,dy:-3,sw:6})+`<circle cy="${h*.52}" r="${Math.min(9,h*.2)}" fill="none" stroke="${W}" stroke-width="4.4"/></g>`);
- return pie(-74,8,-1,1.05)+pie(74,8,1,1.05)+form('M-112,-206H112L116,-8H-116Z',...M)+`<path d="M-96,-198H96V-98H-96Z" fill="#2A1A2E" stroke="${O}" stroke-width="6"/>`+
- eye(0,-142,41,40,-5,8,{lid:.12,tilt:-6,c:'#2A1A2E',cut:-140})+[[-62,-126],[64,-124]].map(([x,y])=>`<circle cx="${x-7}" cy="${y}" r="5" fill="#FFE27A"/><circle cx="${x+8}" cy="${y}" r="5" fill="#FFE27A"/>`).join('')+
- // noren: los párpados
- flap(-72,23,66,3)+flap(-24,23,40,-3)+flap(24,23,36,4)+flap(72,23,64,-3)+L('M-106,-197H106',15)+L('M-106,-197H106',6,'#E8B47C')+
- // techo
- form('M-160,-204C-140,-214 -124,-234 -112,-262H112C124,-234 140,-214 160,-204C160,-192 150,-188 138,-188H-138C-150,-188 -160,-192 -160,-204Z',...T1,{dx:-6,dy:-5})+[-88,-52,-17,17,52,88].map(x=>L(`M${x*.96},-258L${x*1.2},-194`,4.4,'#1B3A35')).join('')+form('M-116,-280H116C124,-272 124,-262 116,-254H-116C-124,-262 -124,-272 -116,-280Z',...T1,{dx:-4,dy:-3,sw:6})+
- // el mostrador es la mandíbula
- piv(0,-60,'mo',mouth('M-92,-92H92C96,-60 92,-34 82,-24H-82C-92,-34 -96,-60 -92,-92Z',dientes([-76,-57,-38,-19,0,19,38,57,76],-91,17)+`<ellipse cx="0" cy="-22" rx="52" ry="16" fill="#F27A78"/>`))+tusk(-70,-28,.95,4)+tusk(72,-28,.95,-4)+
- // una sola manzana en la lengua: la de hoy
- piv(20,-40,'tail',at(24,-46,1,form('M0,-20C10,-30 30,-26 30,-6C30,14 14,24 2,20C-10,24 -28,12 -28,-6C-28,-26 -8,-30 0,-20Z','#E0452F','#8E2418','#FF9A7E',{dx:-4,dy:-4,sw:6})+L('M1,-20C0,-30 4,-36 10,-38',6)+form('M4,-28C10,-42 24,-42 30,-36C24,-26 14,-22 4,-28Z','#6DA944','#3C6E2C','',{dx:-2,dy:-2,sw:4.6})))+
- // brazo con el cartel del precio
- piv(114,-90,'arm',hose('M112,-90C156,-84 170,-116 158,-142',12)+at(164,-184,1,form('M-34,-24L18,-28L36,-4L22,22L-30,24Z','#FFF8E6','#CDBF9C','#fff',{dx:-3,dy:-3,sw:6})+`<circle cx="20" cy="-3" r="5" fill="${O}"/>`+L('M-20,-10L-8,2L4,-12M-8,2V14M-18,3H2M-18,10H2',4.4,'#D43C2A'),-8)+hand(158,-150,4,.98,[[-15,-14],[-1,-20],[14,-15]],[-16,2]))+
- hose('M-114,-90C-158,-82 -166,-46 -130,-40',12)+fist(-124,-42,1)+
- // farol
- piv(-146,-190,'fl',L('M-146,-190V-176',7)+at(-146,-152,1,form('M-14,-22C-26,-12 -26,12 -14,22H14C26,12 26,-12 14,-22Z','#E8553A','#96241A','#FFA88A',{dx:-3,dy:-3,sw:6})+L('M-12,-24H12M-12,24H12',7)+T(-20,-6,0,-2,20,-6,3,'#96241A')+T(-20,8,0,12,20,8,3,'#96241A')))+
- ofuda('店',-62,-34,38,48,-5)};
 // ---------- 金: kanedama, el espíritu del dinero. Entra en las casas donde nadie lo persigue ----------
 art.KANE=()=>{limb('#C98A16','#7A4E08','#FFE08A');const D=['#F2C14E','#A8701A','#FFF0B8'];
  const mon=(x,y,z,r)=>at(x,y,z,`<circle r="24" fill="#D9A02E" stroke="${O}" stroke-width="${6/z}"/><circle r="17" fill="none" stroke="#A8701A" stroke-width="4"/><path d="M-7,-7H7V7H-7Z" fill="#17130F"/>`,r);
