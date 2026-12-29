@@ -20,6 +20,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {jp:'ほん を よんで から 、ねます',r:['Después de leer un libro, me duermo','Leo un libro porque no me duermo','Después de dormir, leo un libro'],pi:'«から» detrás de «て» es «después de». Lo que va primero, pasa primero.',si:'Un capítulo más y ya.'}],
  pts:[
  {t:'El teléfono',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{1:0.8,2:0.8,3:0.8,4:1,5:1.6}},
   s:[['バス'],['しごと','おわる'],,['はし','わたる'],['とおい'],,['でんわ','\u2060なる']],re:[
   {v:'かえる',s:'おんなのひと',d:'いえ',con:'は',f:6,es:'La mujer vuelve a casa, con cortesía'}],b:[
   {v:'いく',s:'バス',d:'まち',con:'は',f:6,es:'El autobús va a la ciudad, con cortesía',n:0},
@@ -35,6 +36,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'¿Cómo está la casa?',r:['まち から とおい です','うみ から とおい です'],l:3,si:'Es la última parada.'},
   {q:'¿Qué pasa cuando la mujer vuelve a casa?',r:['でんわ が なります','しごと が おわります'],l:5,si:'Todavía tiene el abrigo puesto.'}]},
  {t:'El paraguas',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:0.8,3:0.8,4:0.8}},
   s:[['もしもし'],,,['いま','ぎんこう'],['もいい'],,['みち','しる']],re:[
   {v:'わたる',s:'おんなのひと',o:'はし',con:'は',f:6,es:'La mujer cruza el puente, con cortesía'}],b:[
   {sal:['もしもし'],es:'¿Hola? (por teléfono)',n:0,ini:['«もしもし» es el «hola» del teléfono. Cara a cara no se usa.']},
@@ -51,6 +53,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'¿Qué pide la voz?',r:['いえ に いって も いい です か','ここ に すわって も いい です か'],l:2,si:'Es muy educada.'},
   {q:'¿La voz sabe el camino?',r:['はい','いいえ'],l:4,si:'No preguntó la dirección.'}]},
  {t:'Caminando',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.4,2:0.8,3:0.8,4:0.8,5:1.2}},
   s:[['びょういん'],['タクシー'],['あるく'],['あるいて'],['ちかい'],['もう']],re:[
   {v:'いる',a:'いま',d:'えき',sin:1,f:6,es:'Ahora estoy en la estación, con cortesía'}],b:[
   {sal:['びょういん','の','まえ','に','いる'],f:6,es:'Estoy delante del hospital, con cortesía',n:0},
@@ -66,6 +69,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'¿Cómo viene?',r:['あるいて いきます','タクシー で いきます','バス で いきます'],l:3,si:'A buen paso.'},
   {q:'La mujer dice que está lejos. ¿Qué contesta la voz?',r:['もう ちかい です','とおい です'],l:5,si:'Colgó sin despedirse.'}]},
  {t:'Al lado de la puerta',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.4,2:1.2,3:1.6}},
   s:[['よこ'],['こうばん'],,,['げんかん']],re:[
   {v:'かえる',a:'あるいて',sin:1,f:6,es:'Vuelvo caminando, con cortesía'}],b:[
   {sal:['ドア','の','よこ','に','かさ','が','ある'],f:6,es:'Al lado de la puerta hay un paraguas, con cortesía',n:0,ini:['«よこ» funciona como «まえ» y «うえ»: ドアの よこに, al lado de la puerta.']},
@@ -81,6 +85,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'¿Dónde está el paraguas?',r:['ドア の よこ','テーブル の した','ドア の うえ'],l:1,si:'Bien derecho.'},
   {q:'¿De quién es?',r:['おんなのひと の かさ です','おとこのひと の かさ です'],l:2,si:'Lo reconoce enseguida.'}]},
  {t:'Delante de la casa',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:0.9,3:1.2,4:1.6,5:0.9}},
   s:[,['どなた'],,['くるま'],['はいけません'],,,['あぶない']],re:[
   {sal:['おとこのひと','は','ぎんこう','の','よこ','に','いる'],f:6,es:'El hombre está al lado del banco, con cortesía'}],b:[
   {v:'わたる',o:'はし',a:'もう',sin:1,f:8,es:'Ya crucé el puente, con cortesía',n:0},
@@ -97,6 +102,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'La mujer pregunta quién es. ¿Qué contesta la voz?',r:['いま 、いえ の まえ に います','いま 、えき に います'],l:4,si:'Preguntó una cosa y le contestaron otra.'},
   {q:'¿La voz puede entrar?',r:['いいえ 。はいって は いけません','はい 。はいって も いい です'],l:5,si:'Nadie toca la puerta.'}]},
  {t:'La comisaría',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},calla:{4:600},pausa:{1:0.9,2:0.4,3:1.4,4:1.8}},
   s:[,['おまわりさん','すぐ'],,,['かぎ','かける']],re:[
   {v:'あける',o:'まど',sin:1,f:25,te:1,es:'No se puede abrir la ventana'}],b:[
   {v:'する',s:'おんなのひと',o:'でんわ',d:'こうばん',con:'は',f:6,es:'La mujer llama a la comisaría, con cortesía',n:0,ini:['Llamar por teléfono es でんわを する. A quien llamas lleva «に».']},
@@ -112,6 +118,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'¿Qué no puede hacer la mujer?',r:['そと に でて は いけません','でんき を けして は いけません'],l:2,si:'Tampoco tenía ganas.'},
   {q:'¿Cuándo apaga la luz?',r:['かぎ を かけて から','ほん を よんで から','おちゃ を のんで から'],l:3,si:'Queda solo la luz de la calle.'}]},
  {t:'¿Puedo entrar?',
+  amb:{pausa:{1:1.2,2:1.4,3:1.2}},
   s:[['つく'],['こうえん'],['じてんしゃ'],['まだ']],re:[
   {une:[{v:'のむ',s:'おんなのひと',con:'は',o:'おちゃ',f:20},{v:'ねる',s:'おんなのひと',f:6}],tras:1,te:1,es:'Después de beber té, la mujer se duerme, con cortesía'}],b:[
   {v:'つく',a:'もう',sin:1,f:8,es:'Ya llegué, con cortesía',n:0},
@@ -127,6 +134,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
   {q:'La mujer pregunta si es el policía. ¿Qué le contestan?',r:['もう つきました','はい 。おまわりさん です'],l:2,si:'Llegó rápido.'},
   {q:'¿Puede entrar?',r:['はい 。はいって ください','いいえ 。はいって は いけません'],l:3,si:'Lo dijo ella.'}]},
  {t:'El puente',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},calla:{5:600},pausa:{1:1.2,2:0.4,3:1.6,4:1.2,5:1.8}},
   s:[['しまる']],re:[
   {v:'つく',s:'タクシー',d:'びょういん',con:'は',f:8,es:'El taxi llegó al hospital, con cortesía'}],b:[
   {v:'しまる',s:'ドア',con:'は',f:12,te:1,es:'La puerta está cerrada, con cortesía',n:0,ini:['«しまって います» no es que se esté cerrando: ya se cerró y quedó así.']},

@@ -20,6 +20,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {jp:'いもうと は かぞく で いちばん せ が ひくい です',r:['La hermana menor es la más baja de la familia','La hermana menor es más alta que la familia','La hermana menor no es baja'],pi:'«いちばん» es «lo más». «せが ひくい», bajo de estatura.',si:'Por ahora.'}],
  pts:[
  {t:'La sala',nota:'«した», sola, es «abajo».',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:0.9,2:0.9,3:0.9,4:0.8,5:0.5,6:1,7:0.4,8:0.9}},
   s:[['テレビ','リビング'],['おじいさん'],['おじさん']],re:[
   {v:'しまる',s:'げんかん',f:12,te:1,es:'La entrada está cerrada, con cortesía'}],b:[
   {v:'みる',s:'おんなのこ',o:'テレビ',p:'リビング',con:'は',f:12,te:1,es:'La niña está mirando la televisión en la sala, con cortesía',n:0},
@@ -37,6 +38,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Cómo está hoy la ciudad?',r:['きのう より さむい です','きのう より \u2060あつい です'],l:4,si:'Eso dijo ella.'},
   {q:'¿Qué pasó abajo?',r:['ゆき が ふりました','あめ が ふりました'],l:5,si:'Con ese calor.'}]},
  {t:'El río',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:0.9,3:0.9,4:0.8,5:1}},
   s:[['じゅうにがつ','とおか'],,['くもり'],['かわ'],['あつい']],re:[
   {sal:['タクシー','は','バス','より','ちいさい'],f:6,es:'El taxi es más pequeño que el autobús, con cortesía'}],b:[
   {sal:['じゅうにがつ','とおか','です'],es:'Es 10 de diciembre',n:0,ini:['La fecha va al revés que en español: primero el mes, después el día. Los días del 1 al 10 y el 20 tienen nombre propio.']},
@@ -53,6 +55,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Dónde es abajo, según el abuelo?',r:['とおい です','ちかい です'],l:4,si:'Ni levantó la vista.'},
   {q:'¿Qué toma el abuelo?',r:['きのう の おちゃ','きょう の おちゃ'],l:5,si:'Toma despacio.'}]},
  {t:'La casa',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:1,3:0.9,4:0.9,5:0.4}},
   s:[['はつか'],['いちばん'],['ふるい'],['あの'],['ことし']],re:[
   {v:'せまい',s:'はし',con:'は',f:9,es:'El puente no era angosto, con cortesía'}],b:[
   {sal:['じゅうにがつ','はつか','です'],es:'Es 20 de diciembre',n:0},
@@ -69,6 +72,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Qué hay en la televisión?',r:['みち と いえ','かわ と はし','うみ と やま'],l:2,si:'No pasa nadie.'},
   {q:'¿Qué casa es más vieja, según el abuelo?',r:['あの いえ','この いえ'],l:5,si:'Eso dice él.'}]},
  {t:'El pan',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:0.8,2:1,3:0.8,4:0.9,5:1.4},ev:[{l:4,n:'puerta-abre',v:0.043,d:0.9,fin:1}]},
   s:[['いちがつ','よっか'],,['かぜ','ふく'],,['でかける']],re:[
   {sal:['おとうさん','は','かぞく','で','いちばん','おおきい'],f:6,es:'Papá es el más grande de la familia, con cortesía'}],b:[
   {sal:['いちがつ','よっか','です'],es:'Es 4 de enero',n:0},
@@ -85,6 +89,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Qué hace el tío con la puerta?',r:['しめます','あけて 、まちます'],l:4,si:'Es ordenado.'},
   {q:'¿Qué se abre en la televisión?',r:['いえ の ドア','みせ の まど'],l:5,si:'Justo entonces.'}]},
  {t:'La calle',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:1,3:0.4,4:0.9}},
   s:[['せ','たかい'],['ひくい'],,['つよい'],,['わかい']],re:[
   {v:'ふく',s:'かぜ',f:12,te:1,es:'Está soplando el viento, con cortesía'}],b:[
   {sal:['おじさん','は','せ','が','たかい'],f:6,es:'El tío es alto, con cortesía',n:0,ini:['«せ» es la estatura. De una persona se dice «la estatura es alta»: せが たかいです.']},
@@ -100,6 +105,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Qué se quita el hombre?',r:['コート','ぼうし','くつ'],l:1,si:'Le sobra.'},
   {q:'¿Quién es más alto?',r:['おじさん','あの ひと'],l:4,si:'La televisión es chica.'}]},
  {t:'El tío',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:0.8,3:0.9,4:1,5:0.8,6:1.4}},
   s:[['にがつ','ついたち'],,,,['つめたい'],['よわい']],re:[
   {sal:['おねえさん','は','いもうと','より','せ','が','たかい'],f:6,es:'La hermana mayor es más alta que la hermana menor, con cortesía'}],b:[
   {sal:['にがつ','ついたち','です'],es:'Es 1 de febrero',n:0},
@@ -116,6 +122,7 @@ CUENTOS.tiempo={t:'¿Qué tiempo hace abajo?',k:'てんき',muro:1,fx:1,tierra:'
   {q:'¿Hacía frío afuera?',r:['いいえ 。\u2060あつかった です','はい 。さむかった です'],l:5,si:'Mucho.'},
   {q:'¿Quién se ríe?',r:['だれも わらいません','おじいさん が わらいます'],l:6,si:'Esta vez no.'}]},
  {t:'La ventana',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:1.2,2:0.9,3:1,4:1,5:0.4,6:1.4}},
   s:[['ふつか'],['ひ'],['くも'],['はれ'],['すずしい']],re:[
   {v:'きれい',s:'かわ',con:'は',f:8,es:'El río estaba bonito, con cortesía'}],b:[
   {sal:['にがつ','ふつか','です'],es:'Es 2 de febrero',n:0},

@@ -20,6 +20,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {jp:'いす の うしろ に りんご が むっつ あります',r:['Detrás de la silla hay seis manzanas','Delante de la silla hay seis manzanas','Detrás de la silla hay ocho manzanas'],pi:'Primero la cosa, después «の» y el lugar. «むっつ» viene después de cinco.',si:'Rodaron solas.'}],
  pts:[
  {t:'La luz',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{1:0.6,2:1.6,4:0.8},ev:[{l:1,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['しょくどう'],,['うえ'],['ここのつ'],['まえ'],['すわる']],re:[
   {v:'くる',s:'おとこのひと',d:'みせ',f:6,es:'Un hombre viene a la tienda, con cortesía'}],b:[
   {v:'ある',s:'しょくどう',d:'やま',f:6,es:'En la montaña hay un comedor, con cortesía',n:0},
@@ -36,6 +37,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {q:'¿Dónde están los nueve platos?',r:['テーブル の うえ に','テーブル の まえ に','いす の うえ に'],l:2,si:'Muy bien ordenados.'},
   {q:'¿Quién está delante de la mesa?',r:['おおきい さら が います','おとこのひと が います','だれも いません'],l:3,si:'Es quien atiende.'}]},
  {t:'La comida',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{2:0.7,4:1.4},ev:[{l:3,n:'come',v:0.052,d:0.2,fin:1}]},
   s:[['あげる'],['にく'],,['いただきます'],['たくさん'],['おいしい'],,['もっと']],re:[
   {v:'すわる',s:'おかあさん',d:'いす',f:6,con:'は',es:'Mamá se sienta en la silla, con cortesía'}],b:[
   {v:'あげる',s:'さら',md:{さら:{a:'おおきい'}},d:'いぬ',o:'パン',f:6,con:'は',es:'El plato grande le da pan al perro, con cortesía',n:0,ini:['«に» marca a quién se lo das: いぬに パンを あげます, le da pan al perro.']},
@@ -52,6 +54,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {q:'¿Quién come pan?',r:['いぬ','ねこ','おおきい さら'],l:0,si:'No deja ni una miga.'},
   {q:'¿Cómo está la comida?',r:['とても おいしいです','とても さむいです','とても ちいさいです'],l:5,si:'Y todavía hay más.'}]},
  {t:'Los otros clientes',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{3:0.9,5:0.6}},
   s:[['うしろ'],['おちゃ','もらう'],,,['いい'],,,['しお']],re:[
   {v:'たべる',s:'おんなのひと',o:'りんご',a:'たくさん',f:6,con:'は',es:'La mujer come muchas manzanas, con cortesía'}],b:[
   {sal:['ねこ','の','うしろ','に','おとこのひと','が','いる'],f:6,es:'Detrás del gato hay un hombre, con cortesía',n:0},
@@ -69,6 +72,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {q:'¿Qué tiene ese plato?',r:['みみ が あります','くち が あります','め が あります'],l:3,si:'Es un buen plato.'},
   {q:'¿A quién le da té el hombre?',r:['ともだち に あげます','ねこ に あげます','いぬ に あげます'],l:5,si:'Lo comparten todo.'}]},
  {t:'La cuenta',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},calla:{3:600},pausa:{1:0.8,2:0.4,3:1.3,4:1,5:0.8}},
   s:[['よっつ'],['いつつ'],['むっつ'],['ななつ'],['やっつ'],['かぞえる'],['あした','とお']],re:[
   {v:'もらう',s:'こども',o:'りんご',a:'みっつ',f:6,con:'は',es:'El niño recibe tres manzanas, con cortesía'}],b:[
   {v:'ある',s:'さら',a:'よっつ',f:6,es:'Hay cuatro platos, con cortesía',n:0},
@@ -85,6 +89,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {q:'¿Cuántos son mañana?',r:['とお です','ここのつ です','やっつ です'],l:3,si:'Un número redondo.'},
   {q:'¿A quién mira el gato?',r:['おおきい さら を みます','いぬ を みます','おとこのひと を みます'],l:4,si:'Le gusta cómo cuenta.'}]},
  {t:'La mañana',
+  amb:{cama:{n:'pajaros',v:0.04,ci:0.15,cf:4.9},pausa:{3:0.9,5:0.7,7:0.9},ev:[{l:7,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['あさ'],['まるい'],['しろい','しっぽ'],,['だいじょうぶ']],re:[
   {v:'ある',s:'りんご',a:'やっつ',f:6,es:'Hay ocho manzanas, con cortesía'}],b:[
   {sal:['あさ','です'],es:'Es de mañana',n:0},
@@ -101,6 +106,7 @@ CUENTOS.plato={t:'Nueve platos',k:'さら',muro:1,fx:1,tierra:'#6F8399',kgc:'#1F
   {q:'¿Cómo es la cola del gato?',r:['しろいです','まるいです','ながいです'],l:1,si:'Las manos también.'},
   {q:'¿Quién vuelve a casa?',r:['いぬ が かえります','ねこ が かえります','だれも かえりません'],l:7,si:'Le espera un largo camino.'}]},
  {t:'Diez',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},calla:{2:600},pausa:{1:1.6,2:1.2,3:1.4,4:1.2,6:0.8},ev:[{l:0,n:'puerta-abre',v:0.069,d:0.05,fin:1},{l:6,n:'come',v:0.052,d:0.2,fin:1}]},
   s:[,,,,['たまご'],['ねこさん']],re:[
   {sal:['いす','の','うしろ','に','ねこ','が','いる'],f:6,es:'Detrás de la silla hay un gato, con cortesía'}],b:[
   {v:'くる',s:'いぬ',d:'しょくどう',f:6,es:'El perro viene al comedor, con cortesía',n:0},

@@ -20,6 +20,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {jp:'いぬ は あまり たべません',r:['El perro come poco','El perro come mucho','El perro come todas las noches'],pi:'«あまり» siempre va con un «no»: no mucho, poco.',si:'Hoy no tiene hambre.'}],
  pts:[
  {t:'La cena',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{1:0.8,2:0.8,3:1,4:1.2,5:1.2},ev:[{l:1,n:'come',v:0.052,d:1.9,fin:1}]},
   s:[['すむ'],['した'],['でんき','けす'],,,,['でる'],['しずかに'],['ニャー']],re:[
   {v:'すわる',s:'おんなのひと',d:'いす',con:'は',f:6,es:'La mujer se sienta en la silla, con cortesía'}],b:[
   {v:'すむ',s:'おんなのひと',q:'ねこ',con:'は',f:12,te:1,es:'La mujer vive con un gato, con cortesía',n:0,ini:['«すんで います» no es que esté haciendo algo ahora: es que vive ahí, o con alguien.']},
@@ -37,6 +38,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'De noche, ¿qué hace la mujer?',r:['でんき を けして 、ねます','まど を あけて 、そと に でます'],l:4,si:'Duerme profundo.'},
   {q:'¿Qué hace el gato en silencio?',r:['まど を あけます','でんき を けします','ごはん を たべます'],l:5,si:'Sabe cuál no cruje.'}]},
  {t:'La biblioteca',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:1,3:0.8,4:1.2,5:1}},
   s:[['としょかん'],,['ひらく'],['よむ'],['むずかしい'],['わかる'],['べんきょうする'],,['ゆっくり','うごく']],re:[
   {v:'けす',s:'おかあさん',o:'でんき',con:'は',f:6,es:'Mamá apaga la luz, con cortesía'}],b:[
   {v:'ある',s:'ほん',d:'としょかん',a:'たくさん',f:6,es:'En la biblioteca hay muchos libros, con cortesía',n:0},
@@ -54,6 +56,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'¿Cómo es el libro?',r:['むずかしいです','おおきいです','あたらしいです'],l:2,si:'Tiene muchas letras.'},
   {q:'¿Qué mira el gato en casa?',r:['おんなのひと の くち','おんなのひと の て','まど の そと'],l:4,si:'La mira un buen rato.'}]},
  {t:'El diccionario',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.8,2:1.4}},
   s:[['まいばん'],['じしょ','つかう'],['すこし']],re:[
   {v:'うごく',s:'でんしゃ',a:'ゆっくり',f:6,es:'El tren se mueve despacio, con cortesía'}],b:[
   {v:'いく',s:'ねこ',a:'まいばん',d:'としょかん',con:'は',f:6,es:'El gato va a la biblioteca todas las noches, con cortesía',n:0},
@@ -68,6 +71,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'¿Qué usa para estudiar?',r:['じしょ','え','ちず'],l:1,si:'Le faltan pocas páginas.'},
   {q:'¿El gato entiende?',r:['すこし わかります','わかりません'],l:1,si:'Cada noche, más.'}]},
  {t:'Buenas noches',
+  amb:{pausa:{1:1.2,2:0.8,3:0.8,4:0.8,5:1.2},ev:[{l:0,n:'puerta-abre',v:0.043,d:1.7,fin:1}]},
   s:[,['こえ'],['わらう'],['じょうず'],,['へた']],re:[
   {v:'つかう',s:'おとこのひと',o:'かさ',con:'は',f:6,es:'El hombre usa un paraguas, con cortesía'}],b:[
   {une:[{v:'かえる',s:'おんなのひと',con:'は',d:'いえ',f:20},{v:'あける',s:'おんなのひと',o:'ドア',f:6}],te:1,es:'La mujer vuelve a casa y abre la puerta, con cortesía',n:0},
@@ -82,6 +86,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'¿Quién se ríe?',r:['おんなのひと','ねこ'],l:3,si:'Nunca vio algo así.'},
   {q:'¿El gato se ríe?',r:['わらいません','わらいます'],l:5,si:'Está concentrado.'}]},
  {t:'El cuaderno',nota:['Las comillas japonesas son así: «「» abre y «」» cierra. Adentro va lo que alguien dice o escribe.'],
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1,2:1.4,3:1.2,4:1.2}},
   s:[['はなす'],['きく'],['おやすみなさい'],,['とじる'],['よく'],['あまり']],re:[
   {v:'わらう',s:'こども',con:'は',f:12,te:1,es:'El niño se está riendo, con cortesía'}],b:[
   {v:'はなす',s:'おんなのひと',con:'は',f:6,es:'La mujer habla, con cortesía',n:0},
@@ -97,6 +102,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'La mujer pregunta. ¿Qué hace el gato?',r:['ノート を とじます','ノート を みせます','ノート を ひらきます'],l:3,si:'Es tarde para leer.'},
   {q:'¿Quién habla poco?',r:['おんなのひと','ねこ'],l:4,si:'Estará cansada.'}]},
  {t:'La voz',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.2,2:1.4,3:1.2},ev:[{l:2,n:'come',v:0.052,d:1.9,fin:1}]},
   s:[,,['いう','なにも'],,,['いつも']],re:[
   {v:'たべる',s:'こども',a:'あまり',con:'は',f:7,es:'El niño come poco, con cortesía'}],b:[
   {sal:['わたし','の','こえ','と','おなじ','です'],es:'Es igual a mi voz',n:0,ini:['Para decir «igual a», la otra cosa lleva «と»: こえと おなじです.']},
@@ -111,6 +117,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
   {q:'¿Quién se sienta en la silla?',r:['ねこ','おんなのひと'],l:2,si:'Le queda alta, pero llega.'},
   {q:'¿Dónde está la mujer?',r:['テーブル の した に','いす の うえ に','まど の そと に'],l:3,si:'Ahí no molesta.'}]},
  {t:'El vecino',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{1:1.2,2:0.8,3:1.2,4:0.8,5:0.8,6:0.8,7:1.4,8:1.6}},
   s:[['ノックする'],,['むこう','する'],,['ときどき']],re:[
   {sal:['おとこのひと','は','なにも','いう'],f:7,es:'El hombre no dice nada, con cortesía'}],b:[
   {une:[{v:'くる',s:'ひと',po:{ひと:'となり'},con:'は',f:20},{v:'ノックする',s:'ひと',o:'ドア',f:6}],te:1,es:'El vecino viene y llama a la puerta, con cortesía',n:0,ini:['«となりの ひと», la persona de al lado: el vecino.','«くる» en «て» es «きて»: viene y… Sin ropa, no es «ponerse».']},

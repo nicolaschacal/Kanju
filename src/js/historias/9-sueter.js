@@ -20,6 +20,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {jp:'あめ が ふっています 。だから 、いぬ は いえ に かえります',r:['Está lloviendo. Por eso, el perro vuelve a casa','Está nevando. Por eso, el perro vuelve a casa','Está lloviendo. Después, el perro sale de casa'],pi:'«だから» une con la razón de antes: por eso.',si:'Llega mojado igual.'}],
  pts:[
  {t:'Primavera',
+  amb:{cama:{n:'pajaros',v:0.04,ci:0.15,cf:4.9},pausa:{1:0.6,2:1.2}},
   s:[,['なにか','あむ'],,['シャツ','きる'],,['セーター'],['ふゆ']],re:[
   {sal:['テーブル','の','まえ','に','ねこ','が','いる'],f:6,es:'Delante de la mesa hay un gato, con cortesía'}],b:[
   {sal:['おばあさん','が','いえ','の','まえ','に','いる'],f:6,es:'Una abuela está delante de la casa, con cortesía',n:0},
@@ -35,6 +36,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿Qué lleva el estudiante?',r:['しろい シャツ','しろい セーター','おおきい ぼうし'],l:2,si:'Va a la escuela.'},
   {q:'¿Qué está tejiendo la abuela?',r:['セーター','シャツ','ぼうし'],l:4,si:'Teje muy bien.'}]},
  {t:'La lluvia',
+  amb:{cama:{n:'lluvia-bosque',v:0.14,ci:0.15,cf:9.55},pausa:{2:0.6,3:1},ev:[{l:4,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['なつ'],['まいにち'],['くろい','かぶる'],['きいろい','かさ','もつ']],re:[
   {v:'きる',s:'おんなのこ',o:'シャツ',con:'は',f:12,te:1,es:'La chica lleva una camisa, con cortesía'}],b:[
   {sal:['なつ','です'],es:'Es verano',n:0},
@@ -51,6 +53,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿Cómo es el paraguas del hombre?',r:['きいろいです','くろいです','しろいです'],l:1,si:'Se ve desde lejos.'},
   {q:'¿Con quién toma té?',r:['おばあさん と','がくせい と','ねこ と'],l:4,si:'Afuera sigue lloviendo.'}]},
  {t:'El calor',
+  amb:{cama:{n:'lluvia-bosque',v:0.14,ci:0.15,cf:9.55},pausa:{1:0.6,2:0.6,3:1.2}},
   s:[['ぬぐ'],['うわぎ'],['Tシャツ'],['みぎ'],,['あかい','え'],['ひだり']],re:[
   {v:'もつ',s:'こども',o:'かさ',con:'は',f:12,te:1,es:'El niño tiene un paraguas, con cortesía'}],b:[
   {v:'ぬぐ',s:'おとこのひと',o:'ぼうし',con:'は',f:6,es:'El hombre se quita el sombrero, con cortesía',n:0},
@@ -66,6 +69,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿En qué mano tiene el té?',r:['みぎ の て','ひだり の て'],l:2,si:'Todavía está caliente.'},
   {q:'¿De qué es el dibujo?',r:['あかい さかな の え','きいろい さかな の え','あかい はな の え'],l:3,si:'Parece que nada.'}]},
  {t:'Otoño',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:0.6,2:1.2,3:0.8,4:0.8}},
   s:[['あき'],,,['こんにちは'],,['やわらかい'],['あおい','ズボン','はく']],re:[
   {v:'ぬぐ',s:'がくせい',o:'くつ',con:'は',f:6,es:'El estudiante se quita los zapatos, con cortesía'}],b:[
   {sal:['あき','です'],es:'Es otoño',n:0},
@@ -81,6 +85,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿Cómo es el suéter?',r:['おおきいです','ちいさいです','くろいです'],l:4,si:'Falta poco.'},
   {q:'¿Qué está haciendo la abuela?',r:['セーター を あんでいます','おちゃ を のんでいます','ぼうし を あんでいます'],l:4,si:'Como siempre.'}]},
  {t:'Invierno',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},calla:{5:600},pausa:{1:0.8,2:0.8,3:0.8,5:1.4}},
   s:[,['ゆき'],['コート'],['くつした'],,,,['そで']],re:[
   {v:'はく',s:'こども',o:'くつ',con:'は',f:12,te:1,es:'El niño lleva zapatos, con cortesía'}],b:[
   {sal:['ふゆ','です'],es:'Es invierno',n:0},
@@ -97,6 +102,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿Qué le da la abuela?',r:['セーター','コート','おちゃ'],l:3,si:'Le queda justo.'},
   {q:'¿Dónde está el dibujo del pez?',r:['ひだり の そで に','みぎ の そで に','ぼうし に'],l:5,si:'Muy bien hecho.'}]},
  {t:'La noche',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:0.6,2:1,3:0.6},ev:[{l:3,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[],re:[
   {sal:['みぎ','の','そで','です'],es:'Es la manga derecha'}],b:[
   {v:'くる',s:'がくせい',f:6,es:'Viene el estudiante, con cortesía',n:0},
@@ -111,6 +117,7 @@ CUENTOS.ropa={t:'El suéter de la abuela',k:'はる',muro:1,fx:1,tierra:'#B58A9B
   {q:'¿Qué hay en la casa?',r:['おちゃ が あります','みず が あります','パン が あります'],l:2,si:'Recién hecho.'},
   {q:'¿Con quién toma té el estudiante?',r:['おばあさん と','おとこのひと と','おんなのこ と'],l:3,si:'Es muy amable.'}]},
  {t:'Otra primavera',
+  amb:{cama:{n:'pajaros',v:0.04,ci:0.15,cf:4.9},pausa:{1:1.2,2:0.8,3:0.8}},
   s:[],re:[
   {v:'かぶる',s:'こども',o:'ぼうし',con:'は',f:14,te:1,es:'El niño no lleva sombrero, con cortesía'}],b:[
   {sal:['はる','です'],es:'Es primavera',n:0},
