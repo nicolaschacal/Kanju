@@ -84,6 +84,12 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 2. Frases bien a la primera: entre 70 y 85 %.
 3. Preguntas con frase nueva acertadas otro día: 80 %.
 
+### Revisión al terminar el 12 (28 dic 2026; propuesta, la decide el dueño)
+- Palabras enseñadas: 318; de la lista del N5, 284 de 756 (38 %).
+- **Las palabras no vuelven:** de las 244 de los cuentos 1 a 10, solo 92 (38 %) reaparecen en los dos cuentos siguientes. La meta es 80 %. Unas 117 no volvieron nunca en otro cuento (sin contar «Repaso» ni «Jugar libre»).
+- Propuesta: del 13 al 16, unas 30 nuevas en vez de 36, y al menos 25 viejas de las que no volvieron. Para el 13: cuerpo, familia, ropa y casa.
+- Falta medir las frases bien a la primera: hacen falta jugadores.
+
 ### Ideas anotadas, para la revisión
 - Escucha sin leer, katakana aparte y kanji parecidos: piden un modo nuevo, lo decide el dueño.
 - La caja de cosas olvidadas de la tienda vieja, para otro cuento.
