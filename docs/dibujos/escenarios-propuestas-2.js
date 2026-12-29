@@ -91,35 +91,53 @@ art.UKETSUKE_N=()=>{const M=['#8A5632','#4A2814','#C48A58'],P='M-160,-296H160V-6
  // cuaderno y lapicera
  pt('M-110,-122L-100,-134H-52L-58,-122Z','#F6EFDF',5)+L('M-96,-129h32',3)+papelK('受付',-128,-60,32,58,-4)};
 
-// 廊下: las puertas están cerradas. Una no
-art.ROKA_N=()=>{const W1='#C9BFD8',W2='#A596BC',S1='#8A6A4A',M='#6E4426';
- return pt('M-160,-300H160V2H-160Z',O,7)+pt('M-160,-300L-34,-196V-96L-160,2Z',W1,6)+pt('M160,-300L34,-196V-96L160,2Z',W2,6)+pt('M-160,-300H160L34,-196H-34Z','#E8E2EC',6)+pt('M-160,2H160L34,-96H-34Z',S1,6)+pt('M-54,2H54L14,-96H-14Z','#A63A48',5)+
- // luces del techo: una quemada
- pt('M-46,-288H46L36,-270H-36Z',luzA,5)+pt('M-26,-250H26L20,-236H-20Z','#8D95A6',5)+pt('M-14,-222H14L11,-212H-11Z',luzA,4)+
- // puertas de la izquierda y la derecha, en fuga
- pt('M-142,-212L-104,-190V-42L-142,-12Z',M,6)+pt('M-134,-200L-112,-187V-50L-134,-33Z','#A9683C',4)+`<circle cx="-112" cy="-116" r="4.4" fill="${luzA}" stroke="${O}" stroke-width="3"/>`+
- pt('M-86,-180L-62,-166V-76L-86,-57Z',M,5)+pt('M-80,-171L-67,-163V-80L-80,-70Z','#A9683C',3.4)+
- pt('M86,-180L62,-166V-76L86,-57Z',M,5)+pt('M80,-171L67,-163V-80L80,-70Z','#A9683C',3.4)+
- // la abierta
- pt('M142,-212L104,-190V-42L142,-12Z',M,6)+pt('M136,-202L110,-187V-48L136,-30Z',O,4)+`<circle cx="122" cy="-146" r="5.400" fill="${AMA}"/><circle cx="122" cy="-130" r="5.4" fill="${AMA}"/><circle cx="121" cy="-145" r="2.4" fill="${O}"/><circle cx="121" cy="-129" r="2.4" fill="${O}"/>`+[-104,-95,-86,-77].map(y=>L(`M112,${y}L98,${y+3}`,10)+L(`M112,${y}L98,${y+3}`,4.4,'#A9B49A')).join('')+
- // el fondo
- Rr(-34,-196,68,100,O,6)+ojs(0,-158,1.05)+
- papelK('廊下',-58,-26,32,56,-4)};
+// 廊下: dobla al fondo. Las puertas están cerradas; una no. Y en la esquina hay alguien esperando que pases
+art.ROKA_N=()=>{const W1=['#CFC4DE','#8F80A8','#EDE6F6'],M='#6E4426',MA='#A9683C',X4={dx:-3,dy:-3,sw:7};
+ const izq='M-172,-292L-40,-214V-92L-172,2Z',der='M172,-292L70,-226V-104L172,2Z';
+ return `<g>`+
+ // el tramo que dobla, a oscuras
+ pt('M-40,-214H70V-92H-40Z',O,7)+pt('M-40,-214H16V-92H-40Z','#E2D9EC',6)+
+ // piso y alfombra, que dobla también
+ pt('M-172,2L-40,-94H74L172,2Z','#8A6A4A',7)+L('M-128,2L-22,-94M128,2L52,-94',4,'#5E4228')+pt('M-58,2L-14,-78H70L74,-94H-24L-30,-86L-104,2Z','#A63A48',5).replace('M-58,2L-14,-78H70L74,-94H-24L-30,-86L-104,2Z','M58,2L30,-78H74L72,-92H-14L-58,2Z')+
+ form(izq,...W1,X4)+form(der,W1[1],'#6A5C82','#B4A6CC',X4)+
+ // zócalos
+ L('M-168,-14L-42,-104M168,-14L72,-114',4,M)+
+ // puertas cerradas
+ pt('M-150,-222L-112,-200V-54L-150,-28Z',M,6)+pt('M-143,-210L-119,-196V-61L-143,-45Z',MA,4)+`<circle cx="-120" cy="-126" r="4.6" fill="${luzA}" stroke="${O}" stroke-width="3"/>`+
+ pt('M-88,-190L-62,-175V-88L-88,-70Z',M,5)+pt('M-82,-180L-68,-172V-92L-82,-82Z',MA,3.4)+`<circle cx="-69" cy="-130" r="3.6" fill="${luzA}" stroke="${O}" stroke-width="2.6"/>`+
+ // luces en la pared; una, quemada
+ [[-100,-214,luzA],[-52,-190,luzA]].map(([x,y,c])=>L(`M${x},${y+4}v-10`,5)+`<circle cx="${x}" cy="${y-12}" r="9" fill="${c}" stroke="${O}" stroke-width="4.4"/>`).join('')+
+ // la que no está cerrada
+ pt('M152,-226L108,-198V-58L152,-22Z',M,6)+pt('M146,-214L114,-193V-63L146,-37Z',O,4)+`<circle cx="131" cy="-160" r="6" fill="${AMA}"/><circle cx="131" cy="-142" r="6" fill="${AMA}"/><circle cx="129" cy="-159" r="2.8" fill="${O}"/><circle cx="129" cy="-141" r="2.8" fill="${O}"/>`+[-116,-106,-96,-86].map(y=>L(`M118,${y}L100,${y+3}`,11)+L(`M118,${y}L100,${y+3}`,5,'#A9B49A')).join('')+
+ // quien espera en la esquina: media cara y una mano
+ form('M18,-96V-176C24,-204 60,-200 60,-166V-96Z','#4B4166','#231C36','#8F80A8',{dx:-3,dy:-3,sw:5})+ojo(38,-166,12,13,-3,'#4B4166',0,.2)+`<path d="M20,-142C32,-136 44,-136 54,-144C52,-122 30,-118 20,-126Z" fill="#5A1420" stroke="${O}" stroke-width="4" stroke-linejoin="round"/>`+dtx([28,37,46],-139,8,9)+
+ [-128,-119,-110].map(y=>L(`M22,${y}H6`,10)+L(`M22,${y}H6`,4.4,'#8F80A8')).join('')+pt('M-40,-222H16V-208H-40Z',M,5)+
+ `</g>`+papelK('廊下',-100,-34,30,54,-6)};
 
-// 階段: suben hasta donde llega la luz. Más arriba también hay escalones
-art.KAIDAN_N=()=>{const W1='#B9C7B4',M=['#8A5632','#4A2814','#C48A58'],n=7,e=[...Array(n)].map((_,i)=>{const y=-i*29,w=132-i*13;return[y,w]});
- return pt('M-160,-300H160V2H-160Z',W1,7)+pt('M-160,-26H160V2H-160Z','#8A6A4A',6)+
- // arriba, lo oscuro
- `<path d="M-62,-200V-262C-58,-294 58,-294 62,-262V-200Z" fill="${O}" stroke="${O}" stroke-width="8" stroke-linejoin="round"/>`+L('M-36,-203V-212H36V-203M-32,-216V-224H32V-216',4,'#4A3426')+
- // escalones
- e.map(([y,w],i)=>pt(`M${-w},${y+2}V${y-20}H${w}V${y+2}Z`,i%2?'#9A6238':M[0],5)+pt(`M${-w-4},${y-20}L${-w+6},${y-29}H${w-6}L${w+4},${y-20}Z`,M[2],5)).join('')+
- // entre dos escalones, alguien mira
- `<path d="M-40,-64H40V-84H-40Z" fill="${O}"/>`+[-12,12].map(x=>`<circle cx="${x}" cy="-74" r="6.4" fill="${AMA}"/><circle cx="${x+1}" cy="-73" r="2.8" fill="${O}"/>`).join('')+
- // alfombra no: baranda a cada lado
- [-1,1].map(m=>[0,2,4,6].map(i=>{const[y,w]=e[i];return L(`M${m*(w-8)},${y-26}V${y-72+i*4}`,9)+L(`M${m*(w-8)},${y-26}V${y-72+i*4}`,3.4,M[2])}).join('')+L(`M${m*(e[0][1]-8)},-72L${m*(e[6][1]-8)},${e[6][0]-48}`,15)+L(`M${m*(e[0][1]-8)},-72L${m*(e[6][1]-8)},${e[6][0]-48}`,6,'#A63A48')).join('')+
- // una mano baja por la baranda
- at(54,-206,1.25,L('M-34,-34L-4,-10',15)+L('M-34,-34L-4,-10',6.4,'#A9B49A')+[-9,-2,5,12].map((x,i)=>L(`M${x-2},-9L${x+3},${9-i%3*2}`,10)+L(`M${x-2},-9L${x+3},${9-i%3*2}`,4.4,'#A9B49A')).join(''))+
- papelK('階段',-120,-222,34,60,-4)};
+// 階段: da una vuelta y sigue. Una mano baja por la baranda
+art.KAIDAN_N=()=>{const I=iso(0),M=['#C48A58','#8A5632','#A9683C'],A=30,H=20,B=92,n=5,al=n*H+H;
+ const cj=(x,y,z,a,b,h,c=M)=>pt(I.q([[x,y+b,z],[x+a,y+b,z],[x+a,y+b,z+h],[x,y+b,z+h]]),c[2],5)+pt(I.q([[x+a,y,z],[x+a,y+b,z],[x+a,y+b,z+h],[x+a,y,z+h]]),c[1],5)+pt(I.q([[x,y,z+h],[x+a,y,z+h],[x+a,y+b,z+h],[x,y+b,z+h]]),c[0],5);
+ const P=(x,y,z)=>I.p(x,y,z).map(n1).join(','),palo=(x,y,z,h)=>L(`M${P(x,y,z)}L${P(x,y,z+h)}`,11)+L(`M${P(x,y,z)}L${P(x,y,z+h)}`,4.4,M[0]),bar=(a,b)=>L(`M${P(...a)}L${P(...b)}`,17)+L(`M${P(...a)}L${P(...b)}`,7.4,'#C8473A');
+ let h='';
+ // arriba: la puerta por donde sigue
+ const top=al+n*H,yT=-n*A;
+ h+=cj(0,yT-34,0,B,34,top)+pt(I.q([[0,yT-34,top],[0,yT-34,top+122],[0,yT,top+122],[0,yT,top]]),'#8FA08A',5)+pt(I.q([[-8,yT-20,top],[B+8,yT-20,top],[B+8,yT-20,top+126],[-8,yT-20,top+126]]),'#B9C7B4',7)+pt(I.q([[12,yT-20,top],[B-12,yT-20,top],[B-12,yT-20,top+100],[12,yT-20,top+100]]),O,6);
+ {const [ex,ey]=I.p(B/2,yT-20,top+66);h+=ojo(ex-14,ey-6,12,13,-3,O,0,.2)+ojo(ex+14,ey+8,12,13,-3,O,0,.2)}
+ // segundo tramo: de atrás hacia el descanso
+ for(let k=n-1;k>=0;k--)h+=cj(0,-(k+1)*A,0,B,A,al+(k+1)*H);
+ // baranda de afuera del segundo tramo
+ h+=palo(4,yT+8,top,58)+palo(4,-A*2.5,al+2.5*H,58)+palo(4,2,al,62)+bar([4,yT+8,top+58],[4,2,al+62]);
+ // descanso
+ h+=cj(0,0,0,B,B,al);
+ h+=palo(6,B-6,al,60)+bar([4,2,al+62],[6,B-6,al+60]);
+ // primer tramo: baja hacia la derecha
+ for(let k=0;k<n;k++)h+=cj(B+k*A,0,0,A,B,al-(k+1)*H);
+ // baranda de adelante
+ h+=palo(B+A*2.5,B-6,al-2.5*H,60)+palo(B+n*A-10,B-6,H*0+H,60)+bar([6,B-6,al+60],[B+n*A-10,B-6,H+60]);
+ // la mano
+ {const [a,b]=I.p(B+A*1.1,B-6,al-1.1*H+60);const [e,f]=I.p(34,yT-10,top+34),[u,w]=I.p(52,-34,al+62),br=`M${e},${f}Q${u},${w} ${a-4},${b-14}`;h+=L(br,20)+L(br,9.5,'#A9B49A')+at(a,b,1.3,[-10,-2,6,13].map((x,i)=>L(`M${x-1},-8L${x+2},${10-i%3*2}`,10)+L(`M${x-1},-8L${x+2},${10-i%3*2}`,4.4,'#A9B49A')).join(''))}
+ const [c,d]=I.p(30,B,44);
+ return at(-52,-92,.66,h+papelK('階段',c+8,d+4,44,78,2))};
 Object.assign(VBC,Object.fromEntries(['BYOIN','EKI','KAISHA','TOSHO','UKETSUKE','ROKA','KAIDAN'].map(k=>[k+'_N','-200 -334 400 364'])));
 try{Object.assign(VB,VBC)}catch(e){}
 })();
