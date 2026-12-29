@@ -1,0 +1,477 @@
+# Frases que completan 12 por parte. «*» = de oído. tokens | forma. Un «2» detrás marca la segunda palabra que suena igual (あつい2 = 暑い). «=» fija el español.
+## 1.1
+*にわ に ねこ が いる|0 = En el jardín hay un gato
+ねこ が にわ に くる|0 = Un gato viene al jardín
+*だれ が くる|0 = ¿Quién viene?
+あなた は ねこ だ|6 = Tú eres un gato
+だれ が にわ に いる|0 = ¿Quién está en el jardín?
+## 1.2
+*ねこ は にわ に いく|0
+さかな が にわ に ある|0 = En el jardín hay un pescado
+ねこ が もり に いる|0 = En el bosque hay un gato
+*だれ が もり に いく|0 = ¿Quién va al bosque?
+わたし は もり に いく|0 = Yo voy al bosque
+*あなた も もり に いく|0 = Tú también vas al bosque
+## 1.3
+*これ は みみ だ|7
+それ も みみ だ|6 = Eso también es una oreja
+*それ は 木 だ|6
+これ は ねこ だ|7
+わたし も もり に いる|0 = Yo también estoy en el bosque
+## 1.4
+*もり に あめ が ふる|0
+あめ が にわ に ふる|0
+ねこ は くる|1
+*わたし も ねる|0 = Yo también duermo
+木 は もり に いく|1
+## 1.5
+*ねこ は たべる|1
+わたし は たべる|0 = Yo como
+あなた も たべる|0 = ¿Tú también comes?
+*それ は ねこ だ|7
+木 は もり に いる|0 = El árbol está en el bosque
+## 1.6
+*これ は ちいさい さかな だ|6 = Esto es un pescado pequeño
+ちいさい ねこ は ねる|0
+*ちいさい みみ が ある|0
+ちいさい 木 は たべる|1
+*ちいさい ねこ が もり に いく|0 = Un gato pequeño va al bosque
+それ は ちいさい みみ だ|6 = Eso es una oreja pequeña
+これ は ちいさい さかな だ|7 = Esto no es un pescado pequeño
+## 2.1
+*いぬ が いえ に くる|0 = Un perro viene a la casa
+これ は いぬ の みみ だ|6 = Esta es la oreja del perro
+*ここ は ねこ の いえ だ|6 = Esta es la casa del gato
+いぬ も たべる|0
+みんな が いえ に くる|0 = Todos vienen a la casa
+*それ は みんな の さかな だ|6 = Ese es el pescado de todos
+## 2.2
+*にわ は さむい|0 = En el jardín hace frío
+木 は ちいさい|0
+*わたし の いえ は あたたかい|0 = Mi casa es cálida
+いぬ は ちいさい|0
+もり は さむい|0 = En el bosque hace frío
+## 2.3
+*いぬ は さかな を たべる|0 = El perro come el pescado
+みんな の いす は おおきい|0 = La silla de todos es grande
+ねこ の いえ は ちいさい|0
+おおきい いぬ が くる|0 = Viene un perro grande
+木 は おおきい|0
+*わたし は さかな を たべる|1 = Yo no como pescado
+## 2.4
+*さかな が テーブル に ある|0 = En la mesa hay un pescado
+にわ は あつい2|0 = En el jardín hace calor
+そこ は わたし の いえ だ|6 = Ahí está mi casa
+さかな は そこ に ある|0 = El pescado está ahí
+*そこ は さむい|0 = Ahí hace frío
+## 2.5
+*だれも たべる|1 = Nadie come
+ねこ は いぬ を まつ|0
+*だれも にわ に いる|1 = En el jardín no hay nadie
+みんな は ねこ を まつ|0 = Todos esperan al gato
+*さかな は ここ に ある|0 = El pescado está aquí
+だれも ねる|1 = Nadie duerme
+## 2.6
+*ねこ は さかな を まつ|0
+おおきい 木 が もり に いる|0 = En el bosque hay un árbol grande
+*だれも もり に いる|1 = En el bosque no hay nadie
+いぬ は いす を たべる|1 = El perro no come la silla
+みんな は さかな を たべる|0 = Todos comen pescado
+*わたし の いえ は おおきい|0 = Mi casa es grande
+ちいさい いぬ も まつ|0
+## 3.1
+*いぬ も でんしゃ に のる|0 = El perro también sube al tren
+この いす は おおきい|0
+*おんなのひと が えき に くる|0 = Una mujer viene a la estación
+みんな は でんしゃ を まつ|0 = Todos esperan el tren
+## 3.2
+*ねこ は まど を みる|0
+こども は そと に いる|0 = El niño está afuera
+*えき は どこ|0 = ¿Dónde está la estación?
+わたし の いす は あそこ だ|6 = Mi silla está allá
+この まど は おおきい|0
+*おんなのひと は そと を みる|0 = La mujer mira afuera
+## 3.3
+*いぬ は いえ の なか に いる|0 = El perro está adentro de la casa
+あれ は えき だ|6 = Aquella es la estación
+*でんしゃ が えき に とまる|0 = El tren se detiene en la estación
+あれ は なに|0 = ¿Qué es aquello?
+ちいさい いぬ は でんしゃ に のる|1 = El perro pequeño no sube al tren
+*いえ の なか は あたたかい|0 = Adentro de la casa está cálido
+## 3.4
+*わたし は うみ を みる|0 = Yo miro el mar
+あれ は うみ だ|6 = Aquello es el mar
+*うみ は おおきい|0
+おんなのひと は もり に いく|0 = La mujer va al bosque
+いぬ は うみ を みる|1
+*ねこ は でんしゃ に のる|1 = El gato no sube al tren
+## 3.5
+*その いぬ は ちいさい|0
+その いえ は さむい|0 = Esa casa está fría
+*さかな が うみ の なか に いる|0 = Adentro del mar hay un pez
+おんなのひと は その こども を まつ|0
+そと は さむい|0 = Afuera hace frío
+## 3.6
+*ここ は えき だ|7 = Esta no es la estación
+だれも でんしゃ に のる|1 = Nadie sube al tren
+*だれも えき に いる|1 = En la estación no hay nadie
+ねこ が そと に いる|0 = Afuera hay un gato
+*いぬ は どこ に いく|0 = ¿A dónde va el perro?
+みんな は まど を みる|0 = Todos miran la ventana
+## 4.1
+*でんしゃ は はしる|0
+おおかみ は はしる|0 = El lobo corre
+*だれも こたえる|1 = Nadie contesta
+あかり が えき に ある|0 = En la estación hay una luz
+## 4.2
+*おんなのひと は いえ に かえる|6
+だれか が えき に いる|6 = Hay alguien en la estación, con cortesía
+*ねこ は いえ に かえる|1 = El gato no vuelve a casa
+だれか が まど を あける|0
+## 4.3
+*ねこ は ねる|1
+おおかみ は ひとり だ|6
+*えき に いく か|6 = ¿Vas a la estación?
+みんな は かえる|6 = Todos vuelven, con cortesía
+*でんしゃ に のる か|6 = ¿Subes al tren?
+こども は こたえる|1
+## 4.4
+*いぬ は みず を のむ|6
+おんなのひと は て を みる|6
+*ごはん が ある|6
+ねこ は みず を のむ|1
+*さかな を たべる か|6 = ¿Comes pescado?
+## 4.5
+*おんなのひと は こども を さがす|6
+その くつ は ちいさい|0 = Esos zapatos son pequeños
+*いぬ は くつ を たべる|7 = El perro no come los zapatos, con cortesía
+だれか が まど を あける|6
+わたし は くつ を はく|7 = Yo no me pongo los zapatos, con cortesía
+## 4.6
+*みず を のむ か|6 = ¿Bebes agua?
+おんなのひと は やま へ いく|7 = La mujer no va hacia la montaña, con cortesía
+*おんなのひと は ひとり だ|7 = La mujer no está sola, con cortesía
+あかり は どこ|0 = ¿Dónde está la luz?
+*でんしゃ は はしる|7
+いぬ は わたし の くつ を みる|0 = El perro mira mis zapatos
+おんなのひと は ごはん を たべる|6 = La mujer come, con cortesía
+## 5.1
+*おかあさん は みず を のむ|0
+おねえさん は くつ を さがす|0
+*いぬ は ドア の そと に いる|0 = El perro está afuera de la puerta
+## 5.2
+*おにいさん は ドア を しめる|0
+いもうと は くつ を はく|0
+*ねこ が いぬ の となり に いる|0 = Al lado del perro hay un gato
+おねえさん は いぬ と はしる|0
+*おとうと は テーブル に みず を おく2|0 = El hermano menor pone agua en la mesa
+## 5.3
+*おにいさん は へや で ねる|8
+いもうと は いぬ と あそぶ|8
+*おねえさん は まど を あける|9
+おかあさん は さら を さがす|8
+## 5.4
+*おとうさん は ドア を しめる|8
+おにいさん は ごはん を つくる|8 = El hermano mayor preparó la comida, con cortesía
+*おやすみ おかあさん|0 = Buenas noches, mamá
+いもうと の へや は ちいさい|0
+*おねえさん は うみ に いく|8
+## 5.5
+*うみ へ いく|24
+おばあさん は だいどころ で みず を のむ|6
+*みず を のむ|24
+おにいさん は おとうさん を まつ|8
+*いもうと は おばあさん の へや で ねる|8 = La hermana menor durmió en el cuarto de la abuela, con cortesía
+## 5.6
+*はな が テーブル に ある|0 = En la mesa hay flores
+いもうと は はな を みる|6 = La hermana menor mira las flores, con cortesía
+## 6.1
+*おばあさん の へや は きれい|6
+あたらしい くつ は おおきい|6
+*はちじ に がっこう に いく|6 = Voy a la escuela a las ocho, con cortesía
+かぞく の しゃしん は とても ちいさい|6 = La foto de la familia es muy pequeña, con cortesía
+## 6.2
+*はな が すき|6 = Me gustan las flores, con cortesía
+おとうさん は よじ に かえる|6
+*いぬ が すき か|6 = ¿Te gustan los perros?
+おにいさん は がっこう に くる|7
+## 6.3
+*だいどころ は しずか|6
+いもうと は へや に かくれる|6 = La hermana menor se esconde en el cuarto, con cortesía
+*ごぜん はちじ はん です|0 = Son las ocho y media de la mañana
+うみ は とても しずか|6
+*どうして いく か|7 = ¿Por qué no vas?
+## 6.4
+*へや は くらい|6
+おとうさん は ろくじ に かえる|6
+*いもうと は しちじ に ねる|6 = La hermana menor duerme a las siete, con cortesía
+## 6.5
+*ねこ は だいどころ に はいる|6 = El gato entra en la cocina, con cortesía
+おんなのこ は あかり を つける|6
+*いぬ は がっこう に はいる|7 = El perro no entra en la escuela, con cortesía
+## 6.6
+*おねえさん は ろくじ に ごはん を つくる|6 = La hermana mayor prepara la comida a las seis, con cortesía
+おとうさん は ドア を しめる|7 = Papá no cierra la puerta, con cortesía
+*いぬ が すき|7 = No me gustan los perros, con cortesía
+あたらしい しゃしん は きれい|6
+*どうして はしる か|6 = ¿Por qué corres?
+## 7.1
+*がくせい は くち が ちいさい|6 = El estudiante tiene la boca pequeña, con cortesía
+おんなのこ は りんご を たべる|6 = La chica come una manzana, con cortesía
+*この みせ は とても しずか|6 = Esta tienda es muy tranquila, con cortesía
+## 7.2
+*おとこのひと は かお が おおきい|6 = El hombre tiene la cara grande, con cortesía
+みず を ひとつ ください|0 = Deme un agua, por favor
+*おんなのこ は て を みせる|6
+はな は ひゃくえん だ|6 = La flor cuesta cien yenes, con cortesía
+## 7.3
+*おんなのこ は かみ2 が きれい|6 = La chica tiene el pelo bonito, con cortesía
+くつ は さんびゃくえん だ|6 = Los zapatos cuestan trescientos yenes, con cortesía
+*おかね が テーブル に ある|6 = En la mesa hay dinero, con cortesía
+## 7.4
+*て が いたい|6
+がくせい は パン を ふたつ かう|6
+*おばあさん は ぼうし を さがす|6
+いぬ は あし が ながい|6 = El perro tiene las patas largas, con cortesía
+## 7.5
+*おかね は どこ です か|0 = ¿Dónde está el dinero?
+## 7.6
+*りんご を ふたつ ください|0 = Deme dos manzanas, por favor
+おとこのひと は あたま が おおきい|6 = El hombre tiene la cabeza grande, con cortesía
+*きれい ぼうし です ね|0 = Qué bonito sombrero
+パン が ある /から/ かう|7/7 = No hay pan, así que no compro, con cortesía
+## 8.1
+*おんなのひと は いえ の まえ に いる|6 = La mujer está delante de la casa, con cortesía
+りんご が ここのつ ある|6
+*おとこのひと は いす に すわる|7
+## 8.2
+*おかあさん は こども に パン を あげる|6 = Mamá le da pan al niño, con cortesía
+りんご は おいしい|6
+*いぬ は パン を たくさん たべる|6 = El perro come mucho pan, con cortesía
+## 8.3
+*おんなのひと は はな を もらう|6 = La mujer recibe flores, con cortesía
+だれか が ドア の うしろ に いる|6 = Hay alguien detrás de la puerta, con cortesía
+## 8.4
+*こども は ゆび を かぞえる|6 = El niño cuenta los dedos, con cortesía
+ぼうし が みせ に いつつ ある|6 = En la tienda hay cinco sombreros, con cortesía
+*おとこのひと は おかね を かぞえる|6
+## 8.5
+*ねこ の しっぽ は ながい|6
+おばあさん の かみ2 は しろい|6
+*この りんご は まるい|6 = Esta manzana es redonda, con cortesía
+## 8.6
+*たまご を みっつ ください|0 = Deme tres huevos, por favor
+たまご が さら の うえ に ある|6 = Encima del plato hay un huevo, con cortesía
+*いぬ は りんご を かぞえる|7 = El perro no cuenta las manzanas, con cortesía
+## 9.1
+*おとうさん は シャツ を きる|12 = Papá lleva puesta una camisa, con cortesía
+おんなのひと は なにか を さがす|12 = La mujer está buscando algo, con cortesía
+*こども は りんご を たべる|12 = El niño está comiendo una manzana, con cortesía
+セーター が すき|6 = Me gustan los suéteres, con cortesía
+## 9.2
+*おばあさん は まいにち おちゃ を のむ|6 = La abuela toma té todos los días, con cortesía
+この かさ は あたらしい|6
+*この いぬ は くろい|6
+## 9.3
+*みぎ の て が いたい|6 = Me duele la mano derecha, con cortesía
+この え は きれい|6
+*おんなのこ は くつ を ぬぐ|6
+この あかい ぼうし は いくら です か|0 = ¿Cuánto cuesta este sombrero rojo?
+## 9.4
+*この シャツ は やわらかい|6 = Esta camisa es suave, con cortesía
+うみ は あおい|6
+*こんにちは りんご を みっつ ください|0 = Buenas tardes. Deme tres manzanas, por favor
+がくせい は しろい くつ を はく|12 = El estudiante lleva zapatos blancos, con cortesía
+## 9.5
+*くろい コート が ある|6 = Hay un abrigo negro, con cortesía
+おんなのこ は くつした を さがす|12
+*ゆき は しろい|6
+## 9.6
+*おとうさん は コート を ぬぐ|6 = Papá se quita el abrigo, con cortesía
+りんご が テーブル の うえ に ある|6 = Encima de la mesa hay una manzana, con cortesía
+*おばあさん は いす に すわる|12
+この かさ は さんびゃくえん だ|6 = Este paraguas cuesta trescientos yenes, con cortesía
+*ひだり の あし が いたい|6 = Me duele la pierna izquierda, con cortesía
+## 9.7
+*はる が すき|6
+おにいさん は うわぎ を きる|14 = El hermano mayor no lleva puesta la chaqueta, con cortesía
+*おばあさん は ねこ に みず を あげる|6 = La abuela le da agua al gato, con cortesía
+きいろい はな が にわ に ある|6 = En el jardín hay flores amarillas, con cortesía
+## 10.1
+*すみません えき は どこ です か|0 = Disculpe, ¿dónde está la estación?
+かいしゃいん は くろい コート を きる|12 = El trabajador lleva un abrigo negro, con cortesía
+*えき から みせ まで いく|6 = Voy desde la estación hasta la tienda, con cortesía
+## 10.2
+*おんなのこ は あかい ボタン を おす|6
+がくせい は でんしゃ で くる|6
+*まど が あく|6
+おなじ セーター です ね|0 = Es el mismo suéter, ¿no?
+## 10.3
+*ねこ は かいだん に すわる|12
+みせ が さんがい に ある|6 = En el tercer piso hay una tienda, con cortesía
+*おばあさん は かいだん を のぼる|7
+にかい の へや は しずか|6
+## 10.4
+*えき から がっこう まで ごふん かかる|6 = Desde la estación hasta la escuela se tarda cinco minutos, con cortesía
+おかあさん は とけい を さがす|12
+*この とけい は きれい|6
+おばあさん は つかれる|14
+*すみません この とけい は いくら です か|0 = Disculpe, ¿cuánto cuesta este reloj?
+## 10.5
+*こども は え を かく|6 = El niño hace un dibujo, con cortesía
+おんなのこ は ノート を もつ|12 = La chica tiene un cuaderno en la mano, con cortesía
+*ドア を あける|13 = Abra la puerta, por favor
+この なまえ は ながい|6
+*がくせい は ノート を かう|6 = El estudiante compra un cuaderno, con cortesía
+## 10.6
+*がくせい は つくえ の まえ に すわる|6 = El estudiante se sienta delante del escritorio, con cortesía
+ろうか は くらい|6
+*おとうさん は かど で まつ|12
+みんな は いす から たつ|6 = Todos se levantan de sus sillas, con cortesía
+*この つくえ は おおきい|6
+## 10.7
+*ねこ が いりぐち に いる|6 = En la entrada hay un gato, con cortesía
+かいしゃいん は ちず を みる|12 = El trabajador está mirando un mapa, con cortesía
+*いりぐち は あそこ だ|6 = La entrada está allá, con cortesía
+この ちず は にひゃくえん だ|6 = Este mapa cuesta doscientos yenes, con cortesía
+*いりぐち まで まっすぐ いく|13 = Vaya recto hasta la entrada, por favor
+## 10.8
+*すみません エレベーター は どこ です か|0 = Disculpe, ¿dónde está el ascensor?
+おんなのこ は ボタン を おす|7 = La chica no aprieta el botón, con cortesía
+*がくせい は まいにち でんしゃ で くる|6 = El estudiante viene en tren todos los días, con cortesía
+ノート が つくえ の うえ に ある|6 = Encima del escritorio hay un cuaderno, con cortesía
+## 11.1
+*かさ が つくえ の した に ある|6 = Debajo del escritorio hay un paraguas, con cortesía
+かいしゃいん は でんき を けす|7
+## 11.2
+*おとこのひと は ちず を ひらく|6 = El hombre abre un mapa, con cortesía
+がくせい は まいにち べんきょうする|6 = El estudiante estudia todos los días, con cortesía
+## 11.3
+*おばあさん は まいばん おちゃ を のむ|6 = La abuela toma té todas las noches, con cortesía
+がくせい は じしょ を かう|6 = El estudiante compra un diccionario, con cortesía
+*おちゃ を すこし のむ|6 = Tomo un poco de té, con cortesía
+おとこのひと は かいだん を のぼる / まど を あける|20/6
+*この じしょ は むずかしい|6
+## 11.4
+*いもうと は え が じょうず です|0 = La hermana menor dibuja bien
+おとうさん の こえ は おおきい|6 = La voz de papá es fuerte, con cortesía
+*かいしゃいん は わらう|7
+おんなのこ は くつ を はく / そと に でる|20/6 = La chica se pone los zapatos y sale afuera, con cortesía
+*わたし は え が へた です|0 = Yo dibujo mal
+## 11.5
+*こども は おかあさん の こえ を きく|6 = El niño escucha la voz de mamá, con cortesía
+ほん を とじる|13 = Cierre el libro, por favor
+*おとこのひと は よく わらう|6 = El hombre se ríe mucho, con cortesía
+にく は あまり たべる|7 = Como poca carne, con cortesía
+## 11.6
+*いもうと は なにも たべる|7 = La hermana menor no come nada, con cortesía
+おばあさん は いつも いす で ねる|6 = La abuela siempre duerme en la silla, con cortesía
+がくせい は ほん を ひらく / なまえ を かく|20/6 = El estudiante abre el libro y escribe su nombre, con cortesía
+*おにいさん は いつも べんきょうする|6 = El hermano mayor siempre estudia, con cortesía
+かいしゃいん は なにも のむ|7
+## 11.7
+*おんなのひと は ときどき うみ に いく|6
+やま が まど の むこう に ある|6 = Del otro lado de la ventana hay una montaña, con cortesía
+*だれか が まど を ノックする|6 = Alguien golpea la ventana, con cortesía
+ろうか から こえ が する|6 = Se oye una voz desde el pasillo, con cortesía
+*おとうさん は ときどき ごはん を つくる|6 = A veces papá prepara la comida, con cortesía
+## 12.1
+*がっこう は いえ から とおい|6 = La escuela está lejos de casa, con cortesía
+おかあさん は でんわ を さがす|12 = Mamá está buscando el teléfono, con cortesía
+*かいしゃいん は まいにち バス に のる|6 = El trabajador se sube al autobús todos los días, con cortesía
+がっこう は よじ に おわる|6
+## 12.2
+*でんわ を つかう|23+か
+おばあさん は みち を しる|12 = La abuela sabe el camino, con cortesía
+*すみません ぎんこう は どこ です か|0 = Disculpe, ¿dónde está el banco?
+## 12.3
+*としょかん は えき から ちかい|6 = La biblioteca está cerca de la estación, con cortesía
+おばあさん は ゆっくり あるく|6
+*がくせい は もう かえる|8
+おなか が いたい /から/ びょういん に いく|6/6 = Me duele la barriga, así que voy al hospital, con cortesía
+## 12.4
+*みせ が ぎんこう の よこ に ある|6 = Al lado del banco hay una tienda, con cortesía
+おとうさん は げんかん で くつ を ぬぐ|6
+*こうばん は ちかい|6
+がくせい は ほん を よむ /てから/ でんき を けす|20/6 = Después de leer un libro, el estudiante apaga la luz, con cortesía
+## 12.5
+*この くるま は あたらしい|6
+まど を あける|23+か
+*としょかん で ねる|25
+## 12.6
+*すみません かぎ は どこ です か|0 = Disculpe, ¿dónde está la llave?
+がくせい が こうばん に いる|6 = En la comisaría hay un estudiante, con cortesía
+*おとうさん は すぐ かえる|6
+ここ で たべる|25 = No se puede comer aquí
+## 12.7
+*こども は こうえん で あそぶ|6
+タクシー は まだ くる|7
+*じてんしゃ は あかい|6
+でんしゃ は もう つく|8
+## 12.8
+*みせ は まだ あく|12 = La tienda todavía está abierta, con cortesía
+おにいさん は じてんしゃ に のる|6 = El hermano mayor se sube a la bicicleta, con cortesía
+*まど は しまる|12 = La ventana está cerrada, con cortesía
+ぼうし が げんかん に みっつ ある|6 = En la entrada hay tres sombreros, con cortesía
+*おかあさん は かぎ を もつ|12 = Mamá tiene la llave en la mano, con cortesía
+いぬ が こうえん に いる|6 = En el parque hay un perro, con cortesía
+## 13.1
+*みせ は げつようび に あく|6 = La tienda abre los lunes, con cortesía
+ぼうし が あたま から おちる|8 = El sombrero se cayó de la cabeza, con cortesía
+*おとうさん は しちじ に おきる|6
+## 13.2
+*この みち は せまい|6
+おまわりさん は やさしい|6
+*ふたり は こうえん で はなす|6 = Los dos hablan en el parque, con cortesía
+## 13.3
+*おとうさん は パン を かいに いく|6 = Papá va a comprar pan, con cortesía
+おねえさん は かようび に としょかん に いく|6 = La hermana mayor va a la biblioteca el martes, con cortesía
+## 13.4
+*かさ が ほしい|6
+おまわりさん が すいようび に くる|6
+*おちゃ を のむ|26 = Quiero tomar té, con cortesía
+いしゃ は つくえ に くすり を おく2|6
+## 13.5
+*おとうと は おふろ に はいる|7 = El hermano menor no se baña, con cortesía
+しごと は もくようび に おわる|6
+*かんごしさん が びょうしつ に いる|6 = En la habitación del hospital hay una enfermera, con cortesía
+## 13.6
+*こうえん に いっしょに いく か|7 = ¿No quieres que vayamos juntos al parque?
+きんようび に いしゃ に あう|6 = El viernes veo al médico, con cortesía
+*いもうと は うみ を みに いく|6 = La hermana menor va a ver el mar, con cortesía
+つき が やま の うえ に ある|6 = La luna está encima de la montaña, con cortesía
+## 13.7
+*おねえさん は どようび に としょかん で べんきょうする|6 = La hermana mayor estudia en la biblioteca el sábado, con cortesía
+また でんわ が なる2|6 = Otra vez suena el teléfono, con cortesía
+*おまわりさん は どようび に くる|7
+おにいさん は あした かえる|6
+## 13.8
+*おばあさん は にちようび に くる|6
+こんしゅう は とても さむい|6 = Esta semana hace mucho frío, con cortesía
+*かんごしさん は バス で かえる|6 = La enfermera vuelve en autobús, con cortesía
+## 14.1
+*リビング は しずか|6 = La sala está tranquila, con cortesía
+おじさん は ほん を かう|6 = El tío compra un libro, con cortesía
+## 14.2
+*この かわ は きれい|6
+じゅうにがつ は とても さむい|6 = En diciembre hace mucho frío, con cortesía
+*タクシー は はし を わたる|6
+## 14.3
+*この くるま は とても ふるい|6
+おにいさん は いちばん おおきい|6 = El hermano mayor es el más grande, con cortesía
+*あの ひと は いしゃ です|0 = Aquella persona es médico
+## 14.4
+*へや は くらい なる|8 = El cuarto se puso oscuro, con cortesía
+いちがつ に びょういん に いく|6 = En enero voy al hospital, con cortesía
+*かぜ が ふく|8 = Sopló el viento, con cortesía
+## 14.5
+*おまわりさん は せ が たかい|6 = El policía es alto, con cortesía
+いぬ は つよい|6
+*この いす は ひくい|6
+## 14.6
+*りんご は つめたい|6 = La manzana está fría, con cortesía
+がっこう は しずか|8
+*うみ は とても きれい|8 = El mar estaba muy bonito, con cortesía
+## 14.7
+*もり は すずしい|6 = En el bosque está fresco, con cortesía
+おとうさん は くも を みる|12 = Papá está mirando las nubes, con cortesía

@@ -1,0 +1,383 @@
+1.1 [2/7] ♪ にわ に ねこ が いる — En el jardín hay un gato
+1.1 [3/7] ねこ が にわ に くる — Un gato viene al jardín
+1.1 [5/7] ♪ だれ が くる — ¿Quién viene? (hecha)
+1.1 [6/7] あなた わ ねこ です — Tú eres un gato
+1.1 [7/7] だれ が にわ に いる — ¿Quién está en el jardín? (hecha)
+1.2 [1/5] さかな が にわ に ある — En el jardín hay un pescado
+1.2 [2/5] ねこ が もり に いる — En el bosque hay un gato
+1.2 [3/5] ♪ ねこ は にわ に いく — El gato va al jardín
+1.2 [3/5] ♪ だれ が もり に いく — ¿Quién va al bosque? (hecha)
+1.2 [4/5] わたし わ もり に いく — Yo voy al bosque
+1.2 [5/5] ♪ あなた も もり に いく — Tú también vas al bosque
+1.3 [1/6] わたし も もり に いる — Yo también estoy en el bosque
+1.3 [3/6] ♪ これ は みみ じゃないです — Esto no es una oreja
+1.3 [4/6] これ わ ねこ じゃないです — Esto no es un gato
+1.3 [5/6] それ も みみ です — Eso también es una oreja
+1.3 [6/6] ♪ それ は 木 です — Eso es un árbol
+1.4 [1/6] ♪ もり に あめ が ふる — Llueve en el bosque
+1.4 [2/6] あめ が にわ に ふる — Llueve en el jardín
+1.4 [4/6] ねこ わ こない — El gato no viene
+1.4 [5/6] 木 わ もり に いかない — El árbol no va al bosque
+1.4 [6/6] ♪ わたし も ねる — Yo también duermo
+1.5 [1/6] ♪ それ は ねこ じゃないです — Eso no es un gato
+1.5 [2/6] 木 わ もり に いる — El árbol está en el bosque
+1.5 [4/6] ♪ ねこ は たべない — El gato no come
+1.5 [5/6] わたし わ たべる — Yo como
+1.5 [6/6] あなた も たべる — ¿Tú también comes?
+1.6 [1/4] ♪ これ は ちいさい さかな です — Esto es un pescado pequeño
+1.6 [1/4] ちいさい ねこ わ ねる — El gato pequeño duerme
+1.6 [2/4] ♪ ちいさい みみ が ある — Hay una oreja pequeña
+1.6 [2/4] ちいさい 木 わ たべない — El árbol pequeño no come
+1.6 [3/4] ♪ ちいさい ねこ が もり に いく — Un gato pequeño va al bosque
+1.6 [3/4] それ わ ちいさい みみ です — Eso es una oreja pequeña
+1.6 [4/4] これ わ ちいさい さかな じゃないです — Esto no es un pescado pequeño
+2.1 [1/5] ♪ いぬ が いえ に くる — Un perro viene a la casa
+2.1 [2/5] いぬ も たべる — El perro también come
+2.1 [3/5] これ わ いぬ の みみ です — Esta es la oreja del perro
+2.1 [3/5] ♪ ここ は ねこ の いえ です — Esta es la casa del gato
+2.1 [4/5] みんな が いえ に くる — Todos vienen a la casa
+2.1 [5/5] ♪ それ は みんな の さかな です — Ese es el pescado de todos
+2.2 [1/6] 木 わ ちいさい — El árbol es pequeño
+2.2 [2/6] いぬ わ ちいさい — El perro es pequeño
+2.2 [4/6] ♪ にわ は さむい — En el jardín hace frío
+2.2 [5/6] もり わ さむい — En el bosque hace frío
+2.2 [6/6] ♪ わたし の いえ は あたたかい — Mi casa es cálida
+2.3 [1/5] ねこ の いえ わ ちいさい — La casa del gato es pequeña
+2.3 [2/5] ♪ いぬ は さかな を たべる — El perro come el pescado
+2.3 [3/5] みんな の いす わ おおきい — La silla de todos es grande
+2.3 [3/5] おおきい いぬ が くる — Viene un perro grande
+2.3 [4/5] 木 わ おおきい — El árbol es grande
+2.3 [5/5] ♪ わたし は さかな を たべない — Yo no como pescado
+2.4 [1/6] ♪ さかな が テーブル に ある — En la mesa hay un pescado
+2.4 [3/6] そこ わ わたし の いえ です — Ahí está mi casa
+2.4 [4/6] さかな わ そこ に ある — El pescado está ahí
+2.4 [5/6] ♪ そこ は さむい — Ahí hace frío
+2.4 [6/6] にわ わ ⁠あつい — En el jardín hace calor
+2.5 [1/5] ♪ さかな は ここ に ある — El pescado está aquí
+2.5 [2/5] ♪ だれも たべない — Nadie come
+2.5 [3/5] ♪ だれも にわ に いない — En el jardín no hay nadie
+2.5 [3/5] だれも ねない — Nadie duerme
+2.5 [4/5] ねこ わ いぬ を まつ — El gato espera al perro
+2.5 [5/5] みんな わ ねこ を まつ — Todos esperan al gato
+2.6 [1/4] ♪ ねこ は さかな を まつ — El gato espera el pescado
+2.6 [1/4] おおきい 木 が もり に いる — En el bosque hay un árbol grande
+2.6 [2/4] ♪ だれも もり に いない — En el bosque no hay nadie
+2.6 [2/4] いぬ わ いす を たべない — El perro no come la silla
+2.6 [3/4] みんな わ さかな を たべる — Todos comen pescado
+2.6 [3/4] ♪ わたし の いえ は おおきい — Mi casa es grande
+2.6 [4/4] ちいさい いぬ も まつ — El perro pequeño también espera
+3.1 [2/7] ♪ おんなのひと が えき に くる — Una mujer viene a la estación
+3.1 [4/7] みんな わ でんしゃ を まつ — Todos esperan el tren
+3.1 [6/7] ♪ いぬ も でんしゃ に のる — El perro también sube al tren
+3.1 [7/7] この いす わ おおきい — Esta silla es grande
+3.2 [1/5] ♪ ねこ は まど を みる — El gato mira la ventana
+3.2 [2/5] こども わ そと に いる — El niño está afuera
+3.2 [3/5] この まど わ おおきい — Esta ventana es grande
+3.2 [3/5] ♪ おんなのひと は そと を みる — La mujer mira afuera
+3.2 [4/5] ♪ えき は どこ — ¿Dónde está la estación? (hecha)
+3.2 [5/5] わたし の いす わ あそこ です — Mi silla está allá
+3.3 [1/5] ちいさい いぬ わ でんしゃ に のらない — El perro pequeño no sube al tren
+3.3 [2/5] ♪ いぬ は いえ の なか に いる — El perro está adentro de la casa
+3.3 [3/5] ♪ いえ の なか は あたたかい — Adentro de la casa está cálido
+3.3 [3/5] あれ わ えき です — Aquella es la estación
+3.3 [4/5] あれ わ なに — ¿Qué es aquello? (hecha)
+3.3 [5/5] ♪ でんしゃ が えき に とまる — El tren se detiene en la estación
+3.4 [1/5] ♪ わたし は うみ を みる — Yo miro el mar
+3.4 [2/5] あれ わ うみ です — Aquello es el mar
+3.4 [3/5] ♪ うみ は おおきい — El mar es grande
+3.4 [3/5] おんなのひと わ もり に いく — La mujer va al bosque
+3.4 [4/5] いぬ わ うみ を みない — El perro no mira el mar
+3.4 [5/5] ♪ ねこ は でんしゃ に のらない — El gato no sube al tren
+3.5 [1/6] ♪ さかな が うみ の なか に いる — Adentro del mar hay un pez
+3.5 [2/6] そと わ さむい — Afuera hace frío
+3.5 [4/6] ♪ その いぬ は ちいさい — Ese perro es pequeño
+3.5 [5/6] その いえ わ さむい — Esa casa está fría
+3.5 [6/6] おんなのひと わ その こども を まつ — La mujer espera a ese niño
+3.6 [1/5] ♪ ここ は えき じゃないです — Esta no es la estación
+3.6 [2/5] だれも でんしゃ に のらない — Nadie sube al tren
+3.6 [3/5] ♪ だれも えき に いない — En la estación no hay nadie
+3.6 [3/5] ねこ が そと に いる — Afuera hay un gato
+3.6 [4/5] ♪ いぬ は どこ に いく — ¿A dónde va el perro? (hecha)
+3.6 [5/5] みんな わ まど を みる — Todos miran la ventana
+4.1 [2/7] ♪ でんしゃ は はしる — El tren corre
+4.1 [4/7] ♪ だれも こたえない — Nadie contesta
+4.1 [5/7] あかり が えき に ある — En la estación hay una luz
+4.1 [7/7] おおかみ わ はしる — El lobo corre
+4.2 [2/7] ♪ ねこ は いえ に かえらない — El gato no vuelve a casa
+4.2 [5/7] ♪ おんなのひと は いえ に かえります — La mujer vuelve a casa, con cortesía
+4.2 [5/7] だれか が えき に います — Hay alguien en la estación, con cortesía
+4.2 [7/7] だれか が まど を あける — Alguien abre la ventana
+4.3 [1/5] ♪ ねこ は ねない — El gato no duerme
+4.3 [2/5] みんな わ かえります — Todos vuelven, con cortesía
+4.3 [3/5] こども わ こたえない — El niño no responde
+4.3 [3/5] おおかみ わ ひとり です — El lobo está solo, con cortesía
+4.3 [4/5] ♪ えき に いきます か — ¿Vas a la estación?
+4.3 [5/5] ♪ でんしゃ に のります か — ¿Subes al tren?
+4.4 [1/6] ♪ ごはん が あります — Hay comida, con cortesía
+4.4 [2/6] ♪ さかな を たべます か — ¿Comes pescado?
+4.4 [4/6] ♪ いぬ は みず を のみます — El perro bebe agua, con cortesía
+4.4 [5/6] ねこ わ みず を のまない — El gato no bebe agua
+4.4 [6/6] おんなのひと わ て を みます — La mujer mira la mano, con cortesía
+4.5 [1/6] だれか が まど を あけます — Alguien abre la ventana, con cortesía
+4.5 [2/6] ♪ おんなのひと は こども を さがします — La mujer busca al niño, con cortesía
+4.5 [4/6] その くつ わ ちいさい — Esos zapatos son pequeños
+4.5 [5/6] ♪ いぬ は くつ を たべません — El perro no come los zapatos, con cortesía
+4.5 [6/6] わたし わ くつ を はきません — Yo no me pongo los zapatos, con cortesía
+4.6 [1/4] ♪ みず を のみます か — ¿Bebes agua?
+4.6 [1/4] おんなのひと わ やま え いきません — La mujer no va hacia la montaña, con cortesía
+4.6 [2/4] ♪ おんなのひと は ひとり じゃないです — La mujer no está sola, con cortesía
+4.6 [2/4] あかり わ どこ — ¿Dónde está la luz? (hecha)
+4.6 [3/4] ♪ でんしゃ は はしりません — El tren no corre, con cortesía
+4.6 [3/4] いぬ わ わたし の くつ を みる — El perro mira mis zapatos
+4.6 [4/4] おんなのひと わ ごはん を たべます — La mujer come, con cortesía
+5.1 [3/8] ♪ おかあさん は みず を のむ — Mamá bebe agua
+5.1 [5/8] おねえさん わ くつ を さがす — La hermana mayor busca los zapatos
+5.1 [8/8] ♪ いぬ は ドア の そと に いる — El perro está afuera de la puerta
+5.2 [2/6] ♪ おとうと は テーブル に みず を ⁠おく — El hermano menor pone agua en la mesa
+5.2 [3/6] いもうと わ くつ を はく — La hermana menor se pone los zapatos
+5.2 [4/6] ♪ ねこ が いぬ の となり に いる — Al lado del perro hay un gato
+5.2 [5/6] おねえさん わ いぬ と はしる — La hermana mayor corre con el perro
+5.2 [6/6] ♪ おにいさん は ドア を しめる — El hermano mayor cierra la puerta
+5.3 [2/7] いもうと わ いぬ と あそびました — La hermana menor jugó con el perro, con cortesía
+5.3 [4/7] おかあさん わ さら を さがしました — Mamá buscó el plato, con cortesía
+5.3 [5/7] ♪ おにいさん は へや で ねました — El hermano mayor durmió en el cuarto, con cortesía
+5.3 [7/7] ♪ おねえさん は まど を あけませんでした — La hermana mayor no abrió la ventana, con cortesía
+5.4 [1/6] ♪ おとうさん は ドア を しめました — Papá cerró la puerta, con cortesía
+5.4 [2/6] おにいさん わ ごはん を つくりました — El hermano mayor preparó la comida, con cortesía
+5.4 [4/6] いもうと の へや わ ちいさい — El cuarto de la hermana menor es pequeño
+5.4 [5/6] ♪ おねえさん は うみ に いきました — La hermana mayor fue al mar, con cortesía
+5.4 [6/6] ♪ おやすみ おかあさん — Buenas noches, mamá (hecha)
+5.5 [1/6] おばあさん わ だいどころ で みず を のみます — La abuela bebe agua en la cocina, con cortesía
+5.5 [2/6] おにいさん わ おとうさん を まちました — El hermano mayor esperó a papá, con cortesía
+5.5 [4/6] ♪ いもうと は おばあさん の へや で ねました — La hermana menor durmió en el cuarto de la abuela, con cortesía
+5.5 [5/6] ♪ うみ へ いきましょう — Vamos hacia el mar
+5.5 [6/6] ♪ みず を のみましょう — Bebamos agua
+5.6 [5/9] ♪ はな が テーブル に ある — En la mesa hay flores
+5.6 [9/9] いもうと わ はな を みます — La hermana menor mira las flores, con cortesía
+6.1 [2/7] かぞく の しゃしん わ とても ちいさいです — La foto de la familia es muy pequeña, con cortesía
+6.1 [4/7] ♪ おばあさん の へや は きれいです — El cuarto de la abuela es bonito, con cortesía
+6.1 [5/7] あたらしい くつ わ おおきいです — Los zapatos nuevos son grandes, con cortesía
+6.1 [7/7] ♪ はちじ に がっこう に いきます — Voy a la escuela a las ocho, con cortesía
+6.2 [2/7] おとうさん わ よじ に かえります — Papá vuelve a las cuatro, con cortesía
+6.2 [4/7] おにいさん わ がっこう に きません — El hermano mayor no viene a la escuela, con cortesía
+6.2 [5/7] ♪ はな が すきです — Me gustan las flores, con cortesía
+6.2 [7/7] ♪ いぬ が すきです か — ¿Te gustan los perros? (hecha)
+6.3 [1/6] いもうと わ へや に かくれます — La hermana menor se esconde en el cuarto, con cortesía
+6.3 [2/6] ♪ ごぜん はちじ はん です — Son las ocho y media de la mañana (hecha)
+6.3 [5/6] ♪ どうして いきません か — ¿Por qué no vas? (hecha)
+6.3 [6/6] ♪ だいどころ は しずかです — La cocina está tranquila, con cortesía
+6.3 [6/6] うみ わ とても しずかです — El mar está muy tranquilo, con cortesía
+6.4 [3/8] おとうさん わ ろくじ に かえります — Papá vuelve a las seis, con cortesía
+6.4 [5/8] ♪ へや は くらいです — El cuarto está oscuro, con cortesía
+6.4 [8/8] ♪ いもうと は しちじ に ねます — La hermana menor duerme a las siete, con cortesía
+6.5 [3/8] おんなのこ わ あかり を つけます — La chica prende la luz, con cortesía
+6.5 [5/8] ♪ ねこ は だいどころ に はいります — El gato entra en la cocina, con cortesía
+6.5 [8/8] ♪ いぬ は がっこう に はいりません — El perro no entra en la escuela, con cortesía
+6.6 [1/6] ♪ おねえさん は ろくじ に ごはん を つくります — La hermana mayor prepara la comida a las seis, con cortesía
+6.6 [2/6] おとうさん わ ドア を しめません — Papá no cierra la puerta, con cortesía
+6.6 [4/6] ♪ いぬ が すきじゃないです — No me gustan los perros, con cortesía
+6.6 [5/6] あたらしい しゃしん わ きれいです — La foto nueva es bonita, con cortesía
+6.6 [6/6] ♪ どうして はしります か — ¿Por qué corres? (hecha)
+7.1 [3/8] ♪ この みせ は とても しずかです — Esta tienda es muy tranquila, con cortesía
+7.1 [5/8] ♪ がくせい は くち が ちいさいです — El estudiante tiene la boca pequeña, con cortesía (hecha)
+7.1 [8/8] おんなのこ わ りんご を たべます — La chica come una manzana, con cortesía
+7.2 [2/7] はな わ ひゃくえん です — La flor cuesta cien yenes, con cortesía
+7.2 [4/7] みず を ひとつ ください — Deme un agua, por favor (hecha)
+7.2 [5/7] ♪ おとこのひと は かお が おおきいです — El hombre tiene la cara grande, con cortesía (hecha)
+7.2 [7/7] ♪ おんなのこ は て を みせます — La chica muestra la mano, con cortesía
+7.3 [3/8] ♪ おんなのこ は ⁠かみ が きれいです — La chica tiene el pelo bonito, con cortesía (hecha)
+7.3 [5/8] くつ わ さんびゃくえん です — Los zapatos cuestan trescientos yenes, con cortesía
+7.3 [8/8] ♪ おかね が テーブル に あります — En la mesa hay dinero, con cortesía
+7.4 [2/7] ♪ おばあさん は ぼうし を さがします — La abuela busca el sombrero, con cortesía
+7.4 [4/7] ♪ て が いたいです — Me duele la mano, con cortesía
+7.4 [5/7] がくせい わ パン を ふたつ かいます — El estudiante compra dos panes, con cortesía
+7.4 [7/7] いぬ わ あし が ながいです — El perro tiene las patas largas, con cortesía (hecha)
+7.5 [10/10] ♪ おかね は どこ です か — ¿Dónde está el dinero? (hecha)
+7.6 [2/7] ♪ りんご を ふたつ ください — Deme dos manzanas, por favor (hecha)
+7.6 [4/7] おとこのひと わ あたま が おおきいです — El hombre tiene la cabeza grande, con cortesía (hecha)
+7.6 [5/7] ♪ きれいな ぼうし です ね — Qué bonito sombrero (hecha)
+7.6 [7/7] パン が ありません から、かいません — No hay pan, así que no compro, con cortesía
+8.1 [4/8] りんご が ここのつ あります — Hay nueve manzanas, con cortesía
+8.1 [5/8] ♪ おんなのひと は いえ の まえ に います — La mujer está delante de la casa, con cortesía
+8.1 [8/8] ♪ おとこのひと は いす に すわりません — El hombre no se sienta en la silla, con cortesía
+8.2 [3/8] ♪ おかあさん は こども に パン を あげます — Mamá le da pan al niño, con cortesía
+8.2 [5/8] ♪ いぬ は パン を たくさん たべます — El perro come mucho pan, con cortesía
+8.2 [8/8] りんご わ おいしいです — La manzana está rica, con cortesía
+8.3 [5/9] だれか が ドア の うしろ に います — Hay alguien detrás de la puerta, con cortesía
+8.3 [9/9] ♪ おんなのひと は はな を もらいます — La mujer recibe flores, con cortesía
+8.4 [3/8] ぼうし が みせ に いつつ あります — En la tienda hay cinco sombreros, con cortesía
+8.4 [5/8] ♪ こども は ゆび を かぞえます — El niño cuenta los dedos, con cortesía
+8.4 [8/8] ♪ おとこのひと は おかね を かぞえます — El hombre cuenta el dinero, con cortesía
+8.5 [3/8] ♪ この りんご は まるいです — Esta manzana es redonda, con cortesía
+8.5 [5/8] ♪ ねこ の しっぽ は ながいです — La cola del gato es larga, con cortesía
+8.5 [8/8] おばあさん の ⁠かみ わ しろいです — El pelo de la abuela es blanco, con cortesía
+8.6 [3/8] ♪ いぬ は りんご を かぞえません — El perro no cuenta las manzanas, con cortesía
+8.6 [5/8] ♪ たまご を みっつ ください — Deme tres huevos, por favor (hecha)
+8.6 [8/8] たまご が さら の うえ に あります — Encima del plato hay un huevo, con cortesía
+9.1 [2/7] おんなのひと わ なにか を さがしています — La mujer está buscando algo, con cortesía
+9.1 [4/7] ♪ こども は りんご を たべています — El niño está comiendo una manzana, con cortesía
+9.1 [5/7] ♪ おとうさん は シャツ を ⁠きています — Papá lleva puesta una camisa, con cortesía
+9.1 [7/7] セーター が すきです — Me gustan los suéteres, con cortesía
+9.2 [3/8] ♪ おばあさん は まいにち おちゃ を のみます — La abuela toma té todos los días, con cortesía
+9.2 [5/8] この かさ わ あたらしいです — Este paraguas es nuevo, con cortesía
+9.2 [8/8] ♪ この いぬ は くろいです — Este perro es negro, con cortesía
+9.3 [2/7] ♪ おんなのこ は くつ を ぬぎます — La chica se quita los zapatos, con cortesía
+9.3 [4/7] ♪ みぎ の て が いたいです — Me duele la mano derecha, con cortesía
+9.3 [6/7] この え わ きれいです — Este dibujo es bonito, con cortesía
+9.3 [7/7] この あかい ぼうし わ いくら です か — ¿Cuánto cuesta este sombrero rojo? (hecha)
+9.4 [2/7] がくせい わ しろい くつ を はいています — El estudiante lleva zapatos blancos, con cortesía
+9.4 [4/7] ♪ こんにちは りんご を みっつ ください — Buenas tardes. Deme tres manzanas, por favor (hecha)
+9.4 [5/7] ♪ この シャツ は やわらかいです — Esta camisa es suave, con cortesía
+9.4 [7/7] うみ わ あおいです — El mar es azul, con cortesía
+9.5 [3/8] ♪ ゆき は しろいです — La nieve es blanca, con cortesía
+9.5 [5/8] ♪ くろい コート が あります — Hay un abrigo negro, con cortesía
+9.5 [8/8] おんなのこ わ くつした を さがしています — La chica está buscando los calcetines, con cortesía
+9.6 [1/6] ♪ おとうさん は コート を ぬぎます — Papá se quita el abrigo, con cortesía
+9.6 [2/6] りんご が テーブル の うえ に あります — Encima de la mesa hay una manzana, con cortesía
+9.6 [4/6] ♪ おばあさん は いす に すわっています — La abuela está sentada en la silla, con cortesía
+9.6 [5/6] この かさ わ さんびゃくえん です — Este paraguas cuesta trescientos yenes, con cortesía
+9.6 [6/6] ♪ ひだり の あし が いたいです — Me duele la pierna izquierda, con cortesía
+9.7 [2/7] ♪ はる が すきです — Me gusta la primavera, con cortesía
+9.7 [4/7] おにいさん わ うわぎ を ⁠きていません — El hermano mayor no lleva puesta la chaqueta, con cortesía
+9.7 [5/7] ♪ おばあさん は ねこ に みず を あげます — La abuela le da agua al gato, con cortesía
+9.7 [7/7] きいろい はな が にわ に あります — En el jardín hay flores amarillas, con cortesía
+10.1 [3/8] かいしゃいん わ くろい コート を ⁠きています — El trabajador lleva un abrigo negro, con cortesía
+10.1 [5/8] ♪ すみません えき は どこ です か — Disculpe, ¿dónde está la estación? (hecha)
+10.1 [8/8] ♪ えき から みせ まで いきます — Voy desde la estación hasta la tienda, con cortesía
+10.2 [2/7] がくせい わ でんしゃ で きます — El estudiante viene en tren, con cortesía
+10.2 [4/7] ♪ おんなのこ は あかい ボタン を おします — La chica aprieta el botón rojo, con cortesía
+10.2 [5/7] ♪ まど が あきます — La ventana se abre, con cortesía
+10.2 [7/7] おなじ セーター です ね — Es el mismo suéter, ¿no? (hecha)
+10.3 [2/7] ♪ ねこ は かいだん に すわっています — El gato está sentado en la escalera, con cortesía
+10.3 [4/7] ♪ おばあさん は かいだん を のぼりません — La abuela no sube la escalera, con cortesía
+10.3 [5/7] にかい の へや わ しずかです — El cuarto del segundo piso está tranquilo, con cortesía
+10.3 [7/7] みせ が さんがい に あります — En el tercer piso hay una tienda, con cortesía
+10.4 [1/6] おかあさん わ とけい を さがしています — Mamá está buscando el reloj, con cortesía
+10.4 [2/6] ♪ この とけい は きれいです — Este reloj es bonito, con cortesía
+10.4 [4/6] ♪ すみません この とけい は いくら です か — Disculpe, ¿cuánto cuesta este reloj? (hecha)
+10.4 [5/6] ♪ えき から がっこう まで ごふん かかります — Desde la estación hasta la escuela se tarda cinco minutos, con cortesía
+10.4 [6/6] おばあさん わ つかれていません — La abuela no está cansada, con cortesía
+10.5 [1/6] おんなのこ わ ノート を もっています — La chica tiene un cuaderno en la mano, con cortesía
+10.5 [2/6] ♪ ドア を あけてください — Abra la puerta, por favor
+10.5 [4/6] ♪ がくせい は ノート を かいます — El estudiante compra un cuaderno, con cortesía
+10.5 [5/6] この なまえ わ ながいです — Este nombre es largo, con cortesía
+10.5 [6/6] ♪ こども は え を かきます — El niño hace un dibujo, con cortesía
+10.6 [1/6] みんな わ いす から たちます — Todos se levantan de sus sillas, con cortesía
+10.6 [3/6] ♪ がくせい は つくえ の まえ に すわります — El estudiante se sienta delante del escritorio, con cortesía
+10.6 [4/6] ろうか わ くらいです — El pasillo está oscuro, con cortesía
+10.6 [5/6] ♪ この つくえ は おおきいです — Este escritorio es grande, con cortesía
+10.6 [6/6] ♪ おとうさん は かど で まっています — Papá está esperando en la esquina, con cortesía
+10.7 [2/6] かいしゃいん わ ちず を みています — El trabajador está mirando un mapa, con cortesía
+10.7 [2/6] この ちず わ にひゃくえん です — Este mapa cuesta doscientos yenes, con cortesía
+10.7 [4/6] ♪ ねこ が いりぐち に います — En la entrada hay un gato, con cortesía
+10.7 [5/6] ♪ いりぐち は あそこ です — La entrada está allá, con cortesía
+10.7 [6/6] ♪ いりぐち まで まっすぐ いってください — Vaya recto hasta la entrada, por favor
+10.8 [2/7] ♪ すみません エレベーター は どこ です か — Disculpe, ¿dónde está el ascensor? (hecha)
+10.8 [4/7] おんなのこ わ ボタン を おしません — La chica no aprieta el botón, con cortesía
+10.8 [5/7] ♪ がくせい は まいにち でんしゃ で きます — El estudiante viene en tren todos los días, con cortesía
+10.8 [7/7] ノート が つくえ の うえ に あります — Encima del escritorio hay un cuaderno, con cortesía
+11.1 [5/9] ♪ かさ が つくえ の した に あります — Debajo del escritorio hay un paraguas, con cortesía
+11.1 [9/9] かいしゃいん わ でんき を けしません — El trabajador no apaga la luz, con cortesía
+11.2 [5/9] ♪ おとこのひと は ちず を ひらきます — El hombre abre un mapa, con cortesía
+11.2 [9/9] がくせい わ まいにち べんきょうします — El estudiante estudia todos los días, con cortesía
+11.3 [1/6] ♪ おばあさん は まいばん おちゃ を のみます — La abuela toma té todas las noches, con cortesía
+11.3 [2/6] おとこのひと わ かいだん を のぼって、まど を あけます — El hombre sube la escalera y abre la ventana, con cortesía
+11.3 [4/6] がくせい わ じしょ を かいます — El estudiante compra un diccionario, con cortesía
+11.3 [5/6] ♪ この じしょ は むずかしいです — Este diccionario es difícil, con cortesía
+11.3 [6/6] ♪ おちゃ を すこし のみます — Tomo un poco de té, con cortesía
+11.4 [1/6] おんなのこ わ くつ を はいて、そと に でます — La chica se pone los zapatos y sale afuera, con cortesía
+11.4 [2/6] おとうさん の こえ わ おおきいです — La voz de papá es fuerte, con cortesía
+11.4 [4/6] ♪ かいしゃいん は わらいません — El trabajador no se ríe, con cortesía
+11.4 [5/6] ♪ いもうと は え が じょうず です — La hermana menor dibuja bien (hecha)
+11.4 [6/6] ♪ わたし は え が へた です — Yo dibujo mal (hecha)
+11.5 [2/7] ♪ こども は おかあさん の こえ を ききます — El niño escucha la voz de mamá, con cortesía
+11.5 [4/7] ほん を とじてください — Cierre el libro, por favor
+11.5 [6/7] ♪ おとこのひと は よく わらいます — El hombre se ríe mucho, con cortesía
+11.5 [7/7] にく わ あまり たべません — Como poca carne, con cortesía
+11.6 [1/6] がくせい わ ほん を ひらいて、なまえ を かきます — El estudiante abre el libro y escribe su nombre, con cortesía
+11.6 [3/6] ♪ いもうと は なにも たべません — La hermana menor no come nada, con cortesía
+11.6 [4/6] かいしゃいん わ なにも のみません — El trabajador no bebe nada, con cortesía
+11.6 [5/6] おばあさん わ いす で いつも ねます — La abuela siempre duerme en la silla, con cortesía
+11.6 [6/6] ♪ おにいさん は いつも べんきょうします — El hermano mayor siempre estudia, con cortesía
+11.7 [1/6] ♪ だれか が まど を ノックします — Alguien golpea la ventana, con cortesía
+11.7 [3/6] やま が まど の むこう に あります — Del otro lado de la ventana hay una montaña, con cortesía
+11.7 [4/6] こえ が ろうか から します — Se oye una voz desde el pasillo, con cortesía
+11.7 [5/6] ♪ おんなのひと は ときどき うみ に いきます — A veces la mujer va al mar, con cortesía
+11.7 [6/6] ♪ おとうさん は ときどき ごはん を つくります — A veces papá prepara la comida, con cortesía
+12.1 [2/7] ♪ かいしゃいん は まいにち バス に のります — El trabajador se sube al autobús todos los días, con cortesía
+12.1 [4/7] がっこう わ よじ に おわります — La escuela termina a las cuatro, con cortesía
+12.1 [5/7] ♪ がっこう は いえ から とおいです — La escuela está lejos de casa, con cortesía
+12.1 [7/7] おかあさん わ でんわ を さがしています — Mamá está buscando el teléfono, con cortesía
+12.2 [4/8] ♪ すみません ぎんこう は どこ です か — Disculpe, ¿dónde está el banco? (hecha)
+12.2 [5/8] ♪ でんわ を つかってもいいです か — ¿Puedo usar el teléfono?
+12.2 [8/8] おばあさん わ みち を しっています — La abuela sabe el camino, con cortesía
+12.3 [2/7] おなか が いたいです から、びょういん に いきます — Me duele la barriga, así que voy al hospital, con cortesía
+12.3 [4/7] おばあさん わ ゆっくり あるきます — La abuela camina despacio, con cortesía
+12.3 [5/7] ♪ としょかん は えき から ちかいです — La biblioteca está cerca de la estación, con cortesía
+12.3 [7/7] ♪ がくせい は もう かえりました — El estudiante ya volvió, con cortesía
+12.4 [2/7] ♪ みせ が ぎんこう の よこ に あります — Al lado del banco hay una tienda, con cortesía
+12.4 [4/7] ♪ こうばん は ちかいです — La comisaría está cerca, con cortesía
+12.4 [5/7] がくせい わ ほん を よんで から、でんき を けします — Después de leer un libro, el estudiante apaga la luz, con cortesía
+12.4 [7/7] おとうさん わ げんかん で くつ を ぬぎます — Papá se quita los zapatos en la entrada, con cortesía
+12.5 [3/8] まど を あけてもいいです か — ¿Puedo abrir la ventana?
+12.5 [5/8] ♪ この くるま は あたらしいです — Este auto es nuevo, con cortesía
+12.5 [8/8] ♪ としょかん で ねてはいけません — No se puede dormir en la biblioteca
+12.6 [2/7] がくせい が こうばん に います — En la comisaría hay un estudiante, con cortesía
+12.6 [4/7] ここ で たべてはいけません — No se puede comer aquí
+12.6 [5/7] ♪ おとうさん は すぐ かえります — Papá vuelve enseguida, con cortesía
+12.6 [7/7] ♪ すみません かぎ は どこ です か — Disculpe, ¿dónde está la llave? (hecha)
+12.7 [2/7] でんしゃ わ もう つきました — El tren ya llegó, con cortesía
+12.7 [4/7] ♪ こども は こうえん で あそびます — El niño juega en el parque, con cortesía
+12.7 [5/7] ♪ じてんしゃ は あかいです — La bicicleta es roja, con cortesía
+12.7 [7/7] タクシー わ まだ きません — El taxi todavía no viene, con cortesía
+12.8 [1/5] ♪ みせ は まだ あいています — La tienda todavía está abierta, con cortesía
+12.8 [2/5] おにいさん わ じてんしゃ に のります — El hermano mayor se sube a la bicicleta, con cortesía
+12.8 [3/5] ぼうし が げんかん に みっつ あります — En la entrada hay tres sombreros, con cortesía
+12.8 [3/5] ♪ おかあさん は かぎ を もっています — Mamá tiene la llave en la mano, con cortesía
+12.8 [4/5] いぬ が こうえん に います — En el parque hay un perro, con cortesía
+12.8 [5/5] ♪ まど は しまっています — La ventana está cerrada, con cortesía
+13.1 [3/8] ♪ みせ は げつようび に あきます — La tienda abre los lunes, con cortesía
+13.1 [5/8] ぼうし が あたま から おちました — El sombrero se cayó de la cabeza, con cortesía
+13.1 [8/8] ♪ おとうさん は しちじ に おきます — Papá se despierta a las siete, con cortesía
+13.2 [3/8] ♪ この みち は せまいです — Este camino es angosto, con cortesía
+13.2 [5/8] ♪ ふたり は こうえん で はなします — Los dos hablan en el parque, con cortesía
+13.2 [8/8] おまわりさん わ やさしいです — El policía es amable, con cortesía
+13.3 [5/9] おねえさん わ かようび に としょかん に いきます — La hermana mayor va a la biblioteca el martes, con cortesía
+13.3 [9/9] ♪ おとうさん は パン を かいに いきます — Papá va a comprar pan, con cortesía
+13.4 [2/7] おまわりさん が すいようび に きます — El policía viene el miércoles, con cortesía
+13.4 [4/7] ♪ おちゃ を のみたいです — Quiero tomar té, con cortesía
+13.4 [5/7] ♪ かさ が ほしいです — Quiero un paraguas, con cortesía
+13.4 [7/7] いしゃ わ つくえ に くすり を ⁠おきます — El médico pone la medicina en el escritorio, con cortesía
+13.5 [3/8] しごと わ もくようび に おわります — El trabajo termina el jueves, con cortesía
+13.5 [5/8] ♪ かんごしさん が びょうしつ に います — En la habitación del hospital hay una enfermera, con cortesía
+13.5 [8/8] ♪ おとうと は おふろ に はいりません — El hermano menor no se baña, con cortesía
+13.6 [2/7] ♪ こうえん に いっしょに いきません か — ¿No quieres que vayamos juntos al parque?
+13.6 [4/7] きんようび に いしゃ に あいます — El viernes veo al médico, con cortesía
+13.6 [5/7] つき が やま の うえ に あります — La luna está encima de la montaña, con cortesía
+13.6 [7/7] ♪ いもうと は うみ を みに いきます — La hermana menor va a ver el mar, con cortesía
+13.7 [2/7] ♪ おねえさん は どようび に としょかん で べんきょうします — La hermana mayor estudia en la biblioteca el sábado, con cortesía
+13.7 [4/7] ♪ おまわりさん は どようび に きません — El policía no viene el sábado, con cortesía
+13.7 [5/7] おにいさん わ あした かえります — Mañana el hermano mayor vuelve, con cortesía
+13.7 [7/7] また でんわ が ⁠なります — Otra vez suena el teléfono, con cortesía (hecha)
+13.8 [3/8] ♪ おばあさん は にちようび に きます — La abuela viene el domingo, con cortesía
+13.8 [5/8] ♪ かんごしさん は バス で かえります — La enfermera vuelve en autobús, con cortesía
+13.8 [8/8] こんしゅう わ とても さむいです — Esta semana hace mucho frío, con cortesía (hecha)
+14.1 [5/9] ♪ リビング は しずかです — La sala está tranquila, con cortesía
+14.1 [9/9] おじさん わ ほん を かいます — El tío compra un libro, con cortesía
+14.2 [3/8] ♪ タクシー は はし を わたります — El taxi cruza el puente, con cortesía
+14.2 [5/8] じゅうにがつ わ とても さむいです — En diciembre hace mucho frío, con cortesía
+14.2 [8/8] ♪ この かわ は きれいです — Este río es bonito, con cortesía
+14.3 [3/8] ♪ この くるま は とても ふるいです — Este auto es muy viejo, con cortesía
+14.3 [5/8] おにいさん わ いちばん おおきいです — El hermano mayor es el más grande, con cortesía
+14.3 [8/8] ♪ あの ひと は いしゃ です — Aquella persona es médico (hecha)
+14.4 [3/8] いちがつ に びょういん に いきます — En enero voy al hospital, con cortesía
+14.4 [5/8] ♪ へや は くらく なりました — El cuarto se puso oscuro, con cortesía
+14.4 [8/8] ♪ かぜ が ふきました — Sopló el viento, con cortesía
+14.5 [3/8] ♪ おまわりさん は せ が たかいです — El policía es alto, con cortesía (hecha)
+14.5 [5/8] ♪ この いす は ひくいです — Esta silla es baja, con cortesía
+14.5 [8/8] いぬ わ つよいです — El perro es fuerte, con cortesía
+14.6 [3/8] がっこう わ しずかでした — La escuela estaba tranquila, con cortesía
+14.6 [5/8] ♪ うみ は とても きれいでした — El mar estaba muy bonito, con cortesía
+14.6 [8/8] ♪ りんご は つめたいです — La manzana está fría, con cortesía
+14.7 [5/9] おとうさん わ くも を みています — Papá está mirando las nubes, con cortesía
+14.7 [9/9] ♪ もり は すずしいです — En el bosque está fresco, con cortesía
