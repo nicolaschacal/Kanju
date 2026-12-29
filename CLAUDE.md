@@ -89,6 +89,7 @@
 - Los dibujos del 13 (`src/js/arte-hospital.js`), elegidos por el dueño: cama, médico, enfermera y cuerpo, A; cortina y espalda, B; medicina, B sin manos; la habitación, con la cortina cerrada. El baño (おふろ), B, el de madera. Las demás, en `docs/dibujos/cuento-13-propuestas.js`, `-2.js` y `cuento-13-bano-propuestas.js`.
 - La portada del juego son tres ojos en la oscuridad: árbol, fuego y agua (dueño). Esos tres tienen siempre un solo ojo, redondo y con la misma pupila (`OJOS`, en `casa.js`); si se redibujan, eso no cambia.
 - El fuego y la montaña (`src/js/arte-fuego.js`), elegidos por el dueño: opción B en los dos. El fuego es amigable y quema a sus amigos sin querer: abraza a uno hecho carbón y no se da cuenta. La montaña es un lugar tenebroso: está rajada y alguien la abre desde adentro. Las otras, en `docs/dibujos/fuego-y-montana-propuestas.js`; los de antes, en `-anteriores.js`.
+- En la tapa del 3 va solo el tren, sin el niño (pedido del dueño).
 - Tapas de los cuentos: el protagonista va abajo y adelante; la escena, más arriba y detrás (pedido del dueño, con la del 2 como modelo).
 - «Mujer» es solo «おんなのひと» y «niño», «こども» (pedido del dueño): «おんな» y «こ» no salen en el diario, y a quien las tenía se le cambian al abrir (`REPE`, en `nucleo.js`).
 - Arriba (上), abajo (下), izquierda (左) y derecha (右) son una familia: pedazos de una misma cara, y cada uno señala su lado (pedido del dueño). Los dos primeros, con la luz y la biblioteca (opción A en las dos), en `src/js/arte-biblioteca.js`. En japonés son sustantivos, por eso llevan dibujo.

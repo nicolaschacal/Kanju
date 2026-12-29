@@ -20,7 +20,7 @@ const $=i=>document.getElementById(i),wait=t=>new Promise(r=>setTimeout(r,t)),rn
 const KJ={
  木:{a:'Y1',r:'き',n:'Ki',m:'árbol',bg:'#F6C445',fg:'#17130F',q:'Travieso. Sonríe demasiado.',hi:'¡Ja! Pensé que no llegabas. Mentira, te estaba esperando.',tt:'Alguien despierta',v:300,
   end:'Ki dice que odia al gato. Ayer le guardó el lugar.',nx:'Alguien quiere hacer una silla con él.',f2:['Y2','林','はやし','arboleda','Ahora somos dos. Yo estoy de acuerdo. El otro no.']},
- 火:{a:'F1',r:'ひ',n:'Hi',m:'fuego',bg:'#F28C6A',fg:'#17130F',q:'Se enoja por todo. Mide un metro.',hi:'¡¿QUÉ MIRAS?! ...Gracias. Por salvarme. ¡PERO QUÉ MIRAS!',tt:'No soy una parrilla',v:190,
+ 火:{a:'F1',r:'ひ',n:'Hi',m:'fuego',bg:'#F28C6A',fg:'#17130F',q:'Amable con todos. Mide un metro.',hi:'¡Hola! ¿Tienes frío? Ven, acércate. Un poco más.',tt:'No soy una parrilla',v:190,
   end:'Mañana el gato va a traer diez pescados. Hi ya compró limón.',nx:'Alguien sopla. Hi se lo toma personal.',f2:['F2','炎','ほのお','llama','¡AHORA GRITO CON DOS BOCAS!']},
  水:{a:'A1',r:'みず',n:'Mizu',m:'agua',bg:'#1F5A5E',fg:'#FFF8E6',q:'Ya va. En un rato. Quizás mañana.',hi:'Ah... ¿ya desperté? Qué lástima. Estaba soñando que dormía.',tt:'El que se achicaba',v:240,
   end:'Ahora el gato le tiene respeto. Un poco. Hasta que le dé sed.',nx:'Hace mucho frío y Mizu no se puede mover.',f2:['A2','池','いけ','estanque','Evolucioné acostado. Es un talento.']}};

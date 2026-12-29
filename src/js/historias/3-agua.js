@@ -4,7 +4,7 @@ CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0
  llega:['Es tarde. Este papel espera solo en la estación.','Se escribe 子, niño. Escríbelo.'],
  trazos:['La cabeza.','El cuerpo.',''],
  kg:()=>'子',
- fig:(f,m)=>{pone(f,'DEN',2,36,96,40);if(m<2)pone(f,'KO',34,60,32,18,3)},
+ fig:f=>{pone(f,'DEN',2,36,96,40)},
  mini:()=>'DEN',
  pw:['えき','もり','いえ','うみ','さかな','でんしゃ'],sk:['#8E87C2','#CFE38A','#BFE3EA','#F9BFA0','#A9C4DC','#8E87C2'],
  ar:[[['EKI',6,6,88,84]],[['Y3',5,6,90,86]],[['IE',12,8,78,80]],[['UMI',6,10,88,76]],[['FISHK',6,14,88,66]],[['DEN',6,10,88,76]]],
