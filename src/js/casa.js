@@ -7,7 +7,7 @@ const JUEGO=(()=>{
   return{limpia,
     // «Seguir» en un cuento: donde quedó. Si su protagonista ya estaba pintado, primero se saludan
     seguir(h){abre(h);if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null}if(CU.ya&&S.aw.includes(S.k)&&!S.mx&&!S.vi.includes('hola'))return saluda();if(debe(S.h)){CASA.juego();color(KJ[S.k].bg,KJ[S.k].fg);return leeParte(S.mx-1)}jugar()},
-    repaso(){abre('','todo');MI=null;home()},
+    repaso(){/* pide de todos los cuentos: el menú tiene que ser el del último, no el del último abierto */abre(vistos().filter(h=>prog(h)).pop()||'','todo');MI=null;home()},
     libre(h){abre(h,h);MI=null;home()},
     diario(){abre('','todo');diario()},
     usuario(){abre('','todo');usuario()},
