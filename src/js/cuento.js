@@ -26,7 +26,7 @@ const sobre=()=>{if(!enHilo())return null;const R=repasa(),pd=R?.rep===2?[]:pide
 const visto=()=>{const r=repasa();return r?.rep===1?'r'+S.p+'.'+r.ri:S.p+'.'+S.b};
 async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Sensei'?150:q==='Hi'||q==='Honoo'?190:260)}
 async function avanza(b){const id=run;busy=1;if(b.rep){b.rep===2?(S.rp--,VIEJA=null):S.vi.push('R'+S.p+'.'+b.ri);MI=null;save();busy=0;return repasa()?.ini||parte().b[S.b]?.ini?home():ui()}S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
-  busy=0;if(S.b>=parte().b.length)return finParte();b.dice?home():ui()}
+  busy=0;if(S.b>=parte().b.length&&!turno())return finParte();b.dice?home():ui()}
 // Una parte se cierra al contestar sus preguntas. Mientras falten, queda anotada en `vi` como `P<parte>`: al volver, se sigue por ahí
 const debe=h=>(h===S.h?S.vi:S.hs[h]?.vi||[]).includes('P'+(prog(h)-1));
 async function finParte(){busy=1;const p=S.p;if(p===S.mx&&parte().qs&&!S.vi.includes('P'+p))S.vi.push('P'+p);S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;S.done=1;save();const vu=S.vu[S.h]===p;const id=run;jin(523,659,784,1047,1175);await wait(700);busy=0;if(id===run)leeParte(p,vu)}
@@ -55,7 +55,7 @@ function balance(h){const W=nuevasDe(h).filter(veces),pin=W.filter(w=>wk(w)&&KIN
   const n=(pin.length?1-fp/pin.length:1)+W.reduce((a,w)=>a+(Math.min(1,bn(w)[0]/BIEN)+Math.min(1,bn(w)[1]/DIAS))/2,0)/(W.length||1)+(q?ok/q:1);return{fp,fb,q,ok,listo,mañana:!fp&&fb&&ok===q&&!W.some(sumaHoy),nivel:listo?100:Math.min(99,Math.floor(n/3*100))}}
 // La vuelta va de la parte 1 a la última; `S.vu` guarda por qué parte va, para seguirla otro día
 function otraVuelta(){S.vu[S.h]??=0;save();repetir(S.vu[S.h])}
-function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
+function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.')&&!x.startsWith('X'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
 
 // Fusión: un sticker encima de otro, sin pegamento
 function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)return awake(falta1);const [x,y,r]=b.fus,R=KIN[r],id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',`<div id="fz"></div>`,`<p class="ped">${b.pide}</p><div id="zona"><i class="a"></i><i class="b"></i></div><p id="es">${b.tx}</p>`);top_.firstChild.onclick=inicio;puntos();
@@ -68,7 +68,7 @@ function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)retur
   [A,B].forEach(e=>{e.onpointerdown=v=>{if(ok)return;g=e;dx=v.clientX;dy=v.clientY;e.style.zIndex=3;try{e.setPointerCapture(v.pointerId)}catch(q){}};e.onpointermove=v=>{if(g!==e||ok)return;e.style.transform=`translate(${v.clientX-dx}px,${v.clientY-dy}px) scale(1.08)`};
    e.onpointerup=e.onpointercancel=()=>{if(g!==e||ok)return;g=null;e.style.zIndex='';if(cerca()){e.style.transform='';une()}else{e.style.transform='';son('despega')}}})}
 const kj1=w=>w===S.k?S.k:KIN[w][0];
-const puntos=()=>{const e=top_.querySelector('.pts');if(e&&PRU){e.innerHTML=EXAMEN.map((_,i)=>`<i class="${i<PRU.i?'f':i===PRU.i?'y':''}"></i>`).join('')}else if(e&&enHilo()){const re=parte().re||[],r=repasa(),h=r?r.rep===2?0:r.ri:re.length+S.b,n=re.length+parte().b.length;e.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i<h?'f':i===h?'y':''}"></i>`).join('');e.setAttribute('role','img');e.setAttribute('aria-label',`Paso ${h+1} de ${n}`)}else if(e)e.innerHTML=''};
+const puntos=()=>{const e=top_.querySelector('.pts');if(e&&PRU){e.innerHTML=EXAMEN.map((_,i)=>`<i class="${i<PRU.i?'f':i===PRU.i?'y':''}"></i>`).join('')}else if(e&&enHilo()){const re=parte().re||[],r=repasa(),[nx,vx]=cuentaX(),h=r?r.rep===2?0:r.ri:re.length+S.b+vx,n=re.length+parte().b.length+nx;e.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i<h?'f':i===h?'y':''}"></i>`).join('');e.setAttribute('role','img');e.setAttribute('aria-label',`Paso ${h+1} de ${n}`)}else if(e)e.innerHTML=''};
 
 // Lo que aún no despertó es solo su palabra
 const cartel=w=>`<b class="wd po" lang="ja" style="--c:${WD[w][1]};--n:${txt(w).length}">${txt(w)}</b>`;
