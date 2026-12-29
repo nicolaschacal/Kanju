@@ -24,3 +24,17 @@ Un niño tira una piedra cada mes y cuenta hasta que suena. Enero, cinco. Marzo,
 
 ## 6. El perro del 3 de enero
 Una familia encuentra un perrito en la puerta. Crece rápido: más grande que el gato, que la mesa, que el papá. La calle se vuelve tranquila. En diciembre la hija ve un papel viejo en la estación: «Perro perdido, 3 de enero». En la foto hay un perrito blanco. El de ellos es negro.
+
+# Tercera tanda (29 dic 2026; falta que el dueño elija). Misma gramática; cambia el tema del muñeco de nieve
+
+## 7. El abuelo está mejor (recomendada)
+El abuelo está muy enfermo y el nieto lo visita cada mes. Cada visita lo rejuvenece y envejece a quien va a verlo. Nadie lo dice: todos están contentos.
+1. 8 de enero. Es el más viejo del hospital. No puede caminar. 2. 3 de febrero. «Hoy estoy mejor». La enfermera, que era joven, está cansada. 3. Abril. Camina más rápido que el nieto. Su pelo está más negro. 4. Junio. Hay otra enfermera. «La de antes era muy amable», dice él. 5. Agosto. Vuelve a casa. Es más fuerte que el papá. Al papá le duelen las piernas. 6. Octubre. Al nieto le cuesta la escalera. El abuelo le da la mano. 7. Diciembre. El abuelo compra una bicicleta. 8. 8 de enero. Un joven visita a un viejo en el hospital. «¿Cómo estás hoy?» «Gracias por venir, abuelo».
+
+## 8. Un cuarto muy tranquilo
+Alguien cuenta su cuarto nuevo, con fechas. Está enterrado y no lo sabe; no se dice.
+1. El hospital era ruidoso; este cuarto es muy tranquilo. 2. Es más chico que el de antes, y más oscuro. 3. La lluvia se oye arriba. 4. La familia viene, pero no entra: hablan arriba. 5. En primavera traen flores. 6. Vienen menos. Hace más frío. 7. Llega un vecino. «¿Tu cuarto también es chico?» 8. «¿Sabes dónde está la puerta?» «Yo también la busqué. Al principio».
+
+## 9. El cuarto más barato
+Un estudiante alquila el cuarto más barato del edificio. Cada mes es un poco más chico; el de la vecina, un poco más grande.
+1. Enero: era grande y barato. 2. Marzo: la mesa ya no entra. 3. Mayo: la vecina compra una cama grande. 4. Julio: duerme con las piernas dobladas. 5. Septiembre: ella lo invita a tomar té; su cuarto es el más grande del edificio. 6. Noviembre: él ya no puede abrir la puerta. 7. Diciembre: no hay puerta entre los dos cuartos, solo una pared. Ella saluda a la pared. 8. Enero: otro estudiante pregunta por el cuarto más barato.

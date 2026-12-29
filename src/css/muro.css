@@ -70,3 +70,4 @@ svg.cr{display:block;width:100%;height:100%;overflow:visible}
 #stage.noche::before{opacity:.9}#stage.noche::after{opacity:1;transform:none;box-shadow:inset -20px 6px 0 0 #FFF3B0;border-radius:50%}
 #stage.verano::after{opacity:1;transform:none;background:#FFF3B0;box-shadow:0 0 0 14px rgba(255,243,176,.45),0 0 0 32px rgba(255,243,176,.22)}
 #rain:is(.c-invierno,.c-primavera,.c-otono) i{width:11px;height:11px;animation-duration:3.8s}#rain:is(.c-invierno,.c-primavera,.c-otono) i:nth-child(3n),#rain:is(.c-invierno,.c-primavera,.c-otono) i:nth-child(3n+1){display:none}.rain.c-invierno i{border-radius:50%;background:#fff}.rain.c-primavera i{border-radius:80% 0 80% 0;background:#fff}.rain.c-otono i{border-radius:80% 0 80% 0;background:#B8431F}
+#stage :is(.ac)>.in{transition:filter .7s}#stage.oscuro .ac>.in{filter:brightness(.62) saturate(.8)}#stage.claro{background:radial-gradient(circle at 50% 40%,#FFF8E6,var(--bg) 75%)}

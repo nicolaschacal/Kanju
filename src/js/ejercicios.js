@@ -18,7 +18,7 @@ function turno(){if(PRU||TALE||FOCO)return null;
   if(!enHilo()||repasa())return null;const o=parte().oye;return o&&S.b>=o.en&&!hizoX()?o:null}
 // Se ve igual que un pedido escrito: el mismo lugar, la misma letra. La frase se toca para oírla otra vez
 function ponOido(m,o){const k=claveO(o),p=m.querySelector('p'),di=()=>{again(p.querySelector('.oi'),'pop',500);speak(vozO(o.oido))};m.querySelector(':scope>button')?.remove();m.classList.remove('con');
-  p.innerHTML=`<button class="oi" aria-label="Escuchar otra vez">${EAR}Arma lo que dice Sensei.</button><button class="ve" aria-label="Verla en español">leer</button>`;p.querySelector('.oi').onclick=di;p.querySelector('.ve').onclick=()=>{LEIDA=k;ui()};
+  p.innerHTML=`<button class="oi" aria-label="Escuchar otra vez">${EAR}¿Qué dice Sensei?</button><button class="ve" aria-label="Verla en español">leer</button>`;p.querySelector('.oi').onclick=di;p.querySelector('.ve').onclick=()=>{LEIDA=k;ui()};
   if(SONO!==k){SONO=k;const id=run;setTimeout(()=>{if(id===run&&p.isConnected)di()},500)}}
 // ---- El sticker parecido ----
 const parecida=()=>{if(PRU||FOCO||!MI||MI.oido||MI.op||MI.fus||MI.ini||MI.rep===3||MI.une)return'';if(enHilo()?!parte().oye||S.vi.includes('Z'+S.p):(S.tot||0)%6!==2)return'';return usaPal(MI).find(w=>PARECE[w]&&wk(w)&&KIN[w]&&HAND.includes(w))||''};
