@@ -36,7 +36,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 6. —おいしい りんごですね。| Qué manzanas ricas
 
 ## 4. Miércoles
-1. すいようびです。とても さむいです。| Es miércoles. Hace mucho frío
+1. すいようびです。ゆきが ふっていて、とても さむいです。| Es miércoles. Está nevando y hace mucho frío
 2. がくせいは セーターを きます。こえが します。| El estudiante se pone el suéter. Se oye la voz
 3. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
 
