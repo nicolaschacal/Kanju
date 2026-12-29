@@ -381,3 +381,27 @@
 14.6 [8/8] ♪ りんご は つめたいです — La manzana está fría, con cortesía
 14.7 [5/9] おとうさん わ くも を みています — Papá está mirando las nubes, con cortesía
 14.7 [9/9] ♪ もり は すずしいです — En el bosque está fresco, con cortesía
+15.1 [3/8] ♪ ふたり は ホテル に つきました — Los dos llegaron al hotel, con cortesía
+15.1 [5/8] また おきゃくさん が きます — Otra vez viene un huésped, con cortesía (hecha)
+15.1 [8/8] ♪ りんご は ひとつ だけ です — Hay una sola manzana (hecha)
+15.2 [3/8] ♪ おきゃくさん は ホテル に かえります — El huésped vuelve al hotel, con cortesía
+15.2 [5/8] げつようび に ルール を よみます — El lunes leo las normas, con cortesía
+15.2 [8/8] ♪ カーテン を あけないでください — No abra la cortina, por favor
+15.3 [3/8] にもつ が ベッド から おちました — El equipaje se cayó de la cama, con cortesía
+15.3 [5/8] ♪ くすり を のまなければなりません — Debe tomar la medicina
+15.3 [8/8] ♪ へや の テレビ が きえました — La televisión del cuarto se apagó, con cortesía
+15.4 [3/8] ♪ あの ホテル は ふるいです — Aquel hotel es viejo, con cortesía
+15.4 [5/8] ♪ どようび に でかけなくてもいいです — El sábado no hace falta salir de casa
+15.4 [8/8] あたらしい まくら が ほしいです — Quiero una almohada nueva, con cortesía
+15.5 [3/8] ♪ かぜ の おと が します — Se oye el ruido del viento, con cortesía
+15.5 [5/8] ♪ いしゃ は スリッパ を はいています — El médico lleva puestas las pantuflas, con cortesía
+15.5 [8/8] もくようび に びょうしつ を そうじします — El jueves limpio la habitación del hospital, con cortesía
+15.6 [3/8] ♪ きんようび に おふろ を そうじしなければなりません — El viernes debe limpiar el baño
+15.6 [5/8] ♪ この みち は うるさいです — Esta calle es ruidosa, con cortesía
+15.6 [8/8] かさ が いっぽん あります — Hay un paraguas, con cortesía
+15.7 [3/8] ♪ この でぐち は せまいです — Esta salida es angosta, con cortesía
+15.7 [5/8] ♪ なまえ と ばんごう を かいてください — Escriba el nombre y el número, por favor
+15.7 [8/8] ふたり わ いっしょに りょこうします — Los dos viajan juntos, con cortesía
+15.8 [3/8] つき を みに いきます — Voy a ver la luna, con cortesía
+15.8 [5/8] ♪ にもつ を わたさなくてもいいです — No hace falta entregar el equipaje
+15.8 [8/8] ♪ おじいさん は ひとりで でかけます — El abuelo sale de casa solo, con cortesía

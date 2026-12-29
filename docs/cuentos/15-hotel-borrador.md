@@ -72,4 +72,4 @@ Cada forma, en dos partes: falta armar en el muro «ないで» entre dos ideas 
 Claves aparte: かみ papel / pelo; へん raro / zona; にほん dos cosas largas / Japón. わたす y わたる, nunca juntas entre las piezas de sobra.
 
 Repaso (25 o más, del 13 y el 14 primero): ベッド, おちる, せまい, また, ふたり, いっしょに, からだ, カーテン, やさしい, つき, おふろ, ふるい, テレビ, たかい, ひくい, つめたい, かぜ, ふく, すずしい, でかける, くもり, よわい, つよい; y del 10 al 12: うけつけ, さんがい, かぎ, かける, ろうか, でんき, けす, とじる, いつも, もう, つかれる, すぐ.
-Dibujos elegidos por el dueño (docs/dibujos/cuento-15-propuestas.js): hotel, equipaje, norma, almohada, ducha y pantuflas, A; ruido y salida, B. Huésped: no quiso A ni B; pidió un hombre con maleta de mano, falta elegir entre C, D y E.
+Dibujos elegidos por el dueño (docs/dibujos/cuento-15-propuestas.js): hotel, equipaje, norma, almohada, ducha y pantuflas, A; ruido y salida, B. Huésped, C.

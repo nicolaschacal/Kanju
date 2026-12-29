@@ -475,3 +475,35 @@
 ## 14.7
 *もり は すずしい|6 = En el bosque está fresco, con cortesía
 おとうさん は くも を みる|12 = Papá está mirando las nubes, con cortesía
+## 15.1
+*ふたり は ホテル に つく|8 = Los dos llegaron al hotel, con cortesía
+また おきゃくさん が くる|6 = Otra vez viene un huésped, con cortesía
+*りんご は ひとつ だけ です|0 = Hay una sola manzana
+## 15.2
+*おきゃくさん は ホテル に かえる|6 = El huésped vuelve al hotel, con cortesía
+げつようび に ルール を よむ|6 = El lunes leo las normas, con cortesía
+*カーテン を あける|22 = No abra la cortina, por favor
+## 15.3
+*へや の テレビ が きえる|8 = La televisión del cuarto se apagó, con cortesía
+にもつ が ベッド から おちる|8 = El equipaje se cayó de la cama, con cortesía
+*くすり を のむ|28 = Debe tomar la medicina
+## 15.4
+*あの ホテル は ふるい|6 = Aquel hotel es viejo, con cortesía
+あたらしい まくら が ほしい|6 = Quiero una almohada nueva, con cortesía
+*どようび に でかける|29 = El sábado no hace falta salir de casa
+## 15.5
+*かぜ の おと が する|6 = Se oye el ruido del viento, con cortesía
+もくようび に びょうしつ を そうじする|6 = El jueves limpio la habitación del hospital, con cortesía
+*いしゃ は スリッパ を はく|12 = El médico lleva puestas las pantuflas, con cortesía
+## 15.6
+*この みち は うるさい|6 = Esta calle es ruidosa, con cortesía
+かさ が いっぽん ある|6 = Hay un paraguas, con cortesía
+*きんようび に おふろ を そうじする|28 = El viernes debe limpiar el baño
+## 15.7
+*この でぐち は せまい|6 = Esta salida es angosta, con cortesía
+ふたり は いっしょに りょこうする|6 = Los dos viajan juntos, con cortesía
+*なまえ と ばんごう を かく|13 = Escriba el nombre y el número, por favor
+## 15.8
+*おじいさん は ひとりで でかける|6 = El abuelo sale de casa solo, con cortesía
+つき を みに いく|6 = Voy a ver la luna, con cortesía
+*にもつ を わたす|29 = No hace falta entregar el equipaje

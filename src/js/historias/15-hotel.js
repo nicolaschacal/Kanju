@@ -1,0 +1,157 @@
+// ================= Decimoquinto cuento: Las normas del hotel =================
+// Lo cuenta Sensei. Un huésped encuentra una hoja con normas, y cada mañana hay una más, sobre algo que él hizo esa noche. Nadie dice nunca quién escribe, desde dónde mira, ni qué quiere decir la última: ni la lectura, ni Sensei, ni las preguntas.
+// La última línea es la norma de la parte 4, letra por letra. El texto en español está aprobado por el dueño: no se le suman escenas ni explicaciones, y no se dice que la hoja sea nueva. El borrador, en docs/cuentos/15-hotel-borrador.md
+CUENTOS.hotel={t:'Las normas del hotel',k:'ホテル',muro:1,fx:1,tierra:'#6A4A5E',kgc:'#1E1420',apag:['#A98A9C','#8C6E82'],una:'#D8BFCC',
+ llega:['Es de noche. Hay un hotel con la luz prendida.','Se escribe ホテル, y son nueve trazos. Escríbelo.'],
+ trazos:['El techo.','Un palo que lo sostiene.','Un brazo.','Y el otro.','Un piso.','Otro piso, más largo.','La escalera, que baja.','La puerta, apenas abierta.','Y el gancho donde cuelgan las llaves. Ya está.'],
+ kg:()=>'ホ',
+ fig:f=>{pone(f,'HOTEL',36,27,62,64);pone(f,'RURU',3,20,48,48)},
+ mini:()=>'RURU',
+ pw:['ホテル','かみ','でんき','かぎ','ベッド','ルール','うけつけ','いえ'],sk:['#B9A6C8','#C98A9A','#E8C27A','#A9C6DA','#8E7FB0','#C9A0A8','#D9BFA0','#A8A4C4'],
+ ar:[[['HOTEL',8,8,84,84]],[['KAMI',10,10,80,80]],[['DENKI',10,10,80,80]],[['KAGI',10,10,80,80]],[['BED',6,16,88,70]],[['RURU',10,8,80,84]],[['UKETSUKE',6,12,88,76]],[['IE',8,8,84,82]]],
+ para:[[],[],[],[],[],[],[],[]],
+ ex:[{v:'けす',o:'でんき',sin:1,f:28,es:'Debe apagar la luz'},{v:'あける',o:'ドア',sin:1,f:22,es:'No abra la puerta, por favor'},{v:'ぬぐ',o:'くつ',sin:1,f:29,es:'No hace falta quitarse los zapatos'},{une:[{v:'たべる',s:'こども',con:'は',o:'ごはん',f:21},{v:'ねる',s:'こども',f:6}],te:1,es:'El niño se duerme sin comer, con cortesía'}],
+ base:['ホテル'],
+ fin:[
+  {q:'¿Cuántas noches se queda el hombre?',r:['Tres','Una','Dos'],p:0,l:1,si:'Pagadas por adelantado.'},
+  {q:'La segunda noche, ¿cómo mira debajo de la cama?',r:['でんき を つけないで 、みます','でんき を つけて 、みます','ドア を あけて 、みます'],p:4,l:3,si:'A oscuras.'},
+  {q:'¿A qué piso va el hombre?',r:['さんがい','にかい','ごかい'],p:1,l:0,si:'Con el equipaje en la mano.'},
+  {jp:'にちようび に しごと に いかなくても いい です',r:['El domingo no hace falta ir a trabajar','El domingo debe ir a trabajar','El domingo no quiero ir a trabajar'],pi:'«なくても いい» es «no hace falta». «なければ なりません», «debe».',si:'Descansa.'},
+  {jp:'おとうと は くつ を はかないで 、そと に でました',r:['El hermano menor salió afuera sin ponerse los zapatos','El hermano menor se puso los zapatos y salió afuera','El hermano menor no salió afuera'],pi:'«ないで» y una coma: hizo la segunda cosa sin hacer la primera.',si:'El piso estaba frío.'}],
+ pts:[
+ {t:'La llegada',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:1,2:0.9,3:1}},
+  s:[,['おきゃくさん'],['さんぱく'],['わたす']],re:[
+  {sal:['あき','の','よる','です'],es:'Es una noche de otoño'}],b:[
+  {v:'つく',s:'かいしゃいん',d:'ホテル',con:'は',f:8,es:'El trabajador llegó al hotel, con cortesía',n:0},
+  {v:'くる',s:'おきゃくさん',f:6,es:'Viene un huésped, con cortesía',n:0,ini:['«おきゃくさん» es el huésped o el cliente. También se usa al hablarle: ahí es «usted».']},
+  {sal:['きょう','から','さんぱく','です'],es:'Son tres noches, a partir de hoy',n:0,ini:['En un hotel se cuentan las noches con «はく» o «ぱく»: さんぱく, tres noches.']},
+  {v:'わたす',s:'おかあさん',o:'おかね',d:'こども',con:'は',f:6,es:'Mamá le entrega el dinero al niño, con cortesía',n:0},
+  {sal:['さんぱく','おねがいします'],es:'Tres noches, por favor',n:0,ini:['«おねがいします» es «por favor» cuando pides algo a alguien que te atiende.']},
+  {sal:['がくせい','は','ひとり','だけ','です'],es:'Hay un solo estudiante',n:0,ini:['«だけ» va detrás de algo y dice «nada más»: ひとりだけ, uno solo.']},
+  {une:[{v:'わらう',s:'おんなのこ',con:'は',f:20},{v:'みせる',s:'おんなのこ',o:'しゃしん',f:6}],te:1,es:'La chica se ríe y muestra la foto, con cortesía',n:0},
+  {sal:['きょう','は','みず','だけ','です'],es:'Hoy hay solo agua',n:0}],
+  pr:['あき の よる 、おとこのひと が ホテル に つきました|Una noche de otoño, un hombre llegó a un hotel','—きょう から さんぱく 、おねがいします|Tres noches, a partir de hoy, por favor','—はい 。きょう は おきゃくさん だけ です|Sí. Hoy el único huésped es usted','おんなのひと は わらって 、かぎ を わたします|La mujer sonríe y le entrega la llave'],
+  qs:[
+  {q:'¿Cuándo llegó el hombre?',r:['あき の よる','ふゆ の あさ','なつ の よる'],l:0,si:'Ya había oscurecido.'},
+  {q:'¿Quién se queda hoy en el hotel?',r:['おとこのひと だけ','おとこのひと と がくせい'],l:2,si:'Tiene dónde elegir.'},
+  {q:'¿Qué le entrega la mujer?',r:['かぎ','おかね','さら'],l:3,si:'Una sola.'}]},
+ {t:'La hoja',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:0.9,3:1,4:1.2},ev:[{l:2,n:'puerta-abre',v:0.043,d:0.4}]},
+  s:[['にもつ'],,,['かみ','いちまい'],['ルール'],['じゅうじ']],re:[
+  {sal:['この','へや','に','まど','が','ひとつ','だけ','ある'],f:6,es:'En este cuarto hay una sola ventana, con cortesía'}],b:[
+  {v:'もつ',s:'おきゃくさん',o:'にもつ',con:'は',f:12,te:1,es:'El huésped lleva equipaje, con cortesía',n:0},
+  {une:[{v:'もつ',s:'おかあさん',con:'は',o:'にもつ',f:20},{v:'でる',s:'おかあさん',d:'そと',f:6}],te:1,es:'Mamá lleva el equipaje y sale afuera, con cortesía',n:0},
+  {une:[{v:'ふるい',s:'ドア',con:'は',f:6},{v:'きれい',s:'まど',con:'は',f:6}],dos:1,es:'La puerta es vieja, pero la ventana es bonita, con cortesía',n:0},
+  {v:'ある',s:'かみ',d:'いす',a:'いちまい',f:6,es:'En la silla hay una hoja, con cortesía',n:0,ini:['Las cosas finas se cuentan con «まい»: hojas, platos, camisas. いちまい, una.']},
+  {v:'むずかしい',s:'ルール',con:'は',f:6,es:'La norma es difícil, con cortesía',n:0},
+  {v:'しまる',s:'みせ',h:'じゅうじ',con:'は',f:6,es:'La tienda cierra a las diez, con cortesía',n:0},
+  {v:'あける',o:'まど',sin:1,f:22,te:1,es:'No abra la ventana, por favor',n:0,ini:['Para pedir que no, la acción va en «ないで» y detrás, «ください»: あけないで ください, no abra.','«ないで» está en la fila de «て», en la columna «No».']},
+  {v:'すわる',d:'ベッド',sin:1,f:22,te:1,es:'No se siente en la cama, por favor',n:0}],
+  pr:['おとこのひと は にもつ を もって 、さんがい の へや に いきます|El hombre lleva su equipaje y va al cuarto del tercer piso','ホテル は ふるい です が 、へや は きれい です|El hotel es viejo, pero el cuarto es bonito','ドア を しめて 、にもつ を \u2060おきます|Cierra la puerta y deja el equipaje','つくえ の うえ に 、かみ が いちまい あります 。「ホテル の ルール」 です 。ルール は みっつ あります|Encima del escritorio hay una hoja: «Normas del hotel». Hay tres normas','「じゅうじ から ドア を あけないで ください」|«A partir de las diez, no abra la puerta, por favor»'],
+  qs:[
+  {q:'¿Cómo es el cuarto?',r:['きれい です','ふるい です','せまい です'],l:1,si:'Por lo menos eso.'},
+  {q:'¿Cuántas normas hay en la hoja?',r:['みっつ','ふたつ','いつつ'],l:3,si:'No son tantas.'},
+  {q:'¿Qué no hay que abrir desde las diez?',r:['ドア','まど','にもつ'],l:4,si:'Se pide por favor.'}]},
+ {t:'Las once',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1,2:0.9,3:1.4}},
+  s:[['じゅういちじ'],['ければなりません'],,['きえる'],['シャワー','あびる'],,,['にまい']],re:[
+  {v:'つかう',o:'エレベーター',sin:1,f:22,te:1,es:'No use el ascensor, por favor'}],b:[
+  {v:'ねる',s:'いもうと',h:'じゅういちじ',con:'は',f:6,es:'La hermana menor duerme a las once, con cortesía',n:0},
+  {v:'けす',o:'テレビ',sin:1,f:28,es:'Debe apagar la televisión',n:0,ini:['Lo que hay que hacer sale del «no»: けさない pierde la «い» y detrás va «ければ なりません». けさなければ なりません, debe apagar.','Pega la acción, elige «No» y después pega la pieza.']},
+  {v:'かえる',d:'いえ',h:'じゅうじ',sin:1,f:28,es:'Debe volver a casa a las diez',n:0},
+  {v:'きえる',s:'でんき',po:{でんき:'へや'},f:8,es:'La luz del cuarto se apagó, con cortesía',n:0,ini:['«けす» es apagar algo. «きえる», apagarse solo.']},
+  {v:'あびる',s:'おにいさん',o:'シャワー',con:'は',f:6,es:'El hermano mayor se ducha, con cortesía',n:0},
+  {sal:['もう','じゅうじ','です'],es:'Ya son las diez',n:0},
+  {sal:['ふゆ','です','から','さむい'],f:6,es:'Como es invierno, hace frío, con cortesía',n:0,ini:['Si la razón es un nombre, lleva «です» antes de «から»: ふゆですから, como es invierno.']},
+  {v:'ある',s:'シャツ',d:'ベッド',a:'にまい',f:6,es:'En la cama hay dos camisas, con cortesía',n:0}],
+  pr:['「じゅういちじ に でんき を けさなければ なりません」|«A las once debe apagar la luz»','おとこのひと は ほん を よんでいます が 、もう じゅういちじ です|El hombre está leyendo un libro, pero ya son las once','ルール です から 、でんき を けします|Como es la norma, apaga la luz','ろうか の でんき も きえました|La luz del pasillo también se apagó'],
+  qs:[
+  {q:'¿Qué debe hacer a las once?',r:['でんき を けさなければ なりません','シャワー を あびなければ なりません'],l:0,si:'Lo dice la hoja.'},
+  {q:'¿Qué está haciendo cuando se hace la hora?',r:['ほん を よんでいます','テレビ を みています','シャワー を あびています'],l:1,si:'Iba por la mitad.'},
+  {q:'¿Qué más se apagó?',r:['ろうか の でんき','まち の でんき'],l:3,si:'El pasillo es largo.'}]},
+ {t:'La llave',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.2,2:1}},
+  s:[['くてもいいです'],,['\u2060へん'],['ひろい'],['まくら','きたない'],['さんまい']],re:[
+  {v:'あびる',o:'シャワー',sin:1,f:28,es:'Debe ducharse'}],b:[
+  {v:'かく',o:'なまえ',sin:1,f:29,es:'No hace falta escribir el nombre',n:0,ini:['De la misma manera sale «no hace falta»: かかない pierde la «い» y detrás va «くても いいです». かかなくても いいです.']},
+  {v:'ぬぐ',o:'くつ',sin:1,f:29,es:'No hace falta quitarse los zapatos',n:0},
+  {v:'ある',s:'え',md:{え:{a:'\u2060へん'}},d:'ろうか',f:6,es:'En el pasillo hay un dibujo raro, con cortesía',n:0},
+  {v:'ひろい',s:'リビング',con:'は',f:6,es:'La sala es amplia, con cortesía',n:0},
+  {v:'きたない',s:'まくら',con:'は',f:6,es:'La almohada está sucia, con cortesía',n:0},
+  {v:'かう',s:'おかあさん',o:'シャツ',a:'さんまい',con:'は',f:6,es:'Mamá compra tres camisas, con cortesía',n:0},
+  {v:'べんきょうする',p:'いえ',wa:'では',a:'いつも',sin:1,f:6,es:'En casa siempre estudio, con cortesía',n:0,ini:['A «で» también se le pega «は» encima: いえでは, en casa. Así se compara con otro lugar.']},
+  {v:'べんきょうする',p:'としょかん',wa:'でも',sin:1,f:6,es:'En la biblioteca también estudio, con cortesía',n:0,ini:['Y con «も» encima, «también»: としょかんでも. No es el «でも» de «pero», que abre la frase.']}],
+  pr:['「かぎ を かけなくても いい です」|«No hace falta cerrar con llave»','いえ で は いつも かぎ を かけます から 、ホテル で も かけます|Como en su casa siempre cierra con llave, en el hotel también cierra','かぎ を かけて から 、ねます 。でも 、\u2060へんな ルール です|Después de cerrar con llave, se duerme. Pero es una norma rara'],
+  qs:[
+  {q:'¿Qué dice la tercera norma?',r:['かぎ を かけなくても いい です','かぎ を かけなければ なりません'],l:0,si:'Es la última de la lista.'},
+  {q:'¿Dónde cierra siempre con llave?',r:['いえ','がっこう','かいしゃ'],l:1,si:'Todas las noches.'},
+  {q:'¿Cuándo se duerme?',r:['かぎ を かけて から','ほん を よんで から'],l:2,si:'Así duerme mejor.'}]},
+ {t:'La segunda noche',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.2,2:1,3:0.9,4:1.6}},
+  s:[['おと'],['スリッパ'],['そうじする'],,,['みっか']],re:[
+  {v:'おきる',h:'ろくじ',sin:1,f:29,es:'No hace falta despertarse a las seis'}],b:[
+  {v:'する',s:'おと',de:'だいどころ',f:8,es:'Se oyó un ruido en la cocina, con cortesía',n:0,ini:['Un ruido, como una voz, va con «する»: おとが しました, se oyó un ruido.']},
+  {v:'はく',s:'おばあさん',o:'スリッパ',con:'は',f:6,es:'La abuela se pone las pantuflas, con cortesía',n:0},
+  {v:'そうじする',s:'おとうさん',o:'リビング',con:'は',f:6,es:'Papá limpia la sala, con cortesía',n:0},
+  {une:[{v:'たべる',s:'こども',con:'は',o:'ごはん',f:21},{v:'ねる',s:'こども',f:6}],te:1,es:'El niño se duerme sin comer, con cortesía',n:0,ini:['Con «ないで» y una coma, la primera cosa no se hace: たべないで、ねます, se duerme sin comer.']},
+  {une:[{v:'しめる',s:'いもうと',con:'は',o:'ドア',f:21},{v:'でる',s:'いもうと',d:'そと',f:6}],te:1,es:'La hermana menor sale afuera sin cerrar la puerta, con cortesía',n:0},
+  {sal:['みっか','かかる'],f:6,es:'Se tarda tres días, con cortesía',n:0,ini:['«みっか» son tres días. En una fecha, es el día 3.']},
+  {sal:['テーブル','の','した','に','スリッパ','だけ','ある'],f:6,es:'Debajo de la mesa solo hay pantuflas, con cortesía',n:0},
+  {v:'つかう',o:'シャワー',sin:1,f:22,te:1,es:'No use la ducha, por favor',n:0}],
+  pr:['あさ 、かみ に あたらしい ルール が あります|Por la mañana, en la hoja hay una norma nueva','「かぎ を かけないで ください」|«No cierre con llave, por favor»','よる 、おとこのひと は かぎ を かけないで 、ねます|De noche, el hombre se duerme sin cerrar con llave','おと が しました 。でんき を つけないで 、ベッド の した を みます|Se oyó un ruido. Sin prender la luz, mira debajo de la cama','くつ だけ です|Solo están los zapatos'],
+  qs:[
+  {q:'¿Qué pide la norma nueva?',r:['かぎ を かけないで ください','でんき を けさないで ください'],l:1,si:'Por favor.'},
+  {q:'Se oyó un ruido. ¿Qué hace el hombre?',r:['ベッド の した を みます','ドア を あけます','でんき を つけます'],l:3,si:'Despacio.'},
+  {q:'¿Qué hay debajo de la cama?',r:['くつ','にもつ','まくら'],l:4,si:'Nada más.'}]},
+ {t:'La última noche',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.2,2:1.2,3:1,4:1.6}},
+  s:[['さいご'],['うるさい'],['いっぽん'],['\u2060にほん']],re:[
+  {une:[{v:'けす',s:'おじさん',con:'は',o:'テレビ',f:21},{v:'ねる',s:'おじさん',f:6}],te:1,es:'El tío se duerme sin apagar la televisión, con cortesía'}],b:[
+  {v:'のる',s:'がくせい',d:'バス',po:{バス:'さいご'},con:'は',f:6,es:'El estudiante se sube al último autobús, con cortesía',n:0,ini:['«さいご» es el final, lo último. Delante de un nombre lleva «の»: さいごの バス.']},
+  {v:'うるさい',s:'くるま',con:'は',f:6,es:'El auto es ruidoso, con cortesía',n:0},
+  {v:'かう',s:'おかあさん',o:'かさ',a:'いっぽん',con:'は',f:6,es:'Mamá compra un paraguas, con cortesía',n:0,ini:['Las cosas largas se cuentan con «ほん»: paraguas, lápices, botellas. いっぽん, uno; にほん, dos.']},
+  {v:'ある',s:'かさ',d:'うけつけ',a:'\u2060にほん',f:6,es:'En la recepción hay dos paraguas, con cortesía',n:0},
+  {une:[{v:'とじる',s:'おんなのこ',con:'は',o:'ほん',f:8},{v:'けす',s:'おんなのこ',o:'でんき',f:9}],es:'La chica cerró el libro, pero no apagó la luz, con cortesía',n:0},
+  {v:'そうじする',o:'へや',sin:1,f:28,es:'Debe limpiar el cuarto',n:0},
+  {v:'まつ',a_:'あさ',sin:1,f:8,es:'Esperé hasta la mañana, con cortesía',n:0},
+  {v:'はなす',p:'としょかん',sin:1,f:22,te:1,es:'No hable en la biblioteca, por favor',n:0}],
+  pr:['あさ 、また あたらしい ルール が あります|Por la mañana hay otra norma nueva','「ベッド の した を みないで ください」|«No mire debajo de la cama, por favor»','さいご の よる 、おとこのひと は め を とじました が 、あさ まで ねませんでした|La última noche, el hombre cerró los ojos, pero no durmió hasta la mañana','それから 、かみ を みます|Después mira la hoja','「ねなければ なりません」|«Debe dormir»'],
+  qs:[
+  {q:'¿Dónde no hay que mirar?',r:['ベッド の した','ドア の そと','にもつ の なか'],l:1,si:'Está escrito.'},
+  {q:'La última noche, ¿qué hizo el hombre?',r:['ねませんでした','よく ねました','でかけました'],l:2,si:'Una noche larga.'},
+  {q:'¿Qué dice la hoja por la mañana?',r:['ねなければ なりません','ねなくても いい です'],l:4,si:'Es la última línea.'}]},
+ {t:'La recepción',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:0.9,2:1,3:1}},
+  s:[['でぐち'],['ばんごう'],['りょこうする']],re:[
+  {une:[{v:'うるさい',s:'そと',con:'が',f:6},{v:'しめる',o:'まど',sin:1,f:6}],por:1,es:'Afuera hay ruido, así que cierro la ventana, con cortesía'}],b:[
+  {sal:['すみません','でぐち','は','どこ','です','か'],es:'Disculpe, ¿dónde está la salida?',n:0},
+  {v:'ながい',s:'ばんごう',con:'は',f:6,es:'El número es largo, con cortesía',n:0},
+  {v:'りょこうする',s:'かいしゃいん',h:'なつ',con:'は',f:6,es:'El trabajador viaja en verano, con cortesía',n:0},
+  {une:[{v:'ある',s:'にもつ',a:'たくさん',con:'が',f:8},{v:'つかれる',sin:1,f:8}],por:1,es:'Había mucho equipaje, así que me cansé, con cortesía',n:0},
+  {v:'ある',s:'でぐち',d:'ホテル',wa:'には',a:'ふたつ',f:6,es:'En el hotel hay dos salidas, con cortesía',n:0},
+  {une:[{v:'さがす',s:'おまわりさん',con:'は',o:'かぎ',f:6},{v:'ある',s:'かぎ',con:'は',f:7}],dos:1,es:'El policía busca la llave, pero la llave no está, con cortesía',n:0},
+  {une:[{v:'いく',s:'おじいさん',con:'は',d:'でぐち',f:20},{v:'わたす',s:'おじいさん',o:'にもつ',f:6}],te:1,es:'El abuelo va a la salida y entrega el equipaje, con cortesía',n:0},
+  {v:'かく',o:'ばんごう',sin:1,f:29,es:'No hace falta escribir el número',n:0}],
+  pr:['おとこのひと は うけつけ に いって 、かぎ を わたします|El hombre va a la recepción y entrega la llave','—ルール が たくさん ありました から 、すこし つかれました|Como había muchas normas, me cansé un poco','—ルール です か 。この ホテル に は ルール は ありません|¿Normas? En este hotel no hay normas','おとこのひと は にもつ の なか を さがします が 、あの かみ は ありません|El hombre busca en su equipaje, pero aquella hoja no está'],
+  qs:[
+  {q:'¿Por qué se cansó el hombre?',r:['ルール が たくさん ありました から','にもつ が おおきい です から'],l:1,si:'Las cumplió casi todas.'},
+  {q:'¿Qué normas hay en el hotel, según la mujer?',r:['ルール は ありません','ルール は みっつ あります'],l:2,si:'Ninguna.'},
+  {q:'¿Qué busca el hombre en su equipaje y no encuentra?',r:['かみ','かぎ','スリッパ'],l:3,si:'Buscó dos veces.'}]},
+ {t:'Su casa',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:0.9,2:1.2,3:1,4:1.2,5:1.6}},
+  s:[['ひとりで']],re:[
+  {v:'きえる',s:'テレビ',f:8,es:'La televisión se apagó, con cortesía'}],b:[
+  {v:'すむ',s:'おばあさん',a:'ひとりで',con:'は',f:12,te:1,es:'La abuela vive sola, con cortesía',n:0,ini:['«ひとりで» dice que algo se hace sin nadie más: ひとりで すんでいます, vive solo.']},
+  {v:'こたえる',s:'だれも',f:7,es:'Nadie contesta, con cortesía',n:0},
+  {une:[{v:'しめる',s:'おねえさん',con:'は',o:'カーテン',f:20},{v:'つける',s:'おねえさん',o:'あかり',f:6}],tras:1,te:1,es:'Después de cerrar la cortina, la hermana mayor prende la luz, con cortesía',n:0},
+  {v:'さがす',o:'にもつ',sin:1,f:28,es:'Debe buscar el equipaje',n:0},
+  {v:'つかう',o:'かいだん',sin:1,f:29,es:'No hace falta usar la escalera',n:0},
+  {une:[{v:'つかう',s:'おきゃくさん',con:'は',o:'エレベーター',f:21},{v:'のぼる',s:'おきゃくさん',o:'かいだん',f:6}],te:1,es:'El huésped sube la escalera sin usar el ascensor, con cortesía',n:0},
+  {v:'ある',s:'ルール',d:'がっこう',a:'たくさん',f:6,es:'En la escuela hay muchas normas, con cortesía',n:0},
+  {v:'かえる',d:'いえ',h:'にちようび',sin:1,f:8,es:'El domingo volví a casa, con cortesía',n:0}],
+  pr:['よる 、いえ に かえりました|De noche volvió a su casa','—ただいま|Ya llegué','ひとりで すんでいます から 、だれも こたえません|Como vive solo, nadie contesta','かぎ を かけて から 、でんき を つけます|Después de cerrar con llave, prende la luz','テーブル の うえ に 、かみ が いちまい あります|Encima de la mesa hay una hoja','「かぎ を かけなくても いい です」|«No hace falta cerrar con llave»'],
+  qs:[
+  {q:'¿Por qué nadie contesta?',r:['ひとりで すんでいます から','みんな ねています から'],l:2,si:'Lo dice por costumbre.'},
+  {q:'¿Qué hace antes de prender la luz?',r:['かぎ を かけます','かみ を よみます'],l:3,si:'Dos vueltas.'},
+  {q:'¿Qué hay encima de la mesa?',r:['かみ','かぎ','おちゃ'],l:4,si:'Una sola.'}]}]};
