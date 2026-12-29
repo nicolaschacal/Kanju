@@ -21,12 +21,12 @@ let VIEJA=null;
 const viejas=()=>{const L=ORDEN.flatMap(h=>CUENTOS[h].pts.flatMap((p,i)=>i<prog(h)&&(h!==S.h||i<S.p)?p.re||[]:[])).filter(b=>(b.fr||1)<=S.fr&&(!b.te||S.te)&&usaPal(b).every(w=>!WD[w]||S.w.includes(w)));return L.map(b=>{const W=usaPal(b).filter(w=>WD[w]);return[W.reduce((n,w)=>n+(S.ud[w]||0),0)/W.length+Math.random()*.3,b]}).sort((a,b)=>a[0]-b[0])[0]?.[1]};
 const repasa=()=>{if(PRU||!enHilo())return null;if(S.rp>0){VIEJA??=viejas();if(VIEJA){const {ini,...b}=VIEJA;return{...b,hilo:1,rep:2}}S.rp=0}const p=parte();if(S.b||!p.re)return null;const i=p.re.findIndex((_,i)=>!S.vi.includes('R'+S.p+'.'+i));return i<0?null:{...p.re[i],hilo:1,rep:1,ri:i}};
 const nuevoDia=()=>{const d=hoy();if(S.dia===d||PRU)return;if(S.dia&&S.dia<d&&enHilo()){S.rp=3;VIEJA=null}S.dia=d};
-const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const r=repasa();if(r)return sobre()?null:r;const x=turno()?.oir;if(x&&!LIBRE)return sobre()?null:{...deOido(x),hilo:1,rep:3};const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
+const toca=()=>{if(PRU)return{...EXAMEN[PRU.i],hilo:1};const r=repasa();if(r)return sobre()?null:r;const x=!LIBRE&&turno();if(x)return sobre()?null:{...deOido(x),hilo:1,rep:3};const b=enHilo()&&parte().b[S.b];return b&&S.fb>=(b.n??2)&&!sobre()?{...(b.op?.[0]||0),...b,hilo:1}:null};
 const sobre=()=>{if(!enHilo())return null;const R=repasa(),pd=R?.rep===2?[]:pideP(R?parte().re:parte().b.slice(S.b,S.b+1)).filter((w,i,A)=>!S.w.includes(w)&&A.indexOf(w)===i);if(R)return pd.length?pd.slice(0,4):R.rep===2?null:deben();if(pd.length&&!(parte().s?.[S.b]||[]).length)return pd.slice(0,4);const s=(parte().s||[]).map((x,i)=>i===S.b?[...new Set([...x,...pd])]:x);for(let i=0;i<=S.b;i++)if(s[i]?.some(w=>!S.w.includes(w)))return s[i].filter(w=>!S.w.includes(w));return deben()};
 const visto=()=>{const r=repasa();return r?.rep===1?'r'+S.p+'.'+r.ri:S.p+'.'+S.b};
 async function dice(q,l){await talk(q,Array.isArray(l)?l:[l],null,q==='Sensei'?150:q==='Hi'||q==='Honoo'?190:260)}
-async function avanza(b){const id=run;busy=1;if(b.rep){b.rep===3?S.vi.push('X'+S.p+'.0'):b.rep===2?(S.rp--,VIEJA=null):S.vi.push('R'+S.p+'.'+b.ri);MI=null;save();busy=0;return repasa()?.ini||parte().b[S.b]?.ini?home():ui()}S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
-  busy=0;if(S.b>=parte().b.length&&!turno())return finParte();b.dice?home():ui()}
+async function avanza(b){const id=run;if(MI&&parecida())S.vi.push('Z'+S.p);busy=1;if(b.rep){b.rep===3?S.vi.push('X'+S.p+'.0'):b.rep===2?(S.rp--,VIEJA=null):S.vi.push('R'+S.p+'.'+b.ri);MI=null;save();busy=0;return repasa()?.ini||parte().b[S.b]?.ini?home():ui()}S.b++;S.fb=0;MI=null;save();if(b.dice){await wait(900);if(id!==run)return;await dice(...b.dice);if(id!==run)return}
+  busy=0;if(S.b>=parte().b.length)return finParte();b.dice?home():ui()}
 // Una parte se cierra al contestar sus preguntas. Mientras falten, queda anotada en `vi` como `P<parte>`: al volver, se sigue por ahí
 const debe=h=>(h===S.h?S.vi:S.hs[h]?.vi||[]).includes('P'+(prog(h)-1));
 async function finParte(){busy=1;const p=S.p;if(p===S.mx&&parte().qs&&!S.vi.includes('P'+p))S.vi.push('P'+p);S.mx=Math.max(S.mx,p+1);S.p=S.mx;[S.b,S.fb]=S.bk||[0,0];S.bk=null;S.done=1;save();const vu=S.vu[S.h]===p;const id=run;jin(523,659,784,1047,1175);await wait(700);busy=0;if(id===run)leeParte(p,vu)}
@@ -55,7 +55,7 @@ function balance(h){const W=nuevasDe(h).filter(veces),pin=W.filter(w=>wk(w)&&KIN
   const n=(pin.length?1-fp/pin.length:1)+W.reduce((a,w)=>a+(Math.min(1,bn(w)[0]/BIEN)+Math.min(1,bn(w)[1]/DIAS))/2,0)/(W.length||1)+(q?ok/q:1);return{fp,fb,q,ok,listo,mañana:!fp&&fb&&ok===q&&!W.some(sumaHoy),nivel:listo?100:Math.min(99,Math.floor(n/3*100))}}
 // La vuelta va de la parte 1 a la última; `S.vu` guarda por qué parte va, para seguirla otro día
 function otraVuelta(){S.vu[S.h]??=0;save();repetir(S.vu[S.h])}
-function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.')&&!x.startsWith('X'+p+'.'));S.p=p;S.b=0;S.fb=0;save();jugar(p)}
+function repetir(p){if(S.p===S.mx)S.bk=[S.b,S.fb];S.vi=S.vi.filter(x=>!x.startsWith('R'+p+'.')&&!x.startsWith('X'+p+'.')&&x!=='Z'+p);S.p=p;S.b=0;S.fb=0;save();jugar(p)}
 
 // Fusión: un sticker encima de otro, sin pegamento
 function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)return awake(falta1);const [x,y,r]=b.fus,R=KIN[r],id=scr('<button class="xx" aria-label="Volver al inicio">'+EQ+'</button><span class="pts"></span>',`<div id="fz"></div>`,`<p class="ped">${b.pide}</p><div id="zona"><i class="a"></i><i class="b"></i></div><p id="es">${b.tx}</p>`);top_.firstChild.onclick=inicio;puntos();
