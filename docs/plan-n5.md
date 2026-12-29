@@ -50,7 +50,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 | 11 El gato estudia | biblioteca de noche | unir acciones con て; くて / で | わかる, じょうず, frecuencia | 9, 16 |
 | 12 ¿Puedo entrar? | el teléfono y la ciudad | てもいい / てはいけません; てから | もう, まだ | 7, 15, 16 |
 | 13 | hospital («La cama de al lado», hecho) | たい, ほしい; ir a hacer algo (に いく) | días de la semana, ませんか / ましょうか | 4, 6, 13, 14 |
-| 14 | un muñeco de nieve | pasado de las cualidades; より, いちばん | meses y fechas, く なる | 4, 12, 19 |
+| 14 ¿Qué tiempo hace abajo? | la sala, la televisión y el tiempo | pasado de las cualidades; より, いちばん | meses y fechas, く なる | 4, 12, 19 |
 | 15 | hotel con reglas | ないで ください; なければ なりません, なくても いい | contadores, だけ | 11, 17 |
 | 16 | taller de muñecos | ことが できる, のが すき; まえに | や, de qué está hecho | 10, 18 |
 | 17 | cine | た, たことが ある; たり | た あとで, たほうが いい | 19 |
