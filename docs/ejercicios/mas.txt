@@ -476,8 +476,8 @@
 *もり は すずしい|6 = En el bosque está fresco, con cortesía
 おとうさん は くも を みる|12 = Papá está mirando las nubes, con cortesía
 ## 15.1
-*ふたり は ホテル に つく|8 = Los dos llegaron al hotel, con cortesía
-また おきゃくさん が くる|6 = Otra vez viene un huésped, con cortesía
+*ふたり は えき に つく|8 = Los dos llegaron a la estación, con cortesía
+また ホテル に いく|6 = Otra vez voy al hotel, con cortesía
 *りんご は ひとつ だけ です|0 = Hay una sola manzana
 ## 15.2
 *おきゃくさん は ホテル に かえる|6 = El huésped vuelve al hotel, con cortesía

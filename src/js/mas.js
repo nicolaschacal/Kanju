@@ -413,8 +413,8 @@ tiempo:[
   {"en": 9, "jp": "もり は すずしいです", "m": {"s": "もり", "con": "は", "v": "すずしい", "f": 6, "es": "En el bosque está fresco, con cortesía"}}],
 ],
 hotel:[
- [{"en": 3, "jp": "ふたり は ホテル に つきました", "m": {"s": "ふたり", "con": "は", "d": "ホテル", "v": "つく", "f": 8, "es": "Los dos llegaron al hotel, con cortesía"}},
-  {"en": 5, "m": {"sal": ["また", "おきゃくさん", "が", "くる"], "f": 6, "es": "Otra vez viene un huésped, con cortesía"}},
+ [{"en": 3, "jp": "ふたり は えき に つきました", "m": {"s": "ふたり", "con": "は", "d": "えき", "v": "つく", "f": 8, "es": "Los dos llegaron a la estación, con cortesía"}},
+  {"en": 5, "m": {"sal": ["また", "ホテル", "に", "いく"], "f": 6, "es": "Otra vez voy al hotel, con cortesía"}},
   {"en": 8, "jp": "りんご は ひとつ だけ です", "m": {"sal": ["りんご", "は", "ひとつ", "だけ", "です"], "es": "Hay una sola manzana"}}],
  [{"en": 3, "jp": "おきゃくさん は ホテル に かえります", "m": {"s": "おきゃくさん", "con": "は", "d": "ホテル", "v": "かえる", "f": 6, "es": "El huésped vuelve al hotel, con cortesía"}},
   {"en": 5, "m": {"h": "げつようび", "o": "ルール", "v": "よむ", "sin": 1, "f": 6, "es": "El lunes leo las normas, con cortesía"}},

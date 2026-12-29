@@ -381,8 +381,8 @@
 14.6 [8/8] ♪ りんご は つめたいです — La manzana está fría, con cortesía
 14.7 [5/9] おとうさん わ くも を みています — Papá está mirando las nubes, con cortesía
 14.7 [9/9] ♪ もり は すずしいです — En el bosque está fresco, con cortesía
-15.1 [3/8] ♪ ふたり は ホテル に つきました — Los dos llegaron al hotel, con cortesía
-15.1 [5/8] また おきゃくさん が きます — Otra vez viene un huésped, con cortesía (hecha)
+15.1 [3/8] ♪ ふたり は えき に つきました — Los dos llegaron a la estación, con cortesía
+15.1 [5/8] また ホテル に いきます — Otra vez voy al hotel, con cortesía (hecha)
 15.1 [8/8] ♪ りんご は ひとつ だけ です — Hay una sola manzana (hecha)
 15.2 [3/8] ♪ おきゃくさん は ホテル に かえります — El huésped vuelve al hotel, con cortesía
 15.2 [5/8] げつようび に ルール を よみます — El lunes leo las normas, con cortesía
