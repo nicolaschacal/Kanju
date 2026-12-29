@@ -1,94 +1,73 @@
 # Cuento 13: となりの ベッド / La cama de al lado
 
-Historia del dueño (28 dic 2026). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
+Texto final del dueño (28 dic 2026, 23:31). No se cambia ni se le suman escenas ni detalles. Lo cuenta Sensei, todo en です/ます.
 
-**Lo que nadie dice nunca:** desde el lunes, el estudiante lleva al señor detrás de la cabeza, debajo de la venda, como otra cara. Él cree que el señor está en la otra cama. Sin sangre; no decir «cosido» ni explicar por qué. El narrador no miente: nunca dice que la voz venga de la otra cama; es el estudiante quien mira la cortina. En la última línea, Sensei dice de quién es la voz.
+**Lo que nadie dice nunca:** desde el lunes, el estudiante lleva a alguien en la espalda. Él cree que está en la otra cama. Sin sangre; nadie lo explica (ni la lectura, ni Sensei, ni las preguntas). El narrador no miente: nunca dice que la voz venga de la otra cama; es el estudiante quien mira la cortina. No decir «el señor de la otra cama» salvo el estudiante, en la parte 8.
 
-Gramática del cuento: たい (たべたい、みたい), ほしい, に くる / に いく (あいに くる), ませんか, ましょうか, días de la semana.
-Ya se conoce (cuentos 1 a 12): です/ます y pasado, ている, てください, てもいい, てはいけません, てから, て/くて, が (pero), から (porque), もう/まだ (sin まだ〜ていません), も, の, dónde está.
-Todavía no: pasado de las cualidades, よ (no enseñado), ないでください, とき, と いいます, frases delante de un nombre, くれる, た corta, ことが できる.
-Lectura más larga que en los cuentos anteriores: cerca de un tercio de las frases unen dos ideas (nunca tres).
+Sin la palabra «venda» (el dueño la sacó): en la parte 5, la enfermera le mira la espalda.
+Gramática del cuento: たい, ほしい, に いく / に くる, ませんか, ましょうか, días de la semana. Lo que el texto no usa (ほしい, ませんか, ましょうか) se arma en el muro.
+Ya se conoce (1 a 12): です/ます y pasado, ている, てください, てもいい, てはいけません, てから, て/くて, が (pero), から (porque), もう/まだ, も, の.
+Todavía no: pasado de las cualidades (おいしかった), まだ〜ていません, よ, そう, ないでください, とき, と いいます, ことが できる, くれる, frases delante de un nombre.
 
 ## 1. Lunes
-1. げつようびです。| Es lunes
-2. がくせいが じてんしゃから おちて、びょういんに います。| Un estudiante se cayó de la bicicleta y está en el hospital
-3. あたまに ほうたいを しています。| Lleva una venda en la cabeza
-4. —もう だいじょうぶですが、ほうたいを とっては いけません。| Ya está bien, pero no puede quitarse la venda
-5. いしゃは でんきを けして、かえります。| El médico apaga la luz y se va
-6. となりに ベッドが ありますが、カーテンが しまっています。| Al lado hay una cama, pero la cortina está cerrada
+1. げつようびです。がくせいが じてんしゃから おちました。| Es lunes. Un estudiante se cayó de la bicicleta
+2. がくせいは びょういんの ベッドで おきます。からだが とても いたいです。| El estudiante se despierta en una cama del hospital. Le duele mucho el cuerpo
+3. —もう だいじょうぶです。でも、せなかを みては いけません。| Ya está bien. Pero no puede mirarse la espalda
+4. いしゃは へやを でます。| El médico sale del cuarto
+5. となりに ベッドが ありますが、カーテンが しまっています。| Al lado hay una cama, pero la cortina está cerrada
+6. がくせいは でんきを けします。| El estudiante apaga la luz
 7. —こんばんは。| Buenas noches
-8. おとこのひとの こえです。| Es la voz de un hombre
-9. がくせいは カーテンを みます。| El estudiante mira la cortina
+8. だれかの こえが します。がくせいは カーテンを みます。| Se oye una voz. El estudiante mira la cortina
 
 ## 2. De noche
-1. よるですが、がくせいは ねません。| Es de noche, pero el estudiante no duerme
+1. よるですが、がくせいは ねません。ベッドが せまいですから。| Es de noche, pero el estudiante no duerme, porque la cama es angosta
 2. —まだ おきていますか。| ¿Todavía está despierto?
-3. —はい。この ベッドは せまいですから。| Sí. Porque esta cama es angosta
-4. —ここも とても せまいです。| Aquí también es muy angosto
+3. —はい。あなたも おきていますか。| Sí. ¿Usted también está despierto?
+4. —はい。ここは とても せまいです。| Sí. Aquí es muy angosto
 5. ふたりは がっこうと かぞくの はなしを します。| Los dos hablan de la escuela y de la familia
-6. おとこのひとは やさしくて、しずかです。| El hombre es amable y tranquilo
+6. こえは やさしくて、たくさん ききます。| La voz es amable y pregunta mucho
 
 ## 3. Martes
 1. かようびです。おかあさんが りんごを もって、あいに きます。| Es martes. La mamá trae manzanas y viene a verlo
-2. —りんごを みっつ たべましたが、もっと たべたいです。| Comí tres manzanas, pero quiero comer más
+2. —みっつ たべましたが、もっと たべたいです。| Comí tres, pero quiero comer más
 3. —たくさん たべますね。| Comes mucho, ¿no?
-4. おかあさんは わらって、いえに かえります。| La mamá se ríe y vuelve a casa
-5. よる、おとこのひとの こえが します。| De noche se oye la voz del hombre
+4. おかあさんは わらいます。| La mamá se ríe
+5. よる、こえが します。| De noche se oye la voz
 6. —おいしい りんごですね。| Qué manzanas ricas
 
 ## 4. Miércoles
-1. すいようびです。ゆきが ふって、さむいです。| Es miércoles. Nieva y hace frío
-2. おとこのひとの こえが します。| Se oye la voz del hombre
-3. —セーターが ほしいです。| Quiero un suéter
-4. がくせいは かばんを あけて、セーターを きます。| El estudiante abre el bolso y se pone un suéter
-5. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
+1. すいようびです。とても さむいです。| Es miércoles. Hace mucho frío
+2. がくせいは セーターを きます。| El estudiante se pone el suéter
+3. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
 
 ## 5. Jueves
-1. もくようびです。かんごしさんが きて、ほうたいを とります。| Es jueves. La enfermera viene y le quita la venda
-2. —あたまを みたいです。みても いいですか。| Quiero ver mi cabeza. ¿Puedo ver?
-3. —いいえ。でも、だいじょうぶです。| No. Pero está bien
-4. かんごしさんは がくせいの あたまに あたらしい ほうたいを して、まどの そとを みます。| La enfermera le pone al estudiante una venda nueva en la cabeza y mira por la ventana
+1. もくようびです。かんごしさんが きて、がくせいの せなかを みます。| Es jueves. La enfermera viene y mira la espalda del estudiante
+2. —わたしも みたいです。みても いいですか。| Yo también quiero ver. ¿Puedo ver?
+3. —いいえ、いいえ。だいじょうぶです。| No, no. Está bien
+4. かんごしさんは まどの そとを みます。| La enfermera mira por la ventana
 
 ## 6. Viernes
-1. きんようびです。よる、がくせいは まどから つきを みます。| Es viernes. De noche, el estudiante mira la luna por la ventana
-2. —つきが きれいです。いっしょに みませんか。| La luna está bonita. ¿No la miramos juntos?
-3. —はい。わたしも みたいです。すみませんが、ドアの ほうを みて ください。| Sí. Yo también quiero verla. Disculpe, mire hacia la puerta, por favor
+1. きんようびです。つきが とても きれいです。| Es viernes. La luna está muy bonita
+2. がくせいは まどから つきを みます。| El estudiante mira la luna por la ventana
+3. —わたしも つきを みたいです。ドアの ほうを みて ください。| Yo también quiero ver la luna. Mire hacia la puerta, por favor
 4. がくせいは ドアの ほうを みます。| El estudiante mira hacia la puerta
 5. —ありがとうございます。とても きれいですね。| Muchas gracias. Es muy bonita, ¿no?
 
 ## 7. Sábado
-1. どようびです。いしゃが がくせいを みに きます。| Es sábado. El médico viene a ver al estudiante
+1. どようびです。| Es sábado
 2. —あした、いえに かえっても いいです。| Mañana puede volver a casa
-3. よる、ふたりは また はなしを します。| De noche, los dos hablan otra vez
-4. —あした いえに かえります。あなたの かおを みたいです。| Mañana vuelvo a casa. Quiero ver su cara
-5. —わたしも みたいです。あなたの かおを しりません。| Yo también quiero. No conozco su cara
+3. いしゃは わらって、へやを でます。| El médico se ríe y sale del cuarto
+4. よる、がくせいは カーテンを みます。| De noche, el estudiante mira la cortina
+5. —あした かえります。あなたの かおを みたいです。| Mañana me voy. Quiero ver su cara
+6. —わたしも みたいです。まだ あなたの かおを しりません。| Yo también quiero. Todavía no conozco su cara
 
 ## 8. Domingo
-1. にちようびです。がくせいは おきて、カーテンを あけます。| Es domingo. El estudiante se levanta y abre la cortina
-2. となりの ベッドには だれも いません。| En la cama de al lado no hay nadie
+1. にちようびです。がくせいは カーテンを あけます。| Es domingo. El estudiante abre la cortina
+2. ベッドには だれも いません。| En la cama no hay nadie
 3. —かんごしさん、となりの ひとは どこですか。| Enfermera, ¿dónde está la persona de al lado?
-4. —となりですか。げつようびから だれも いません。| ¿Al lado? Desde el lunes no hay nadie
-5. がくせいは おかあさんと いえに かえって、ごはんを たべます。| El estudiante vuelve a casa con su mamá y come
-6. —ほうたいを とりましょうか。| ¿Te quito la venda?
-7. おかあさんは がくせいの うしろに たって、ほうたいを とります。| La mamá se pone de pie detrás del estudiante y le quita la venda
-8. おかあさんは なにも いいません。| La mamá no dice nada
-9. —はじめまして。| Mucho gusto
-10. びょういんの おとこのひとの こえです。| Es la voz del hombre del hospital
-
-## Revisión (28 dic 2026)
-Aprobado por autora, revisora y lingüista (IA) con los arreglos puestos. «たい» solo en boca de quien quiere. Cuidado en Sensei y las preguntas: decir «el hombre» o «la voz», nunca «el señor de la otra cama».
-
-## Palabras nuevas (30; * solo en el muro)
-1: いしゃ(医者, se escribe al empezar) げつようび おちる ほうたい とる(取る, otra clave que 撮る) ベッド カーテン · 2: おきる せまい ふたり はなし やさしい(amable) · 3: かようび あう きょう* びょうき* · 4: すいようび ほしい かばん だす · 5: もくようび かんごしさん くすり* · 6: きんようび つき ほう いっしょに · 7: どようび また · 8: にちようび
-
-## Frases de muro (lingüista)
-1: げつようびに がっこうに いきます · りんごが テーブルから おちました · おとうとは じてんしゃから おちて、あしが いたいです · おとうさんは ゆびに ほうたいを しています · ぼうしを とっては いけません · へやに ベッドが あります · カーテンは あかいですが、ベッドは しろいです · いしゃは おねえさんの ともだちです
-2: いもうとは ろくじに おきます · おとうとは まだ おきています · だいどころは せまいです · へやが せまいですから、そとで あそびます · ふたりは しょくどうで にくを たべます · おばあさんと かぞくの はなしを します · おねえさんは やさしくて、きれいです
-3: かようびに ともだちに あいます · おにいさんが あいに きます · きょう、おばあさんに あいに いきます · みせに にくを かいに いきます · たまごを たべたいです · おちゃを のみましたが、もっと のみたいです · おかあさんは たまごを もって、いえに かえります · びょうきですから、がっこうに いきません
-4: すいようびに ゆきが ふりました · あめが ふって、さむいです · あたらしい コートが ほしいです · かばんから おかねを だします · おかあさんは かばんから くつしたを だして、はきます · おとうとは セーターを きて、そとで あそびます · もう いたくないです
-5: もくようびに くすりを かいます · この くすりを のんで ください · かんごしさんは ゆっくり はなします · しゃしんを みたいです · しゃしんを みても いいですか · かんごしさんが きて、カーテンを あけます · おねえさんは うわぎを ぬいで、まどの そとを みます · くろい かばんが ほしいです
-6: きんようびに にくを たべませんか · いっしょに おちゃを のみませんか · つきは しろくて、まるいです · まどから うみを みます · ねこは うみの ほうを みます · すみませんが、しおを ください · きょう、つきを みに いきませんか
-7: どようびに くつを かいに いきます · おばあさんが いぬを みに きます · あした、あそんでも いいです · また あした きます · わたしも くすりが ほしいです · その ひとの かおを しりません · かさを もちましょうか
-8: にちようびに へやで ほんを よみます · おとうさんは ろくじに おきて、だいどころに いきます · だいどころには だれも いません · がっこうは げつようびから きんようびまでです · おにいさんは どこですか · まどを しめましょうか · おねえさんは いすの うしろに たって、しゃしんを みます · いっしょに かえりませんか
-Avisos (nueve): día + に; おきています; に いく / に くる; たい; ほしい con が; もう con «no»; ませんか; しりません; ましょうか (abrir «ましょうか» en motor.js).
-はじめまして no se adelanta en el muro: ya tiene excepción del dueño.
+4. —となりですか。こんしゅうは だれも いませんでした。| ¿Al lado? Esta semana no hubo nadie
+5. がくせいは いえに かえります。おかあさんは うれしいです。| El estudiante vuelve a casa. La mamá está contenta
+6. おかあさんは がくせいの せなかに てを おきます。| La mamá pone la mano en la espalda del estudiante
+7. てが とまります。おかあさんは なにも いいません。| La mano se detiene. La mamá no dice nada
+8. —はじめまして。| Mucho gusto
+9. やさしい こえです。| Es una voz amable
