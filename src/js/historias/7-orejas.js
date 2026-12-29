@@ -21,6 +21,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {jp:'りんご は ひゃくえん です から 、みっつ かいます',r:['La manzana cuesta cien yenes, así que compro tres','La manzana cuesta trescientos yenes, así que compro una','La manzana cuesta cien yenes, así que no compro'],pi:'Lo que va antes de «から» es la razón.',si:'Buen negocio.'}],
  pts:[
  {t:'La tienda',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{4:1},ev:[{l:2,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['みせ'],['ひと','め'],['くち'],['おとこのひと'],['りんご'],['いくら'],['ひゃくえん']],re:[
   {v:'くる',s:'がくせい',d:'いえ',f:6,es:'Un estudiante viene a la casa, con cortesía'}],b:[
   {v:'ある',s:'みせ',f:6,es:'Hay una tienda, con cortesía',n:0,dice:['Neko','Está abierta. A esta hora.']},
@@ -37,6 +38,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {q:'¿Qué mira el hombre?',r:['りんご を みます','ドア を みます','ねこ を みます'],l:2,si:'Está muy roja.'},
   {q:'¿Cuánto cuesta la manzana?',r:['ひゃくえん です','ひとり です','はちじ です'],l:5,si:'No es cara.'}]},
  {t:'La boca',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{3:1.6,5:0.7,6:0.8},ev:[{l:3,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['パン','にひゃくえん'],['ふたつ','ください'],['ひとつ'],['かお'],['つぎ'],['ゆび','みせる']],re:[
   {v:'おおきい',s:'くち',po:{くち:'おとこのひと'},f:6,con:'は',es:'La boca del hombre es grande, con cortesía'}],b:[
   {v:'だ',s:'パン',nb:'にひゃくえん',f:6,con:'は',es:'El pan cuesta doscientos yenes',n:0,ini:['«に» también es el número dos: にひゃくえん, doscientos yenes.']},
@@ -52,6 +54,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {q:'¿Cuánto cuesta un pan?',r:['にひゃくえん です','ひゃくえん です','いくら です か'],l:0,si:'Todavía está caliente.'},
   {q:'La noche siguiente, ¿qué muestra el hombre?',r:['ゆび を みせます','パン を みせます','くつ を みせます'],l:5,si:'Se entiende igual.'}]},
  {t:'El pelo',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},pausa:{5:1},ev:[{l:0,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[,['\u2060かみ','ながい'],,['みっつ'],['さんびゃくえん'],['おかね']],re:[
   {v:'みせる',s:'おとこのひと',o:'て',f:7,con:'は',es:'El hombre no muestra la mano, con cortesía'}],b:[
   {v:'くる',s:'おんなのひと',d:'みせ',f:6,es:'Una mujer viene a la tienda, con cortesía',n:0},
@@ -68,6 +71,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {q:'¿Cuántas manzanas pide?',r:['みっつ','ふたつ','ひとつ'],l:1,si:'Le gustan mucho.'},
   {q:'¿Qué pone en la mesa?',r:['おかね を \u2060おきます','りんご を \u2060おきます','さら を \u2060おきます'],l:3,si:'Justo lo que era.'}]},
  {t:'La otra noche',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},calla:{5:600},pausa:{2:0.7,5:1.2},ev:[{l:1,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[['ぼうし'],['あたま','いたい'],['おなか'],,['かう'],['あし']],re:[
   {sal:['パン','を','みっつ','ください'],es:'Deme tres panes, por favor'}],b:[
   {v:'おおきい',s:'ぼうし',a:'とても',po:{ぼうし:'おんなのひと'},f:6,con:'は',es:'El sombrero de la mujer es muy grande, con cortesía',n:0},
@@ -83,6 +87,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {q:'¿Qué le duele a la mujer?',r:['おなか が いたいです','あたま が いたいです','あし が いたいです'],l:3,si:'Tres manzanas son muchas.'},
   {q:'¿Qué hace la mujer?',r:['りんご を かいません','りんご を かいます','パン を かいます'],l:4,si:'Hoy no tiene ganas.'}]},
  {t:'El niño',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},calla:{6:600},pausa:{3:1.4,4:1.2,6:0.8,7:1,9:1.2},ev:[{l:0,n:'puerta-abre',v:0.069,d:0.05,fin:1},{l:3,n:'come',v:0.052,d:0.2,fin:1},{l:7,n:'puerta-abre',v:0.069,d:0.05,fin:1},{l:9,n:'come',v:0.052,d:0.2,fin:1}]},
   s:[,,,,,,['いりません'],['どうぞ']],re:[
   {v:'かう',s:'おかあさん',o:'パン',f:8,con:'は',es:'Mamá compró pan, con cortesía'}],b:[
   {sal:['こども','は','みみ','が','ちいさい'],f:6,es:'El niño tiene las orejas pequeñas, con cortesía',n:0},
@@ -101,6 +106,7 @@ CUENTOS.tienda={t:'Qué bonitas orejas',k:'みせ',muro:1,fx:1,tierra:'#BE8D52',
   {q:'¿Dónde come la manzana?',r:['へや で たべます','みせ で たべます','にわ で たべます'],l:3,si:'Con la puerta abierta.'},
   {q:'Mamá llama. ¿Qué hace el niño?',r:['りんご を たべます','ごはん を たべます','へや で ねます'],l:9,si:'Está muy rica.'}]},
  {t:'Otra noche',
+  amb:{cama:{n:'grillos-noche',v:0.16,ci:0.15,cf:11.01},calla:{4:600},pausa:{4:1.2,5:1.6},ev:[{l:1,n:'puerta-abre',v:0.069,d:0.05,fin:1}]},
   s:[],re:[
   {v:'だ',s:'りんご',nb:'いくら',f:6,ka:1,con:'は',es:'¿Cuánto cuesta la manzana?'}],b:[
   {sal:['みせ','の','ひと','は','みみ','が','ちいさい'],f:6,es:'La persona de la tienda tiene las orejas pequeñas, con cortesía',n:0},

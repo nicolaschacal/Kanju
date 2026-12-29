@@ -21,6 +21,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {jp:'ねこ は ねません 。へや が くらいです から',r:['El gato no duerme, porque el cuarto está oscuro','El gato duerme, porque el cuarto está oscuro','El gato no duerme, porque el cuarto es grande'],pi:'«から» va al final de la razón.',si:'Alguien tiene que vigilar.'}],
  pts:[
  {t:'Las ocho',
+  amb:{cama:{n:'pajaros',v:0.04,ci:0.15,cf:4.9},pausa:{1:2.4},ev:[{l:0,n:'timbre-escuela',v:0.044,d:0.1,fin:1}]},
   s:[['がっこう','がくせい'],,['きれい','とても'],['あたらしい'],['ごぜん','はちじ'],['おんなのこ'],['なる','ましょう']],re:[
   {v:'あける',s:'おかあさん',o:'まど',f:6,con:'は',es:'Mamá abre la ventana, con cortesía'}],b:[
   {v:'いる',s:'がくせい',d:'がっこう',f:6,es:'En la escuela hay un estudiante, con cortesía',n:0},
@@ -36,6 +37,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {q:'¿Quién llega a la escuela?',r:['あたらしい がくせい','おかあさん','ねこ'],l:0,si:'Es su primer día.'},
   {q:'¿Quién mira al estudiante?',r:['おんなのこ','みんな','おにいさん'],l:3,si:'Es la primera que le habla.'}]},
  {t:'Las cuatro',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15}},
   s:[['ごご','よじ'],,,['すき']],re:[
   {v:'おおきい',s:'いえ',f:7,con:'は',es:'La casa no es grande, con cortesía'}],b:[
   {sal:['ごご','よじ','です'],es:'Son las cuatro de la tarde',n:0},
@@ -51,6 +53,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {q:'¿Quién no vuelve a casa?',r:['おんなのこ','おかあさん','みんな'],l:1,si:'Se queda un rato más.'},
   {q:'¿Qué le gusta a la chica?',r:['がっこう','いえ','ねこ'],l:4,si:'Siempre hay alguien.'}]},
  {t:'Las cuatro y media',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},calla:{4:600},pausa:{4:1}},
   s:[['はん'],,,,['どうして'],['しずか']],re:[
   {v:'すき',s:'にわ',f:6,es:'Me gusta el jardín, con cortesía'}],b:[
   {sal:['ごご','よじ','はん','です'],es:'Son las cuatro y media de la tarde',n:0},
@@ -65,6 +68,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {q:'¿Le gusta su casa?',r:['すきじゃないです','すきです','とても すきです'],l:2,si:'Lo dijo enseguida.'},
   {q:'¿Cómo es su casa?',r:['しずかです','おおきいです','ちいさいです'],l:4,si:'No se oye nada.'}]},
  {t:'Las seis y media',
+  amb:{cama:{n:'grillos-noche',v:0.176,ci:0.15,cf:11.01},pausa:{4:0.8,5:0.9,6:0.8,7:0.7}},
   s:[['ろくじ'],['くらい'],,['しちじ']],re:[
   {v:'いく',d:'いえ',he:1,sin:1,f:24,es:'Vamos a la casa'}],b:[
   {sal:['ごご','ろくじ','はん','です'],es:'Son las seis y media de la tarde',n:0},
@@ -81,6 +85,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {q:'¿Por qué no vuelve la chica?',r:['ごはん が ありません から','いえ が くらいです から','おかあさん が いません から'],l:4,si:'Habrá que cocinar.'},
   {q:'¿Qué hizo la mamá ayer?',r:['たべませんでした','たべました','ねました'],l:5,si:'Ni un bocado.'}]},
  {t:'Las siete',
+  amb:{cama:{n:'grillos-noche',v:0.176,ci:0.15,cf:11.01},calla:{2:600},pausa:{3:1.5,4:1.8,5:0.8,6:2},ev:[{l:2,n:'puerta-abre',v:0.095,d:0.05,fin:1},{l:5,n:'pisada1',v:0.085,d:0.1,fin:1},{l:5,n:'pisada2',v:0.074,d:0.55,fin:1},{l:5,n:'pisada3',v:0.058,d:1.0,fin:1},{l:5,n:'pisada1',v:0.043,d:1.45,fin:1},{l:6,n:'puerta',v:0.106,d:0.05,fin:1}]},
   s:[,,,,,['はいる']],re:[
   {v:'くらい',s:'いえ',f:7,con:'は',es:'La casa no está oscura, con cortesía'}],b:[
   {v:'いく',s:'がくせい',h:'しちじ',d:'いえ',he:1,po:{いえ:'おんなのこ'},f:6,con:'は',es:'El estudiante va a la casa de la chica a las siete, con cortesía',n:0},
@@ -97,6 +102,7 @@ CUENTOS.foto={t:'Mi amiga',k:'ともだち',muro:1,fx:1,tierra:'#7FA57A',kgc:'#2
   {q:'¿Quién le contesta a la chica?',r:['だれも こたえません','おかあさん が こたえます','がくせい が こたえます'],l:4,si:'Ni un ruido.'},
   {q:'¿Quién entra en la casa?',r:['がくせい が はいります','おんなのこ が はいります','みんな が はいります'],l:5,si:'Dejó los zapatos en la entrada.'}]},
  {t:'Las ocho',
+  amb:{cama:{n:'pajaros',v:0.04,ci:0.15,cf:4.9},calla:{1:600},pausa:{0:1.6,1:2.4,2:1.6,4:1},ev:[{l:0,n:'timbre-escuela',v:0.044,d:0.1,fin:1}]},
   s:[],re:[
   {sal:['ごぜん','しちじ','はん','です'],es:'Son las siete y media de la mañana'}],b:[
   {sal:['しずか','がっこう','です'],es:'Es una escuela tranquila',n:0},
