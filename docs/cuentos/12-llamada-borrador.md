@@ -1,5 +1,7 @@
 # Cuento 12: はいっても いいですか / ¿Puedo entrar?
 
+«Correo» y sus frases se quitaron a pedido del dueño: son 35 palabras.
+
 Historia aprobada por el dueño (28 dic 2026). No se cambia ni se le suman escenas. Lo cuenta Sensei, todo en です/ます.
 
 **Lo que nadie dice nunca** (ni la lectura, ni Sensei, ni las preguntas): quién llama. La voz del teléfono nunca miente y nunca contesta quién es; no entra sin permiso. En la parte 7 no dice que sea el policía: dice «ya llegué». Los dos paraguas dicen que entró.
