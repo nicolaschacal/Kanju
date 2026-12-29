@@ -20,6 +20,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {jp:'あたらしい くつ が ほしい です',r:['Quiero unos zapatos nuevos','Compré unos zapatos nuevos','Los zapatos nuevos están caros'],pi:'«ほしい» es querer una cosa. «たい», querer hacer algo.',si:'Los de ahora aprietan.'}],
  pts:[
  {t:'Lunes',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1,2:1,3:0.9,4:1,5:1,6:1.6,7:1},ev:[{l:3,n:'puerta-abre',v:0.043,d:1.1,fin:1}]},
   s:[['げつようび'],['おちる'],['おきる'],['からだ'],['むく'],,['ベッド','カーテン']],re:[
   {v:'つく',a:'もう',sin:1,f:8,es:'Ya llegué, con cortesía'}],b:[
   {v:'いく',s:'がくせい',d:'がっこう',h:'げつようび',con:'は',f:6,es:'El estudiante va a la escuela el lunes, con cortesía',n:0,ini:['Para decir cuándo, el día también lleva «に»: げつようびに, el lunes.']},
@@ -36,6 +37,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿Cómo está la cortina?',r:['しまっています','とても きれい です'],l:4,si:'Hasta abajo.'},
   {q:'Se oye una voz. ¿Qué hace él?',r:['カーテン を みます','でんき を けします','へや を でます'],l:7,si:'No se mueve ni un poco.'}]},
  {t:'De noche',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:1.2,2:0.9,3:0.9,4:1.2,5:0.9}},
   s:[['せまい'],,,['ふたり'],['はなし'],['やさしい'],,['びょうしつ']],re:[
   {v:'むく',o:'よこ',s:'いぬ',con:'は',f:6,es:'El perro se pone de lado, con cortesía'}],b:[
   {v:'せまい',s:'だいどころ',con:'は',f:6,es:'La cocina es angosta, con cortesía',n:0},
@@ -52,6 +54,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿De qué hablan?',r:['がっこう と かぞく','みせ と ごはん','ねこ と いぬ'],l:4,si:'Hasta muy tarde.'},
   {q:'¿Cómo es la voz?',r:['やさしい です','おおきい です'],l:5,si:'Da gusto contarle cosas.'}]},
  {t:'Martes',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},calla:{4:600},pausa:{1:1,2:0.8,3:0.8,4:1.6,5:0.8,6:0.9}},
   s:[['かようび','あう'],['あいに'],['きょう'],['かいに'],,,,['びょうき']],re:[
   {v:'せまい',s:'ろうか',con:'は',f:6,es:'El pasillo es angosto, con cortesía'}],b:[
   {v:'あう',d:'ともだち',h:'かようび',sin:1,f:6,es:'El martes me encuentro con un amigo, con cortesía',n:0},
@@ -69,6 +72,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'Comió tres. ¿Qué dice?',r:['もっと たべたい です','おなか が いたい です'],l:1,si:'Y eso que eran grandes.'},
   {q:'De noche, ¿quién dice que comió mucho?',r:['ふたり です','だれも いいません'],l:6,si:'La cena estaba rica.'}]},
  {t:'Miércoles',
+  amb:{cama:{n:'viento-bosque',v:0.14,ci:0.15,cf:8.15},pausa:{1:1,2:1,3:0.9}},
   s:[['すいようび'],,['ほしい'],,,['くすり']],re:[
   {v:'のむ',o:'みず',sin:1,f:26,es:'Quiero beber agua, con cortesía'}],b:[
   {v:'ふる',s:'ゆき',h:'すいようび',f:8,es:'El miércoles nevó, con cortesía',n:0},
@@ -84,6 +88,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿Qué se pone él?',r:['セーター','コート','くつした'],l:1,si:'Es de lana.'},
   {q:'¿Quién tiene frío ahora?',r:['だれも さむくない です','ふたり です'],l:3,si:'Afuera sigue nevando.'}]},
  {t:'Jueves',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:1,2:0.8,3:1.2}},
   s:[['もくようび'],['かんごしさん'],['おふろ'],,,['せなか']],re:[
   {v:'ほしい',s:'りんご',f:6,es:'Quiero una manzana, con cortesía'}],b:[
   {v:'かう',o:'くすり',h:'もくようび',sin:1,f:6,es:'El jueves compro la medicina, con cortesía',n:0},
@@ -100,6 +105,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿Ya puede?',r:['まだ です','はい'],l:2,si:'Hay que tener paciencia.'},
   {q:'¿Qué mira la enfermera?',r:['まど の そと','がくせい の かお','テーブル の うえ'],l:3,si:'No pasa nadie.'}]},
  {t:'Viernes',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:0.9,3:1.2,4:1.2}},
   s:[['きんようび'],['いっしょに'],['つき'],,['ほう'],,['みに']],re:[
   {v:'はいる',d:'おふろ',s:'いもうと',con:'は',f:6,es:'La hermana menor se baña, con cortesía'}],b:[
   {v:'たべる',o:'にく',h:'きんようび',sin:1,ka:1,f:7,es:'¿No quieres comer carne el viernes?',n:0,ini:['Parece un «no», pero invita: たべませんか, ¿no quieres comer?']},
@@ -115,6 +121,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿Qué quiere la voz?',r:['つき を みたい です','ドア を あけたい です'],l:2,si:'Hacía mucho que no la veía.'},
   {q:'¿Hacia dónde se vuelve él?',r:['ドア の ほう','まど の ほう'],l:3,si:'Es muy amable.'}]},
  {t:'Sábado',
+  amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:0.8,3:1.6,4:0.9,5:0.9},ev:[{l:2,n:'puerta-abre',v:0.043,d:1.5,fin:1}]},
   s:[['どようび'],,,['また']],re:[
   {v:'みる',o:'うみ',a:'いっしょに',sin:1,ka:1,f:7,es:'¿No quieres que miremos el mar juntos?'}],b:[
   {v:'いく',o:'くつ',a:'かいに',h:'どようび',sin:1,f:6,es:'El sábado voy a comprar zapatos, con cortesía',n:0},
@@ -130,6 +137,7 @@ CUENTOS.semana={t:'La cama de al lado',k:'いしゃ',muro:1,fx:1,tierra:'#5F8A86
   {q:'¿Qué quiere ver el estudiante?',r:['かお','つき','へや'],l:4,si:'Hablaron toda la semana.'},
   {q:'¿La voz conoce su cara?',r:['いいえ 。しりません','はい 。しっています'],l:5,si:'También tiene ganas.'}]},
  {t:'Domingo',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},calla:{6:600},pausa:{1:1.4,2:1.2,3:0.9,4:1.4,5:1.2,6:1.4,7:1.8,8:1.2}},
   s:[['にちようび'],,['こんしゅう'],,['うれしい'],,['\u2060おく']],re:[
   {v:'あける',o:'カーテン',sin:1,ka:1,f:24,es:'¿Abro la cortina?'}],b:[
   {v:'あそぶ',h:'にちようび',a:'いっしょに',sin:1,ka:1,f:7,es:'¿No quieres que juguemos juntos el domingo?',n:0},
