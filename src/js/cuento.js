@@ -131,7 +131,7 @@ function inicio(){finPrueba();FOCO='';if(S.p<S.mx){S.p=S.mx;[S.b,S.fb]=S.bk||[0,
 const cara=h=>{const i=document.createElement('i');h.append(i);mount(i,KJ[S.k]?.a||'GUIA',0)};
 function hoja(t,L){const s=document.createElement('div');s.className='hoja';s.innerHTML='<div><h2></h2></div>';s.querySelector('h2').textContent=t;const c=s.firstChild;L.forEach(([n,f],i)=>btn(c,n,()=>{s.remove();f()},i?'go cl':'go'));btn(c,'Cerrar',()=>s.remove(),'link');s.onclick=e=>{if(e.target===s)s.remove()};(JU.classList.contains('fuera')?document.body:JU).append(s);return s}
 // ---------- Diario ----------
-const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)).map(q=>q.w);
+const deT=(...c)=>Object.values(TAB).filter(q=>c.includes(q.c)&&!REPE[q.w]).map(q=>q.w);
 const ZK=[['Kanju',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n').filter(w=>KIN[w]),'すき']]];
 const KT=[['Nombres',['木','ねこ','さかな','あめ','みず','にわ','はやし','もり','火','いえ','ごはん','ほのお','でんしゃ','ゆき','やま','つき','ひ','あかり',...deT('n')]],['Verbos',['ある','いる','くる','いく','たべる','のむ','ねる','ふる','つくる','のぼる','ゆれる','おちる','みる','とける',...deT('v','x')]],['Adjetivos',['おおきい','ちいさい','あかい','あつい','さむい','おいしい','げんき','しずか','きれい',...deT('a')]],['Adverbios',['とても','ゆっくり','はやく',...deT('d')]],['Para leer',['でも','ひとり','そして','きのう','みんな','いつも','また','そこ','よる','おひさま','あさ',...deT('l')]]];
 // El mismo sticker y el mismo papelito del muro; al pintarla, el sticker pasa a su kanji
