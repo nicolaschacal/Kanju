@@ -17,7 +17,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 5. となりに ベッドが ありますが、カーテンが しまっています。| Al lado hay una cama, pero la cortina está cerrada
 6. がくせいは でんきを けします。| El estudiante apaga la luz
 7. —こんばんは。| Buenas noches
-8. だれかの こえが します。がくせいは カーテンを みます。| Se oye una voz. El estudiante mira la cortina
+8. だれかの こえが します。がくせいは カーテンを みます。| Se oye la voz de alguien. El estudiante mira la cortina
 
 ## 2. De noche
 1. よるですが、がくせいは ねません。ベッドが せまいですから。| Es de noche, pero el estudiante no duerme, porque la cama es angosta
@@ -25,7 +25,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 3. —はい。あなたも おきていますか。| Sí. ¿Usted también está despierto?
 4. —はい。ここは とても せまいです。| Sí. Aquí es muy angosto
 5. ふたりは がっこうと かぞくの はなしを します。| Los dos hablan de la escuela y de la familia
-6. こえは やさしくて、たくさん ききます。| La voz es amable y pregunta mucho
+6. こえは やさしくて、がくせいに たくさん ききます。| La voz es amable y le pregunta mucho al estudiante
 
 ## 3. Martes
 1. かようびです。おかあさんが りんごを もって、あいに きます。| Es martes. La mamá trae manzanas y viene a verlo
@@ -37,13 +37,13 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 
 ## 4. Miércoles
 1. すいようびです。とても さむいです。| Es miércoles. Hace mucho frío
-2. がくせいは セーターを きます。| El estudiante se pone el suéter
+2. がくせいは セーターを きます。こえが します。| El estudiante se pone el suéter. Se oye la voz
 3. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
 
 ## 5. Jueves
 1. もくようびです。かんごしさんが きて、がくせいの せなかを みます。| Es jueves. La enfermera viene y mira la espalda del estudiante
 2. —わたしも みたいです。みても いいですか。| Yo también quiero ver. ¿Puedo ver?
-3. —いいえ、いいえ。だいじょうぶです。| No, no. Está bien
+3. —いいえ。だいじょうぶです。| No. Está bien
 4. かんごしさんは まどの そとを みます。| La enfermera mira por la ventana
 
 ## 6. Viernes
@@ -58,7 +58,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 2. —あした、いえに かえっても いいです。| Mañana puede volver a casa
 3. いしゃは わらって、へやを でます。| El médico se ríe y sale del cuarto
 4. よる、がくせいは カーテンを みます。| De noche, el estudiante mira la cortina
-5. —あした かえります。あなたの かおを みたいです。| Mañana me voy. Quiero ver su cara
+5. —あした かえります。あなたの かおを みたいです。| Mañana vuelvo a casa. Quiero ver su cara
 6. —わたしも みたいです。まだ あなたの かおを しりません。| Yo también quiero. Todavía no conozco su cara
 
 ## 8. Domingo
@@ -66,8 +66,24 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 2. ベッドには だれも いません。| En la cama no hay nadie
 3. —かんごしさん、となりの ひとは どこですか。| Enfermera, ¿dónde está la persona de al lado?
 4. —となりですか。こんしゅうは だれも いませんでした。| ¿Al lado? Esta semana no hubo nadie
-5. がくせいは いえに かえります。おかあさんは うれしいです。| El estudiante vuelve a casa. La mamá está contenta
+5. がくせいは いえに かえります。おかあさんは とても うれしい かおを しています。| El estudiante vuelve a casa. La mamá tiene cara de muy contenta
 6. おかあさんは がくせいの せなかに てを おきます。| La mamá pone la mano en la espalda del estudiante
 7. てが とまります。おかあさんは なにも いいません。| La mano se detiene. La mamá no dice nada
 8. —はじめまして。| Mucho gusto
 9. やさしい こえです。| Es una voz amable
+
+## Revisión (28 dic 2026)
+Aprobado por autora, revisora y lingüista (IA) con esos arreglos. うれしい y たい, solo de quien lo siente; de otro, «うれしい かおを しています».
+
+## Palabras nuevas (31; * solo en el muro)
+1: いしゃ(医者, se escribe al empezar) げつようび おちる ベッド おきる からだ せなか カーテン · 2: せまい ふたり はなし やさしい びょうしつ* · 3: かようび あう きょう* びょうき* · 4: すいようび ほしい* くすり* · 5: もくようび かんごしさん · 6: きんようび つき ほう いっしょに* · 7: どようび また* · 8: にちようび こんしゅう うれしい
+
+## Muro: lo que cambia respecto de la lista de 13-cama-version-cabeza.md (lingüista)
+1: salen ほうたい, とっては, へやに ベッド, おねえさんの ともだち, あしが いたい; entran いもうとは ろくじに おきます · じてんしゃから おちて、からだが いたいです · ねこの せなかは くろいです · しゃしんを みては いけません · いしゃは みせを でます
+2: entran びょうしつは しずかです · おとこのひとに みちを ききます
+4: salen las de かばん; entran おとうさんは くろい くつしたを はきます · もう あしが いたくないです · この くすりを のんで ください
+5: salen くすり, しゃしんを みたいです, かばん; entran わたしも しゃしんを みたいです · あかい くつしたが ほしいです
+6: sale しお; entra まどの ほうを みて ください
+7: まだ その ひとの かおを しりません
+8: だいどころには だれも いません · おにいさんは どこですか · まどを しめましょうか · にちようびに いっしょに あそびませんか · こんしゅうは がっこうに いきませんでした · きょうは とても うれしいです · おかあさんは テーブルに てを おきます · とけいが とまります · (うれしい かおを しています)
+Avisos: へやを でます; きく con に; に いく / に くる; たい; ほしい; もう con «no»; ませんか; しりません; ましょうか (abrir en motor.js).
