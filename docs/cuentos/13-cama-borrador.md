@@ -1,10 +1,10 @@
 # Cuento 13: となりの ベッド / La cama de al lado
 
-Texto final del dueño (28 dic 2026, 23:31). No se cambia ni se le suman escenas ni detalles. Lo cuenta Sensei, todo en です/ます.
+Texto final del dueño (29 dic 2026, 00:08). No se cambia ni se le suman escenas ni detalles. Lo cuenta Sensei, todo en です/ます.
 
 **Lo que nadie dice nunca:** desde el lunes, el estudiante lleva a alguien en la espalda. Él cree que está en la otra cama. Sin sangre; nadie lo explica (ni la lectura, ni Sensei, ni las preguntas). El narrador no miente: nunca dice que la voz venga de la otra cama; es el estudiante quien mira la cortina. No decir «el señor de la otra cama» salvo el estudiante, en la parte 8.
 
-Sin la palabra «venda» (el dueño la sacó): en la parte 5, la enfermera le mira la espalda.
+Sin la palabra «venda» (el dueño la sacó): en la parte 5, la enfermera mira por la ventana.
 Gramática del cuento: たい, ほしい, に いく / に くる, ませんか, ましょうか, días de la semana. Lo que el texto no usa (ほしい, ませんか, ましょうか) se arma en el muro.
 Ya se conoce (1 a 12): です/ます y pasado, ている, てください, てもいい, てはいけません, てから, て/くて, が (pero), から (porque), もう/まだ, も, の.
 Todavía no: pasado de las cualidades (おいしかった), まだ〜ていません, よ, そう, ないでください, とき, と いいます, ことが できる, くれる, frases delante de un nombre.
@@ -12,7 +12,7 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 ## 1. Lunes
 1. げつようびです。がくせいが じてんしゃから おちました。| Es lunes. Un estudiante se cayó de la bicicleta
 2. がくせいは びょういんの ベッドで おきます。からだが とても いたいです。| El estudiante se despierta en una cama del hospital. Le duele mucho el cuerpo
-3. —もう だいじょうぶです。でも、せなかを みては いけません。| Ya está bien. Pero no puede mirarse la espalda
+3. —もう だいじょうぶです。でも、よこを むいて、ねて ください。| Ya está bien. Pero duerma de lado, por favor
 4. いしゃは へやを でます。| El médico sale del cuarto
 5. となりに ベッドが ありますが、カーテンが しまっています。| Al lado hay una cama, pero la cortina está cerrada
 6. がくせいは でんきを けします。| El estudiante apaga la luz
@@ -32,25 +32,27 @@ Todavía no: pasado de las cualidades (おいしかった), まだ〜ていま�
 2. —みっつ たべましたが、もっと たべたいです。| Comí tres, pero quiero comer más
 3. —たくさん たべますね。| Comes mucho, ¿no?
 4. おかあさんは わらいます。| La mamá se ríe
-5. よる、こえが します。| De noche se oye la voz
-6. —おいしい りんごですね。| Qué manzanas ricas
+5. よるです。| Es de noche
+6. —きょうは たくさん たべました。| Hoy comí mucho
+7. —わたしも たくさん たべました。| Yo también comí mucho
 
 ## 4. Miércoles
 1. すいようびです。ゆきが ふっています。とても さむいです。| Es miércoles. Está nevando. Hace mucho frío
-2. がくせいは セーターを きます。こえが します。| El estudiante se pone el suéter. Se oye la voz
-3. —ありがとうございます。もう さむくないです。| Muchas gracias. Ya no tengo frío
+2. がくせいは セーターを きます。| El estudiante se pone el suéter
+3. —もう さむくないです。| Ya no tengo frío
+4. —わたしも さむくないです。| Yo tampoco tengo frío
 
 ## 5. Jueves
-1. もくようびです。かんごしさんが きて、がくせいの せなかを みます。| Es jueves. La enfermera viene y mira la espalda del estudiante
-2. —わたしも みたいです。みても いいですか。| Yo también quiero ver. ¿Puedo ver?
-3. —いいえ。だいじょうぶです。| No. Está bien
+1. もくようびです。かんごしさんが きます。| Es jueves. La enfermera viene
+2. —もう おふろに はいっても いいですか。| ¿Ya me puedo bañar?
+3. —いいえ。まだです。| No. Todavía no
 4. かんごしさんは まどの そとを みます。| La enfermera mira por la ventana
 
 ## 6. Viernes
 1. きんようびです。つきが とても きれいです。| Es viernes. La luna está muy bonita
 2. がくせいは まどから つきを みます。| El estudiante mira la luna por la ventana
-3. —わたしも つきを みたいです。ドアの ほうを みて ください。| Yo también quiero ver la luna. Mire hacia la puerta, por favor
-4. がくせいは ドアの ほうを みます。| El estudiante mira hacia la puerta
+3. —わたしも つきを みたいです。ドアの ほうを むいて ください。| Yo también quiero ver la luna. Vuélvase hacia la puerta, por favor
+4. がくせいは ドアの ほうを むきます。| El estudiante se vuelve hacia la puerta
 5. —ありがとうございます。とても きれいですね。| Muchas gracias. Es muy bonita, ¿no?
 
 ## 7. Sábado
