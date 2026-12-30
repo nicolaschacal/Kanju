@@ -40,7 +40,7 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 - おじいさんは にんぎょうに ナイフを わたしました。 | El anciano le entregó el cuchillo al muñeco.
 
 ## 6. El regalo (や)
-- よる、おじいさんが ねるまえに、みせから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido en la tienda.
+- よる、おじいさんが ねるまえに、みせから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido desde la tienda.
 - つくえの うえに、木や ナイフや ちいさい はこが あります。 | Encima de la mesa de trabajo hay madera, un cuchillo, una caja pequeña y otras cosas.
 - —なにを つくっていますか。 | —¿Qué estás haciendo?
 - —プレゼントです。おじいさんに あげます。 | —Un regalo. Es para usted.
@@ -52,15 +52,15 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 - にんぎょうは わらって、おちゃを だしました。 | El muñeco sonrió y sirvió té.
 - —おじいさんは おげんきですか。 | —¿El señor está bien?
 - —もう ては いたくないです。よるも はたらくことが できます。 | —Ya no le duelen las manos. También puede trabajar de noche.
-- おじいさんは つくえの まえに すわって、したを みています。なにも いいません。 | El anciano está sentado a la mesa de trabajo y mira hacia abajo. No dice nada.
+- おじいさんは つくえの まえに すわって、したを むいています。なにも いいません。 | El anciano está sentado a la mesa de trabajo, cabizbajo. No dice nada.
 
 ## 8. La mano (nada nuevo)
 - おんなのひとは にんぎょうを ひとつ かいました。 | La mujer compró un muñeco.
 - かえるまえに、おじいさんに てを だしました。 | Antes de irse, le tendió la mano al anciano.
 - —さようなら。 | —Adiós.
-- おじいさんは したを みて、てを だしました。 | El anciano miró hacia abajo y le dio la mano.
+- おじいさんは かおを みないで、てを だしました。 | El anciano le tendió la mano sin mirarla a la cara.
 - その ては つめたくて、とても かたいです。 | Esa mano está fría y es muy dura.
-- そとは あめです。おじいさんは また しごとを します。 | Afuera llueve. El anciano vuelve a trabajar.
+- そとは あめです。おじいさんは また しごとを しています。 | Afuera llueve. El anciano está trabajando otra vez.
 
 ## Palabras nuevas: unas 32 (* solo en el muro), según la lingüista
 1: muñeco にんぎょう (se escribe al empezar), vender うる, caja はこ, meter いれる*
@@ -73,7 +73,7 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 8: duro かたい, さようなら, que no se rompe じょうぶ*
 Fuera de la lista del N5 (tope, seis): にんぎょう, ざんねん, プレゼント, かたい.
 
-Avisos: 木 (árbol y madera); で できています y なにで; まえに (se explica en la 1); ことが できます; のが すきです; しごとが できません (sin «こと»); や; おげんきですか; だす. En el sobre: おじいさん (también, cualquier señor mayor), ありがとう, おはようございます. つくえ, aquí «mesa de trabajo».
+Avisos: 木 (árbol y madera); で できています y なにで; まえに (se explica en la 1; en la 4, おじいさんが ねるまえに: quien hace lo de «antes de» lleva «が»); したを むく (cabizbajo); ことが できます; のが すきです; しごとが できません (sin «こと»); や; おげんきですか; だす. En el sobre: おじいさん (también, cualquier señor mayor), ありがとう, おはようございます. つくえ, aquí «mesa de trabajo».
 Cada forma, en dos partes: «や», también en el muro de la 7 u 8; «のが すきです», en el de la 5.
 
 Repaso (32): 1 シャワー, あびる, カーテン, くすり; 2 わかい, りょこうする, いっしょに, あう; 3 つき, かわ, かぜ, すずしい; 4 ふるい, へん, いちばん, ホテル; 5 せなか, びょうき, よわい, そうじする; 6 かみ, スリッパ, まくら, きいろい; 7 おきゃくさん, わたす, にもつ, すいようび; 8 でぐち, くもり, つめたい, ほしい.
