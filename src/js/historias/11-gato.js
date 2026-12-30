@@ -8,7 +8,7 @@ CUENTOS.libro={t:'El gato estudia',k:'ほん',muro:1,fx:1,tierra:'#B9806F',kgc:'
  fig:f=>{pone(f,'TOSHO',34,40,62,48);pone(f,'CAT',4,34,46,32)},
  mini:()=>'CAT',
  pw:['した','としょかん','じしょ','こえ','ノート','ねこ','となり'],sk:['#F9BFA0','#BFC9F2','#FFE08A','#BFE3EA','#CFE38A','#CDBFE0','#6F7FB0'],
- ar:[[['SHITA',8,10,84,76]],[['TOSHO',8,8,84,82]],[['JISHO',12,8,76,84]],[['KOE',8,10,84,76]],[['NOTO',14,8,72,80]],[['CAT',12,8,76,82]],[['DOA',14,8,72,84]]],
+ ar:[[['TEBURU',8,14,84,72]],[['TOSHO',8,8,84,82]],[['JISHO',12,8,76,84]],[['KOE',8,10,84,76]],[['NOTO',14,8,72,80]],[['CAT',12,8,76,82]],[['DOA',14,8,72,84]]],
  para:[[],[],[],[],[],[],[]],
  ex:[{v:'けす',s:'おんなのひと',con:'は',o:'でんき',f:6,es:'La mujer apaga la luz, con cortesía'},{une:[{v:'すわる',s:'ねこ',con:'は',d:'いす',f:20},{v:'たべる',s:'ねこ',o:'ごはん',f:6}],es:'El gato se sienta en la silla y come la comida, con cortesía'},{v:'つかう',s:'がくせい',con:'は',o:'じしょ',f:6,es:'El estudiante usa un diccionario, con cortesía'},{v:'わらう',s:'おんなのひと',con:'は',f:7,es:'La mujer no se ríe, con cortesía'}],
  base:['ほん'],

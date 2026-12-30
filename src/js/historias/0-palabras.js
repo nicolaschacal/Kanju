@@ -830,7 +830,6 @@ const FOR={'こと':{kj:'こと',es:'(convierte la acción en cosa; con «でき
  'と':{kj:'と',es:'y, con'},
  'も':{kj:'も',es:'también'},
  'だれ':{kj:'誰',es:'quién'},
- 'いたい':{kj:'いたい',es:'quiere estar'},
  'ねたい':{kj:'寝たい',es:'quiere dormir'},
  'いきたくない':{kj:'行きたくない',es:'no quiere ir'},
  'のまない':{kj:'飲まない',es:'no bebe'},
