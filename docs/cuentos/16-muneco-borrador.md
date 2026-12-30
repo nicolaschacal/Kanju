@@ -56,7 +56,7 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 
 ## 8. La mano (nada nuevo)
 - おんなのひとは にんぎょうを ひとつ かいました。 | La mujer compró un muñeco.
-- かえるまえに、おじいさんに てを だしました。 | Antes de irse, le tendió la mano al anciano.
+- かえるまえに、おじいさんの ほうに てを だしました。 | Antes de irse, le tendió la mano al anciano.
 - —さようなら。 | —Adiós.
 - おじいさんは かおを みないで、てを だしました。 | El anciano le tendió la mano sin mirarla a la cara.
 - その ては つめたくて、とても かたいです。 | Esa mano está fría y es muy dura.

@@ -528,8 +528,8 @@
 せなか が いたい /から/ そうじする|6/34 = Me duele la espalda, así que no puedo limpiar, con cortesía
 *おきゃくさん は にもつ を もつ|34 = El huésped no puede llevar el equipaje, con cortesía
 ## 16.6
-*ベッド の うえ に まくら や スリッパ が ある|6 = Encima de la cama hay una almohada, pantuflas y otras cosas, con cortesía
-びょうき です から しごと が できる|7 = Como estoy enfermo, no puedo trabajar, con cortesía
+*ベッド の うえ に まくら や シャツ が ある|6 = Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía
+びょうき です から がっこう に いく|7 = Como estoy enfermo, no voy a la escuela, con cortesía
 *プレゼント は げんかん に ある|6 = El regalo está en la entrada, con cortesía
 ## 16.7
 *おまわりさん は よる はたらく|6 = El policía trabaja de noche, con cortesía
@@ -537,5 +537,5 @@
 *おきゃくさん は かぎ を だす|6 = El huésped saca la llave, con cortesía
 ## 16.8
 *この ベッド は とても かたい|6 = Esta cama es muy dura, con cortesía
-でぐち は あの ほう に ある|6 = La salida está hacia aquel lado, con cortesía
+でぐち は まど の ほう に ある|6 = La salida está hacia la ventana, con cortesía
 *おにいさん は でかける /まえに/ シャワー を あびる|0/6 = Antes de salir de casa, el hermano mayor se ducha, con cortesía

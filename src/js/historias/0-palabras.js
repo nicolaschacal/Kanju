@@ -756,7 +756,7 @@ hotel:[
 muneco:[
  {w:'にんぎょう',kj:'人形',c:'n',es:'muñeco',g:'m',ind:'un muñeco',tipo:'cosa',parte:1,sube:1},
  {w:'うる',kj:'売る',c:'v',grupo:1,es:'vender',pres:'vende',pas:'vendió',ger:'vendiendo',rige:'を',sujetos:['おんなのひと','おとこのひと','おじいさん','おばあさん','おとうさん','おかあさん','おじさん'],objetos:['にんぎょう','りんご','パン','たまご','さかな','ほん','はな','かさ'],efecto:'da',parte:1,sube:1},
- {w:'できる',c:'v',grupo:2,es:'estar hecho',pres:'está hecho',pas:'estuvo hecho',ger:'estando hecho',sujetos:['にんぎょう','いす','テーブル','はこ','いえ','つくえ','ドア','ベッド','はし'],objetos:[],efecto:'otro',parte:1,sube:1,est:'está hecho',nm:'木で できて いる: estar hecho de madera; poder'},
+ {w:'できる',c:'v',grupo:2,es:'estar hecho',pres:'está hecho',pas:'estuvo hecho',ger:'estando hecho',sujetos:['にんぎょう','いす','テーブル','はこ','いえ','つくえ','ドア','ベッド','はし'],objetos:[],efecto:'otro',parte:1,sube:1,est:'está hecho',nm:'estar hecho, poder'},
  {w:'はこ',kj:'箱',c:'n',es:'caja',g:'f',ind:'una caja',tipo:'cosa',parte:1,sube:1},
  {w:'いれる',kj:'入れる',c:'v',grupo:2,es:'meter',pres:'mete',pas:'metió',ger:'metiendo',rige:'を',sujetos:['こども','おかあさん','おとうさん','おねえさん','おにいさん','いもうと','おばあさん'],objetos:['りんご','ほん','くつ','かぎ','パン','シャツ','ナイフ','プレゼント','にんぎょう'],efecto:'pone',parte:1,sube:1,d:'en'},
  {w:'おはようございます',c:'d',es:'buenos días (con cortesía)',parte:2,aparte:1,sube:1},

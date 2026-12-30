@@ -23,7 +23,7 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   amb:{cama:{n:'reloj',v:0.036,ci:0.35,cf:4.364},pausa:{1:0.9,2:1,3:1,4:1.2}},
   s:[,['うる'],['できる'],,['はこ'],['いれる']],re:[
   {v:'あるく',s:'おじいさん',o:'みち',con:'は',f:6,es:'El anciano camina por la calle, con cortesía',ini:['«おじいさん» es el abuelo, y también cualquier señor mayor. Aquí es un anciano.']}],b:[
-  {v:'つくる',s:'おとうさん',o:'にんぎょう',con:'は',f:6,es:'Papá hace un muñeco, con cortesía',n:0},
+  {v:'つくる',s:'ふたり',o:'にんぎょう',con:'は',f:6,es:'Los dos hacen un muñeco, con cortesía',n:0},
   {v:'うる',s:'おばあさん',o:'りんご',con:'は',f:6,es:'La abuela vende manzanas, con cortesía',n:0},
   {v:'できる',s:'いす',con:'は',p:'木',f:12,te:1,es:'La silla está hecha de madera, con cortesía',n:0,ini:['«木» es el árbol, y también la madera.','De qué está hecho algo: el material lleva «で», y al final va «できています». 木で できています, está hecho de madera.']},
   {v:'できる',s:'ぼうし',con:'は',p:'かみ',f:12,te:1,es:'El sombrero está hecho de papel, con cortesía',n:0},
@@ -35,18 +35,18 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   qs:[
   {q:'¿Con quién vive el anciano?',r:['ひとり です','かぞく と すんでいます'],l:0,si:'Él y la tienda.'},
   {q:'¿De qué está hecho el muñeco?',r:['木','かみ'],l:2,si:'De un solo árbol.'},
-  {q:'¿Cuándo lo deja en la silla?',r:['ねる まえに','ごはん の まえに','でかける まえに'],l:3,si:'Y apaga la luz.'}]},
+  {q:'¿Cuándo lo deja en la silla?',r:['ねる まえに','たべる まえに','でかける まえに'],l:3,si:'Y apaga la luz.'}]},
  {t:'La mañana',
   amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:1.2,2:1.2,3:1}},
   s:[['おはようございます'],['ことができます'],,,['ことができません'],['みがく']],re:[
   {une:[{v:'たべる',s:'こども',con:'は',o:'ごはん'},{v:'とじる',s:'こども',o:'ほん',f:6}],pre:1,es:'Antes de comer, el niño cierra el libro, con cortesía'}],b:[
-  {sal:['おかあさん','おはようございます'],es:'Mamá, buenos días',n:0,ini:['«おはよう» es entre conocidos. «おはようございます» dice lo mismo, con cortesía.']},
+  {sal:['おまわりさん','おはようございます'],es:'Buenos días, señor policía',n:0,ini:['«おはよう» es entre conocidos. «おはようございます» dice lo mismo, con cortesía.']},
   {v:'よむ',s:'いもうと',o:'ほん',con:'は',f:33,es:'La hermana menor puede leer el libro, con cortesía',n:0,ini:['Para decir que alguien puede hacer algo, la acción va tal cual y detrás, «ことが できます»: よむ ことが できます, puede leer.','Es el mismo «できる» de la madera, con otro sentido.']},
   {v:'はなす',s:'ねこ',con:'は',f:33,es:'El gato puede hablar, con cortesía',n:0},
   {v:'あるく',s:'こども',con:'は',f:33,es:'El niño puede caminar, con cortesía',n:0},
   {v:'のぼる',s:'おばあさん',o:'かいだん',con:'は',f:34,es:'La abuela no puede subir la escalera, con cortesía',n:0,ini:['Para el «no» cambia el final: ことが できません, no puede.']},
   {v:'みがく',s:'おじさん',o:'くつ',con:'は',f:6,es:'El tío lustra los zapatos, con cortesía',n:0},
-  {une:[{v:'おきる',s:'おにいさん',con:'は',f:20},{v:'つける',s:'おにいさん',o:'テレビ',f:6}],te:1,es:'El hermano mayor se despierta y prende la televisión, con cortesía',n:0},
+  {une:[{v:'おきる',s:'おにいさん',con:'は',h:'じゅうじ',f:20},{v:'つける',s:'おにいさん',o:'テレビ',f:6}],te:1,es:'El hermano mayor se despierta a las diez y prende la televisión, con cortesía',n:0},
   {v:'だ',s:'いもうと',nb:'こども',a:'もう',f:7,con:'は',es:'La hermana menor ya no es una niña, con cortesía',n:0}],
   pr:['あさ 、おじいさん は おきて 、みせ の でんき を つけました|Por la mañana, el anciano se despertó y prendió la luz de la tienda','—おはようございます 。わたし は はなす こと が できます|Buenos días. Puedo hablar','にんぎょう は いす に すわって 、おじいさん を みています|El muñeco está sentado en la silla y mira al anciano','おじいさん は わらいました 。もう ひとり じゃないです|El anciano se rio. Ya no está solo'],
   qs:[
@@ -60,11 +60,11 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   {v:'みる',s:'おばあさん',o:'つき',con:'は',f:35,es:'A la abuela le gusta mirar la luna, con cortesía',n:0,ini:['Si lo que te gusta es una acción, va tal cual y detrás, «のが すきです»: みるのが すきです, le gusta mirar.','Ese «の» convierte la acción en una cosa.']},
   {v:'ならべる',s:'こども',o:'くつ',con:'は',f:6,es:'El niño pone en fila los zapatos, con cortesía',n:0},
   {v:'ならべる',s:'いもうと',o:'ほん',con:'は',f:35,es:'A la hermana menor le gusta poner en fila los libros, con cortesía',n:0},
-  {v:'ほそい',s:'かさ',con:'は',f:6,es:'El paraguas es delgado, con cortesía',n:0},
-  {v:'いる',s:'木',md:{木:{a:'ふとい'}},d:'にわ',f:6,es:'En el jardín hay un árbol grueso, con cortesía',n:0},
+  {v:'ほそい',s:'木',con:'は',f:6,es:'El árbol es delgado, con cortesía',n:0},
+  {v:'いる',s:'木',md:{木:{a:'ふとい'}},d:'こうえん',f:6,es:'En el parque hay un árbol grueso, con cortesía',n:0},
   {sal:['いもうと','は','そうじする','こと','も','できる'],f:6,es:'La hermana menor también puede limpiar, con cortesía',n:0,ini:['Si además puede hacer otra cosa, «も» ocupa el lugar de «が»: そうじする ことも できます, también puede limpiar.']},
   {v:'たべる',o:'なに',sin:1,ka:1,f:35,es:'¿Qué te gusta comer?, con cortesía',n:0},
-  {sal:['あさ','は','ひとりで','おちゃ','を','のむ'],f:6,es:'De mañana, tomo té solo, con cortesía',n:0,ini:['«は» detrás de la hora la pone aparte: あさは, de mañana; よるは, de noche.']}],
+  {sal:['あさ','は','ひとりで','おちゃ','を','のむ'],f:6,es:'Por la mañana, tomo té solo, con cortesía',n:0,ini:['«は» detrás de la hora la pone aparte: あさは, por la mañana; よるは, de noche.']}],
   pr:['にんぎょう は あるく こと が できます 。そうじする こと も できます|El muñeco puede caminar. También puede limpiar','よる は 、ひとりで ほん を よみます|De noche, lee libros solo','—なに を する の が すき です か|¿Qué te gusta hacer?','—おじいさん の て を みる の が すき です|Me gusta mirar sus manos'],
   qs:[
   {q:'¿Qué más puede hacer el muñeco?',r:['そうじする こと も できます','りょこうする こと も できます'],l:0,si:'Deja todo brillante.'},
@@ -79,7 +79,7 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   {v:'できる',s:'はこ',con:'は',p:'かみ',f:14,te:1,es:'La caja no está hecha de papel, con cortesía',n:0},
   {v:'おもい',s:'にもつ',con:'は',f:6,es:'El equipaje es pesado, con cortesía',n:0},
   {v:'かるい',s:'はこ',con:'は',f:6,es:'La caja es liviana, con cortesía',n:0},
-  {sal:['それ','は','ざんねん','です'],es:'Eso es una lástima',n:0,ini:['«ざんねんです» solo es «qué lástima».']},
+  {sal:['それ','は','ざんねん','です'],es:'Eso es una lástima',n:0,ini:['Dicho sin nada más, «ざんねんです» es «qué lástima».']},
   {v:'できる',s:'いえ',con:'も',tb:1,p:'木',f:12,te:1,es:'La casa también está hecha de madera, con cortesía',n:0},
   {une:[{v:'かえる',s:'おとうさん',con:'が',d:'いえ'},{v:'つくる',s:'おにいさん',con:'が',o:'ごはん',f:8}],pre:1,dos:1,es:'Antes de que papá volviera a casa, el hermano mayor hizo la comida, con cortesía',n:0}],
   pr:['おじいさん が ねる まえに 、にんぎょう が ききました|Antes de que el anciano se durmiera, el muñeco preguntó','—わたし は なに で できています か|¿De qué estoy hecho?','—木 で できています|De madera','—おじいさん も 木 で できています か|¿Usted también está hecho de madera?','おじいさん は わらいました|El anciano se rio','—いいえ 。わたし は 木 で できていません|No. Yo no estoy hecho de madera','—ざんねん です|Qué lástima'],
@@ -92,7 +92,7 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   s:[,['すくない'],['おおい'],['こまる'],['てつだう'],['ナイフ']],re:[
   {v:'そうじする',s:'おにいさん',o:'へや',con:'は',f:35,es:'Al hermano mayor le gusta limpiar el cuarto, con cortesía'}],b:[
   {sal:['はる','に','なる'],f:8,es:'Llegó la primavera, con cortesía',n:0,ini:['Con un nombre, «に» y detrás «なる»: はるに なりました, se hizo primavera.']},
-  {v:'すくない',s:'おきゃくさん',con:'が',f:6,es:'Hay pocos huéspedes, con cortesía',n:0,ini:['«すくない» es que hay pocos. «おおい», que hay muchos.']},
+  {sal:['げつようび','は','おきゃくさん','が','すくない'],f:6,es:'Los lunes hay pocos huéspedes, con cortesía',n:0,ini:['«すくない» es que hay pocos. «おおい», que hay muchos.']},
   {v:'おおい',s:'くるま',con:'が',f:6,es:'Hay muchos autos, con cortesía',n:0},
   {v:'こまる',s:'かいしゃいん',con:'は',f:12,te:1,es:'El trabajador está en apuros, con cortesía',n:0},
   {v:'てつだう',s:'いもうと',o:'おかあさん',con:'は',f:6,es:'La hermana menor ayuda a mamá, con cortesía',n:0},
@@ -100,8 +100,9 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   {une:[{v:'いたい',s:'あたま',con:'が',f:20},{v:'よむ',s:'あたま',o:'ほん',f:34}],te:1,es:'Me duele la cabeza y no puedo leer el libro, con cortesía',n:0,ini:['«くて» también dice por qué: あたまが いたくて, me duele la cabeza y por eso…']},
   {sal:['きょう','は','しごと','が','できる'],f:7,es:'Hoy no puedo trabajar, con cortesía',n:0,ini:['Con un nombre no hace falta «こと»: しごとが できます, puedo trabajar.']}],
   pr:['ふゆ に なりました 。おじいさん は て が いたくて 、あまり しごと が できません|Llegó el invierno. Al anciano le duelen las manos y no puede trabajar mucho','みせ の にんぎょう が すくない です から 、おじいさん は こまっています|Como hay pocos muñecos en la tienda, el anciano está en apuros','—わたし が てつだいます 。わたし も にんぎょう を つくりたい です|Yo lo ayudo. Yo también quiero hacer muñecos','おじいさん は にんぎょう に ナイフ を わたしました|El anciano le entregó el cuchillo al muñeco'],
+  nota:'わたしが てつだいます: con «が», «yo», y no otro.',
   qs:[
-  {q:'¿Por qué no puede trabajar mucho el anciano?',r:['て が いたい です から','いそがしい です から'],l:0,si:'Es el frío.'},
+  {q:'¿Por qué no puede trabajar mucho el anciano?',r:['て が いたい です から','おなか が いたい です から'],l:0,si:'Es el frío.'},
   {q:'¿Qué hay poco en la tienda?',r:['にんぎょう','ナイフ','木'],l:1,si:'El estante está casi vacío.'},
   {q:'¿Qué le entregó el anciano al muñeco?',r:['ナイフ','かぎ','おかね'],l:3,si:'El mejor que tenía.'}]},
  {t:'El regalo',
@@ -109,7 +110,7 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   s:[,,['プレゼント'],,['ありがとう']],re:[
   {v:'おおい',s:'ほん',con:'が',f:6,es:'Hay muchos libros, con cortesía'}],b:[
   {sal:['はこ','の','なか','に','かぎ','や','かみ','が','ある'],f:6,es:'En la caja hay llaves, papel y otras cosas, con cortesía',n:0,ini:['«や» también es «y», pero avisa que hay más cosas: かぎや かみ, llaves, papel y otras cosas.']},
-  {sal:['へや','に','いす','や','ベッド','が','ある'],f:6,es:'En el cuarto hay una silla, una cama y otras cosas, con cortesía',n:0},
+  {sal:['せまい','へや','に','いす','や','ベッド','が','ある'],f:6,es:'En el cuarto angosto hay una silla, una cama y otras cosas, con cortesía',n:0},
   {v:'あげる',s:'おとうさん',o:'プレゼント',d:'おかあさん',con:'は',f:6,es:'Papá le da un regalo a mamá, con cortesía',n:0},
   {v:'もらう',s:'こども',o:'プレゼント',con:'は',f:8,es:'El niño recibió un regalo, con cortesía',n:0},
   {sal:['おばあさん','ありがとう'],es:'Gracias, abuela',n:0,ini:['«ありがとう» es la forma corta de «ありがとうございます». Se usa entre conocidos.']},
@@ -126,18 +127,18 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:0.9,2:1,3:1,4:1.2,5:1.6}},
   s:[['いらっしゃいませ'],['だす'],['おげんき'],['はたらく']],re:[
   {v:'てつだう',s:'おまわりさん',o:'おばあさん',con:'は',f:6,es:'El policía ayuda a la abuela, con cortesía'}],b:[
-  {sal:['おきゃくさん','いらっしゃいませ'],es:'Bienvenido, cliente',n:0,ini:['«いらっしゃいませ» lo dice quien atiende, cuando entra alguien.']},
+  {sal:['いらっしゃいませ','どうぞ'],es:'Bienvenido. Adelante',n:0,ini:['«いらっしゃいませ» lo dice quien atiende, cuando entra alguien.']},
   {v:'だす',s:'おばあさん',o:'おちゃ',con:'は',f:8,es:'La abuela sirvió té, con cortesía',n:0,ini:['«だす» es sacar algo. Con té o comida, servirlo.']},
   {sal:['おかあさん','は','おげんき','です','か'],es:'¿Su mamá está bien?',n:0,ini:['Para preguntar por la salud de otra persona, con respeto: おげんきですか.']},
-  {v:'はたらく',s:'かんごしさん',a:'まいにち',con:'は',f:6,es:'La enfermera trabaja todos los días, con cortesía',n:0},
+  {v:'はたらく',s:'かんごしさん',md:{かんごしさん:{a:'わかい'}},a:'まいにち',con:'は',f:6,es:'La enfermera joven trabaja todos los días, con cortesía',n:0},
   {sal:['いしゃ','は','にちようび','も','はたらく'],f:6,es:'El médico trabaja también el domingo, con cortesía',n:0},
   {v:'むく',s:'がくせい',o:'した',con:'は',f:12,te:1,es:'El estudiante está cabizbajo, con cortesía',n:0,ini:['«むく» es volverse hacia algún lado. «したを むく», bajar la cabeza.']},
   {une:[{v:'だす',s:'こども',con:'は',o:'ほん',f:20},{v:'よむ',s:'こども',f:6}],te:1,es:'El niño saca el libro y lee, con cortesía',n:0},
   {sal:['テーブル','に','パン','や','りんご','が','ある'],f:6,es:'En la mesa hay pan, manzanas y otras cosas, con cortesía',n:0}],
   pr:['あさ 、おんなのひと が みせ に きました|Por la mañana, una mujer vino a la tienda','—いらっしゃいませ|Bienvenida','にんぎょう は わらって 、おちゃ を だしました|El muñeco sonrió y sirvió té','—おじいさん は おげんき です か|¿El señor está bien?','—もう て は いたくないです 。よる も はたらく こと が できます|Ya no le duelen las manos. También puede trabajar de noche','おじいさん は つくえ の まえ に すわって 、した を むいています 。なにも いいません|El anciano está sentado a la mesa de trabajo, cabizbajo. No dice nada'],
   qs:[
-  {q:'¿Qué le sirve el muñeco a la mujer?',r:['おちゃ','みず','パン'],l:2,si:'Con las dos manos.'},
-  {q:'¿Cuándo puede trabajar también el anciano?',r:['よる','にちようび','ふゆ'],l:4,si:'Lo dice el muñeco.'},
+  {q:'¿Qué le sirve el muñeco a la mujer?',r:['おちゃ','みず','パン'],l:2,si:'Recién hecho.'},
+  {q:'¿Cuándo puede trabajar también el anciano?',r:['よる','にちようび','ふゆ'],l:4,si:'De día también.'},
   {q:'¿Qué dice el anciano?',r:['なにも いいません','おげんき です か','いらっしゃいませ'],l:5,si:'Tiene trabajo.'}]},
  {t:'La mano',
   amb:{cama:{n:'lluvia-bosque',v:0.14,ci:0.15,cf:9.55},pausa:{1:1,2:1,3:1.1,4:1.4,5:1.6}},
@@ -146,12 +147,12 @@ CUENTOS.muneco={t:'El muñeco de madera',k:'にんぎょう',muro:1,fx:1,tierra:
   {v:'かたい',s:'まくら',con:'は',f:6,es:'La almohada es dura, con cortesía',n:0},
   {v:'やすい',s:'パン',con:'は',f:6,es:'El pan es barato, con cortesía',n:0},
   {v:'じょうぶ',s:'テーブル',con:'は',f:6,es:'La mesa es resistente, con cortesía',n:0},
-  {sal:['おばあさん','さようなら'],es:'Adiós, abuela',n:0},
+  {sal:['おまわりさん','さようなら'],es:'Adiós, señor policía',n:0},
   {une:[{v:'つめたい',s:'おちゃ',con:'は',f:20},{v:'おいしい',s:'おちゃ',f:6}],te:1,es:'El té está frío y rico, con cortesía',n:0},
-  {v:'だす',s:'こども',o:'て',d:'いぬ',con:'は',f:6,es:'El niño le tiende la mano al perro, con cortesía',n:0,ini:['«てを だす» es tender la mano.']},
+  {sal:['こども','は','いぬ','の','ほう','に','て','を','だす'],f:6,es:'El niño tiende la mano hacia el perro, con cortesía',n:0,ini:['«てを だす» es tender la mano. Con «の ほうに», hacia alguien.']},
   {une:[{v:'みる',s:'おとこのひと',con:'は',o:'みち',f:21},{v:'あるく',s:'おとこのひと',f:6}],te:1,es:'El hombre camina sin mirar la calle, con cortesía',n:0},
   {une:[{v:'かえる',s:'おきゃくさん',con:'は',d:'いえ'},{v:'かう',s:'おきゃくさん',o:'プレゼント',f:8}],pre:1,es:'Antes de volver a casa, el cliente compró un regalo, con cortesía',n:0}],
-  pr:['おんなのひと は にんぎょう を ひとつ かいました|La mujer compró un muñeco','かえる まえに 、おじいさん に て を だしました|Antes de irse, le tendió la mano al anciano','—さようなら|Adiós','おじいさん は かお を みないで 、て を だしました|El anciano le tendió la mano sin mirarla a la cara','その て は つめたくて 、とても かたい です|Esa mano está fría y es muy dura','そと は あめ です 。おじいさん は また しごと を しています|Afuera llueve. El anciano está trabajando otra vez'],
+  pr:['おんなのひと は にんぎょう を ひとつ かいました|La mujer compró un muñeco','かえる まえに 、おじいさん の ほう に て を だしました|Antes de irse, le tendió la mano al anciano','—さようなら|Adiós','おじいさん は かお を みないで 、て を だしました|El anciano le tendió la mano sin mirarla a la cara','その て は つめたくて 、とても かたい です|Esa mano está fría y es muy dura','そと は あめ です 。おじいさん は また しごと を しています|Afuera llueve. El anciano está trabajando otra vez'],
   qs:[
   {q:'¿Cuándo tendió la mano la mujer?',r:['かえる まえに','おちゃ を のむ まえに'],l:1,si:'Fue amable.'},
   {q:'¿Cómo le tendió la mano el anciano?',r:['かお を みないで','わらって'],l:3,si:'Miraba la mesa.'},

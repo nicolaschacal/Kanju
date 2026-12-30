@@ -52,7 +52,7 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 | 13 | hospital («La cama de al lado», hecho) | たい, ほしい; ir a hacer algo (に いく) | días de la semana, ませんか / ましょうか | 4, 6, 13, 14 |
 | 14 ¿Qué tiempo hace abajo? (hecho) | la sala, la televisión y el tiempo | pasado de las cualidades; より, いちばん | meses y fechas, く なる | 4, 12, 19 |
 | 15 Las normas del hotel (hecho) | hotel con reglas | ないで ください; なければ なりません, なくても いい; ないで, «sin hacer» (sumado por el dueño) | contadores, だけ | 11, 17 |
-| 16 | taller de muñecos | ことが できる, のが すき; まえに | や, de qué está hecho | 10, 18 |
+| 16 El muñeco de madera (hecho) | tienda de muñecos | ことが できる, のが すき; まえに | や, de qué está hecho | 10, 18 |
 | 17 | cine | た, たことが ある; たり | た あとで, たほうが いい | 19 |
 | 18 | cumpleaños | forma corta entera: だ, だった, かった, なかった | けど | 20 |
 | 19 | rumor en un pueblo | と おもいます, と いいます; でしょう | | 21 |

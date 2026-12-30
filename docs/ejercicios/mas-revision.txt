@@ -420,12 +420,12 @@
 16.5 [3/8] せなか が いたいです から、そうじすることができません — Me duele la espalda, así que no puedo limpiar, con cortesía
 16.5 [5/8] ♪ おきゃくさん は にもつ を もつことができません — El huésped no puede llevar el equipaje, con cortesía
 16.5 [8/8] ♪ すいようび に おばあさん を てつだいます — El miércoles ayudo a la abuela, con cortesía
-16.6 [3/8] びょうき です から しごと が できません — Como estoy enfermo, no puedo trabajar, con cortesía (hecha)
-16.6 [5/8] ♪ ベッド の うえ に まくら や スリッパ が あります — Encima de la cama hay una almohada, pantuflas y otras cosas, con cortesía (hecha)
+16.6 [3/8] びょうき です から がっこう に いきません — Como estoy enfermo, no voy a la escuela, con cortesía (hecha)
+16.6 [5/8] ♪ ベッド の うえ に まくら や シャツ が あります — Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía (hecha)
 16.6 [8/8] ♪ プレゼント は げんかん に あります — El regalo está en la entrada, con cortesía
 16.7 [3/8] こんしゅう わ さむいです — Esta semana hace frío, con cortesía (hecha)
 16.7 [5/8] ♪ おきゃくさん は かぎ を だします — El huésped saca la llave, con cortesía
 16.7 [8/8] ♪ おまわりさん は よる はたらきます — El policía trabaja de noche, con cortesía
 16.8 [3/8] ♪ この ベッド は とても かたいです — Esta cama es muy dura, con cortesía
-16.8 [5/8] でぐち わ あの ほう に あります — La salida está hacia aquel lado, con cortesía
+16.8 [5/8] でぐち わ まど の ほう に あります — La salida está hacia la ventana, con cortesía
 16.8 [8/8] ♪ おにいさん は でかける まえに、シャワー を あびます — Antes de salir de casa, el hermano mayor se ducha, con cortesía
