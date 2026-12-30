@@ -1,5 +1,5 @@
 # Cuento 16: El muñeco de madera
-Historia aprobada por el dueño (29 dic 2026), con el final de la mano fría. Texto revisado por la autora, la revisora y la lingüista, con sus cambios aplicados; falta el visto bueno del dueño.
+Historia aprobada por el dueño (29 dic 2026), con el final de la mano fría. Texto revisado por la autora, la revisora y la lingüista, con sus cambios aplicados; aprobado por el dueño (29 dic 2026).
 
 El sentido, según el dueño: el anciano sigue vivo y es él quien está en la mesa. Solo perdió las manos, y las de ahora son de madera: ese es el regalo. Saluda cabizbajo a la mujer que se lleva el muñeco, y ella nota la mano fría y dura.
 
