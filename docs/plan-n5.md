@@ -33,6 +33,8 @@ No pude abrir el sitio oficial del JLPT (en mantenimiento). De Minna no Nihongo 
 
 ## 2. El plan (28 dic 2026)
 
+> Desde el 17, el orden y las historias cambiaron el 30 dic 2026 (26 cuentos, con intermedios): manda `roadmap.md` hasta que se rehaga esta tabla.
+
 **Es la única tabla que vale.** Propuesta de tres especialistas (agentes) contra el índice de Minna no Nihongo I y el programa de Genki I. Queda fija cuando el dueño la apruebe.
 
 | Cuento | Lugar o tema | Gramática nueva | Piezas menores | Minna I |
