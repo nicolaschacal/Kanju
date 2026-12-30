@@ -32,7 +32,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {sal:['やすみ','の','ひ','は','えいが','を','みる'],f:6,es:'Los días libres veo una película, con cortesía',n:0,ini:['«ひ» es el sol, y también el día.']}],
   pr:['きょう は にちようび です 。おんなのひと は しごと が やすみ です|Hoy es domingo. La mujer no trabaja','やすみ の ひ は 、ほん を よんだり 、そうじしたり します|En sus días libres lee, limpia y cosas así','けさ は パン を たべて 、コーヒー を のみました|Esta mañana comió pan y tomó café','コーヒー が すこし 、そで に おちました|Un poco de café le cayó en la manga'],
   qs:[
-  {q:'¿Qué día es?',r:['にちようび','げつようび','すいようび'],l:0,si:'Un día largo, sin nada que hacer.'},
+  {q:'¿Qué día es?',r:['にちようび','げつようび','すいようび'],l:0,si:'Hoy no hay apuro.'},
   {q:'¿Qué tomó la mujer esta mañana?',r:['コーヒー','おちゃ','みず'],l:2,si:'Estaba caliente.'}]},
  {t:'El autobús',
   s:[['あさごはん'],['ぎゅうにゅう'],['えいがかん'],['いそぐ'],,,['ことがありません'],['ことがありませんでした']],re:[
@@ -48,7 +48,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   pr:['あさごはん を たべた あとで 、おんなのひと は いえ を でました|Después de desayunar, la mujer salió de casa','はしりました が 、バス は もう でました|Corrió, pero el autobús ya había salido','あめ が ふりました が 、あるきました|Llovía, pero caminó','みち の よこ に 、ちいさい えいがかん が ありました|Al lado de la calle había un cine pequeño','おんなのひと は その えいがかん を みた こと が ありませんでした|La mujer nunca había visto ese cine'],
   qs:[
   {q:'¿Cuándo salió de casa?',r:['あさごはん を たべた あとで','シャワー を あびた あとで'],l:0,si:'Tranquila, al principio.'},
-  {q:'¿Qué encontró al lado de la calle?',r:['えいがかん','ぎんこう','びょういん'],l:3,si:'Justo ahí.'}]},
+  {q:'¿Qué encontró al lado de la calle?',r:['えいがかん','ぎんこう','びょういん'],l:3,si:'Pequeño, pero abierto.'}]},
  {t:'El boleto',
   s:[['きっぷ'],['しんぶん'],['はじまる'],['まんなか'],['ことがあります']],re:[
   {une:[{v:'たべる',s:'おじいさん',con:'は',o:'ごはん',f:2},{v:'のむ',s:'おじいさん',o:'くすり',f:6}],desp:1,te:1,es:'Después de comer, el anciano toma la medicina, con cortesía'}],b:[
@@ -122,7 +122,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {une:[{v:'もつ',s:'おねえさん',con:'は',o:'かさ',f:21},{v:'でかける',s:'おねえさん',f:8}],te:1,es:'La hermana mayor salió de casa sin llevar paraguas, con cortesía',n:0}],
   pr:['—きっぷ を いちまい ください|Un boleto, por favor','えいが の おんなのひと が いいました|Lo dijo la mujer de la película','おとこのひと は たちました|El hombre se levantó','—もうすぐ おわり です 。いっしょに でません か|Ya casi es el final. ¿Salimos juntos?','—いいえ 。おわり を みたい です|No. Quiero ver el final','おとこのひと は うしろ を みないで 、でました|El hombre salió sin mirar atrás'],
   qs:[
-  {q:'¿Cuántos boletos pide la mujer de la película?',r:['いちまい','にまい','さんまい'],l:0,si:'Va sola.'},
+  {q:'¿Cuántos boletos pide la mujer de la película?',r:['いちまい','にまい','さんまい'],l:0,si:'Lo pide por favor.'},
   {q:'¿Por qué se queda la mujer?',r:['おわり を みたい です から','つかれました から'],l:4,si:'Es curiosa.'}]},
  {t:'El final',
   s:[['もうひとり'],,['みえる']],re:[
@@ -138,4 +138,4 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   pr:['ドア が しまりました|La puerta se cerró','となり の いす に は 、もう だれも いません|En la silla de al lado ya no hay nadie','えいが の なか に 、くらい えいがかん が あります|En la película hay un cine oscuro','まんなか の いす に 、おんなのひと が もうひとり すわっています|En la silla del medio hay otra mujer sentada','せなか が みえます|Se ve su espalda'],
   qs:[
   {q:'¿Qué aparece en la película?',r:['くらい えいがかん','ひろい こうえん','ふるい ホテル'],l:2,si:'Las luces están apagadas.'},
-  {q:'Al final, ¿qué se ve de la mujer sentada?',r:['せなか','かお','て'],l:4,si:'Muy quieta.'}]}]};
+  {q:'Al final, ¿qué se ve de la mujer sentada?',r:['せなか','かお','て'],l:4,si:'Está de espaldas.'}]}]};
