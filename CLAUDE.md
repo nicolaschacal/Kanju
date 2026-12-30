@@ -1,5 +1,6 @@
 # Kanju — reglas del repo
 - Juego limpio, cozy e intuitivo. No sumar pantallas ni reglas sin que se pidan. Lo que ya existe se reutiliza tal cual; si conviene cambiarlo, preguntar antes.
+- Lo que viene, y en qué orden, está en `docs/roadmap.md`. No salirse de ahí salvo que el dueño lo pida; si es él quien se sale, avisarle (pedido suyo, 30 dic 2026). Actualizarlo cada vez que se acuerda algo.
 - Dibujos nuevos: mostrarlos antes de meterlos en el juego.
 - Una palabra es solo texto hasta que se pinta su kanji. Toda palabra llega en un sobre antes de usarse (o por fusión).
 - El guía es Sensei (先生, el del cuento 11): da los sobres y pide las frases. Su dibujo es `GUIA` (`SENSEI` mirando hacia el otro lado) y lleva 先生 en el papel del pecho desde la primera pantalla. Es la única excepción a «una palabra es solo texto hasta que se pinta su kanji», y vale solo para él: es una decisión del autor del juego. La palabra せんせい, en el muro y en el diario, sigue la regla.
