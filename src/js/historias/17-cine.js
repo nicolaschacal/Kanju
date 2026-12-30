@@ -20,6 +20,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {jp:'おじいさん は でんしゃ に のった こと が ありません',r:['El anciano nunca se subió a un tren','El anciano ya no se sube a trenes','El anciano no puede subirse a un tren'],pi:'«たことが ありません» es «nunca lo hizo».',si:'Prefiere caminar.'}],
  pts:[
  {t:'El día libre',
+  amb:{cama:{n:'pajaros',v:0.035,ci:0.15,cf:4.9},pausa:{1:0.9,2:0.9,3:0.9}},
   s:[,['コーヒー'],['けさ'],['さとう'],['やすみ'],['りします']],re:[
   {v:'よむ',s:'がくせい',o:'ほん',con:'は',f:35,es:'Al estudiante le gusta leer libros, con cortesía'}],b:[
   {v:'みる',s:'おねえさん',o:'えいが',con:'は',f:6,es:'La hermana mayor mira una película, con cortesía',n:0},
@@ -35,6 +36,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'¿Qué día es?',r:['にちようび','げつようび','すいようび'],l:0,si:'Hoy no hay apuro.'},
   {q:'¿Qué tomó la mujer esta mañana?',r:['コーヒー','おちゃ','みず'],l:2,si:'Estaba caliente.'}]},
  {t:'El autobús',
+  amb:{cama:{n:'lluvia-bosque',v:0.12,ci:0.15,cf:9.55},pausa:{1:1.2,2:0.9,3:0.9,4:0.9},ev:[{l:0,n:'puerta-abre',v:0.043,d:0.1,fin:1}]},
   s:[['あさごはん'],['ぎゅうにゅう'],['えいがかん'],['いそぐ'],,,['ことがありません'],['ことがありませんでした']],re:[
   {une:[{v:'はなす',s:'おじいさん',con:'は',f:2},{v:'わらう',s:'おじいさん',f:40}],tari:1,te:1,es:'El anciano conversa, se ríe y cosas así, con cortesía'}],b:[
   {v:'つくる',s:'おかあさん',o:'あさごはん',con:'は',f:6,es:'Mamá prepara el desayuno, con cortesía',n:0},
@@ -50,6 +52,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'¿Cuándo salió de casa?',r:['あさごはん を たべた あとで','シャワー を あびた あとで'],l:0,si:'Tranquila, al principio.'},
   {q:'¿Qué encontró al lado de la calle?',r:['えいがかん','ぎんこう','びょういん'],l:3,si:'Pequeño, pero abierto.'}]},
  {t:'El boleto',
+  amb:{cama:{n:'lluvia-bosque',v:0.06,ci:0.15,cf:9.55},pausa:{1:0.8,2:0.6,3:0.5,4:0.6,5:0.9,6:1}},
   s:[['きっぷ'],['しんぶん'],['はじまる'],['まんなか'],['ことがあります']],re:[
   {une:[{v:'たべる',s:'おじいさん',con:'は',o:'ごはん',f:2},{v:'のむ',s:'おじいさん',o:'くすり',f:6}],desp:1,te:1,es:'Después de comer, el anciano toma la medicina, con cortesía'}],b:[
   {v:'かう',s:'おかあさん',o:'きっぷ',con:'は',f:6,es:'Mamá compra un boleto, con cortesía',n:0},
@@ -65,6 +68,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'¿A qué hora empieza la película?',r:['じゅういちじ','じゅうじ','しちじ'],l:4,si:'Llegó justo a tiempo.'},
   {q:'¿Dónde se sentó la mujer?',r:['まんなか','いりぐち の よこ','まど の まえ'],l:5,si:'Desde ahí se ve bien.'}]},
  {t:'El hombre',
+  amb:{cama:{n:'lluvia-bosque',v:0.04,ci:0.15,cf:9.55},calla:{4:600},pausa:{1:0.9,2:0.5,3:0.6,4:1.2}},
   s:[['ゆうべ'],['せんしゅう'],['らいしゅう'],['はじめて']],re:[
   {v:'よむ',s:'いもうと',o:'しんぶん',con:'は',f:37,te:1,es:'La hermana menor nunca leyó el periódico, con cortesía'}],b:[
   {v:'ふる',s:'ゆき',a:'ゆうべ',f:8,es:'Anoche nevó, con cortesía',n:0},
@@ -80,6 +84,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'Además de anoche, ¿cuándo vino el hombre?',r:['せんしゅう','げつようび','けさ'],l:3,si:'Le queda cerca.'},
   {q:'¿Vino la mujer otras veces a ese cine?',r:['はじめて です','ゆうべ も きました'],l:2,si:'Lo encontró de casualidad.'}]},
  {t:'La película',
+  amb:{cama:{n:'proyector',v:0.12,ci:0.15,cf:8.006},pausa:{1:0.9,2:0.9,3:0.9,4:1.2}},
   s:[['おもしろい'],['つまらない'],['たのしい'],['じぶん'],,['りしました']],re:[
   {v:'はたらく',s:'かんごしさん',a:'ゆうべ',con:'は',f:8,es:'Anoche la enfermera trabajó, con cortesía'}],b:[
   {v:'おもしろい',s:'ほん',md:{ほん:{a:'この'}},con:'は',f:6,es:'Este libro es interesante, con cortesía',n:0},
@@ -95,6 +100,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'¿Qué toma la mujer de la película?',r:['コーヒー','ぎゅうにゅう','おちゃ'],l:2,si:'Sin apuro.'},
   {q:'¿Qué comió la mujer de la película?',r:['パン','りんご','たまご'],l:2,si:'Una rebanada.'}]},
  {t:'El consejo',
+  amb:{cama:{n:'proyector',v:0.12,ci:0.15,cf:8.006},pausa:{1:0.9,2:1,3:0.4,4:0.8,5:0.8}},
   s:[['ほうがいいです'],,['どんな'],,['ゆうめい'],['いろいろ'],['おわり']],re:[
   {v:'つかう',s:'おとうさん',o:'ナイフ',po:{ナイフ:'じぶん'},con:'は',f:6,es:'Papá usa su propio cuchillo, con cortesía'}],b:[
   {v:'のむ',o:'くすり',sin:1,f:38,te:1,es:'Es mejor tomar la medicina, con cortesía',n:0,ini:['Para aconsejar: la forma con «た» y «ほうが いいです». のんだ ほうが いいです, es mejor tomarla.']},
@@ -110,6 +116,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'Según el hombre, ¿qué es mejor?',r:['おわる まえに でます','おわり を みます'],l:3,si:'Lo dijo en voz baja.'},
   {q:'¿Vio el hombre el final alguna vez?',r:['みた こと が ありません','ゆうべ みました'],l:5,si:'Y eso que viene seguido.'}]},
  {t:'El hombre se va',
+  amb:{cama:{n:'proyector',v:0.12,ci:0.15,cf:8.006},pausa:{1:0.9,2:1.1,3:0.8,4:0.7,5:1},ev:[{l:5,n:'pisada1',v:0.065,d:0.1,fin:1},{l:5,n:'pisada3',v:0.06,d:0.6,fin:1},{l:5,n:'pisada2',v:0.048,d:1.1,fin:1},{l:5,n:'puerta-abre',v:0.043,d:1.6,fin:1}]},
   s:[['もういちど'],['まいしゅう'],['おおぜい'],['もうすぐ']],re:[
   {v:'ある',s:'はな',md:{はな:{a:'いろいろ'}},d:'やま',f:6,es:'En la montaña hay flores de todo tipo, con cortesía'}],b:[
   {v:'かく',o:'なまえ',a:'もういちど',sin:1,f:6,es:'Escribo el nombre una vez más, con cortesía',n:0},
@@ -125,6 +132,7 @@ CUENTOS.cine={t:'Ya vi esta película',k:'えいが',muro:1,fx:1,tierra:'#4A3A5E
   {q:'¿Cuántos boletos pide la mujer de la película?',r:['いちまい','にまい','さんまい'],l:0,si:'Lo pide por favor.'},
   {q:'¿Por qué se queda la mujer?',r:['おわり を みたい です から','つかれました から'],l:4,si:'Es curiosa.'}]},
  {t:'El final',
+  amb:{cama:{n:'proyector',v:0.12,ci:0.15,cf:8.006},calla:{4:600},pausa:{1:1.8,2:1.2,3:1.1,4:1.8},ev:[{l:0,n:'puerta',v:0.039,d:0.05,fin:1}]},
   s:[['もうひとり'],,['みえる']],re:[
   {v:'みる',s:'こども',o:'え',a:'もういちど',con:'は',f:8,es:'El niño miró el dibujo una vez más, con cortesía'}],b:[
   {v:'いる',s:'かんごしさん',a:'もうひとり',f:6,es:'Hay una enfermera más, con cortesía',n:0,ini:['Delante de una cantidad, «もう» no es «ya»: es «más». もう ひとり, una persona más.']},

@@ -1,13 +1,13 @@
 # Cuento 17, «Ya vi esta película»: guion para grabar las voces
 
-Clave del cuento: `cine`. Texto aprobado por el dueño (30 dic 2026). El cuento ya está cargado en el juego (`src/js/historias/17-cine.js`); mientras no haya grabaciones, habla la voz del teléfono o se arma con las palabras grabadas. Paquetes: `s17` (muro) y `sl17` (lectura), ya anotados en `SEN`. Clave de cada línea, `V:cine.parte.línea`, desde 0. Reglas de narración y voces, en `CLAUDE.md`.
+Clave del cuento: `cine`. Texto aprobado por el dueño (30 dic 2026). El cuento ya está cargado en el juego (`src/js/historias/17-cine.js`); las voces ya están grabadas. Paquetes: `s17` (muro) y `sl17` (lectura), ya anotados en `SEN`. Clave de cada línea, `V:cine.parte.línea`, desde 0. Reglas de narración y voces, en `CLAUDE.md`.
 
 ## Voces
-- **Narra Sensei**: «Kanju - Sensei» `bq9pQ4E1rFSjBlo8uYT5`. Tranquilo, sin exagerar, tampoco en lo que se repite.
+- **Narra Sensei**: el clon «Sensei Kanju» `UDj2vUYLJE7HU5ltXoDQ`, como en el 15 y el 16. Tranquilo, sin exagerar, tampoco en lo que se repite.
 - **Mujer**: «Kanju - Mujer» `wzBYqAthsU55plDLGDRC`. Curiosa y tranquila.
-- **La mujer de la película** (6.0): la misma voz de la mujer, a propósito. Decisión del dueño; nadie lo comenta. No es la misma grabación de 2.1 a menos que él lo pida.
+- **La mujer de la película** (6.0): la misma voz de la mujer, a propósito. Decisión del dueño; nadie lo comenta. Es otra grabación, un poco distorsionada, como de altavoz de cine (pedido del dueño).
 - **Hombre**: «Kanju - Hombre» `VRxdcVxJcLEYlTEK5LrR`. Amable, un poco cansado. No amenaza.
-- **Chica de la boletería**: voz nueva, por generar. Una sola versión. Joven, correcta, sin emoción.
+- **Chica de la boletería**: «Kanju - Chica de la boletería» `pCuuG5sqIZfbM3HU72ky`. Joven, correcta, sin emoción.
 
 La línea del café se lee igual en 0.3 y en 4.3. El ambiente (`amb`) de cada parte lo hace el dueño.
 
