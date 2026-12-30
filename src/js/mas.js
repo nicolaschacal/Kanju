@@ -455,7 +455,7 @@ muneco:[
   {"en": 5, "jp": "おきゃくさん は にもつ を もつことができません", "m": {"s": "おきゃくさん", "con": "は", "o": "にもつ", "v": "もつ", "f": 34, "te": 1, "es": "El huésped no puede llevar el equipaje, con cortesía"}},
   {"en": 8, "jp": "すいようび に おばあさん を てつだいます", "m": {"h": "すいようび", "o": "おばあさん", "v": "てつだう", "sin": 1, "f": 6, "es": "El miércoles ayudo a la abuela, con cortesía"}}],
  [{"en": 3, "m": {"sal": ["びょうき", "です", "から", "がっこう", "に", "いく"], "f": 7, "es": "Como estoy enfermo, no voy a la escuela, con cortesía"}},
-  {"en": 5, "jp": "おじさん は ふるい いす を うります", "m": {"s": "おじさん", "con": "は", "o": "いす", "v": "うる", "f": 6, "md": {"いす": {"a": "ふるい"}}, "es": "El tío vende una silla vieja, con cortesía"}},
+  {"en": 5, "jp": "おじさん は こうぼう で いす を うります", "m": {"s": "おじさん", "con": "は", "p": "こうぼう", "o": "いす", "v": "うる", "f": 6, "es": "El tío vende sillas en el taller, con cortesía"}},
   {"en": 8, "jp": "ベッド の うえ に まくら や シャツ が あります", "m": {"sal": ["ベッド", "の", "うえ", "に", "まくら", "や", "シャツ", "が", "ある"], "f": 6, "es": "Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía"}}],
  [{"en": 3, "jp": "おまわりさん は こまっています", "m": {"s": "おまわりさん", "con": "は", "v": "こまる", "f": 12, "te": 1, "es": "El policía está en apuros, con cortesía"}},
   {"en": 5, "m": {"sal": ["こんしゅう", "は", "さむい"], "f": 6, "es": "Esta semana hace frío, con cortesía"}},

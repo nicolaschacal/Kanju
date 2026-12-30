@@ -5,11 +5,13 @@
 const ESCALA=[[9,6],[6,5],[3,4]];let MANO='',SOBRA=[];
 const deSobra=()=>{const i=ORDEN.indexOf(S.h);return MI&&!MI.fus?ESCALA.find(([d])=>i>=d)?.[1]||0:0};
 const claseS=w=>w==='ある'||w==='いる'?'hay':VERB.includes(w)?'v':AA.includes(w)?RE.includes(w)?'r':'a':isN(w)?'n':ADV[w]?'d':'';
+// Suenan casi igual (taller, comisaría, parque): nunca juntas en la bandeja
+const CASI=['こうぼう','こうばん','こうえん'],casi=(a,b)=>a!==b&&CASI.includes(a)&&CASI.includes(b);
 const glosa=w=>(WD[w]?.[0]||'').toLowerCase().replace(/\(.*?\)/g,'').split(',').map(x=>x.trim()).filter(Boolean);
 function sobras(need,n,vale,fam){
   const ms=(MI.une||MI.op||[MI]).filter(m=>!m.sal),usa=[...new Set([...need,...ms.flatMap(usaPal)])],G=new Set(usa.flatMap(glosa)),U=new Set(usa.map(suena)),cerca=new Set(CUENTOS[S.h].pts.slice(Math.max(0,S.p-1),S.p+1).flatMap(palP));
   // Nada que signifique o suene lo mismo que una pieza necesaria: saldría otra frase igual de buena
-  const ok=S.w.filter(c=>vale(c)&&!usa.includes(c)&&!U.has(suena(c))&&!glosa(c).some(g=>G.has(g)));
+  const ok=S.w.filter(c=>vale(c)&&!usa.includes(c)&&!U.has(suena(c))&&!usa.some(u=>casi(c,u))&&!glosa(c).some(g=>G.has(g)));
   const P=[];ok.forEach(c=>{const k=claseS(c),T=TAB[c];let z=0,por='';need.forEach(w=>{let q=0;const W=TAB[w];
     if(fam.includes(c)&&fam.includes(w))q=5;
     else if(!k||claseS(w)!==k)return;
@@ -18,7 +20,7 @@ function sobras(need,n,vale,fam){
     else if(k==='a'){const m=ms.find(m=>m.v===w||Object.values(m.md||{}).some(x=>x.a===w)),s=m&&(m.v===w?m.s:Object.keys(m.md).find(x=>m.md[x].a===w));q=1;if(s&&T?.de?.includes(s))q+=3}
     else q=suena(c).slice(-1)===suena(w).slice(-1)?3:1;
     if(q>z){z=q;por=w}});if(z)P.push([z+(cerca.has(c)?1:0)+Math.random()*.9,c,por])});
-  P.sort((a,b)=>b[0]-a[0]);const out=[],van={},cabe=c=>!out.includes(c)&&!out.some(o=>suena(o)===suena(c)||glosa(o).some(g=>glosa(c).includes(g)));
+  P.sort((a,b)=>b[0]-a[0]);const out=[],van={},cabe=c=>!out.includes(c)&&!out.some(o=>casi(o,c)||suena(o)===suena(c)||glosa(o).some(g=>glosa(c).includes(g)));
   // Que cada palabra necesaria tenga su parecida antes de que otra tenga dos
   for(const t of [1,2,3,99])for(const [,c,por] of P)if(out.length<n&&(van[por]||0)<t&&cabe(c)){van[por]=(van[por]||0)+1;out.push(c)}
   for(const c of rnd([...ok]).sort((a,b)=>(S.u[a]||0)-(S.u[b]||0)))if(out.length<n&&cabe(c))out.push(c);

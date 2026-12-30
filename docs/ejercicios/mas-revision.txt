@@ -421,7 +421,7 @@
 16.5 [5/8] ♪ おきゃくさん は にもつ を もつことができません — El huésped no puede llevar el equipaje, con cortesía
 16.5 [8/8] ♪ すいようび に おばあさん を てつだいます — El miércoles ayudo a la abuela, con cortesía
 16.6 [3/8] びょうき です から がっこう に いきません — Como estoy enfermo, no voy a la escuela, con cortesía (hecha)
-16.6 [5/8] ♪ おじさん は ふるい いす を うります — El tío vende una silla vieja, con cortesía
+16.6 [5/8] ♪ おじさん は こうぼう で いす を うります — El tío vende sillas en el taller, con cortesía
 16.6 [8/8] ♪ ベッド の うえ に まくら や シャツ が あります — Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía (hecha)
 16.7 [3/8] ♪ おまわりさん は こまっています — El policía está en apuros, con cortesía
 16.7 [5/8] こんしゅう わ さむいです — Esta semana hace frío, con cortesía (hecha)

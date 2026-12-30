@@ -40,7 +40,7 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 - おじいさんは にんぎょうに ナイフを わたしました。 | El anciano le entregó el cuchillo al muñeco.
 
 ## 6. El regalo (や)
-- よる、おじいさんが ねるまえに、こうぼうから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido desdel taller.
+- よる、おじいさんが ねるまえに、こうぼうから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido desde el taller.
 - つくえの うえに、木や ナイフや ちいさい はこが あります。 | Encima de la mesa de trabajo hay madera, un cuchillo, una caja pequeña y otras cosas.
 - —なにを つくっていますか。 | —¿Qué estás haciendo?
 - —プレゼントです。おじいさんに あげます。 | —Un regalo. Es para usted.

@@ -530,7 +530,7 @@
 ## 16.6
 *ベッド の うえ に まくら や シャツ が ある|6 = Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía
 びょうき です から がっこう に いく|7 = Como estoy enfermo, no voy a la escuela, con cortesía
-*おじさん は ふるい いす を うる|6 = El tío vende una silla vieja, con cortesía
+*おじさん は こうぼう で いす を うる|6 = El tío vende sillas en el taller, con cortesía
 ## 16.7
 *おまわりさん は こまる|12 = El policía está en apuros, con cortesía
 こんしゅう は さむい|6 = Esta semana hace frío, con cortesía
