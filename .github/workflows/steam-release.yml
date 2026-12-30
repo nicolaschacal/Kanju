@@ -1,0 +1,33 @@
+name: Steam, armar versión
+
+# Arma las carpetas de Windows y Linux que pide Steam y las deja para bajar. Solo se lanza a mano; no sube nada a Steam.
+on:
+  workflow_dispatch:
+    inputs:
+      version_name:
+        description: "Versión (ej. 1.0.1)"
+        required: true
+        default: "1.0.0"
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: apps
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      VERSION_NAME: ${{ inputs.version_name }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/package-lock.json }
+      - run: npm ci --ignore-scripts
+      - run: npm run steam
+      - uses: actions/upload-artifact@v4
+        with: { name: 'kanju-windows-${{ inputs.version_name }}', path: apps/dist/windows, retention-days: 30 }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'kanju-linux-${{ inputs.version_name }}', path: apps/dist/linux, retention-days: 30 }

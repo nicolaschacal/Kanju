@@ -8,6 +8,7 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 - `src/js/casa.js` y `src/css/casa.css`: lo que se ve fuera de una partida: portada, comienzo, inicio con un recuadro por cuento y partes. `src/js/repaso.js`: «Repaso» y «Jugar libre».
 - `src/js/cuenta.js` y `api/`: guardar el avance con Google o Apple (opcional para quien juega).
 - `npm run build` une todo en `public/index.html`. No se sube al repo: lo arma Vercel.
+- `apps/`: las apps de iPhone, Android y Steam, armadas con este mismo juego (`docs/apps.md`).
 - `npm test` prueba la API con una base en memoria. `node pruebas/servidor.mjs` levanta el juego en http://localhost:4173.
 - `src/js/arte-tenebroso.js`: árbol, fuego, agua, gato y compañía, más beber, dormir e ir. `src/js/arte-cielo.js`: la montaña y los rayos del sol. `docs/historia-4/` guarda el guion original y la hoja de criaturas.
 - `src/js/voz.js` y `src/voz/`: la voz grabada, un paquete por cuento que se baja al abrirlo. Si falta un audio, habla la voz del teléfono.
