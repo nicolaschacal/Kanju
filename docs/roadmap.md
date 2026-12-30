@@ -9,7 +9,9 @@ La gramática y las palabras de cada cuento están en `plan-n5.md`.
 
 ## Pasos, en orden
 
-1. **Acordar aquí las historias del 17 al 26.** ← estamos aquí
+1. **Acordar aquí las historias del 17 al 26.** ← estamos aquí. El dueño pidió (30 dic) enfocarse primero en el 17: dejar listos historia, personajes y texto, sin cargarlo en el juego. Las demás, después.
+   - 17: desarrollo por partes en `cuentos/17-cine-borrador.md`, por aprobar.
+   - Esperan respuesta suya las propuestas del 18 al 26 (abajo).
 2. Revisar el plan: repartir palabras y kanji entre esos cuentos, según su tema.
 3. Escribir los textos, con los tres revisores.
 4. Dibujos: mostrarlos antes de que entren en el juego.
@@ -32,6 +34,16 @@ Se alternan gramática e intermedio (sin gramática grande, más palabras que vu
 | 24 | くれる | cartas, regalos, tiempo | «Gracias por venir» | Rechazada. Falta otra |
 | 25 | とき | animales, colores | «No le gusta la luz» | Sin respuesta del dueño |
 | 26 | つもり y repaso de todo | casa, planes | «Pensamos irnos mañana» | Rechazada. Falta otra |
+
+Propuestas del 30 dic, sin respuesta todavía:
+- 18 «Por favor, duerma»: autobús nocturno al norte. El hombre no quiere dormirse. «No dormí». El conductor: «Yo sí».
+- 19 «Un par de zapatos»: nueve invitados, once en la mesa. Todos se van y queda un par de zapatos.
+- 20 «Como en casa»: el cocinero pregunta a cada cliente dónde vive su mamá; se va lejos «a comprar carne». El hombre recomienda el lugar a la chica nueva.
+- 21 «Dicen que…»: cada rumor se vuelve verdad. La niña inventa «busca una casa». Golpean: «Dicen que vives aquí».
+- 22 «Incorrecto»: alguien corrige en rojo las frases del cuaderno. «Estoy solo en mi cuarto». Incorrecto.
+- 23 «El hombre que saluda»: no hay que saludar al hombre del puente. Al final saluda desde la ventana del niño.
+- 24 «Son las tres de la mañana»: la radio lee un mensaje de su mamá: «Hoy no vuelvo a casa». En la cocina, su mamá canta.
+- 26 «Pensamos quedarnos»: una familia ve llegar y huir a gente con cajas. Una anciana les pide lugar.
 
 Temas que pidió el dueño: un pueblo donde pasan cosas; una estación de radio que sintoniza cosas de madrugada.
 
