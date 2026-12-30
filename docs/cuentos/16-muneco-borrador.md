@@ -6,14 +6,14 @@ El sentido, según el dueño: el anciano sigue vivo y es él quien está en la m
 Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos son de madera, ni quién se las cambió. El anciano aparece y se nombra hasta el final; no insinuar que murió ni que es otro. El muñeco nunca miente y actúa con cariño. Todo en です/ます. Oraciones de dos ideas, nunca tres; cortas, los diálogos y el final.
 
 ## 1. La silla (de qué está hecho: で できています)
-- ちいさい みせに、おじいさんが ひとりで すんでいます。 | En una tienda pequeña vive un anciano, solo.
-- おじいさんは まいにち にんぎょうを つくって、みせで うります。 | El anciano hace muñecos todos los días y los vende en la tienda.
+- ちいさい こうぼうに、おじいさんが ひとりで すんでいます。 | En un taller pequeño vive un anciano, solo.
+- おじいさんは まいにち にんぎょうを つくって、こうぼうで うります。 | El anciano hace muñecos todos los días y los vende en el taller.
 - きょうの にんぎょうは こどもです。木で できています。 | El muñeco de hoy es un niño. Está hecho de madera.
 - ねるまえに、おじいさんは にんぎょうを いすに おきました。 | Antes de dormir, el anciano dejó el muñeco en una silla.
 - —おやすみなさい。 | —Buenas noches.
 
 ## 2. La mañana (ことが できます)
-- あさ、おじいさんは おきて、みせの でんきを つけました。 | Por la mañana, el anciano se despertó y prendió la luz de la tienda.
+- あさ、おじいさんは おきて、こうぼうの でんきを つけました。 | Por la mañana, el anciano se despertó y prendió la luz del taller.
 - —おはようございます。わたしは はなすことが できます。 | —Buenos días. Puedo hablar.
 - にんぎょうは いすに すわって、おじいさんを みています。 | El muñeco está sentado en la silla y mira al anciano.
 - おじいさんは わらいました。もう ひとりじゃないです。 | El anciano se rio. Ya no está solo.
@@ -35,19 +35,19 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 
 ## 5. Las manos (repaso de ことが できる, con «no»)
 - ふゆに なりました。おじいさんは てが いたくて、あまり しごとが できません。 | Llegó el invierno. Al anciano le duelen las manos y no puede trabajar mucho.
-- みせの にんぎょうが すくないですから、おじいさんは こまっています。 | Como hay pocos muñecos en la tienda, el anciano está en apuros.
+- こうぼうの にんぎょうが すくないですから、おじいさんは こまっています。 | Como hay pocos muñecos en el taller, el anciano está en apuros.
 - —わたしが てつだいます。わたしも にんぎょうを つくりたいです。 | —Yo lo ayudo. Yo también quiero hacer muñecos.
 - おじいさんは にんぎょうに ナイフを わたしました。 | El anciano le entregó el cuchillo al muñeco.
 
 ## 6. El regalo (や)
-- よる、おじいさんが ねるまえに、みせから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido desde la tienda.
+- よる、おじいさんが ねるまえに、こうぼうから おとが しました。 | De noche, antes de que el anciano se durmiera, se oyó un ruido desdel taller.
 - つくえの うえに、木や ナイフや ちいさい はこが あります。 | Encima de la mesa de trabajo hay madera, un cuchillo, una caja pequeña y otras cosas.
 - —なにを つくっていますか。 | —¿Qué estás haciendo?
 - —プレゼントです。おじいさんに あげます。 | —Un regalo. Es para usted.
 - —ありがとう。おやすみなさい。 | —Gracias. Buenas noches.
 
 ## 7. La clienta (repaso)
-- あさ、おんなのひとが みせに きました。 | Por la mañana, una mujer vino a la tienda.
+- あさ、おんなのひとが こうぼうに きました。 | Por la mañana, una mujer vino al taller.
 - —いらっしゃいませ。 | —Bienvenida.
 - にんぎょうは わらって、おちゃを だしました。 | El muñeco sonrió y sirvió té.
 - —おじいさんは おげんきですか。 | —¿El señor está bien?
@@ -66,12 +66,12 @@ Lo que nunca se dice (ni la lectura, ni Sensei, ni las preguntas): que las manos
 1: muñeco にんぎょう (se escribe al empezar), vender うる, caja はこ, meter いれる*
 2: おはようございます, nadar およぐ*, canción うた*, cantar うたう*
 3: música おんがく*, divertido たのしい*, guitarra ギター*, tocar ひく*, ordenar en fila ならべる*
-4: qué lástima ざんねん, pesado おもい*, liviano かるい*, cuchara スプーン*
+4: caja はこ, meter いれる*, qué lástima ざんねん, pesado おもい*, liviano かるい*, cuchara スプーン*
 5: poco すくない, mucho おおい*, estar en apuros こまる, ayudar てつだう, cuchillo ナイフ
 6: regalo プレゼント, ありがとう, radio ラジオ*
 7: いらっしゃいませ, おげんき, servir o tender だす, trabajar はたらく
 8: duro かたい, さようなら, que no se rompe じょうぶ*
-Fuera de la lista del N5 (tope, seis): にんぎょう, ざんねん, プレゼント, かたい.
+Fuera de la lista del N5 (tope, seis): こうぼう, にんぎょう, ざんねん, プレゼント, かたい.
 
 Avisos: 木 (árbol y madera); で できています y なにで; まえに (se explica en la 1; en la 4, おじいさんが ねるまえに: quien hace lo de «antes de» lleva «が»); したを むく (cabizbajo); ことが できます; のが すきです; しごとが できません (sin «こと»); や; おげんきですか; だす. En el sobre: おじいさん (también, cualquier señor mayor), ありがとう, おはようございます. つくえ, aquí «mesa de trabajo».
 Cada forma, en dos partes: «や», también en el muro de la 7 u 8; «のが すきです», en el de la 5.

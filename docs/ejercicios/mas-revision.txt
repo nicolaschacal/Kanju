@@ -408,9 +408,9 @@
 16.1 [3/8] かようび に くすり を のみます — El martes tomo la medicina, con cortesía
 16.1 [5/8] ♪ ベッド は 木 で できています — La cama está hecha de madera, con cortesía
 16.1 [8/8] ♪ がくせい は ねる まえに、まど を しめます — Antes de dormir, el estudiante cierra la ventana, con cortesía
-16.2 [3/8] ♪ こども は にんぎょう を はこ に いれます — El niño mete el muñeco en la caja, con cortesía
-16.2 [5/8] ♪ いもうと は ひとりで シャツ を ⁠きることができます — La hermana menor puede ponerse la camisa sola, con cortesía
-16.2 [8/8] おばあさん わ りょこうすることができません — La abuela no puede viajar, con cortesía
+16.2 [3/8] ♪ いもうと は ひとりで シャツ を ⁠きることができます — La hermana menor puede ponerse la camisa sola, con cortesía
+16.2 [5/8] おばあさん わ りょこうすることができません — La abuela no puede viajar, con cortesía
+16.2 [8/8] ♪ おとうさん は にんぎょう を みがきます — Papá lustra el muñeco, con cortesía
 16.3 [3/8] かぜ が ふいています — Está soplando el viento, con cortesía
 16.3 [5/8] ♪ おとこのひと は かわ を みるのがすきです — Al hombre le gusta mirar el río, con cortesía
 16.3 [8/8] ♪ この 木 は ふといです — Este árbol es grueso, con cortesía

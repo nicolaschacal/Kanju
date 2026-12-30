@@ -514,7 +514,7 @@
 ## 16.2
 *いもうと は ひとりで シャツ を きる|33 = La hermana menor puede ponerse la camisa sola, con cortesía
 おばあさん は りょこうする|34 = La abuela no puede viajar, con cortesía
-*こども は にんぎょう を はこ に いれる|6 = El niño mete el muñeco en la caja, con cortesía
+*おとうさん は にんぎょう を みがく|6 = Papá lustra el muñeco, con cortesía
 ## 16.3
 *おとこのひと は かわ を みる|35 = Al hombre le gusta mirar el río, con cortesía
 かぜ が ふく|12 = Está soplando el viento, con cortesía
