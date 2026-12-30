@@ -514,7 +514,7 @@
 ## 16.2
 *いもうと は ひとりで シャツ を きる|33 = La hermana menor puede ponerse la camisa sola, con cortesía
 おばあさん は りょこうする|34 = La abuela no puede viajar, con cortesía
-*おとうさん は テーブル を みがく|6 = Papá lustra la mesa, con cortesía
+*こども は にんぎょう を はこ に いれる|6 = El niño mete el muñeco en la caja, con cortesía
 ## 16.3
 *おとこのひと は かわ を みる|35 = Al hombre le gusta mirar el río, con cortesía
 かぜ が ふく|12 = Está soplando el viento, con cortesía
@@ -522,7 +522,7 @@
 ## 16.4
 *この ホテル は 木 で できる|12 = Este hotel está hecho de madera, con cortesía
 その ルール は ⁠へん|6 = Esa norma es rara, con cortesía
-*あの まくら は かるい|6 = Aquella almohada es liviana, con cortesía
+*あの にんぎょう は かるい|6 = Aquel muñeco es liviano, con cortesía
 ## 16.5
 *すいようび に おばあさん を てつだう|6 = El miércoles ayudo a la abuela, con cortesía
 せなか が いたい /から/ そうじする|6/34 = Me duele la espalda, así que no puedo limpiar, con cortesía
@@ -530,11 +530,11 @@
 ## 16.6
 *ベッド の うえ に まくら や シャツ が ある|6 = Encima de la cama hay una almohada, una camisa y otras cosas, con cortesía
 びょうき です から がっこう に いく|7 = Como estoy enfermo, no voy a la escuela, con cortesía
-*プレゼント は げんかん に ある|6 = El regalo está en la entrada, con cortesía
+*おじさん は ふるい いす を うる|6 = El tío vende una silla vieja, con cortesía
 ## 16.7
-*おまわりさん は よる はたらく|6 = El policía trabaja de noche, con cortesía
+*おまわりさん は こまる|12 = El policía está en apuros, con cortesía
 こんしゅう は さむい|6 = Esta semana hace frío, con cortesía
-*おきゃくさん は かぎ を だす|6 = El huésped saca la llave, con cortesía
+*おかあさん は ナイフ を はこ に いれる|6 = Mamá mete el cuchillo en la caja, con cortesía
 ## 16.8
 *この ベッド は とても かたい|6 = Esta cama es muy dura, con cortesía
 でぐち は まど の ほう に ある|6 = La salida está hacia la ventana, con cortesía
