@@ -94,25 +94,26 @@ function portada(){const{e,viva}=escena(portada),nuevo=!(S.k&&(S.done||S.mx));po
 function ofrece(){if(actual!==portada||portada.link||S.k||CT.token||!(NUBE.google||NUBE.apple))return;mueve(portada.pie,{dy:-24},260);portada.link=enlace(esc,'Ya tengo avance guardado',H-sB-54,()=>entraCuenta(),{x:75,w:240})}
 
 // ---------- 2. La casa: los colores, las tapas y los botones de la web ----------
-const PAP='#FFF1CF',GR='#6B5E48',AMA='#F6C445';document.documentElement.style.setProperty('--pap',PAP);
+// el fondo es el negro de la portada (pedido del dueño, 30 dic 2026): AR es el texto secundario, SU los botones redondos y HU el hueco de lo que falta
+const AR='#C9BCA4',AMA='#F6C445',HU='#5A5046';
 // dos renglones parejos, sin dejar una palabra sola
 const parejo=(t,n)=>{if(t.length<=n)return[t];const p=t.split(' ');let m=null;for(let i=1;i<p.length;i++){const a=p.slice(0,i).join(' '),b=p.slice(i).join(' '),z=Math.max(a.length,b.length)+(a.endsWith(',')?-4:0)+(/(^| )(de|la|el|los|las|a|en|un|una|por|al|del|y|que|no|se)$/i.test(a)?3:0);if(!m||z<m.z)m={z,l:[a,b]}}return m.l};
 const cabe=(L,z,n)=>Math.min(z,z*n/Math.max(...L.map(l=>l.length)));
-const SOM=[,'0 1px 2px rgba(70,50,20,.08),0 5px 14px rgba(70,50,20,.10)','0 2px 5px rgba(70,50,20,.08),0 16px 36px rgba(70,50,20,.18)'];
+const SOM=[,'0 1px 2px rgba(0,0,0,.2),0 5px 14px rgba(0,0,0,.22)','0 2px 5px rgba(0,0,0,.2),0 16px 36px rgba(0,0,0,.35)'];
 const caja=(e,f,r,s=0)=>{e.caja={f,r,s};e.style.background=f;e.style.borderRadius=r+'px';if(s)e.style.boxShadow=SOM[s];return e};
 const LISTA=()=>JUEGO.lista(),ACT=()=>JUEGO.actual();
 const mezcla=(a,b,t)=>{const p=c=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)),A=p(a),B=p(b);return'#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
-const gris=c=>{const n=parseInt(c.slice(1),16),v=Math.round((n>>16)*.3+(n>>8&255)*.59+(n&255)*.11).toString(16).padStart(2,'0');return'#'+v+v+v},palido=c=>mezcla(gris(c),'#FFFFFF',.42);
+const gris=c=>{const n=parseInt(c.slice(1),16),v=Math.round((n>>16)*.3+(n>>8&255)*.59+(n&255)*.11).toString(16).padStart(2,'0');return'#'+v+v+v},apagado=(c,t=.5)=>mezcla(gris(c),NO,t);
 const IC={repaso:c=>`<path d="M-8.600,-5.200A10,10 0 1 1 -9.900,2.200" fill="none" stroke="${c}" stroke-width="2.900" stroke-linecap="round"/><path d="M-10.200,-11.300V-4.600H-3.500" fill="none" stroke="${c}" stroke-width="2.900" stroke-linecap="round" stroke-linejoin="round"/>`,
   diario:c=>`<path transform="translate(-13 -13)" d="M13 6.500C10 4.400 6.500 4 3 4.600V20.400c3.500-.6 7-.2 10 1.900 3-2.100 6.500-2.500 10-1.900V4.600C19.500 4 16 4.400 13 6.500ZM13 6.500V22" fill="none" stroke="${c}" stroke-width="2.500" stroke-linejoin="round" stroke-linecap="round"/>`,
   vuelve:c=>`<path d="M3.500-7L-3.500,0L3.500,7" fill="none" stroke="${c}" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`};
 const galon=(x,y,c)=>`<path d="M${x},${y-5}L${x+5},${y}L${x},${y+5}" fill="none" stroke="${c}" stroke-width="2.600" stroke-linecap="round" stroke-linejoin="round"/>`;
-function redondo(p,{x,y,d=46,ic,t,fn}){const e=pon(p,{x,y,w:d,h:d,btn:t,fn:()=>{son('toca');fn()},cls:'pre'},`<g transform="translate(${d/2} ${d/2})">${ic(NO)}</g>`);return caja(e,CR,d/2,1)}
-const papelDe=(e,c=PAP)=>{const f=pon(e,{x:-2,y:-2,w:W+4,h:H+4});caja(f,c,0);suelo(c);return f};
+function redondo(p,{x,y,d=46,ic,t,fn}){const e=pon(p,{x,y,w:d,h:d,btn:t,fn:()=>{son('toca');fn()},cls:'pre'},`<g transform="translate(${d/2} ${d/2})">${ic(CR)}</g>`);return caja(e,SU,d/2)}
+const fondoDe=(e,c=NO)=>{const f=pon(e,{x:-2,y:-2,w:W+4,h:H+4});caja(f,c,0);suelo(c);return f};
 
 // ---------- Los dibujos, tal como están en la web ----------
 function yokai(p,c,x,y,w,h,r=0){const A=JUEGO.arte(c),e=pon(p,{x,y,w,h,r});e.innerHTML=`<svg class="cr mira" viewBox="${A.vb}" aria-hidden="true">${A.html}</svg>`;return e}
-const sinColor=e=>{e.gris=1;e.caja.f=e.style.background=palido(e.cielo);e.querySelectorAll('svg').forEach(s=>{s.style.filter='grayscale(1)';s.style.opacity=s.parentNode.tierra?.55:1})};
+const sinColor=(e,t)=>{e.gris=1;e.caja.f=e.style.background=apagado(e.cielo,t);e.querySelectorAll('svg').forEach(s=>{s.style.filter='grayscale(1)';s.style.opacity=s.parentNode.tierra?.42:s.classList.contains('cr')?.8:1})};
 const conColor=e=>{e.gris=0;e.style.transition='background-color .7s ease';e.caja.f=e.style.background=e.cielo;e.querySelectorAll('svg').forEach(s=>{s.style.transition='filter .7s ease,opacity .7s ease';s.style.filter='';s.style.opacity=''})};
 // la tapa del cuento: la misma pantalla de inicio de la web, recortada en el recuadro
 function tapa(p,o,{x=0,y=0,w,h},apagada){const z=w/390,V=844,y0=V*.745-h/z,Y=v=>(v-y0)*z,e=caja(pon(p,{x,y,w,h}),o.bg,22,0);e.style.overflow='hidden';e.cielo=o.bg;
@@ -120,15 +121,15 @@ function tapa(p,o,{x=0,y=0,w,h},apagada){const z=w/390,V=844,y0=V*.745-h/z,Y=v=>
   pon(e,{x:0,y:0,w,h},`<path d="M0,${Y(494)}Q${w/2},${Y(468)} ${w},${Y(494)}V${h+2}H0Z" fill="${o.tierra}"/>`).tierra=1;
   JUEGO.tapa(o.h).forEach(([a,l,b,ww,hh,g])=>yokai(e,a,l/100*w,Y(V*(1-(b+hh)/100)),ww/100*w,hh/100*V*z,g));if(apagada)sinColor(e);return e}
 // la escena de una parte, con los lugares de la web
-function escenaDe(p,o,j,{x=0,y=0,w,h},r=22,apagada){const q=o.partes[j],e=caja(pon(p,{x,y,w,h}),q.sk,r,0);e.style.overflow='hidden';e.cielo=q.sk;
-  pon(e,{x:0,y:0,w,h},`<path d="M${-w*.05},${h*.775}Q${w/2},${h*.69} ${w*1.05},${h*.775}V${h+2}H${-w*.05}Z" fill="${o.tierra}"/>`).tierra=1;q.ar.forEach(([a,l,b,ww,hh,g])=>yokai(e,a,l/100*w,h*(1-(b+hh)/100),ww/100*w,hh/100*h,g));if(apagada)sinColor(e);return e}
+function escenaDe(p,o,j,{x=0,y=0,w,h},r=22,apagada,t){const q=o.partes[j],e=caja(pon(p,{x,y,w,h}),q.sk,r,0);e.style.overflow='hidden';e.cielo=q.sk;
+  pon(e,{x:0,y:0,w,h},`<path d="M${-w*.05},${h*.775}Q${w/2},${h*.69} ${w*1.05},${h*.775}V${h+2}H${-w*.05}Z" fill="${o.tierra}"/>`).tierra=1;q.ar.forEach(([a,l,b,ww,hh,g])=>yokai(e,a,l/100*w,h*(1-(b+hh)/100),ww/100*w,hh/100*h,g));if(apagada)sinColor(e,t);return e}
 
 // ---------- El inicio ----------
 let foco=0,partida=0;
-function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papelDe(e);const O=LISTA(),N=O.length,ac=ACT(),cerrado=j=>!O[j].ab;partida=O[ac].mx<O[ac].n?ac:-1;cuento.v=null;if(gana&&!i)gana=0;foco=gana&&!RED()?i-1:i;atras=()=>vuelve_();
+function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));fondoDe(e);const O=LISTA(),N=O.length,ac=ACT(),cerrado=j=>!O[j].ab;partida=O[ac].mx<O[ac].n?ac:-1;cuento.v=null;if(gana&&!i)gana=0;foco=gana&&!RED()?i-1:i;atras=()=>vuelve_();
   const D=58,yb=H-Math.max(sB+4,14)-20-D,ys=yb-54,yt=ys-62,ct=sT+74,ch=Math.min(yt-18-ct,400),cw=ch*.664,cy=ct+(yt-14-ct-ch)/2,cx=(W-cw)/2;inicio.carta={x:cx,y:cy,w:cw,h:ch,r:22};
   // arriba: dónde vas y quién eres
-  const pu=pon(e,{x:95,y:sT+22,w:200,h:20}),puntos=()=>{const p=9,x0=100-(N-1)*p/2;pu.innerHTML=`<svg viewBox="0 0 200 20" aria-hidden="true">${O.map((_,j)=>j===foco?`<rect x="${x0+j*p-5}" y="7.500" width="10" height="5" rx="2.500" fill="${NO}"/>`:`<circle cx="${x0+j*p+(j<foco?-3:3)}" cy="10" r="2" fill="${NO}" opacity=".25"/>`).join('')}</svg>`};
+  const pu=pon(e,{x:95,y:sT+22,w:200,h:20}),puntos=()=>{const p=9,x0=100-(N-1)*p/2;pu.innerHTML=`<svg viewBox="0 0 200 20" aria-hidden="true">${O.map((_,j)=>j===foco?`<rect x="${x0+j*p-5}" y="7.500" width="10" height="5" rx="2.500" fill="${CR}"/>`:`<circle cx="${x0+j*p+(j<foco?-3:3)}" cy="10" r="2" fill="${CR}" opacity=".34"/>`).join('')}</svg>`};
   const av=pon(e,{x:W-66,y:sT+10,w:44,h:44,btn:'Tu perfil y ajustes',cls:'pre',z:4,fn:()=>{son('toca');aparece(()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.usuario();modo('juego')})}});caja(av,AMA,22,1);const am=caja(pon(av,{x:0,y:0,w:44,h:44}),'none',22);am.style.overflow='hidden';yokai(am,'Y1',-3,2,50,50);
   // los recuadros: uno de frente y los vecinos asomando, inclinados
   const pista=pon(e,{x:0,y:cy-16,w:W,h:ch+32,z:2});pista.classList.remove('mudo');pista.classList.add('pista');
@@ -145,14 +146,14 @@ function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papel
   const abre=()=>{son('trazo');const f=foco;crece(()=>cuento(f),inicio.carta)},toco=v=>{const x=(v.clientX-innerWidth/2)/k;if(Math.abs(x)>cw/2+4)return va(foco+(x>0?1:-1));cerrado(foco)?niega():abre()};
   // debajo: el título, cuánto va, y el botón que sigue derecho con la próxima parte
   const cap=pon(e,{x:0,y:0,w:W,h:H,z:3});let bl;const suave=x=>{if(bl.ot&&!RED()&&x.animate)x.animate([{opacity:0},{opacity:1}],{duration:170,easing:'ease'});return x};const xg=22+D+10,wg=W-2*xg;
-  const textos=()=>{const ot=!!bl;bl?.remove();bl=pon(cap,{x:0,y:0,w:W,h:H});bl.ot=ot;puntos();const o=O[foco],fin=o.mx>=o.n,ce=cerrado(foco),L=o.t.length<19?[o.t]:parejo(o.t,18),z=cabe(L,26,19);suave(letras(bl,{x:24,y:yt+60-z*L.length*1.14,w:342},L.map(t=>[t,z,{po:1,a:'start',c:NO,i:1.14}])));
-    const s=ce?'Se abre al terminar el anterior':fin?o.le?'Cuento completo':'Falta leerlo entero':o.mx?`${o.mx} de ${o.n} partes hechas`:`${o.n} partes`;const an=[...s].reduce((q,x)=>q+(' il1'.includes(x)?4.500:'rtfj'.includes(x)?6.200:9),0);const su=pon(bl,{x:20,y:ys-1,w:ce?300:an+34,h:44,...(ce?{}:{btn:s+'. Ver las partes',cls:'pre',fn:abre})},tx(s,4,26,16,{a:'start',c:GR})+(ce?'':galon(an+15,21,GR)));suave(su);if(ce){bl.aviso=su;su.fuerte=`<svg viewBox="0 0 300 44" aria-hidden="true">${tx(s,4,26,16,{a:'start',c:NO,w:900})}</svg>`}
+  const textos=()=>{const ot=!!bl;bl?.remove();bl=pon(cap,{x:0,y:0,w:W,h:H});bl.ot=ot;puntos();const o=O[foco],fin=o.mx>=o.n,ce=cerrado(foco),L=o.t.length<19?[o.t]:parejo(o.t,18),z=cabe(L,26,19);suave(letras(bl,{x:24,y:yt+60-z*L.length*1.14,w:342},L.map(t=>[t,z,{po:1,a:'start',c:CR,i:1.14}])));
+    const s=ce?'Se abre al terminar el anterior':fin?o.le?'Cuento completo':'Falta leerlo entero':o.mx?`${o.mx} de ${o.n} partes hechas`:`${o.n} partes`;const an=[...s].reduce((q,x)=>q+(' il1'.includes(x)?4.500:'rtfj'.includes(x)?6.200:9),0);const su=pon(bl,{x:20,y:ys-1,w:ce?300:an+34,h:44,...(ce?{}:{btn:s+'. Ver las partes',cls:'pre',fn:abre})},tx(s,4,26,16,{a:'start',c:AR})+(ce?'':galon(an+15,21,AR)));suave(su);if(ce){bl.aviso=su;su.fuerte=`<svg viewBox="0 0 300 44" aria-hidden="true">${tx(s,4,26,16,{a:'start',c:CR,w:900})}</svg>`}
     const a=O[ac],t=ce?'Ir a mi cuento':fin?'Leer el cuento':o.mx||o.b?'Seguir':'Empezar',f=()=>{son('toca');if(ce)return va(ac);if(fin)return aparece(()=>{atras=()=>aparece(()=>inicio(foco),-1);JUEGO.lee(o.h,()=>atras());modo('juego')});atras=()=>vuelve_();crece(()=>JUEGO.seguir(o.h),{x:xg,y:yb,w:wg,h:D,r:29})},q=ce?a:o,j=Math.min(q.mx,q.n-1);
-    const b=caja(pon(bl,{x:xg,y:yb,w:wg,h:D,btn:t+(ce||fin?'':': '+o.parte),cls:'pre',fn:f},tx(t,wg/2+(ce||fin?20:10),D/2+6.500,ce||fin?17.500:18.500,{c:CR,w:900})+(ce||fin?'':`<path d="M${wg-34},${D/2}h13m-6-6l6,6l-6,6" fill="none" stroke="${CR}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>`)),NO,D/2,1);escenaDe(b,q,j,{x:9,y:9,w:40,h:40},20);di(o.t+'. '+s)};
+    const b=caja(pon(bl,{x:xg,y:yb,w:wg,h:D,btn:t+(ce||fin?'':': '+o.parte),cls:'pre',fn:f},tx(t,wg/2+(ce||fin?20:10),D/2+6.500,ce||fin?17.500:18.500,{c:NO,w:900})+(ce||fin?'':`<path d="M${wg-34},${D/2}h13m-6-6l6,6l-6,6" fill="none" stroke="${NO}" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/>`)),CR,D/2,1);escenaDe(b,q,j,{x:9,y:9,w:40,h:40},20);di(o.t+'. '+s)};
   // repaso: frases de todos los cuentos, hasta donde llegaste
   const rep=JUEGO.hayRepaso();if(rep)redondo(cap,{x:22,y:yb,d:D,t:'Repaso',ic:IC.repaso,fn:()=>{const c={x:22+D/2,y:yb+D/2};atras=()=>encoge(()=>inicio(foco),c);crece(()=>{JUEGO.repaso();modo('juego')},c)}});
   redondo(cap,{x:W-22-D,y:yb,d:D,t:'Diario',ic:IC.diario,fn:()=>hoja('diario')});
-  [...(rep?[['Repaso',22]]:[]),['Diario',W-22-D]].forEach(([t,x])=>pon(cap,{x:x-10,y:yb+D+2,w:D+20,h:20},tx(t,D/2+10,15,14,{c:NO,w:900})));
+  [...(rep?[['Repaso',22]]:[]),['Diario',W-22-D]].forEach(([t,x])=>pon(cap,{x:x-10,y:yb+D+2,w:D+20,h:20},tx(t,D/2+10,15,14,{c:CR,w:900})));
   coloca();textos();
   if(gana){const luz=()=>{const c=Q[i]?.cara;if(!e.isConnected||!c?.gris)return;gana=0;conColor(c);son('brillo');son('premio',.2,.6)};if(RED())luz();else espera(500).then(()=>{if(!e.isConnected)return;if(foco===i-1)va(i);return espera(560)}).then(luz)}
   if(entra)[[pista,{a:0,dy:60},100],[cap,{a:0,dy:24},340]].forEach(([n,q,t])=>{Object.assign(n._,q);pinta(n);mueve(n,{dy:0,a:1},520,'cubic-bezier(.2,1.1,.3,1)',t)});
@@ -160,16 +161,16 @@ function inicio(i=ACT(),{entra,gana}={}){const{e}=escena(()=>inicio(foco));papel
 const vuelve_=()=>encoge(()=>inicio(foco),inicio.carta);
 
 // ---------- El cuento por dentro: sus partes, colgadas como escenas ----------
-function cuento(i){const{e}=escena(()=>cuento(i)),O=LISTA(),o=O[i],antes=cuento.v?.i===i&&cuento.v.mx===o.mx?cuento.v.y:-1,ac=ACT(),C=o.bg,F=o.fg;papelDe(e,C);foco=i;partida=O[ac].mx<O[ac].n?ac:-1;atras=()=>cuento(i);const r=document.createElement('div');r.className='rueda';r._rueda=1;e.append(r);let y=sT+84,ys=0;
+function cuento(i){const{e}=escena(()=>cuento(i)),O=LISTA(),o=O[i],antes=cuento.v?.i===i&&cuento.v.mx===o.mx?cuento.v.y:-1,ac=ACT(),F=CR;fondoDe(e);foco=i;partida=O[ac].mx<O[ac].n?ac:-1;atras=()=>cuento(i);const r=document.createElement('div');r.className='rueda';r._rueda=1;e.append(r);let y=sT+84,ys=0;
   const L=[];for(let j=0,g=1;j<o.n;g=!g){if(g||o.n-j===1){L.push([j]);j++}else{L.push([j,j+1]);j+=2}}
   L.forEach(f=>{const g=f.length===1,w=g?252:163,h=Math.round(w*1.03),R=f.map(j=>parejo(o.partes[j].t,g?30:19)),alto=Math.max(...f.map((j,n)=>R[n].length*19+(j===o.mx&&o.ab?18:0)));f.forEach((j,n)=>{const q=o.partes[j],hecha=j<o.mx,ya=j===o.mx&&o.ab,x=g?(W-w)/2:24+n*179,y0=y,b=pon(r,{x,y,w,h:h+10+alto,btn:q.t+(hecha?', hecha':ya?', sigue aquí':', cerrada'),cls:'pre',fn:()=>{if(hecha){son('toca');otraVez(i,j)}else if(ya){son('trazo');const c={x,y:y0-(r.scrollTop||0),w,h,r:24};atras=()=>encoge(()=>cuento(i),c);crece(()=>JUEGO.seguir(o.h),c)}else{son('mal',0,.5);pie(1);di('Se abre al terminar '+o.partes[j-1].t);clearTimeout(b.tm);b.tm=setTimeout(()=>pie(0),2200);if(!RED()&&b.animate)b.animate([0,-6,5,-3,0].map(x=>({translate:x+'px'})),{duration:300})}}});
-      if(ya)caja(pon(b,{x:-4,y:-4,w:w+8,h:h+8}),NO,28);caja(pon(b,{x:0,y:0,w,h}),'#FFFFFF',24,ya?0:1);escenaDe(b,o,j,{x:5,y:5,w:w-10,h:h-10},19,!hecha);
+      if(ya)caja(pon(b,{x:-4,y:-4,w:w+8,h:h+8}),AMA,28);caja(pon(b,{x:0,y:0,w,h}),hecha||ya?'#FFFFFF':HU,24,ya?0:1);escenaDe(b,o,j,{x:5,y:5,w:w-10,h:h-10},19,!hecha,ya?.3:.5);
       const T=pon(b,{x:0,y:h+4,w,h:alto+6}),pie=av=>{const l=av?['Primero, la anterior']:R[n],c=l.length;T.innerHTML=`<svg viewBox="0 0 ${w} ${alto+6}" aria-hidden="true">${l.map((t,q)=>tx(t,w/2,19+q*19,cabe([t],16.500,g?30:20),{c:F,w:900})).join('')}${ya&&!av?tx('Sigue aquí',w/2,18+c*19,14,{c:F}):''}</svg>`};pie(0);if(ya)ys=y+h+alto});y+=h+alto+34});
   // y después, el cuento que viene
   // con algo ya jugado, el muro de este cuento, solo con lo suyo
   if(o.mx){const yl=y+4;caja(pon(r,{x:(W-196)/2,y:y+4,w:196,h:52,btn:'Jugar libre',cls:'pre',fn:()=>{son('toca');const c={x:(W-196)/2,y:yl-r.scrollTop,w:196,h:52,r:26};atras=()=>encoge(()=>cuento(i),c);crece(()=>{JUEGO.libre(o.h);modo('juego')},c)}},tx('Jugar libre',98,32.500,17.500,{c:NO,w:900})),CR,26,1);y+=78}
   // cuento terminado: cuánto sabes de él, y jugarlo otra vez entero
-  if(o.le){y-=4;letras(r,{x:0,y,w:W},[[`Tu nivel en este cuento: ${o.nv} %`,15,{c:F,w:900}]]);y+=28;const yl=y,w=o.vu===undefined?216:282,x=(W-w)/2;caja(pon(r,{x,y,w,h:52,btn:o.vu===undefined?'Volver a jugarlo':'Seguir la vuelta',cls:'pre',fn:()=>{son('toca');const c={x,y:yl-r.scrollTop,w,h:52,r:26};atras=()=>encoge(()=>cuento(i),c);crece(()=>{JUEGO.vuelta(o.h);modo('juego')},c)}},tx(o.vu===undefined?'Volver a jugarlo':`Seguir jugándolo: parte ${o.vu+1} de ${o.n}`,w/2,32.500,o.vu===undefined?17.500:16,{c:CR,w:900})),NO,26,1);y+=78}
+  if(o.le){y-=4;letras(r,{x:0,y,w:W},[[`Tu nivel en este cuento: ${o.nv} %`,15,{c:F,w:900}]]);y+=28;const yl=y,w=o.vu===undefined?216:282,x=(W-w)/2;caja(pon(r,{x,y,w,h:52,btn:o.vu===undefined?'Volver a jugarlo':'Seguir la vuelta',cls:'pre',fn:()=>{son('toca');const c={x,y:yl-r.scrollTop,w,h:52,r:26};atras=()=>encoge(()=>cuento(i),c);crece(()=>{JUEGO.vuelta(o.h);modo('juego')},c)}},tx(o.vu===undefined?'Volver a jugarlo':`Seguir jugándolo: parte ${o.vu+1} de ${o.n}`,w/2,32.500,o.vu===undefined?17.500:16,{c:CR,w:900})),SU,26);y+=78}
   // con ?todo, el cuento se puede jugar como recién llegado
   if(TODO){const yl=y-10;enlace(r,'Jugar desde el principio',yl,()=>{atras=()=>encoge(()=>cuento(i),{x:W/2,y:H/2});crece(()=>JUEGO.desdeCero(o.h),{x:W/2,y:H/2})},{x:75,w:240,c:F});y+=52}
   if(O[i+1]){const p=O[i+1],ce=!p.ab,w=150,h=w/.664;letras(r,{x:0,y:y+14,w:W},[['Siguiente cuento',15,{c:F}]]);y+=52;const b=pon(r,{x:(W-w)/2,y,w,h,r:-2,btn:p.t+(ce?', cerrado':''),cls:'pre',fn:()=>{son('toca');aparece(()=>inicio(i+1),-1)}});caja(b,'none',18,2);const c=tapa(b,p,{w,h},ce);c.caja.r=18;c.style.borderRadius='18px';y+=h+16;const l=parejo(p.t,18);letras(r,{x:0,y,w:W},l.map(t=>[t,21,{po:1,c:F,i:1.16}]));y+=l.length*25}
