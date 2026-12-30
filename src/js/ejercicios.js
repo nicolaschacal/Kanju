@@ -15,7 +15,7 @@ const deOido=o=>({...o.m,oido:o.jp}),hizoX=i=>S.vi.includes('X'+S.p+'.'+i),mas=(
   claveO=o=>o.oido+(S.tot||0),tapada=o=>!!o?.oido&&!S.off.voz&&LEIDA!==claveO(o);
 // Qué frase de oído toca ahora, si toca. En la práctica libre, una cada cuatro
 function turno(){if(PRU||TALE||FOCO)return null;
-  if(LIBRE){if(LT<0||LT>(S.tot||0))LT=S.tot||0;return(S.tot||0)-LT<3?null:rnd(oidas())[0]||null}
+  if(LIBRE){if(LT<0||LT>(S.tot||0))LT=S.tot||0;return(S.tot||0)-LT<3?null:rnd(oidas()).find(x=>posible(x.m))||null}
   if(!enHilo()||repasa())return null;const i=mas().findIndex((x,i)=>S.b>=x.en&&!hizoX(i));return i<0?null:{...mas()[i],i}}
 // Se ve igual que un pedido escrito: el mismo lugar, la misma letra. La frase se toca para oírla otra vez
 function ponOido(m,o){const k=claveO(o),p=m.querySelector('p'),di=()=>{again(p.querySelector('.oi'),'pop',500);speak(vozO(o.oido))};m.querySelector(':scope>button')?.remove();m.classList.remove('con');

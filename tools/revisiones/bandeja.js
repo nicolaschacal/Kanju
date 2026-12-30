@@ -1,0 +1,10 @@
+// Lo que de verdad sale: pedidos sacados con las funciones del juego, en estados distintos
+(async()=>{const mal={},n={},t={max:0,sum:0,c:0};const nota=(k,h,m)=>(mal[k]??=new Set).add(h+': '+es(m)+' ['+(respuesta(m.op?{...m,op:undefined,...m.op[0]}:m).FR.map(suena).join(' '))+' f'+(m.f||(m.une||[]).map(x=>x.f||0))+']');
+const estado=(hi,fr)=>{ORDEN.forEach((q,i)=>{const k=i<=hi?CUENTOS[q].pts.length:0,vi=i<=hi?['F']:[];if(q===S.h){S.mx=S.p=k;S.vi=vi}else S.hs[q]={p:k,b:0,fb:0,mx:k,vi,bk:null,el:{}}});
+ S.w=[...new Set(['木',...ORDEN.slice(0,hi+1).flatMap(q=>[CUENTOS[q].k,...CUENTOS[q].base,...CUENTOS[q].pts.flatMap(palP)])])].filter(w=>w&&w!=='だ');S.ph={};S.u={};S.w.forEach(w=>S.u[w]=3);S.fr=fr;S.te=1;S.co=2;S.gp=[]};
+n.x=0;const T0=()=>[...document.querySelectorAll('[data-w]')].filter(b=>!b.closest('#sc')&&!b.closest('#ln')&&b.offsetWidth);const z=ms=>new Promise(r=>setTimeout(r,ms));
+for(const [i,h] of ORDEN.entries())for(const L of [h,'todo']){estado(i,1);if(h!==S.h)pon(h);LIBRE=L;FOCO='';S.vi.push('par','une1','une2','oido','F');MI=null;FR=[];REC=[];PEND=null;
+ for(let r=0;r<14;r++){MI=null;FR=[];busy=0;S.tot=(S.tot||0)+1;if(r%5===0)LT=S.tot-5;home();await z(12);if(!MI){(mal['sin pedido']??=[]).push(h+L);continue}n.x++;
+  const ok=(MI.op||[MI]).some(x=>{const m={...MI,op:undefined,...x},R=respuesta(m),B=T0().map(b=>b.dataset.w),need=R.FR.slice();FR.forEach(w=>{const k=need.indexOf(w);if(k>=0)need.splice(k,1)});return need.every(w=>B.includes(w)||w==='だ'&&B.includes('だ'))});
+  if(!ok)(mal['pieza que no está en la bandeja']??=[]).push(L+'/'+h+' '+es(MI)+' '+respuesta(MI).FR.map(suena).join(' ')+' || '+T0().map(b=>suena(b.dataset.w)).join(' ')+' FR:'+FR.map(suena).join(' '))}}
+return n.x+'\n'+Object.entries(mal).map(([k,v])=>v.length+' × '+k+'\n  '+v.slice(0,8).join('\n  ')).join('\n')})()
