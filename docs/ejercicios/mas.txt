@@ -507,3 +507,35 @@
 *おじいさん は ひとりで でかける|6 = El abuelo sale de casa solo, con cortesía
 つき を みに いく|6 = Voy a ver la luna, con cortesía
 *にもつ を わたす|29 = No hace falta entregar el equipaje
+## 16.1
+*ベッド は 木 で できる|12 = La cama está hecha de madera, con cortesía
+かようび に くすり を のむ|6 = El martes tomo la medicina, con cortesía
+*がくせい は ねる /まえに/ まど を しめる|0/6 = Antes de dormir, el estudiante cierra la ventana, con cortesía
+## 16.2
+*いもうと は ひとりで シャツ を きる|33 = La hermana menor puede ponerse la camisa sola, con cortesía
+おばあさん は りょこうする|34 = La abuela no puede viajar, con cortesía
+*おとうさん は テーブル を みがく|6 = Papá lustra la mesa, con cortesía
+## 16.3
+*おとこのひと は かわ を みる|35 = Al hombre le gusta mirar el río, con cortesía
+かぜ が ふく|12 = Está soplando el viento, con cortesía
+*この 木 は ふとい|6 = Este árbol es grueso, con cortesía
+## 16.4
+*この ホテル は 木 で できる|12 = Este hotel está hecho de madera, con cortesía
+その ルール は ⁠へん|6 = Esa norma es rara, con cortesía
+*あの まくら は かるい|6 = Aquella almohada es liviana, con cortesía
+## 16.5
+*すいようび に おばあさん を てつだう|6 = El miércoles ayudo a la abuela, con cortesía
+せなか が いたい /から/ そうじする|6/34 = Me duele la espalda, así que no puedo limpiar, con cortesía
+*おきゃくさん は にもつ を もつ|34 = El huésped no puede llevar el equipaje, con cortesía
+## 16.6
+*ベッド の うえ に まくら や スリッパ が ある|6 = Encima de la cama hay una almohada, pantuflas y otras cosas, con cortesía
+びょうき です から しごと が できる|7 = Como estoy enfermo, no puedo trabajar, con cortesía
+*プレゼント は げんかん に ある|6 = El regalo está en la entrada, con cortesía
+## 16.7
+*おまわりさん は よる はたらく|6 = El policía trabaja de noche, con cortesía
+こんしゅう は さむい|6 = Esta semana hace frío, con cortesía
+*おきゃくさん は かぎ を だす|6 = El huésped saca la llave, con cortesía
+## 16.8
+*この ベッド は とても かたい|6 = Esta cama es muy dura, con cortesía
+でぐち は あの ほう に ある|6 = La salida está hacia aquel lado, con cortesía
+*おにいさん は でかける /まえに/ シャワー を あびる|0/6 = Antes de salir de casa, el hermano mayor se ducha, con cortesía

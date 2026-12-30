@@ -17,7 +17,7 @@ const rasgos=m=>{const F=new Set();if(m.sal){m.sal.forEach(w=>F.add(w));const p=
 const visto=new Set(['が','f0v']);const res={};
 for(const [hi,h] of ORDEN.entries()){S.h=h;carga?.();S.fr=1;S.te=1;S.mx=0;S.b=0;S.vi=['nai'];const C=CUENTOS[h];visto.add(C.k);res[h]=[];
   for(const [pi,p] of C.pts.entries()){S.p=pi;S.mx=pi;const L=(R[`${hi+1}.${pi+1}`]||[]).map(q=>{let m;const T=q.t.split(' ').map(w=>AL[w]||w);
-      if(q.t.includes(' /')){const [a,j,b]=q.t.split(/ \/(から|てから)?\/? /);const P=[a,b].map(s=>s.split(' ').map(w=>AL[w]||w)),f=q.f.split('/').map(Number),A=uno(P[0],f[0]),B=uno(P[1],f[1]);if(j==='から'){A.con='が';B.sin=1;m={une:[A,B],por:1}}else{delete A.sin;if(!A.s){A.sin=1}else{B.s=A.s;delete B.sin}m={une:[A,B],te:1,...(j==='てから'?{tras:1}:{})}}}
+      if(q.t.includes(' /')){const [a,j,b]=q.t.split(/ \/(から|てから|まえに)?\/? /);const P=[a,b].map(s=>s.split(' ').map(w=>AL[w]||w)),f=q.f.split('/').map(Number),A=uno(P[0],f[0]),B=uno(P[1],f[1]);if(j==='から'){A.con='が';B.sin=1;m={une:[A,B],por:1}}else{delete A.sin;if(!A.s){A.sin=1}else{B.s=A.s;delete B.sin}m={une:[A,B],te:1,...(j==='てから'?{tras:1}:j==='まえに'?{pre:1}:{})}}}
       else if(T.some(w=>['です','ください','ね'].includes(w))||/^(どう|どうして|おやすみ)/.test(q.t)||T.includes('か')&&(T.includes('どうして')||T.includes('すき'))){m={sal:T,...(+q.f?{f:+q.f}:{})}}
       else if(T[0]==='いま'||T[0]==='また'||T[0]==='あの'&&T.at(-1)==='です'){m={sal:T,...(+q.f?{f:+q.f}:{})}}
       else{const ka=T.at(-1)==='か'||/\+か/.test(q.f);if(T.at(-1)==='か')T.pop();m=uno(T,parseInt(q.f));if(ka)m.ka=1;if(m.f>9)m.te=1}
@@ -25,7 +25,7 @@ for(const [hi,h] of ORDEN.entries()){S.h=h;carga?.();S.fr=1;S.te=1;S.mx=0;S.b=0;
       if(e&&!m.sal){const e1=e,f=parseInt(q.f);const s={sal:q.t.split(' ').map(w=>AL[w]||w),...(f?{f}:{})};let e2='';try{e2=prueba(s)}catch(z){e2='EXC '+z.message}if(!e2&&q.es){m=s;e=''}else{ERR.push(`${hi+1}.${pi+1} ${q.t} |${q.f}: ${e1}${e2?' // '+e2:''}`);return null}}
       else if(e){ERR.push(`${hi+1}.${pi+1} ${q.t} |${q.f}: ${e}`);return null}
       if(!E){ERR.push(`${hi+1}.${pi+1} sin español: ${q.t}`);return null}
-      m.es=E;let jp='';if(q.o){prueba(m);if(!m.sal){const T2=q.t.split(' ').map(w=>AL[w]||w).filter(w=>w!=='だ');FR=[...T2.filter(w=>w!=='か'),...(m.f===24?['ましょう']:[]),...(m.ka?['か']:[])]}jp=dicho().split(SEP).map((w,i)=>FR[i]==='は'?'は':FR[i]==='へ'?'へ':w).join(' ')}
+      m.es=E;let jp='';if(q.o){prueba(m);if(!m.sal){const T2=q.t.split(' ').map(w=>w==='/まえに/'?PREVIO:AL[w]||w).filter(w=>w!=='だ');FR=[...T2.filter(w=>w!=='か'),...(m.f===24?['ましょう']:[]),...(m.ka?['か']:[])]}jp=dicho().split(SEP).map((w,i)=>FR[i]==='は'?'は':FR[i]==='へ'?'へ':w).join(' ')}
       return{m,jp,F:rasgos(m)}}).filter(Boolean);
     // desde cuándo
     const base=new Set(visto);const at=[new Set([...base,...((p.s||[])[0]||[])])];(p.re||[]).forEach(r=>rasgos(r).forEach(x=>base.add(x)));
