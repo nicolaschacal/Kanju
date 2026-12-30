@@ -1,3 +1,5 @@
+// Tamaño de pantalla (lo decide `mide()`, en casa.js). GR: '' en teléfono, 'tableta' o 'ancha'; ZJ: cuánto se agranda la hoja del juego. Lo que se mide con el dedo o el ratón se divide por ZJ
+let GR='',ZJ=1;
 // ================= Montaje con borde de sticker vivo =================
 // Se dibuja dos veces: abajo una copia blanca y engordada que se mueve igual, así cada pieza lleva su borde.
 const VB={_:'-168 -304 336 338',CAT:'-80 -132 160 150',FISH:'-65 -38 130 70',FISHK:'-65 -38 130 70',AME:'-76 -60 152 100',DROP:'-50 -84 100 126',YUKI:'-76 -60 152 100'};Object.assign(VB,{IE:'-160 -272 336 300',NIWA:'-180 -276 360 314',DEN:'-204 -242 372 284',GOHAN:'-116 -230 232 256',AME:'-126 -196 252 270',YUKI:'-166 -254 332 292',FISHK:'-112 -90 230 142'});Object.assign(VB,VBC,{YAMA:'-190 -298 380 346',HI2:'-160 -280 320 296',TSUKI:'-176 -262 330 296',AKARI:'-206 -288 400 324'});for(const k of '食飲寝行作見待走話読書聞開笑立買売洗数消着被履脱差渡曲探覚答借使習分咲住無働疲')for(let f=0;f<10;f++)VB['V'+k+f]='-200 -330 400 404';Object.assign(VB,VBT);

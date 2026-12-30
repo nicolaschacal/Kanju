@@ -65,7 +65,7 @@ function fusion(b){const falta1=b.fus.slice(0,2).find(w=>!wk(w));if(falta1)retur
     foot.innerHTML=`<div class="fr3"><b class="po" lang="ja">${R[0]}</b><span lang="ja">${R[2]}</span><strong>${WD[r][0]}</strong><small>${kj1(x)} + ${kj1(y)} = ${R[4]||R[0]}</small></div>`;
     if(!S.w.includes(r))S.w.push(r);if(!S.aw.includes(r))S.aw.push(r);S.u[r]=Math.max(3,S.u[r]||0);save();
     btn(foot,'Seguir',async()=>{if(ok>1)return;ok=2;await avanza(b);})};
-  [A,B].forEach(e=>{e.onpointerdown=v=>{if(ok)return;g=e;dx=v.clientX;dy=v.clientY;e.style.zIndex=3;try{e.setPointerCapture(v.pointerId)}catch(q){}};e.onpointermove=v=>{if(g!==e||ok)return;e.style.transform=`translate(${v.clientX-dx}px,${v.clientY-dy}px) scale(1.08)`};
+  [A,B].forEach(e=>{e.onpointerdown=v=>{if(ok)return;g=e;dx=v.clientX;dy=v.clientY;e.style.zIndex=3;try{e.setPointerCapture(v.pointerId)}catch(q){}};e.onpointermove=v=>{if(g!==e||ok)return;e.style.transform=`translate(${(v.clientX-dx)/ZJ}px,${(v.clientY-dy)/ZJ}px) scale(1.08)`};
    e.onpointerup=e.onpointercancel=()=>{if(g!==e||ok)return;g=null;e.style.zIndex='';if(cerca()){e.style.transform='';une()}else{e.style.transform='';son('despega')}}})}
 const kj1=w=>w===S.k?S.k:KIN[w][0];
 const puntos=()=>{const e=top_.querySelector('.pts');if(e&&PRU){e.innerHTML=EXAMEN.map((_,i)=>`<i class="${i<PRU.i?'f':i===PRU.i?'y':''}"></i>`).join('')}else if(e&&enHilo()){const re=parte().re||[],r=repasa(),[nx,vx]=cuentaX(),h=r?r.rep===2?0:r.ri:re.length+S.b+vx,n=re.length+parte().b.length+nx;e.innerHTML=Array.from({length:n},(_,i)=>`<i class="${i<h?'f':i===h?'y':''}"></i>`).join('');e.setAttribute('role','img');e.setAttribute('aria-label',`Paso ${h+1} de ${n}`)}else if(e)e.innerHTML=''};

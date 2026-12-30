@@ -1,0 +1,82 @@
+/* ================= Pantallas grandes =================
+   El teléfono no usa nada de esto: html no lleva ninguna de las dos clases (las pone mide(), en casa.js).
+   En grande, el juego se dibuja en una hoja de --W por --H (unos 1280 x 720 en computadora, 640 de ancho en tableta) y se agranda entera con --k. */
+:root{--vh:1vh;--vw:1vw}
+/* los bordes seguros del aparato, medidos en la hoja agrandada */
+html.gran{--saT:calc(env(safe-area-inset-top,0px)/var(--k));--saB:calc(env(safe-area-inset-bottom,0px)/var(--k))}
+.gran .jg{right:auto;bottom:auto;width:calc(var(--W)*1px);height:calc(var(--H)*1px);scale:var(--k);transform-origin:0 0}
+.gran .jg.enHoja{left:calc((var(--W) - 560)*var(--k)*.5px);top:calc((44px + var(--saT))*var(--k));width:560px;height:calc((var(--H) - 44)*1px - var(--saT));margin:0}
+.gran .escudo{cursor:default}
+/* tableta: el mismo orden del teléfono, con todo el ancho */
+html.tableta #app{width:100%;max-width:none;padding:calc(18px + var(--saT)) 0 calc(26px + var(--saB))}
+html.tableta #foot{padding:0 32px}
+html.tableta .pan>*{max-width:600px}
+html.tableta .muro{gap:14px!important}
+html.tableta .muro #mis,html.tableta .muro #say{font-size:23px}
+html.tableta .muro #ln{min-height:96px}
+html.tableta .muro #tray{min-height:122px;gap:8px 12px}
+html.tableta #cta .go{min-height:62px}
+html.tableta #bot .glue{min-height:54px}
+html.tableta .lee article p{font-size:31px}
+html.tableta .lee>header{padding-top:calc(22px + var(--saT))}html.tableta .lee footer{padding-bottom:calc(26px + var(--saB))}html.tableta .lee footer.pre{max-width:none;padding-left:60px;padding-right:60px}
+/* computadora: la escena a lo ancho, la frase en un solo renglón */
+html.ancha #app{width:100%;max-width:none;padding:calc(14px + var(--saT)) 0 calc(20px + var(--saB))}
+html.ancha #top{padding:0 32px}
+html.ancha #top .pts{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%)}
+html.ancha #stage{align-self:center;width:820px;max-width:100%;min-height:120px;margin-top:-44px}
+html.ancha #stage::before{left:calc((820 - var(--W))*.5px);right:calc((820 - var(--W))*.5px)}
+html.ancha #stage>.rain{left:calc((820 - var(--W))*.5px);right:calc((820 - var(--W))*.5px)}
+html.ancha #foot{width:640px;max-width:100%;align-self:center}
+html.ancha #foot.muro{width:auto;align-self:stretch;padding:0 26px;align-items:center;gap:13px!important}
+html.ancha .muro .arr{min-height:40px;width:100%}
+html.ancha .muro #mis{display:flex;align-items:center;justify-content:center;gap:20px;font-size:24px}
+html.ancha .muro #mis p{flex:0 1 auto}
+html.ancha .muro #mis .link{font-size:16px;min-height:36px}
+html.ancha .muro #mis em{font-size:19px}
+html.ancha .muro #say{font-size:22px}
+html.ancha .muro #ln{width:1080px;max-width:100%;min-height:104px;border-radius:28px;padding:8px 20px}
+html.ancha .muro #tray{max-width:1160px;min-height:68px;gap:8px clamp(6px,calc((var(--W) - 1060)*.032px + 6px),13px)}
+html.ancha .muro #bot{gap:12px;flex-wrap:nowrap}
+html.ancha .muro #cta{width:380px;margin-top:0}
+html.ancha #cta .go{min-height:58px}
+html.ancha #bot .glue,html.ancha #bot.six .glue,html.ancha #bot.six .glue:has(span){flex:0 0 auto;width:auto;min-width:74px;max-width:none;min-height:54px;padding:0 10px;font-size:25px}
+html.ancha #bot .glue span,html.ancha #bot.six .glue span{font-size:13.5px;letter-spacing:0;white-space:nowrap}
+html.ancha #bot .glue.abr,html.ancha #bot.six .glue.abr{font-size:18px}
+html.ancha #tray .stk{font-size:20px;min-height:54px;padding:3px 13px 5px}
+html.ancha #tray .yo{min-width:66px}html.ancha #tray .yo i{width:62px;height:52px}
+html.ancha #tray .pap b{font-size:19px}
+/* la frase: nada se achica ni se pisa, porque hay lugar */
+html.gran #ln .yo{width:auto;min-width:72px}html.gran #ln .yo i,html.gran #ln>.ren .yo i{width:72px;height:64px}
+html.gran #ln>*,html.gran .ren>*{margin:0 -2px}
+html.gran #ln .stk,html.gran #ln>.ren .stk{font-size:22px;min-height:54px;padding:4px 11px 5px;border-width:5px}
+html.gran .ren .stk span{display:block}
+html.gran #ln .glue,html.gran .ren .glue{width:auto;min-width:44px;min-height:46px;font-size:23px;padding:0 6px}
+html.gran #ln .glue.abr{font-size:18px;padding:0 9px}
+html.gran #ln .end{min-height:50px;min-width:50px;font-size:20px}
+html.ancha #ln.unida.lado{flex-direction:row;align-items:center;justify-content:center;gap:12px}
+html.ancha #ln.unida.lado>.ren{margin:0;flex:none;min-width:150px;min-height:84px;padding:0 14px}
+html.ancha #ln.unida:not(.lado)>.ren{min-height:78px}
+html.gran #ln.apretada .yo{min-width:60px}html.gran #ln.apretada .yo i,html.gran #ln.apretada>.ren .yo i{width:58px;height:54px}
+html.gran #ln.apretada .stk,html.gran #ln.apretada>.ren .stk{font-size:19px;padding:4px 7px 5px;border-width:4px}
+html.gran #ln.apretada .glue{min-width:36px;font-size:20px;padding:0 3px}
+html.gran #ln.apretada .end{min-width:42px;font-size:17px;padding:4px 6px}
+html.gran #ln.apretada .yo span{font-size:12px;padding:1px 5px}
+html.tableta #ln.unida>.ren{min-height:82px}
+/* las formas de un verbo: arriba, sobre la escena, para que la frase quede a la vista mientras eliges */
+.gran .sheet{top:calc(12px + var(--saT));bottom:auto;display:flex;flex-wrap:wrap;align-items:center}.gran .sheet>.gr{flex:none;width:100%}.gran .sheet>p{flex:1 1 0}.gran .sheet>.go{margin:0;flex:none;width:190px;min-height:46px}
+html.ancha .sheet .gr{gap:4px 6px}html.ancha .sheet .gr button,html.ancha .sheet .gr em{min-height:36px;height:36px;padding:0 6px}
+html.ancha .sheet{left:calc(50% - 280px);right:auto;width:560px}
+/* el lector: el cuento a la izquierda, lo que tocas y los botones al costado */
+html.ancha .lee>header{position:absolute;left:0;right:0;top:0;max-width:none;padding:calc(16px + var(--saT)) 36px 8px}
+html.ancha .lee>header b{position:absolute;left:0;right:440px;text-align:center;pointer-events:none}
+html.ancha .lee article{position:absolute;left:0;right:440px;top:calc(78px + var(--saT));bottom:0;width:auto;max-width:none;padding:10px 30px calc(60px + var(--saB)) 72px}
+html.ancha .lee article>*{max-width:720px;margin-left:auto;margin-right:auto}
+html.ancha .lee article h1{font-size:38px;margin-bottom:22px}
+html.ancha .lee article p{font-size:30px;line-height:1.85}
+html.ancha .lee footer{position:absolute;right:36px;top:calc(98px + var(--saT));width:384px;padding:0;margin:0;background:none!important}
+html.ancha .lee .gl{min-height:176px;border-radius:26px;padding:22px 26px;font-size:18px}
+html.ancha .lee .gl div{font-size:20px;flex-wrap:wrap}html.ancha .lee .gl div b{font-size:42px}
+html.ancha .lee footer.pre{right:0;top:0;bottom:0;width:440px;padding:calc(92px + var(--saT)) 36px calc(30px + var(--saB));border-radius:34px 0 0 34px;background:var(--bg)!important;align-content:center}
+html.ancha .lee .pre .gl{padding:0}
+/* ratón */
+@media(hover:hover){.gran .muro :is(#tray,#bot)>button{transition:translate .16s}.gran .muro :is(#tray,#bot)>button:hover{translate:0 -4px}.gran #st .pre:hover{scale:1.02}.gran .or button:hover{background:rgba(23,19,15,.12)}.gran .noche .or button:hover{background:rgba(255,248,230,.18)}.gran #ln [data-i]{cursor:pointer}}
