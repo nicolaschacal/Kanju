@@ -1,0 +1,140 @@
+name: Apps, prueba
+
+# Compila Kanju para iPhone, Android, Windows y Linux, lo abre y deja fotos. No firma ni sube nada a ninguna tienda.
+# Corre con cada cambio en la rama «apps», o a mano desde la pestaña Actions.
+on:
+  push:
+    branches: [apps]
+    paths-ignore: ['docs/**', '**.md']
+  workflow_dispatch:
+
+concurrency:
+  group: apps-prueba-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    shell: bash
+    working-directory: apps
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/package-lock.json }
+      - uses: actions/setup-java@v5
+        with: { distribution: temurin, java-version: 21, cache: gradle }
+      - run: npm ci --ignore-scripts
+      - run: npm run android
+      - name: Compilar (APK de prueba y AAB sin firmar)
+        working-directory: apps/android
+        run: chmod +x gradlew && ./gradlew assembleDebug bundleRelease --no-daemon
+      - name: Prender un teléfono de prueba
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+          B=$ANDROID_HOME/cmdline-tools/latest/bin; I="system-images;android-35;google_apis;x86_64"
+          (yes || true) | $B/sdkmanager --licenses >/dev/null || true
+          $B/sdkmanager "$I" emulator platform-tools >/dev/null
+          echo no | $B/avdmanager create avd -n k -k "$I" -d pixel_7
+          nohup $ANDROID_HOME/emulator/emulator -avd k -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 4096 >/tmp/emulador.log 2>&1 &
+          timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ -z "$(getprop sys.boot_completed)" ]; do sleep 2; done'
+      - name: Abrir Kanju sin internet y mirarlo
+        run: |
+          A=$ANDROID_HOME/platform-tools/adb; mkdir -p fotos/android
+          $A shell cmd connectivity airplane-mode enable
+          $A install -r android/app/build/outputs/apk/debug/app-debug.apk
+          $A shell am start -W -n com.nicolaschacal.kanju/.MainActivity
+          $A exec-out screencap -p > fotos/android/0-arranque.png
+          for i in $(seq 60); do S=$($A shell cat /proc/net/unix | grep -o 'webview_devtools_remote_[0-9]*' | head -1 || true); [ -n "$S" ] && break; sleep 1; done
+          $A forward tcp:9335 localabstract:$S
+          R=0; node herramientas/prueba.mjs 9335 fotos/android android || R=1
+          $A exec-out screencap -p > fotos/android/4-pantalla-entera.png
+          $A shell settings put system accelerometer_rotation 0; $A shell settings put system user_rotation 1; sleep 4
+          $A exec-out screencap -p > fotos/android/5-de-costado.png
+          $A shell settings put system user_rotation 0; sleep 3
+          $A shell input keyevent BACK; sleep 3; $A exec-out screencap -p > fotos/android/6-atras.png
+          $A shell input keyevent BACK; sleep 3; $A exec-out screencap -p > fotos/android/7-atras-otra-vez.png
+          $A logcat -d | grep -iE "AndroidRuntime|FATAL|Capacitor" | tail -40 || true
+          exit $R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: fotos-android, path: apps/fotos, retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        with: { name: kanju-android-prueba, path: apps/android/app/build/outputs/apk/debug/app-debug.apk, retention-days: 14 }
+
+  iphone:
+    runs-on: macos-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v5
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/package-lock.json }
+      - run: npm ci --ignore-scripts
+      - run: npm run ios
+      - name: Compilar para un iPhone real, sin firmar
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release -destination 'generic/platform=iOS' -derivedDataPath "$RUNNER_TEMP/real" CODE_SIGNING_ALLOWED=NO build | tail -25
+          A="$RUNNER_TEMP/real/Build/Products/Release-iphoneos/App.app"; du -sh "$A"; ls "$A"; plutil -p "$A/Info.plist" | grep -E "Bundle|Minimum|Family|Hidden"
+      - name: Compilar para el simulador
+        run: |
+          set -o pipefail
+          cp herramientas/prueba-ios.js ios/App/App/public/prueba-ios.js
+          sed -i '' 's#<script src="puente.js"></script>#<script src="puente.js"></script><script src="prueba-ios.js"></script>#' ios/App/App/public/index.html
+          grep -q prueba-ios.js ios/App/App/public/index.html
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath "$RUNNER_TEMP/sim" CODE_SIGNING_ALLOWED=NO build | tail -8
+      - name: Abrir Kanju en un iPhone y un iPad simulados
+        run: |
+          mkdir -p fotos; APP="$RUNNER_TEMP/sim/Build/Products/Debug-iphonesimulator/App.app"; R=0
+          for T in iPhone iPad; do
+            if [ $T = iPhone ]; then E='iPhone [0-9]+ Pro \('; else E='iPad Pro (13|12)'; fi
+            U=$(xcrun simctl list devices available | grep -E "$E" | tail -1 | grep -oE '[0-9A-F-]{36}'); xcrun simctl list devices available | grep $U
+            xcrun simctl boot $U; xcrun simctl bootstatus $U -b >/dev/null; xcrun simctl install $U "$APP"
+            xcrun simctl launch --console-pty $U com.nicolaschacal.kanju > fotos/$T.txt 2>&1 & P=$!
+            sleep 1.5; xcrun simctl io $U screenshot fotos/$T-0-arranque.png
+            sleep 6; xcrun simctl io $U screenshot fotos/$T-1-portada.png
+            for i in $(seq 60); do grep -q "KANJU TOCA" fotos/$T.txt && break; sleep 1; done
+            sleep 7; xcrun simctl io $U screenshot fotos/$T-2-primer-cuento.png
+            for i in $(seq 60); do grep -q "KANJU FIN" fotos/$T.txt && break; sleep 1; done
+            grep -ao "KANJU .*" fotos/$T.txt || true
+            if grep -aq "KANJU MAL" fotos/$T.txt || ! grep -aq "KANJU FIN" fotos/$T.txt; then R=1; tail -40 fotos/$T.txt; fi
+            kill $P || true; xcrun simctl shutdown $U
+          done; exit $R
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: fotos-iphone, path: apps/fotos, retention-days: 14 }
+
+  computadora:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, sistema: win32, carpeta: windows, programa: Kanju.exe }
+          - { os: ubuntu-latest, sistema: linux, carpeta: linux, programa: kanju }
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm, cache-dependency-path: apps/package-lock.json }
+      - run: npm ci --ignore-scripts
+      - run: npm run steam -- ${{ matrix.sistema }}
+      - name: Abrir Kanju y mirarlo
+        run: |
+          if [ "${{ matrix.sistema }}" = linux ]; then X="xvfb-run -a -s '-screen 0 1600x900x24'"; S=--no-sandbox; fi
+          eval "$X ./dist/${{ matrix.carpeta }}/${{ matrix.programa }} $S --remote-debugging-port=9334 >programa.log 2>&1 &"
+          node herramientas/prueba.mjs 9334 fotos/${{ matrix.carpeta }} || { tail -20 programa.log; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: 'fotos-${{ matrix.carpeta }}', path: apps/fotos, retention-days: 14 }
+      - uses: actions/upload-artifact@v4
+        with: { name: 'kanju-${{ matrix.carpeta }}', path: 'apps/dist/${{ matrix.carpeta }}', retention-days: 14 }
