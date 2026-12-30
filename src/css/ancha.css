@@ -1,10 +1,10 @@
 /* ================= Pantallas grandes =================
-   El teléfono no usa nada de esto: html no lleva ninguna de las dos clases (las pone mide(), en casa.js).
+   El teléfono parado no usa nada de esto: html no lleva ninguna de las clases (las pone mide(), en casa.js). Acostado lleva `costado`, al final de este archivo.
    En grande, el juego se dibuja en una hoja de --W por --H (unos 1280 x 720 en computadora, 640 de ancho en tableta) y se agranda entera con --k. */
 :root{--vh:1vh;--vw:1vw}
 /* los bordes seguros del aparato, medidos en la hoja agrandada */
-html.gran{--saT:calc(env(safe-area-inset-top,0px)/var(--k));--saB:calc(env(safe-area-inset-bottom,0px)/var(--k))}
-.gran .jg{right:auto;bottom:auto;width:calc(var(--W)*1px);height:calc(var(--H)*1px);scale:var(--k);transform-origin:0 0}
+:is(html.gran,html.costado){--saT:calc(env(safe-area-inset-top,0px)/var(--k));--saB:calc(env(safe-area-inset-bottom,0px)/var(--k))}
+:is(.gran,.costado) .jg{right:auto;bottom:auto;width:calc(var(--W)*1px);height:calc(var(--H)*1px);scale:var(--k);transform-origin:0 0}
 .gran .jg.enHoja{left:calc((var(--W) - 560)*var(--k)*.5px);top:calc((44px + var(--saT))*var(--k));width:560px;height:calc((var(--H) - 44)*1px - var(--saT));margin:0}
 .gran .escudo{cursor:default}
 /* tableta: el mismo orden del teléfono, con todo el ancho */
@@ -80,3 +80,92 @@ html.ancha .lee footer.pre{right:0;top:0;bottom:0;width:440px;padding:calc(92px 
 html.ancha .lee .pre .gl{padding:0}
 /* ratón */
 @media(hover:hover){.gran .muro :is(#tray,#bot)>button{transition:translate .16s}.gran .muro :is(#tray,#bot)>button:hover{translate:0 -4px}.gran #st .pre:hover{scale:1.02}.gran .or button:hover{background:rgba(23,19,15,.12)}.gran .noche .or button:hover{background:rgba(255,248,230,.18)}.gran #ln [data-i]{cursor:pointer}}
+/* ================= Teléfono acostado =================
+   Es muy bajo: la escena va a la izquierda y todo lo que se toca, a la derecha. La hoja mide unos 336 de alto útil y los bordes seguros quedan también a los costados. */
+.sheet .hc{display:none}
+html.costado{--saL:calc(env(safe-area-inset-left,0px)/var(--k));--saR:calc(env(safe-area-inset-right,0px)/var(--k));--IZ:max(14px,var(--saL));--DE:max(14px,var(--saR));--AR:max(8px,var(--saT));--AB:max(8px,var(--saB));--DER:calc((var(--W)*1px - var(--IZ) - var(--DE))*.6)}
+.costado .escudo{cursor:default}
+.costado .jg.enHoja{left:calc((var(--W) - 660)*var(--k)*.5px);top:calc((10px + var(--saT))*var(--k));width:660px;height:calc((var(--H) - 10)*1px - var(--saT));max-width:none;margin:0}
+.costado #app{max-width:none;padding:0}
+.costado #top{position:absolute;left:var(--IZ);top:var(--AR);width:calc(var(--W)*1px - var(--IZ) - var(--DE) - var(--DER) - 14px);padding:0 4px 0 12px}
+.costado #top h2{font-size:19px}
+.costado #stage{position:absolute;flex:none;left:var(--IZ);top:0;bottom:var(--AB);width:calc(var(--W)*1px - var(--IZ) - var(--DE) - var(--DER) - 14px);min-height:0}
+.costado #top:has(h2)+#stage{top:calc(var(--AR) + 40px)}
+.costado #stage::before,.costado #stage>.rain{left:calc(var(--IZ)*-1);right:calc((var(--DER) + var(--DE) + 14px)*-1)}
+.costado #foot{position:absolute;right:var(--DE);top:var(--AR);bottom:var(--AB);width:var(--DER);padding:0;justify-content:center}
+/* el inicio: los cuentos se apagan antes de llegar al título */
+.costado #st .asoma{overflow:hidden;-webkit-mask:linear-gradient(90deg,#000 calc(100% - 48px),transparent);mask:linear-gradient(90deg,#000 calc(100% - 48px),transparent)}
+/* sin nada a la derecha, la escena ocupa todo */
+.costado #stage:has(+#foot:empty){width:auto;right:var(--DE)}
+.costado #foot.muro{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;align-content:space-between;gap:6px 8px!important}
+.costado .muro .arr{width:100%;flex:none;min-height:30px}
+.costado .muro #mis{font-size:18px;line-height:1.2;display:flex;align-items:center;justify-content:center;gap:12px}
+.costado .muro #mis p{flex:0 1 auto}
+.costado .muro #mis em{font-size:15px;padding:0 8px 2px}
+.costado .muro #mis .link{font-size:15px;min-height:34px}
+.costado .muro #mis.con .go{min-height:40px;font-size:16px}
+.costado .muro #say{font-size:17px}
+.costado .muro #ln{width:100%;flex:none;min-height:68px;border-radius:20px;padding:2px 6px}
+.costado .muro #ln.unida{gap:0;padding:2px 4px}.costado #ln>.ren{min-height:52px}
+.costado #ln .yo{width:auto;min-width:56px}.costado #ln .yo i,.costado #ln>.ren .yo i{width:58px;height:46px}
+.costado #ln>*,.costado .ren>*{margin:0 -1px}
+.costado #ln .stk,.costado #ln>.ren .stk{font-size:19px;min-height:46px;padding:2px 9px 4px;border-width:4px}.costado .ren .stk span{display:block}.costado .muro .stk span{font-size:11.5px;line-height:1.1}
+.costado #ln .glue,.costado .ren .glue{width:auto;min-width:38px;min-height:42px;font-size:21px;padding:0 5px;white-space:nowrap}
+.costado #ln .glue.abr{font-size:16px}.costado #ln .end{min-height:44px;min-width:42px;font-size:17px;padding:3px 8px 5px}
+.costado #ln.unida .yo i,.costado #ln.unida>.ren .yo i{width:50px;height:36px}
+.costado #ln.apretada>*,.costado #ln.apretada .ren>*{margin:0 -3px}
+.costado #ln.apretada .yo{min-width:42px}.costado #ln.apretada .yo i,.costado #ln.apretada>.ren .yo i{width:44px;height:38px}.costado #ln.apretada .yo span{font-size:11px;padding:1px 4px}
+.costado #ln.apretada .stk,.costado #ln.apretada>.ren .stk{font-size:16px;padding:2px 5px 4px;border-width:3px}
+.costado #ln.apretada .glue{min-width:28px;font-size:17px;padding:0 2px}.costado #ln.apretada .end{min-width:34px;font-size:14px;padding:3px 4px}
+/* si no alcanza el alto, la frase deja de repetir cómo se lee: eso ya lo dicen las piezas de abajo */
+.costado .muro.justa #ln .stk span,.costado .muro.justa #ln .yo small,.costado .muro.justa #ln .glue small{display:none}.costado .muro.justa #ln>.ren{min-height:46px}
+.costado .muro #tray{width:100%;flex:none;min-height:0;gap:3px 6px}
+.costado #tray .stk{min-height:44px;font-size:17px;padding:1px 9px 3px}
+.costado #tray .yo i{width:48px;height:36px}.costado #tray .yo{min-width:56px}
+.costado #tray .pap{min-height:46px;margin:0 5px}.costado #tray .pap b{padding:6px 8px 3px;font-size:16px}
+.costado #tray.llena{gap:3px 4px}.costado #tray.llena .yo{min-width:42px}.costado #tray.llena .yo i{width:40px;height:32px}.costado #tray.llena .yo span{font-size:11.5px;padding:1px 4px;letter-spacing:-.03em}
+.costado #tray.llena .stk{font-size:15px;padding:1px 5px 3px;border-width:3px}.costado #tray.llena .pap{margin:0 3px}.costado #tray.llena .pap b{font-size:14px;padding:6px 5px 3px}.costado #tray.llena .mix{min-width:44px;min-height:44px}
+.costado .muro #bot{flex:1 1 0;gap:5px;justify-content:space-between}.costado .muro #bot.six{gap:4px}
+.costado #bot .glue,.costado #bot.six .glue,.costado #bot.six .glue:has(span){flex:1 1 auto;width:auto;min-width:30px;max-width:70px;min-height:46px;padding:0 3px;font-size:21px;white-space:nowrap}
+.costado #bot .glue span,.costado #bot.six .glue span{font-size:11.5px;letter-spacing:-.03em;white-space:nowrap}
+.costado #cta{flex:none;width:128px;margin:0}.costado #bot:empty+#cta{width:260px}
+.costado #cta .go{min-height:46px;font-size:18px}
+/* las formas de un verbo: dos columnas, y la frase queda a la vista arriba */
+.costado .sheet{left:var(--IZ);right:var(--DE);bottom:var(--AB);max-height:calc(var(--H)*1px - var(--AR) - var(--AB));overflow-y:auto;padding:6px 12px 8px;gap:5px;display:flex;flex-wrap:wrap;align-items:center;border-radius:20px}
+/* si la frase tiene dos mitades, se ve la que estás cambiando */
+.costado #app:has(>.sheet[data-k='0']) #ln.unida>.ren:last-child,.costado #app:has(>.sheet[data-k='1']) #ln.unida>.ren:first-child{display:none}
+.costado #app:has(>.sheet) #foot.muro{align-content:flex-start}
+.costado .sheet .hc{display:block}
+.costado .sheet .gr{flex:none;width:100%;grid-template-columns:52px minmax(0,.85fr) minmax(0,1.15fr) 52px minmax(0,.85fr) minmax(0,1.15fr);gap:4px 6px;font-size:13px;line-height:1.1}
+.costado .sheet .gr em{grid-column:span 2;min-height:40px}.costado .sheet .gr button{min-height:40px;font-size:14.5px}
+.costado .sheet>p{flex:1 1 0}.costado .sheet>.go{flex:none;width:190px;min-height:40px}
+/* escribir un kanji */
+.costado #pad{width:calc(var(--H)*1px - var(--AR) - var(--AB) - 40px);margin:0 auto}
+.costado #foot:has(#pad){gap:4px!important}
+.costado .fr3 b{font-size:60px}.costado #zona{height:150px}
+/* el lector: la página a la izquierda, lo que tocas y los botones al costado */
+.costado .pan>*{max-width:none}
+.costado .lee>header{position:absolute;left:0;right:0;top:0;min-height:0;padding:var(--AR) calc(var(--DE) + 6px) 0 calc(var(--IZ) + 10px)}
+.costado .lee>header b{position:absolute;left:calc(var(--IZ) + 60px)}
+.costado .lee article{position:absolute;left:0;right:calc(var(--DE) + 290px);top:calc(var(--AR) + 50px);bottom:0;width:auto;padding:4px 22px calc(26px + var(--saB)) calc(var(--IZ) + 14px)}
+.costado .lee article h1{font-size:26px;margin-bottom:12px}.costado .lee article p{font-size:24px;line-height:1.75}
+.costado .lee footer{position:absolute;right:var(--DE);top:calc(var(--AR) + 56px);bottom:var(--AB);width:276px;padding:0;margin:0;gap:10px;background:none!important;align-content:start}
+.costado .lee .gl{min-height:104px;padding:10px 16px;font-size:15px}.costado .lee .gl div{flex-wrap:wrap}
+.costado .lee .go{min-height:54px}
+.costado .lee footer.pre{right:0;top:0;bottom:0;width:calc(var(--DE) + 330px);padding:var(--AR) var(--DE) var(--AB) 18px;border-radius:26px 0 0 26px;background:var(--bg)!important;align-content:center;z-index:4;overflow-y:auto}
+.costado .lee:has(footer.pre) article{right:calc(var(--DE) + 330px)}
+.costado .gl .pg{font-size:18px}.costado .pre .pts{margin-bottom:6px}.costado .lee .pre .ops2{gap:7px;margin:8px 0 2px}.costado .ops2 .stk{min-height:46px;font-size:19px;padding:3px 16px 5px}.costado .ops2 .esp{font-size:15px}.costado .pg .jpn{min-height:56px;font-size:20px;margin-top:8px}.costado .pre .box{padding:10px 14px;font-size:15px}.costado .lee .pre .gl>.go{min-height:48px}
+/* diario, perfil y fichas */
+.costado .pan>header{padding:var(--AR) calc(var(--DE) + 8px) 0 calc(var(--IZ) + 10px);min-height:56px}
+.costado .pan>main,.costado .cu{top:calc(var(--AR) + 56px);padding-left:calc(var(--IZ) + 10px);padding-right:calc(var(--DE) + 10px)}
+.costado .jg.enHoja{--IZ:14px;--DE:14px;--AR:10px}
+.costado .jg.enHoja .pan>header{padding-top:16px;min-height:66px}.costado .jg.enHoja .pan>main,.costado .jg.enHoja .dia .cu{top:78px}
+.costado .dia .sg{position:absolute;left:50%;top:19px;width:340px;margin:0 0 0 -170px!important;z-index:4}.costado .dia .cu{top:78px}
+.costado .g3{grid-template-columns:repeat(6,minmax(0,1fr))}.costado .hi{grid-template-columns:repeat(15,minmax(0,1fr))}.costado .tb{margin-left:-24px;margin-right:-24px}
+.costado .toast{left:50%!important;right:auto;width:420px;margin-left:-210px}
+.costado .jg.enHoja .pan>.usu{top:26px}.costado .usu .av{width:96px;height:96px}.costado .usu .av i{inset:-28px -25px -22px}
+.costado .cr1{width:200px;height:200px}
+/* avisos: a lo ancho y con los botones de a dos */
+.costado .hoja>div{max-width:560px;max-height:100%;overflow-y:auto;padding:18px 24px calc(12px + var(--saB));gap:8px}.costado .hoja .go{min-height:50px}
+.costado .lay{padding-left:var(--IZ);padding-right:var(--DE);padding-top:var(--AR);padding-bottom:var(--AB)}
+.costado .les,.costado .abre{min-height:calc(var(--H)*1px - var(--AR) - var(--AB))}.costado .les{gap:10px}.costado .abre{gap:10px}.costado .sob{width:142px}

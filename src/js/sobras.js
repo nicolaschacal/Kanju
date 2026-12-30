@@ -29,5 +29,7 @@ function sobras(need,n,vale,fam){
 function manoS(need,first,n,vale,fam){const N=[...new Set([...need,...first])].filter(w=>S.w.includes(w)),k=[LIBRE,S.h,S.p,S.tot||0,PRU?PRU.i:'',FOCO,...need].join('|');
   if(k===MANO&&N.every(w=>HAND.includes(w)))return;MANO=k;SOBRA=sobras(N,n,vale,fam);HAND=rnd([...N,...SOBRA])}
 // Nunca más de dos filas: si no caben, se va la que menos se parece. Las necesarias se quedan siempre
-function dosFilas(t){if(!deSobra()||!t.offsetWidth)return;const filas=()=>{let f=1,y=null;for(const e of t.children){if(y!==null&&e.offsetTop>y+25){f++;y=e.offsetTop}else y=Math.min(y??e.offsetTop,e.offsetTop)}return f};
-  while(filas()>2&&SOBRA.length){const w=SOBRA.pop();HAND=HAND.filter(x=>x!==w);t.querySelector(`[data-w="${w}"]`)?.remove()}}
+function dosFilas(t){t.classList.remove('llena');if(!t.offsetWidth)return;const filas=()=>{let f=1,y=null;for(const e of t.children){if(y!==null&&e.offsetTop>y+25){f++;y=e.offsetTop}else y=Math.min(y??e.offsetTop,e.offsetTop)}return f};
+  // con el teléfono acostado no hay alto para una tercera: primero se juntan las piezas
+  if(GR==='costado'&&filas()>2)t.classList.add('llena');if(!deSobra())return;
+  const va=SOBRA.filter(w=>!FR.includes(w));while(filas()>2&&va.length){const w=va.pop();SOBRA=SOBRA.filter(x=>x!==w);HAND=HAND.filter(x=>x!==w);t.querySelector(`[data-w="${w}"]`)?.remove()}}
