@@ -8,7 +8,7 @@ CUENTOS.voz={t:'¿Puedo entrar?',k:'まち',muro:1,fx:1,tierra:'#5E6A94',kgc:'#1
  fig:f=>{pone(f,'DENWA',4,30,46,40);pone(f,'GENKAN',46,30,50,48)},
  mini:()=>'DENWA',
  pw:['でんわ','かさ','びょういん','よこ','まえ','かぎ','げんかん','はし'],sk:['#BFC9F2','#FFE08A','#CFE38A','#F9BFA0','#BFE3EA','#CDBFE0','#6F7FB0','#F6C9E8'],
- ar:[[['DENWA',8,10,84,76]],[['KASA',14,8,72,84]],[['BYOIN',8,8,84,84]],[['YOKO',6,12,88,74]],[['MAE',10,8,80,82]],[['KAGI',12,8,76,84]],[['GENKAN',8,8,84,84]],[['HASHI',6,14,88,70]]],
+ ar:[[['DENWA',8,10,84,76]],[['KASA',14,8,72,84]],[['BYOIN',8,8,84,84]],[['DOA',14,8,72,84]],[['IE',8,8,84,82]],[['KAGI',12,8,76,84]],[['GENKAN',8,8,84,84]],[['HASHI',6,14,88,70]]],
  para:[[],[],[],[],[],[],[],[]],
  ex:[{v:'はいる',sin:1,ka:1,f:23,es:'¿Puedo entrar?'},{v:'でる',d:'そと',sin:1,f:25,es:'No puede salir'},{une:[{v:'たべる',s:'おんなのひと',con:'は',o:'ごはん',f:20},{v:'ねる',s:'おんなのひと',f:6}],tras:1,es:'Después de comer la comida, la mujer se duerme, con cortesía'},{v:'つく',a:'もう',sin:1,f:8,es:'Ya llegué, con cortesía'}],
  base:['まち'],
