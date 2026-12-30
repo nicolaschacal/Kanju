@@ -233,7 +233,7 @@ art.HIRU_A=()=>{limb(...ROJ);const J=['#2B2436','#0E0A14','#6E6084'],D='M-126,-2
   Rr(-122,-232,244,168,'none',6)+cir(-52,-184,5)+cir(52,-182,5)+
   form('M70,-124C76,-150 92,-142 94,-154C104,-144 114,-150 118,-124Z',...VER,X)+
   brazo('M-138,-120C-182,-116 -186,-160 -166,-180',-166,-186,ROJ,-1)+palitos(-166,-194,-10)+brazo('M138,-110C180,-104 184,-70 164,-54',162,-48,ROJ,1)+papelK('昼ご飯',112,-62,30,78,6)};
-// Cena: la olla de barro. Dos hongos son los ojos, ya con sueño; una pata de cangrejo, la boca
+// Cena A (rechazada por el dueño): la olla de barro. Dos hongos son los ojos, ya con sueño; una pata de cangrejo, la boca
 art.BAN_A=()=>{const B=['#8A5A3A','#4A2C18','#C89A74'];limb(...B);
  const hon=(x,y,p)=>at(x,y,1,oval(0,0,36,32,'#C48A5A','#7A4A28','#EBC39A',D3)+pl('M-26,4C-14,18 14,18 26,4C22,24 -22,24 -26,4Z','#FFF3B0')+L('M-26,4C-14,18 14,18 26,4C22,24 -22,24 -26,4Z',4)+`<g class="pup"><circle cx="${p}" cy="15" r="5.4" fill="${O}"/></g>`+L('M-28,3H28',5)+L('M-10,-20L10,-8M10,-20L-10,-8',5,'#FFF3DC'));
  return pieD(50,44,B,14)+[-1,1].map(m=>esp(m,form('M118,-168C156,-178 158,-128 120,-134Z',...B,X))).join('')+
@@ -245,6 +245,38 @@ art.BAN_A=()=>{const B=['#8A5A3A','#4A2C18','#C89A74'];limb(...B);
  form('M-78,-116C-50,-92 40,-90 74,-118L88,-134L92,-112L104,-108C84,-76 30,-62 -14,-66C-46,-68 -72,-86 -78,-116Z','#D8503C','#8A251C','#FF9A86',D3)+L('M-46,-96L-52,-78M-8,-90L-10,-68M30,-94L36,-74',5,'#FBD3BC')+
  brazo('M-122,-116C-166,-110 -176,-150 -158,-172',-158,-178,B,-1)+at(-158,-188,1,L('M0,0V-66',14)+L('M0,0V-66',6,MAD[0])+form('M-24,-74C-22,-96 22,-96 24,-74C22,-56 -22,-56 -24,-74Z',...MAD,X),-10)+
  papelK('晩ご飯',96,-62,30,78,6)};
+const cuchi=(x,y,r)=>at(x,y,1,L('M0,4V-22',15)+L('M0,4V-22',7,MAR[0])+form('M-9,-22V-96C12,-92 16,-50 12,-22Z',...MET,X),r);
+// Cena B: el plato ya comido. Rodajas de raíz de loto son los ojos; el espinazo del pescado, la boca cosida
+art.BAN_B=()=>{const P=['#3F5F9A','#22365E','#8FB0E0'];limb(...P);
+ const loto=(x,y,px)=>at(x,y,1,oval(0,0,37,36,'#F6E8C8','#C2A46C','#FFFBEC',D3)+[0,60,120,180,240,300].map(a=>{const q=a*Math.PI/180;return`<ellipse cx="${(Math.cos(q)*23).toFixed(1)}" cy="${(Math.sin(q)*22).toFixed(1)}" rx="6.4" ry="6" fill="#5A3A1C" stroke="${O}" stroke-width="3"/>`}).join('')+`<circle r="12" fill="${AMA}" stroke="${O}" stroke-width="4"/><g class="pup"><circle cx="${px}" cy="2" r="5.4" fill="${O}"/></g>`);
+ return pieD(50,44,P,14)+oval(0,-150,134,118,...P)+oval(0,-152,108,94,'#F4F6FA','#B9C2D2','#FFFFFF',D4)+
+ loto(-46,-186,3)+loto(48,-182,3)+
+ // espinazo
+ at(0,-108,1,L('M-58,0Q0,18 52,-4',13)+L('M-58,0Q0,18 52,-4',5,'#FFF6DC')+[[-40,6,18],[-20,10,22],[0,11,23],[20,8,20],[38,3,16]].map(([x,y,h])=>L(`M${x-3},${y-h}L${x+3},${y+h}`,11)+L(`M${x-3},${y-h}L${x+3},${y+h}`,4,'#FFF6DC')).join('')+form('M-56,-20C-88,-22 -96,8 -84,18C-72,26 -58,18 -54,8Z','#FFF6DC','#C9B98E','',X)+L('M-80,-6l8,8M-72,-6l-8,8',4)+form('M50,-4L78,-24L72,-2L82,18Z','#FFF6DC','#C9B98E','',X))+
+ form('M58,-232C72,-250 92,-238 88,-222C78,-216 64,-220 58,-232Z',...VER,X)+
+ brazo('M-124,-116C-168,-110 -176,-152 -158,-174',-158,-180,P,-1)+cuchi(-158,-190,-10)+papelK('晩ご飯',98,-62,30,78,6)};
+// Cena C: servida con campana. Alguien la levanta desde adentro
+art.BAN_C=()=>{limb(...MET);
+ return pieD(52,34,MET,14)+form('M-160,-60H160C150,-34 110,-26 70,-26H-70C-110,-26 -150,-34 -160,-60Z',...LEC)+
+ pt('M-128,-62C-130,-118 130,-118 128,-62Z','#120C1C',6)+
+ [-1,1].map(m=>L(`M${m*92},-62V-92`,19)).join('')+[-1,1].map(m=>L(`M${m*92},-62V-92`,8,'#7D62A0')).join('')+
+ ojo(-34,-82,20,17,5,2,{lid:.25,tilt:8,c:'#2B2436'})+ojo(34,-82,20,17,5,2,{lid:.25,tilt:-8,c:'#2B2436'})+
+ at(0,-108,1,form('M-134,0C-134,-150 134,-150 134,0C90,14 -90,14 -134,0Z',...MET)+L('M-96,-34C-90,-70 -66,-94 -36,-104',9,'#FFFFFF')+form('M-146,-6H146V12H-146Z',...MET,X)+oval(0,-128,17,16,...OC,D3)+L('M0,-112V-106',8),-5)+
+ [-1,1].map(m=>zarpa(m*92,-104,m*6,.8)).join('')+
+ brazo('M-150,-52C-186,-60 -190,-110 -170,-132',-170,-138,MET,-1)+cuchi(-170,-148,-8)+papelK('晩ご飯',122,-22,30,78,6)};
+// Cena D: la olla otra vez, despierta: los hongos son gorros sobre los ojos
+art.BAN_D=()=>{const B=['#8A5A3A','#4A2C18','#C89A74'];limb(...B);
+ const hon=(x,y,m)=>at(x,y,1,`<circle cy="14" r="30" fill="#FFF8E0" stroke="${O}" stroke-width="6"/><g class="pup"><circle cx="4" cy="18" r="8.5" fill="${O}"/><circle cx="1" cy="15" r="2.8" fill="#fff"/></g>`+form('M-44,8C-48,-46 48,-46 44,8C22,-4 -22,-4 -44,8Z','#C48A5A','#7A4A28','#EBC39A',D3)+L('M-11,-26L11,-12M11,-26L-11,-12',5.4,'#FFF3DC'),m*7);
+ return pieD(50,44,B,14)+[-1,1].map(m=>esp(m,form('M118,-168C156,-178 158,-128 120,-134Z',...B,X))).join('')+
+ piv(0,-262,'fl',[-52,0,52].map(x=>L(`M${x-6},-270q14,-14 0,-28t0,-28`,15)+L(`M${x-6},-270q14,-14 0,-28t0,-28`,6,'#EFE6DA')).join(''))+
+ oval(0,-150,132,116,...B)+oval(0,-152,110,95,'#6A2A1C','#3A120C','#A84A34',D4)+
+ hon(-46,-184,1)+hon(48,-182,-1)+
+ // fideos que hacen de boca
+ mouth('M-62,-128Q0,-108 62,-128Q56,-74 0,-74Q-56,-74 -62,-128Z',dts([-38,-14,14,38],-120,.6))+[-22,-4,14].map(x=>L(`M${x},-104C${x-6},-84 ${x+8},-70 ${x-2},-48`,12)).join('')+[-22,-4,14].map(x=>L(`M${x},-104C${x-6},-84 ${x+8},-70 ${x-2},-48`,5,'#FFE9A8')).join('')+
+ form('M-94,-214C-84,-240 -58,-244 -40,-234C-50,-222 -66,-212 -94,-214Z',...VER,X)+
+ brazo('M-122,-116C-166,-110 -176,-150 -158,-172',-158,-178,B,-1)+at(-158,-188,1,L('M0,0V-66',14)+L('M0,0V-66',6,MAD[0])+form('M-24,-74C-22,-96 22,-96 24,-74C22,-56 -22,-56 -24,-74Z',...MAD,X),-10)+
+ papelK('晩ご飯',98,-62,30,78,6)};
+Object.assign(VBC,{BAN_B:'-206 -300 370 316',BAN_C:'-206 -300 384 316',BAN_D:'-206 -340 380 356'});
 Object.assign(VBC,{HIRU_A:'-206 -304 400 320',BAN_A:'-206 -340 380 356'});
 Object.assign(VBC,{EIGAKAN_A:'-196 -384 392 398',EIGAKAN_B:'-186 -340 372 354',EIGA_A:'-186 -346 372 356',EIGA_B:'-186 -340 372 354',KIPPU_A:'-172 -330 344 346',KIPPU_B:'-206 -276 412 290',KOHI_A:'-196 -320 384 336',KOHI_B:'-176 -360 352 374',SATO_A:'-160 -312 320 326',SATO_B:'-186 -300 380 314',GYUNYU_A:'-156 -320 312 336',GYUNYU_B:'-130 -350 344 366',SHINBUN_A:'-196 -296 392 300',SHINBUN_B:'-166 -350 324 366',ASA_A:'-186 -308 388 324',ASA_B:'-186 -270 372 284'});
 try{Object.assign(VB,VBC)}catch(e){}

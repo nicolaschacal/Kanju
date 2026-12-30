@@ -11,7 +11,7 @@ La gramática y las palabras de cada cuento están en `plan-n5.md`.
 
 1. **Acordar aquí las historias del 17 al 26.** ← estamos aquí. El dueño pidió (30 dic) enfocarse primero en el 17: dejar listos historia, personajes y texto, sin cargarlo en el juego. Las demás, después.
    - 17: desarrollo por partes en `cuentos/17-cine-borrador.md`. Hecho y aprobado: texto y voces. Hecho: frases del muro, avisos y preguntas (`17-cine-ejercicios.md`), aprobadas por los revisores. Dibujos elegidos por el dueño: todo A, menos azúcar, B (`docs/dibujos/cuento-17-propuestas.js`). Falta, cuando él diga: voces y cargarlo.
-   - Comidas (30 dic): el dueño quiere que se vuelvan kanju y que haya almuerzo y cena. Dibujados como familia del desayuno (`HIRU_A`, `BAN_A`, mismo archivo), por aprobar. Propuesto: desayuno en el 17; almuerzo, cena, たべもの y のみもの en el 20 (restaurante). El 11 sigue con «ごはん» para la cena.
+   - Comidas (30 dic): el dueño quiere que se vuelvan kanju y que haya almuerzo y cena. Familia del desayuno, mismo archivo: almuerzo aprobado (`HIRU_A`); la primera cena, rechazada; esperan `BAN_B`, `BAN_C` y `BAN_D`. Propuesto: desayuno en el 17; almuerzo, cena, たべもの y のみもの en el 20 (restaurante). El 11 sigue con «ごはん» para la cena.
    - Esperan respuesta suya las propuestas del 18 al 26 (abajo).
 2. Revisar el plan: repartir palabras y kanji entre esos cuentos, según su tema.
 3. Escribir los textos, con los tres revisores.
