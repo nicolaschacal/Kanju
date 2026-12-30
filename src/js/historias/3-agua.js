@@ -1,6 +1,6 @@
 // ================= Tercer cuento: el tren =================
 // Un tren que habla dice «voy a casa». Todos creen que a la suya. Entra en el mar: la casa era la del tren. Nadie lo explica. Las versiones anteriores están en docs/cuentos/3-agua-*.js. La clave sigue siendo «agua»: ahí está el avance guardado
-CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#4FA0BD',kgc:'#1F6F8C',apag:['#86BDCB','#71A9BA'],una:'#93B9C6',
+CUENTOS.agua={t:'El tren que te lleva a casa',k:'こども',muro:1,tierra:'#2F7D9C',kgc:'#1F6F8C',apag:['#86BDCB','#71A9BA'],una:'#93B9C6',
  llega:['Es tarde. Este papel espera solo en la estación.','Se escribe 子, niño. Escríbelo.'],
  trazos:['La cabeza.','El cuerpo.',''],
  kg:()=>'子',
