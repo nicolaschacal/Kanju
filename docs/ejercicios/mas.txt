@@ -539,3 +539,35 @@
 *この ベッド は とても かたい|6 = Esta cama es muy dura, con cortesía
 でぐち は まど の ほう に ある|6 = La salida está hacia la ventana, con cortesía
 *おにいさん は でかける /まえに/ シャワー を あびる|0/6 = Antes de salir de casa, el hermano mayor se ducha, con cortesía
+## 17.1
+*おじさん は コーヒー を かう|6 = El tío compra café, con cortesía
+ふたり は あるく /り/ はなす|2/40 = Los dos caminan, conversan y cosas así, con cortesía
+*いもうと は えいが が すき です|0 = A la hermana menor le gustan las películas, con cortesía
+## 17.2
+*いもうと は ゆき を みる|37 = La hermana menor nunca vio la nieve, con cortesía
+この えいがかん は ひろい|6 = Este cine es amplio, con cortesía
+*おねえさん は ぎゅうにゅう を かう|8 = La hermana mayor compró leche, con cortesía
+## 17.3
+*きっぷ は いくら です か|0 = ¿Cuánto cuesta el boleto?, con cortesía
+*しごと は しちじ に はじまる|6 = El trabajo empieza a las siete, con cortesía
+まち の まんなか に はし が ある|6 = En el medio de la ciudad hay un puente, con cortesía
+## 17.4
+*せんしゅう おじさん は りょこうする|8 = La semana pasada el tío viajó, con cortesía
+ゆうべ おにいさん は ほん を よむ|8 = Anoche el hermano mayor leyó un libro, con cortesía
+*らいしゅう がっこう は やすみ です|0 = La semana que viene no hay escuela, con cortesía
+## 17.5
+*じぶん の へや で ねる|6 = Duermo en mi propio cuarto, con cortesía
+その えいが は おもしろい か|6 = ¿Es interesante esa película?, con cortesía
+*にちようび は たのしい|8 = El domingo fue divertido, con cortesía
+## 17.6
+*ゆうめい ホテル は とおい|6 = El hotel famoso está lejos, con cortesía
+タクシー に のる|38 = Es mejor tomar un taxi, con cortesía
+*どんな いぬ です か|0 = ¿Qué clase de perro es?, con cortesía
+## 17.7
+*まいしゅう しんぶん を かう|6 = Compro el periódico todas las semanas, con cortesía
+えき に ひと が おおぜい いる|8 = En la estación había mucha gente, con cortesía
+*もうすぐ バス が くる|6 = Ya casi llega el autobús, con cortesía
+## 17.8
+*はし から かわ が みえる|6 = Desde el puente se ve el río, con cortesía
+ここ から なにも みえる|7 = Desde aquí no se ve nada, con cortesía
+*みち から やま が みえる|6 = Desde la calle se ve la montaña, con cortesía

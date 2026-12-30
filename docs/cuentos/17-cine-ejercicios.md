@@ -1,6 +1,6 @@
 # Cuento 17, «Ya vi esta película»: muro y preguntas
 
-Sin cargar en el juego (pedido del dueño). Aprobado por la autora, la profesora y la lingüista, con sus cambios aplicados (30 dic 2026); falta una persona nativa. Doce frases por parte: **R** repaso, **P** pedido, **X** ejercicio intercalado, **\*** de oído. «→» es el aviso de Sensei, una sola vez. Al cargarlo, el juego agrega «con cortesía» como en los demás. Las preguntas se contestan de oído, antes de ver el texto. La primera respuesta es la correcta.
+Cargado en el juego (30 dic 2026). Aprobado por la autora, la profesora y la lingüista, con sus cambios aplicados (30 dic 2026); falta una persona nativa. Doce frases por parte: **R** repaso, **P** pedido, **X** ejercicio intercalado, **\*** de oído. «→» es el aviso de Sensei, una sola vez. Al cargarlo, el juego agrega «con cortesía» como en los demás. Las preguntas se contestan de oído, antes de ver el texto. La primera respuesta es la correcta.
 
 Ninguna frase repite una línea del cuento ni insinúa que alguien se parece a otro o que hay alguien atrás.
 
@@ -29,7 +29,7 @@ Preguntas:
 - P えきの まえに えいがかんが あります | Delante de la estación hay un cine
 - P かいしゃいんは いそぎます | El trabajador se apura
 - P おにいさんは シャワーを あびた あとで、ねます | Después de ducharse, el hermano mayor duerme → «Después de»: la forma con «た» y detrás «あとで». あびて → あびた; あびた あとで, después de ducharse.
-- P ほんを よんだ あとで、でんきを けします | Después de leer un libro, apago la luz
+- P おとうさんは ほんを よんだ あとで、でんきを けします | Después de leer un libro, papá apaga la luz
 - P こどもは うみを みたことが ありません | El niño nunca vio el mar → «Nunca lo hizo»: la forma con «た» y «ことが ありません». みたことが ありません, nunca lo vio.
 - P おばあさんは バスに のったことが ありませんでした | La abuela nunca se había subido a un autobús → Con «でした», nunca lo había hecho.
 - X* いもうとは ゆきを みたことが ありません | La hermana menor nunca vio la nieve
@@ -41,7 +41,7 @@ Preguntas:
 - ¿Qué encontró al lado de la calle? えいがかん · ぎんこう · びょういん
 
 ## 3. El boleto. Sobres: きっぷ, はじまる, まんなか, しんぶん
-- R ごはんを たべた あとで、くすりを のみます | Después de comer, tomo la medicina
+- R おじいさんは ごはんを たべた あとで、くすりを のみます | Después de comer, el anciano toma la medicina
 - P おかあさんは きっぷを かいます | Mamá compra un boleto
 - P おじさんは しんぶんを よみます | El tío lee el periódico
 - P がっこうは はちじに はじまります | La escuela empieza a las ocho
@@ -67,7 +67,7 @@ Preguntas:
 - P おんなのこは おおかみを みたことが あります | La chica vio un lobo alguna vez
 - P せんしゅうも あめが ふりました | La semana pasada también llovió
 - P その いすは あいています | Esa silla está libre → «あいています» es «está abierto». De una silla o un cuarto, «está libre».
-- P でんきが きえましたが、だいじょうぶです | Se apagó la luz, pero no pasa nada
+- P ホテルの へやが たくさん あいています | Hay muchos cuartos libres en el hotel
 - X* せんしゅう、おじさんは りょこうしました | La semana pasada el tío viajó
 - X ゆうべ、おにいさんは ほんを よみました | Anoche el hermano mayor leyó un libro
 - X* らいしゅう、がっこうは やすみです | La semana que viene no hay escuela
@@ -84,7 +84,7 @@ Preguntas:
 - P こどもは じぶんの くつを はきます | El niño se pone sus propios zapatos → «じぶん» es uno mismo. じぶんの くつ, sus propios zapatos.
 - P おばあさんは じぶんの いえに すんでいます | La abuela vive en su propia casa
 - P いもうとは はしったり、あそんだり しました | La hermana menor corrió, jugó y cosas así → Si ya pasó, solo cambia el final: しました.
-- P あめが ふったり、かぜが ふいたり しました | Llovió, sopló el viento y cosas así
+- P おとうさんは おちゃを のんだり、しんぶんを よんだり しました | Papá tomó té, leyó el periódico y cosas así
 - P それから おちゃを のみました | Después tomé té (arriba: ごはんを たべました | Comí)
 - X* じぶんの へやで ねます | Duermo en mi propio cuarto
 - X その えいがは おもしろいですか | ¿Es interesante esa película?
@@ -119,9 +119,9 @@ Preguntas:
 - P こうえんに ひとが おおぜい います | En el parque hay mucha gente → «おおぜい» es mucha gente. Solo para personas.
 - P もうすぐ ふゆです | Ya casi es invierno → «もうすぐ» es «ya casi», «dentro de poco».
 - P すこし すわった ほうが いいです | Es mejor sentarse un poco
-- P しごとが おわった あとで、ともだちに あいました | Después de terminar el trabajo, vi a un amigo
+- P おにいさんは かいしゃから かえった あとで、ともだちに あいました | Después de volver de la empresa, el hermano mayor vio a un amigo
 - P いっしょに コーヒーを のみませんか | ¿Tomamos un café juntos?
-- P かさを もたないで、でかけました | Salí de casa sin llevar paraguas
+- P おねえさんは かさを もたないで、でかけました | La hermana mayor salió de casa sin llevar paraguas
 - X* まいしゅう、しんぶんを かいます | Compro el periódico todas las semanas
 - X えきに ひとが おおぜい いました | En la estación había mucha gente
 - X* もうすぐ バスが きます | Ya casi llega el autobús
@@ -136,13 +136,13 @@ Preguntas:
 - P がくせいが もう ひとり きました | Vino un estudiante más
 - P まどから うみが みえます | Desde la ventana se ve el mar → «みえる» es que algo se ve. Lo que se ve lleva «が».
 - P よるは つきが みえます | De noche se ve la luna
-- P くらくて、みちが みえません | Está oscuro y no se ve el camino
+- P そとが くらいですから、みちが みえません | Afuera está oscuro, así que no se ve el camino
 - P みせが しまりました | La tienda cerró
 - P だいどころには だれも いません | En la cocina no hay nadie
 - P もういちど きいた ほうが いいです | Es mejor preguntar una vez más
 - X* はしから かわが みえます | Desde el puente se ve el río
 - X ここから なにも みえません | Desde aquí no se ve nada
-- X* りんごを もう ひとつ ください | Una manzana más, por favor
+- X* みちから やまが みえます | Desde la calle se ve la montaña
 
 Preguntas:
 - ¿Qué aparece en la película? くらい えいがかん · ひろい こうえん · ふるい ホテル
@@ -155,5 +155,5 @@ Preguntas:
 - Nueva: しごとが おわった あとで、えいがを みます | Después de terminar el trabajo, veo una película · Antes de empezar el trabajo, veo una película · Trabajo mientras veo una película. Pista: «あとで» es «después de».
 - Nueva: おじいさんは でんしゃに のったことが ありません | El anciano nunca se subió a un tren · El anciano ya no se sube a trenes · El anciano no puede subirse a un tren. Pista: «たことが ありません» es «nunca lo hizo».
 
-## Lo que falta en el motor, para cuando se cargue
-Cuatro formas nuevas: «たり … たり します», «た あとで», «たことが あります / ありません», «た ほうが いいです». Y «Primero se escucha», que se prueba aparte (roadmap).
+## En el motor
+`f` 36 a 41, `desp:1` y `tari:1` (ver `CLAUDE.md`). «Primero se escucha» se prueba aparte (roadmap): por ahora las preguntas van después de leer, como en los demás.

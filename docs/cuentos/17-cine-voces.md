@@ -1,6 +1,6 @@
 # Cuento 17, «Ya vi esta película»: guion para grabar las voces
 
-Clave del cuento: `cine`. Texto aprobado por el dueño (30 dic 2026). El cuento **todavía no está cargado en el juego**: aquí está lo que hay que grabar. Clave de cada línea, `V:cine.parte.línea`, desde 0. Reglas de narración y voces, en `CLAUDE.md`.
+Clave del cuento: `cine`. Texto aprobado por el dueño (30 dic 2026). El cuento ya está cargado en el juego (`src/js/historias/17-cine.js`); mientras no haya grabaciones, habla la voz del teléfono o se arma con las palabras grabadas. Paquetes: `s17` (muro) y `sl17` (lectura), ya anotados en `SEN`. Clave de cada línea, `V:cine.parte.línea`, desde 0. Reglas de narración y voces, en `CLAUDE.md`.
 
 ## Voces
 - **Narra Sensei**: «Kanju - Sensei» `bq9pQ4E1rFSjBlo8uYT5`. Tranquilo, sin exagerar, tampoco en lo que se repite.
@@ -9,7 +9,7 @@ Clave del cuento: `cine`. Texto aprobado por el dueño (30 dic 2026). El cuento 
 - **Hombre**: «Kanju - Hombre» `VRxdcVxJcLEYlTEK5LrR`. Amable, un poco cansado. No amenaza.
 - **Chica de la boletería**: voz nueva, por generar. Una sola versión. Joven, correcta, sin emoción.
 
-La línea del café se lee igual en 0.3 y en 4.3. Todavía falta elegir el ambiente (`amb`) de cada parte.
+La línea del café se lee igual en 0.3 y en 4.3. El ambiente (`amb`) de cada parte lo hace el dueño.
 
 ## Lectura
 
@@ -91,7 +91,7 @@ La línea del café se lee igual en 0.3 y en 4.3. Todavía falta elegir el ambie
 ## Muro (Sensei): palabras nuevas
 えいが, やすみ, けさ, コーヒー, さとう, あさごはん, えいがかん, いそぐ, ぎゅうにゅう, きっぷ, はじまる, まんなか, しんぶん, ゆうべ, せんしゅう, はじめて, らいしゅう, じぶん, おもしろい, つまらない, たのしい, どんな, おわり, ゆうめい, いろいろ, もういちど, まいしゅう, おおぜい, もう ひとり, みえる.
 
-Piezas nuevas: たり, あとで, ことが あります, ことが ありません, ことが ありませんでした, ほうが いいです. Las formas con «た», «たり» y «ます» de cada acción se sacan de las frases de `17-cine-ejercicios.md`.
+Al armar, «よんだり» y «かいたり» son una sola pieza para la voz (la acción con «り» pegado), y el cierre es «します» o «しました» aparte. Piezas nuevas: あとで, もうすぐ, ことが あります, ことが ありません, ことが ありませんでした, ほうが いいです. Las formas con «た», «たり» y «ます» de cada acción se sacan de las frases de `17-cine-ejercicios.md`.
 
 ## De oído
 Las frases con `*` en `17-cine-ejercicios.md`: dos por parte.

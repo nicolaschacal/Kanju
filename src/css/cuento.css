@@ -208,3 +208,5 @@ h2{margin:0;font-size:22px;line-height:1.25;font-weight:900}
 .cu .pl>*{--r:-4deg}.cu .pl>:nth-child(7n+2){--r:3deg}.cu .pl>:nth-child(7n+3){--r:-3deg}.cu .pl>:nth-child(7n+4){--r:4.5deg}.cu .pl>:nth-child(7n+5){--r:2.5deg}.cu .pl>:nth-child(7n+6){--r:-4.5deg}.cu .pl>:nth-child(7n){--r:3.5deg}
 .cu .g3>:not(.no)>i{transform:rotate(var(--r))}.cu .pl>.stk{--q:var(--r)}.cu .pl>.pap{--q:0deg}.cu .pl>.pap b{transform:rotate(var(--r))}
 #stage.habla>*:not(.maestro){visibility:hidden}.maestro{position:absolute;inset:14% 14% 8%;display:grid;place-items:center}.maestro svg{width:100%;height:100%;overflow:visible}
+/* «あとで» y «まえに» no se cortan dentro de la frase */
+:is(#ln,.ren) .glue.lar{width:auto!important;padding:0 5px;white-space:nowrap}

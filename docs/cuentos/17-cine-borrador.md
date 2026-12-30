@@ -1,6 +1,6 @@
 # Cuento 17: «Ya vi esta película»
 
-Historia aprobada por el dueño (30 dic 2026). El desarrollo por partes lo vio el dueño y solo cambió el final. El japonés lo aprobaron los tres revisores con cambios, ya aplicados; falta una persona nativa. Texto y voz de la mujer de la película aprobados por el dueño. Frases del muro y preguntas en `17-cine-ejercicios.md`. Dibujos elegidos (30 dic): todo A, menos azúcar, B. No se carga en el juego (pedido suyo).
+Historia aprobada por el dueño (30 dic 2026). El desarrollo por partes lo vio el dueño y solo cambió el final. El japonés lo aprobaron los tres revisores con cambios, ya aplicados; falta una persona nativa. Texto y voz de la mujer de la película aprobados por el dueño. Frases del muro y preguntas en `17-cine-ejercicios.md`. Dibujos elegidos (30 dic): todo A, menos azúcar, B. Cargado en el juego.
 
 **Lo que nunca se dice** (ni la lectura, ni Sensei, ni las preguntas): qué hay detrás de ella, quién filma, ni si la mujer de la película es ella o alguien igual. El hombre no miente ni la amenaza: le avisa de verdad.
 

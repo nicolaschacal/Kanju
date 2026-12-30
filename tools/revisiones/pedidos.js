@@ -8,5 +8,5 @@ const corre=(h,L,k,R)=>{if(h!==S.h)pon(h);LIBRE=L;FOCO='';MI=null;FR=[];PEND=nul
 for(const fr of [1,3,5])for(const [i,h] of ORDEN.entries()){
   estado(i,fr);corre(h,h,'libre, recién terminado',50);
   estado(i,fr);corre(h,'todo','repaso',50);
-  estado(15,fr);corre(h,h,'libre, con los 16 hechos',50)}
+  estado(ORDEN.length-1,fr);corre(h,h,'libre, con todos hechos',50)}
 return JSON.stringify(n)+'\nms por pedido: '+(t.sum/t.c|0)+' máx '+(t.max|0)+'\n'+Object.entries(mal).map(([k,v])=>v.size+' × '+k+'\n   '+[...v].slice(0,6).join('\n   ')).join('\n')})()

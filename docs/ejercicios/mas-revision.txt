@@ -429,3 +429,27 @@
 16.8 [3/8] ♪ この ベッド は とても かたいです — Esta cama es muy dura, con cortesía
 16.8 [5/8] でぐち わ まど の ほう に あります — La salida está hacia la ventana, con cortesía
 16.8 [8/8] ♪ おにいさん は でかける まえに、シャワー を あびます — Antes de salir de casa, el hermano mayor se ducha, con cortesía
+17.1 [3/8] ♪ いもうと は えいが が すき です — A la hermana menor le gustan las películas, con cortesía (hecha)
+17.1 [5/8] ♪ おじさん は コーヒー を かいます — El tío compra café, con cortesía
+17.1 [8/8] ふたり わ あるいたり、はなしたりします — Los dos caminan, conversan y cosas así, con cortesía
+17.2 [3/8] ♪ おねえさん は ぎゅうにゅう を かいました — La hermana mayor compró leche, con cortesía
+17.2 [5/8] この えいがかん わ ひろいです — Este cine es amplio, con cortesía
+17.2 [8/8] ♪ いもうと は ゆき を みたことがありません — La hermana menor nunca vio la nieve, con cortesía
+17.3 [3/8] ♪ きっぷ は いくら です か — ¿Cuánto cuesta el boleto?, con cortesía (hecha)
+17.3 [5/8] ♪ しごと は しちじ に はじまります — El trabajo empieza a las siete, con cortesía
+17.3 [8/8] はし が まち の まんなか に あります — En el medio de la ciudad hay un puente, con cortesía
+17.4 [3/8] おにいさん わ ほん を ゆうべ よみました — Anoche el hermano mayor leyó un libro, con cortesía
+17.4 [5/8] ♪ せんしゅう おじさん は りょこうしました — La semana pasada el tío viajó, con cortesía
+17.4 [8/8] ♪ らいしゅう がっこう は やすみ です — La semana que viene no hay escuela, con cortesía (hecha)
+17.5 [3/8] その えいが わ おもしろいです か — ¿Es interesante esa película?, con cortesía
+17.5 [5/8] ♪ にちようび は たのしかったです — El domingo fue divertido, con cortesía
+17.5 [8/8] ♪ じぶん の へや で ねます — Duermo en mi propio cuarto, con cortesía
+17.6 [3/8] タクシー に のったほうがいいです — Es mejor tomar un taxi, con cortesía
+17.6 [5/8] ♪ どんな いぬ です か — ¿Qué clase de perro es?, con cortesía (hecha)
+17.6 [8/8] ♪ ゆうめいな ホテル は とおいです — El hotel famoso está lejos, con cortesía
+17.7 [3/8] ♪ まいしゅう しんぶん を かいます — Compro el periódico todas las semanas, con cortesía
+17.7 [5/8] ひと が えき に おおぜい いました — En la estación había mucha gente, con cortesía
+17.7 [8/8] ♪ もうすぐ バス が きます — Ya casi llega el autobús, con cortesía
+17.8 [3/8] ♪ はし から かわ が みえます — Desde el puente se ve el río, con cortesía
+17.8 [5/8] ここ から なにも みえません — Desde aquí no se ve nada, con cortesía
+17.8 [8/8] ♪ みち から やま が みえます — Desde la calle se ve la montaña, con cortesía
