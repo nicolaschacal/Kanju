@@ -1,6 +1,7 @@
-// Lo que el juego necesita solo cuando vive en una app. En la web no se carga; en la computadora no hace nada.
+// Lo que el juego necesita solo cuando vive en una app. En la web no se carga.
 (() => {
-  const C = window.Capacitor;
+  const C = window.Capacitor, PC = window.KanjuPC;
+  if (PC) return computadora(PC);
   if (!C?.isNativePlatform?.()) return;
   const P = C.Plugins, LLAVE = 'kanjuu-cuento', MARCA = 'kanju-app';
   const local = k => { try { return localStorage.getItem(k) } catch (e) { return null } };
@@ -27,6 +28,29 @@
     document.addEventListener('visibilitychange', () => { if (document.hidden) copia() });
   }
 
+  // ---- Guardar con la cuenta del teléfono: Google y Apple en iPhone, Google en Android (la usa src/js/cuenta.js) ----
+  // Los identificadores son públicos y salen de apps/cuentas.json. Sin ellos, el botón de Google no aparece.
+  const ID = window.KANJU_IDS || {}, IOS = C.getPlatform() === 'ios', S = P.SocialLogin;
+  if (S) {
+    const google = !!ID.googleWeb && (!IOS || !!ID.googleIos);
+    let lista = null;
+    const prepara = () => lista ??= S.initialize({
+      ...(google ? { google: { webClientId: ID.googleWeb, mode: 'online', ...(IOS ? { iOSClientId: ID.googleIos, iOSServerClientId: ID.googleWeb } : {}) } } : {}),
+      ...(IOS ? { apple: { redirectUrl: '' } } : {}),
+    }).catch(e => { lista = null; throw e });
+    const pide = async p => { await prepara(); return (await S.login({ provider: p, options: p === 'apple' ? { scopes: [] } : {} }))?.result };
+    window.KanjuApp = {
+      web: 'https://kanju.chaccal.com',
+      // d: lo que dice el servidor. «app» falta mientras la web publicada no acepte todavía a las apps
+      entradas: d => ({ google: !!(d.app && d.google && google), apple: !!(d.app && IOS) }),
+      // El identificador firmado por Google o Apple, o null si la persona se arrepintió
+      entra: async p => { try { return (await pide(p))?.idToken || null } catch (e) { if (/cancel|1001|dismiss/i.test(String(e?.message || e?.code || e))) return null; throw e } },
+      // Apple pide cortar su permiso al borrar la cuenta: hace falta un código nuevo. Si no se da, se borra igual
+      antesDeBorrar: async p => { if (p !== 'apple' || !IOS) return; try { const c = (await pide('apple'))?.accessToken?.token; return c ? { appleCode: c } : undefined } catch (e) {} },
+      sale: async () => { try { await prepara() } catch (e) { return } for (const p of [google && 'google', IOS && 'apple']) if (p) await S.logout({ provider: p }).catch(() => {}) },
+    };
+  }
+
   // ---- La pantalla de arranque se va cuando ya está la portada ----
   const t0 = Date.now(), mira = () => {
     if (document.querySelector('#st>div') || Date.now() - t0 > 4000) return P.SplashScreen?.hide().catch(() => {});
@@ -43,4 +67,26 @@
     const sale = b.find(e => a(e) === 'Cerrar') || b.find(e => e.classList.contains('xx')) || b.find(e => a(e) === 'Volver al inicio') || b.find(e => /^(Cerrar|Ahora no|Mejor no)$/.test(e.textContent));
     sale ? sale.click() : P.App.minimizeApp();
   });
+
+  // ---- En la computadora, el avance también va a un archivo, el que Steam lleva de una computadora a otra ----
+  // El archivo manda si cambió desde la última vez que este programa lo tocó (Steam trajo otro): por eso cada copia lleva
+  // un sello y aquí se recuerda el último visto. Todo es inmediato, antes de que el juego lea nada.
+  function computadora(PC) {
+    const LLAVE = 'kanjuu-cuento', VISTO = 'kanju-archivo', L = localStorage;
+    let ultima;
+    const guarda = () => {
+      const v = L.getItem(LLAVE);
+      if (v === ultima) return;
+      const sello = PC.guarda(v);
+      if (sello) { ultima = v; L.setItem(VISTO, sello) }
+    };
+    try {
+      const f = PC.lee();
+      if (f && f.sello !== L.getItem(VISTO)) { f.avance === null ? L.removeItem(LLAVE) : L.setItem(LLAVE, f.avance); L.setItem(VISTO, f.sello); ultima = f.avance }
+      else if (f && f.avance === L.getItem(LLAVE)) ultima = f.avance;
+      else if (f || L.getItem(LLAVE)) guarda(); else ultima = null;
+    } catch (e) {}
+    setInterval(guarda, 2000);
+    addEventListener('pagehide', guarda);
+  }
 })();

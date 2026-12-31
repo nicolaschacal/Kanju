@@ -18,7 +18,8 @@ Juego para aprender japonés pegando stickers de palabras. Cada frase ocurre en 
 |---|---|
 | `DATABASE_URL` | Conexión a Neon (proyecto `kanjuuapp`). El esquema está en `api/_lib/esquema.sql`. |
 | `GOOGLE_CLIENT_ID` | Id de cliente OAuth de tipo web. Después, separados por comas, los de las apps. |
-| `APPLE_CLIENT_ID` | Services ID de la web. Después, separado por coma, el bundle id de la app de iOS. |
+| `APPLE_CLIENT_ID` | Services ID, solo para entrar con Apple en la web. La app de iPhone no lo necesita. |
+| `APPLE_TEAM_ID`, `APPLE_SIWA_KEY_ID`, `APPLE_SIWA_KEY` | Clave de «Sign in with Apple»: corta el permiso en Apple cuando alguien elimina su cuenta. Sin ella, la cuenta se borra igual. |
 
 Si falta el id de Google o de Apple, ese botón no aparece y el juego sigue igual.
 

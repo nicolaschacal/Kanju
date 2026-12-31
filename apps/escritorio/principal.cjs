@@ -1,7 +1,8 @@
 // Kanju en la computadora (Steam): una ventana con el mismo juego de la web, sin conexión.
-const { app, BrowserWindow, Menu, protocol, net, session, shell, screen } = require('electron');
-const { existsSync, readFileSync, writeFileSync } = require('node:fs');
-const { join, normalize, sep } = require('node:path');
+const { app, BrowserWindow, ipcMain, Menu, protocol, net, session, shell, screen } = require('electron');
+const { existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } = require('node:fs');
+const { randomUUID } = require('node:crypto');
+const { dirname, join, normalize, sep } = require('node:path');
 const { pathToFileURL } = require('node:url');
 
 const WWW = app.isPackaged ? join(process.resourcesPath, 'www') : join(__dirname, '..', 'www');
@@ -17,6 +18,16 @@ else {
   let v = null;
   const DECK = process.env.SteamDeck === '1' || process.env.SteamGamepadUI === '1', MEDIDAS = () => join(app.getPath('userData'), 'ventana.json');
 
+  // El avance en un archivo, para que Steam lo lleve de una computadora a otra (Auto-Cloud, ver docs/apps.md).
+  // Se escribe al lado y después se cambia de nombre: si se corta la luz, queda el anterior entero
+  const AVANCE = () => join(app.getPath('userData'), 'avance', 'kanju.json');
+  ipcMain.on('avance-lee', e => { let f = null; try { const d = JSON.parse(readFileSync(AVANCE(), 'utf8')); if (typeof d.sello === 'string' && (d.avance === null || typeof d.avance === 'string')) f = d } catch {} e.returnValue = f });
+  ipcMain.on('avance-guarda', (e, avance) => {
+    e.returnValue = null;
+    if (avance !== null && typeof avance !== 'string') return;
+    try { const sello = randomUUID(), f = AVANCE(); mkdirSync(dirname(f), { recursive: true }); writeFileSync(f + '.nuevo', JSON.stringify({ sello, avance })); renameSync(f + '.nuevo', f); e.returnValue = sello } catch {}
+  });
+
   function abre() {
     const pantalla = screen.getPrimaryDisplay().workAreaSize;
     let m = {}; try { m = JSON.parse(readFileSync(MEDIDAS(), 'utf8')) } catch {}
@@ -24,7 +35,7 @@ else {
       width: Math.min(m.w || 1280, pantalla.width), height: Math.min(m.h || 800, pantalla.height), minWidth: 480, minHeight: 480,
       fullscreen: DECK || !!m.completa, show: false, autoHideMenuBar: true, backgroundColor: '#17130F', title: 'Kanju',
       icon: join(__dirname, 'icono.png'),
-      webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false, backgroundThrottling: false },
+      webPreferences: { preload: join(__dirname, 'previo.cjs'), contextIsolation: true, sandbox: true, nodeIntegration: false, spellcheck: false, backgroundThrottling: false },
     });
     if (m.max && !v.isFullScreen()) v.maximize();
     v.once('ready-to-show', () => v.show());

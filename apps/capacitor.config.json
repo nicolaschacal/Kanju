@@ -24,6 +24,14 @@
       "showSpinner": false,
       "androidScaleType": "CENTER_INSIDE",
       "androidSplashResourceName": "arranque"
+    },
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "apple": true,
+        "facebook": false,
+        "twitter": false
+      }
     }
   },
   "server": {

@@ -19,12 +19,14 @@ await toca('oscuridad'); await w(6000); await foto('2-comienzo');
 ve('empieza el primer cuento', await espera(`!document.getElementById('juego').classList.contains('fuera')`)); await w(2500); await foto('3-primer-cuento');
 ve('guarda el avance', await espera(`localStorage.getItem('kanjuu-cuento')`));
 if (tipo === 'android') {
+  ve('la entrada con Google responde', await c.js(`Promise.race([Capacitor.Plugins.SocialLogin.initialize({google:{webClientId:'prueba.apps.googleusercontent.com',mode:'online'}}).then(()=>!!KanjuApp),new Promise(r=>setTimeout(r,5000))])`));
   let copia = false;
   for (let i = 0; i < 15 && !copia; i++) { copia = await c.js(`Capacitor.Plugins.Preferences.get({key:'kanjuu-cuento'}).then(r=>!!r.value)`); if (!copia) await w(1500) }
   ve('hay copia del avance en el teléfono', copia);
   await c.js(`localStorage.clear();location.reload()`); await w(4000); c.cierra(); c = await conecta(puerto); await w(5000);
   ve('si el sistema borra el avance, vuelve de la copia', await c.js(`!!localStorage.getItem('kanjuu-cuento')`));
 }
+if (tipo === 'computadora') { await w(2500); ve('hay copia del avance en un archivo, para Steam', await c.js(`KanjuPC.lee()?.avance===localStorage.getItem('kanjuu-cuento')`)) }
 for (const a of [...new Set(c.avisos)]) console.log('  ' + a);
 ve('no sale a internet', !c.avisos.some(a => a.startsWith('SALE')));
 ve('sin errores', !c.avisos.some(a => a.startsWith('ERROR')));

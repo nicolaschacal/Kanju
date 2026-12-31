@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "arma": "node ../tools/build.mjs && node herramientas/arma.mjs",
-    "ios": "npm run arma && cap sync ios",
+    "ios": "node herramientas/quitar-facebook-ios.mjs && npm run arma && cap sync ios",
     "android": "npm run arma && cap sync android",
     "escritorio": "npm run arma && electron escritorio",
     "steam": "npm run arma && node herramientas/empaqueta.mjs",
@@ -17,7 +17,8 @@
     "@capacitor/core": "7.6.11",
     "@capacitor/ios": "7.6.11",
     "@capacitor/preferences": "7.0.4",
-    "@capacitor/splash-screen": "7.0.5"
+    "@capacitor/splash-screen": "7.0.5",
+    "@capgo/capacitor-social-login": "7.20.0"
   },
   "devDependencies": {
     "@capacitor/cli": "7.6.11",

@@ -12,6 +12,7 @@ addEventListener('load', async () => {
     const i = await (await fetch('voz/voces.json')).json(), a = new (window.OfflineAudioContext || window.webkitOfflineAudioContext)(1, 44100, 44100); let n = 0, m = [];
     for (const p in i) { const r = await fetch('voz/' + p + '.mp3'), b = await r.arrayBuffer(), k = Object.values(i[p])[0]; try { const d = await a.decodeAudioData(b.slice(k[0], k[0] + k[1])); d.duration > .05 ? n++ : m.push(p) } catch (e) { m.push(p) } }
     di('las voces se abren', !m.length, n + ' paquetes ' + m.join());
+    di('la entrada con Apple responde', KanjuApp.entradas({ app: true, google: null }).apple && await Promise.race([Capacitor.Plugins.SocialLogin.initialize({ apple: { redirectUrl: '' } }).then(() => true), w(5000)]));
     document.querySelector('[aria-label="Toca la oscuridad"]').click(); console.log('KANJU TOCA'); await w(8000);
     di('empieza el primer cuento', !document.getElementById('juego').classList.contains('fuera'));
     di('guarda el avance', !!localStorage.getItem('kanjuu-cuento'));

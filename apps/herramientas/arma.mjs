@@ -27,6 +27,16 @@ for (const [paquete, pesos] of LETRAS) {
 }
 writeFileSync(sal + 'letras/letras.css', css);
 
+// ---- Los identificadores de Google de estas apps (públicos): apps/cuentas.json ----
+const IDS = JSON.parse(lee(aqui + 'cuentas.json', 'utf8'));
+for (const [k, v] of Object.entries(IDS)) if (v && !/^[\w-]+\.apps\.googleusercontent\.com$/.test(v)) throw new Error(`cuentas.json: «${k}» no parece un id de cliente de Google`);
+// En iPhone, Google vuelve a la app por una dirección hecha con ese id al revés: va en el Info.plist
+{
+  const f = aqui + 'ios/App/App/Info.plist', al = IDS.googleIos && IDS.googleIos.split('.').reverse().join('.');
+  const limpio = lee(f, 'utf8').replace(/\t<key>CFBundleURLTypes<\/key>\n\t<array>[\s\S]*?\n\t<\/array>\n/, '');
+  writeFileSync(f, al ? limpio.replace(/<\/dict>\n<\/plist>\s*$/, `\t<key>CFBundleURLTypes</key>\n\t<array>\n\t\t<dict>\n\t\t\t<key>CFBundleURLSchemes</key>\n\t\t\t<array>\n\t\t\t\t<string>${al}</string>\n\t\t\t</array>\n\t\t</dict>\n\t</array>\n</dict>\n</plist>\n`) : limpio);
+}
+
 // ---- La página. Cada cambio tiene que encontrar su lugar; si no, se corta aquí y no sale una app rota ----
 let html = lee(sal + 'index.html', 'utf8');
 const cambia = (de, a, veces = 1) => {
@@ -35,7 +45,7 @@ const cambia = (de, a, veces = 1) => {
   html = html.split(de).join(a);
 };
 cambia(html.match(/<link rel="stylesheet" href="https:\/\/fonts\.googleapis\.com[^>]*>/)?.[0] ?? 'Google Fonts',
-  '<link rel="stylesheet" href="letras/letras.css">\n<script src="puente.js"></script>');
+  `<link rel="stylesheet" href="letras/letras.css">\n<script>window.KANJU_IDS=${JSON.stringify(IDS)}</script>\n<script src="puente.js"></script>`);
 // Android le pasa al juego el tamaño de la muesca y del teclado (MainActivity.java); en iPhone queda el valor de siempre
 for (const [en, es] of [['top', 'arr'], ['bottom', 'aba'], ['left', 'izq'], ['right', 'der']])
   cambia(`env(safe-area-inset-${en},0px)`, `var(--sist-${es},env(safe-area-inset-${en},0px))`, 0);
@@ -45,6 +55,6 @@ cpSync(aqui + 'puente/puente.js', sal + 'puente.js');
 // ---- Avisos útiles al sumar cuentos ----
 const faltan = [...new Set(html)].filter(c => /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Katakana}]/u.test(c) && !cubre['potta-one'].has(c.codePointAt(0)));
 if (faltan.length) console.log('Ojo, sin dibujo en Potta One (saldrán con otra letra):', faltan.join(' '));
-const afuera = [...new Set([...html.matchAll(/https:\/\/[\w.-]+/g)].map(m => m[0]))].filter(u => !/accounts\.google|appleid\.cdn/.test(u));
+const afuera = [...new Set([...html.matchAll(/https:\/\/[\w.-]+/g)].map(m => m[0]))].filter(u => !/accounts\.google|appleid\.cdn|kanju\.chaccal/.test(u));
 if (afuera.length) console.log('Ojo, el juego nombra direcciones de internet:', afuera.join(' '));
 console.log(`apps/www listo: ${readdirSync(aqui + '../src/js/historias').filter(f => /^[1-9]/.test(f)).length} cuentos, ${readdirSync(sal + 'voz').length} archivos de voz`);

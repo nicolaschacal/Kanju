@@ -1,5 +1,6 @@
 package com.nicolaschacal.kanju;
 
+import android.content.Intent;
 import android.os.Bundle;
 import android.webkit.WebView;
 import androidx.core.graphics.Insets;
@@ -8,12 +9,16 @@ import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 import androidx.core.view.WindowInsetsControllerCompat;
 import com.getcapacitor.BridgeActivity;
+import com.getcapacitor.PluginHandle;
 import com.getcapacitor.WebViewListener;
+import ee.forgr.capacitor.social.login.GoogleProvider;
+import ee.forgr.capacitor.social.login.ModifiedMainActivityForSocialLoginPlugin;
+import ee.forgr.capacitor.social.login.SocialLoginPlugin;
 import java.util.Locale;
 
 // Pantalla completa: el juego ocupa todo y las barras del sistema se esconden (aparecen al deslizar desde el borde).
 // El tamaño de la muesca se le pasa al CSS como --sist-arr, --sist-aba, --sist-izq y --sist-der (ver herramientas/arma.mjs).
-public class MainActivity extends BridgeActivity {
+public class MainActivity extends BridgeActivity implements ModifiedMainActivityForSocialLoginPlugin {
     private String medidas = null;
 
     @Override
@@ -48,6 +53,18 @@ public class MainActivity extends BridgeActivity {
 
     @Override
     public void onWindowFocusChanged(boolean tiene) { super.onWindowFocusChanged(tiene); if (tiene) completa(); }
+
+    // Google devuelve por aquí la respuesta al guardar el avance (igual que en HUMAIA)
+    @Override
+    public void onActivityResult(int pedido, int resultado, Intent datos) {
+        super.onActivityResult(pedido, resultado, datos);
+        if (pedido < GoogleProvider.REQUEST_AUTHORIZE_GOOGLE_MIN || pedido >= GoogleProvider.REQUEST_AUTHORIZE_GOOGLE_MAX) return;
+        PluginHandle p = getBridge().getPlugin("SocialLogin");
+        if (p != null && p.getInstance() instanceof SocialLoginPlugin) ((SocialLoginPlugin) p.getInstance()).handleGoogleLoginIntent(pedido, datos);
+    }
+
+    @Override
+    public void IHaveModifiedTheMainActivityForTheUseWithSocialLoginPlugin() {}
 
     private void completa() {
         WindowCompat.setDecorFitsSystemWindows(getWindow(), false);

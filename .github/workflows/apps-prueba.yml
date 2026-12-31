@@ -8,10 +8,6 @@ on:
     paths-ignore: ['docs/**', '**.md']
   workflow_dispatch:
 
-concurrency:
-  group: apps-prueba-${{ github.ref }}
-  cancel-in-progress: true
-
 permissions:
   contents: read
 
@@ -22,6 +18,7 @@ defaults:
 
 jobs:
   android:
+    concurrency: { group: 'apps-prueba-android-${{ github.ref }}', cancel-in-progress: true }
     runs-on: ubuntu-latest
     timeout-minutes: 40
     steps:
@@ -34,17 +31,20 @@ jobs:
       - run: npm run android
       - name: Compilar (APK de prueba y AAB sin firmar)
         working-directory: apps/android
-        run: chmod +x gradlew && ./gradlew assembleDebug bundleRelease --no-daemon
+        run: chmod +x gradlew && ./gradlew assembleDebug bundleRelease --no-daemon && ls -l --block-size=M app/build/outputs/apk/debug/*.apk app/build/outputs/bundle/release/*.aab
+      - uses: actions/upload-artifact@v4
+        with: { name: kanju-android-prueba, path: apps/android/app/build/outputs/apk/debug/app-debug.apk, retention-days: 14 }
       - name: Prender un teléfono de prueba
         run: |
           echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
           sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-          B=$ANDROID_HOME/cmdline-tools/latest/bin; I="system-images;android-35;google_apis;x86_64"
+          B=$ANDROID_HOME/cmdline-tools/latest/bin; I="system-images;android-34;google_apis;x86_64"; export ANDROID_AVD_HOME=$HOME/.android/avd; mkdir -p $ANDROID_AVD_HOME
           (yes || true) | $B/sdkmanager --licenses >/dev/null || true
           $B/sdkmanager "$I" emulator platform-tools >/dev/null
           echo no | $B/avdmanager create avd -n k -k "$I" -d pixel_7
-          nohup $ANDROID_HOME/emulator/emulator -avd k -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -memory 4096 >/tmp/emulador.log 2>&1 &
-          timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ -z "$(getprop sys.boot_completed)" ]; do sleep 2; done'
+          echo "disk.dataPartition.size=3G" >> $ANDROID_AVD_HOME/k.avd/config.ini; df -h / | tail -1; ls -l /dev/kvm
+          nohup $ANDROID_HOME/emulator/emulator -avd k -no-window -no-audio -no-boot-anim -no-snapshot -no-metrics -gpu swiftshader_indirect -memory 3072 >/tmp/emulador.log 2>&1 &
+          timeout 400 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done' || { tail -60 /tmp/emulador.log; $ANDROID_HOME/platform-tools/adb devices; exit 1; }
       - name: Abrir Kanju sin internet y mirarlo
         run: |
           A=$ANDROID_HOME/platform-tools/adb; mkdir -p fotos/android
@@ -63,13 +63,16 @@ jobs:
           $A shell input keyevent BACK; sleep 3; $A exec-out screencap -p > fotos/android/7-atras-otra-vez.png
           $A logcat -d | grep -iE "AndroidRuntime|FATAL|Capacitor" | tail -40 || true
           exit $R
+      - name: Fotos chicas en este registro
+        if: always()
+        run: sudo apt-get install -y imagemagick >/dev/null && bash herramientas/fotos-al-registro.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: fotos-android, path: apps/fotos, retention-days: 14 }
-      - uses: actions/upload-artifact@v4
-        with: { name: kanju-android-prueba, path: apps/android/app/build/outputs/apk/debug/app-debug.apk, retention-days: 14 }
 
   iphone:
+    # Las Mac de GitHub a veces tardan: un cambio nuevo no le quita el lugar a la prueba que ya está esperando
+    concurrency: { group: 'apps-prueba-iphone-${{ github.ref }}', cancel-in-progress: false }
     runs-on: macos-latest
     timeout-minutes: 60
     steps:
@@ -109,11 +112,15 @@ jobs:
             if grep -aq "KANJU MAL" fotos/$T.txt || ! grep -aq "KANJU FIN" fotos/$T.txt; then R=1; tail -40 fotos/$T.txt; fi
             kill $P || true; xcrun simctl shutdown $U
           done; exit $R
+      - name: Fotos chicas en este registro
+        if: always()
+        run: bash herramientas/fotos-al-registro.sh
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: fotos-iphone, path: apps/fotos, retention-days: 14 }
 
   computadora:
+    concurrency: { group: 'apps-prueba-${{ matrix.sistema }}-${{ github.ref }}', cancel-in-progress: true }
     strategy:
       fail-fast: false
       matrix:
