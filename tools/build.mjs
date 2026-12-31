@@ -12,6 +12,8 @@ const temp = sal + '_rev.js'; writeFileSync(temp, `{\n${js}\n}`); execFileSync(p
 const html = lee(src + 'index.html', 'utf8').replace('/*CSS*/', () => css).replace('/*JS*/', () => js);
 writeFileSync(sal + 'index.html', html);
 cpSync(src + 'paginas', sal, { recursive: true });
+// Los íconos del logo (los dibuja apps/herramientas/iconos.cjs a partir de src/logo/logo.svg)
+for (const f of ['favicon.ico', 'favicon.svg', 'icono-192.png', 'apple-touch-icon.png']) cpSync(src + 'logo/' + f, sal + f);
 // La voz grabada: un paquete por cuento (ver src/js/voz.js)
 cpSync(src + 'voz', sal + 'voz', { recursive: true });
 // Pisadas, lluvia, viento… (ver src/js/ambiente.js)

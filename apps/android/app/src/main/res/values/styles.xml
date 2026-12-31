@@ -16,7 +16,7 @@
         <item name="android:enforceStatusBarContrast" tools:targetApi="29">false</item>
     </style>
 
-    <!-- La pantalla de arranque: los tres ojos de la portada sobre su negro (herramientas/iconos.cjs) -->
+    <!-- La pantalla de arranque: el logo sobre el negro de la portada (herramientas/iconos.cjs) -->
     <style name="AppTheme.NoActionBarLaunch" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">@color/noche</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/arranque</item>

@@ -9,7 +9,7 @@ Las tres apps y la web son el mismo juego. Todo sale de `src/`; en `apps/` solo 
 | `apps/herramientas/arma.mjs` | Toma la web ya armada (`public/`), le mete las letras adentro y la deja en `apps/www` |
 | `apps/puente/puente.js` | Lo que solo hace falta en un teléfono: copia del avance, pantalla de arranque, botón «atrás» de Android, entrada con Google y Apple. En la computadora, el archivo del avance y la entrada por el navegador |
 | `apps/cuentas.json` | Los identificadores de Google de las apps (públicos). Vacío, no aparece el botón de Google |
-| `apps/arte` | Ícono y pantalla de arranque, hechos con los tres ojos de la portada (`npm run iconos` los rehace) |
+| `apps/arte` | Ícono y pantalla de arranque, hechos con el logo de `src/logo/logo.svg` (`npm run iconos` los rehace, también los de la web) |
 
 La web no usa nada de `apps/`: Vercel sigue armando `public/` igual que antes.
 

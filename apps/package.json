@@ -9,7 +9,7 @@
     "android": "npm run arma && cap sync android",
     "escritorio": "npm run arma && electron escritorio",
     "steam": "npm run arma && node herramientas/empaqueta.mjs",
-    "iconos": "npm run arma && electron herramientas/iconos.cjs"
+    "iconos": "electron herramientas/iconos.cjs"
   },
   "dependencies": {
     "@capacitor/android": "7.6.11",
