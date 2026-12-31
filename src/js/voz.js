@@ -7,14 +7,16 @@ const SEN={arbol:['s1','sl1'],fuego:['s1','s2','sl2'],agua:['s1','s2','s3','sl3'
 // Qué paquetes usa un cuento: los de SEN y, al final, las formas de los cuentos ya vistos
 const PAQ=h=>{const n=SEN[h]?ORDEN.indexOf(h)+1:99,F=[];for(let i=6;i<=17;i++)if(i<=n)F.push('s'+i+'f');return[...(h==='arbol'?['l1']:[]),...(SEN[h]||SEN.cine.filter(p=>!p.startsWith('sl'))),...F]};
 // Si falta un audio, habla la voz del teléfono.
-const VOZ={k:null,b:null,s:{},de:'',p:new Map(),c:new Map(),n:[],id:0,h:''};
+const VOZ={k:null,b:null,t:null,s:{},de:'',p:new Map(),c:new Map(),n:[],id:0,h:''};
 VOZ.ya=fetch('voz/voces.json').then(r=>r.ok?r.json():Promise.reject()).then(i=>{const arma=ps=>{const m=new Map();ps.forEach(p=>{for(const k in i[p]||{})m.set(k,[p,...i[p][k]])});return m};for(const h in SEN)VOZ.s[h]=arma(PAQ(h));VOZ.k=VOZ.b=arma(PAQ(''))}).catch(()=>{VOZ.k=VOZ.b=new Map()});
-const vElige=()=>{if(VOZ.de===S.h)return;VOZ.de=S.h;const k=VOZ.s[S.h]||VOZ.b;if(k!==VOZ.k){VOZ.k=k;VOZ.c.clear()}};
+const vElige=()=>{if(VOZ.de===S.h)return;VOZ.de=S.h;const k=VOZ.s[S.h]||VOZ.b;if(k!==VOZ.k){VOZ.k=k;VOZ.t=null;VOZ.c.clear()}};
+// Una palabra de un cuento posterior, al volver a uno anterior o en el diario: se busca en todos los paquetes, y solo entonces se baja el suyo
+const vTodo=f=>{const k=VOZ.k;VOZ.k=VOZ.t||=new Map([...VOZ.b,...k]);try{return f()}finally{VOZ.k=k}};
 const vPaq=p=>{if(!VOZ.p.has(p))VOZ.p.set(p,fetch('voz/'+p+'.mp3').then(r=>r.ok?r.arrayBuffer():Promise.reject()).catch(e=>{VOZ.p.delete(p);throw e}));return VOZ.p.get(p)};
 // Primero lo del cuento abierto; después, de a uno, las palabras de los anteriores
 const vBaja=async h=>{if(VOZ.h===h||S.off.voz)return;VOZ.h=h;await VOZ.ya;vElige();const hay=new Set([...VOZ.k.values()].map(v=>v[0]));for(const p of PAQ(h))if(hay.has(p)){if(VOZ.h!==h)return;await vPaq(p).catch(()=>{})}};
 const vCalla=()=>{VOZ.id++;VOZ.n.forEach(s=>{try{s.stop()}catch(e){}});VOZ.n=[];try{speechSynthesis.cancel()}catch(e){}};
-const vSaca=k=>{if(!VOZ.c.has(k)){const [p,a,n]=VOZ.k.get(k);const q=vPaq(p).then(B=>new Promise((ok,no)=>sBus().decodeAudioData(B.slice(a,a+n),b=>{const d=b.getChannelData(0);let i=0,j=d.length-1;while(i<j&&Math.abs(d[i])<.007)i++;while(j>i&&Math.abs(d[j])<.007)j--;ok({b,o:Math.max(0,i/b.sampleRate-.012),f:Math.min(b.duration,j/b.sampleRate+.015)})},no)));VOZ.c.set(k,q);q.catch(()=>VOZ.c.delete(k))}return VOZ.c.get(k)};
+const vSaca=k=>{if(!VOZ.c.has(k)){const [p,a,n]=VOZ.k.get(k)||VOZ.t.get(k);const q=vPaq(p).then(B=>new Promise((ok,no)=>sBus().decodeAudioData(B.slice(a,a+n),b=>{const d=b.getChannelData(0);let i=0,j=d.length-1;while(i<j&&Math.abs(d[i])<.007)i++;while(j>i&&Math.abs(d[j])<.007)j--;ok({b,o:Math.max(0,i/b.sampleRate-.012),f:Math.min(b.duration,j/b.sampleRate+.015)})},no)));VOZ.c.set(k,q);q.catch(()=>VOZ.c.delete(k))}return VOZ.c.get(k)};
 // Toca una lista de piezas pegadas, con la orilla suavizada (la coma es una pausa), y devuelve cuánto dura, en segundos
 async function vToca(ks,id){const L=await Promise.all(ks.map(k=>k==='、'?null:vSaca(k)));if(id!==VOZ.id)return 0;if(ac.state!=='running')ac.resume().catch(()=>{});
   const t0=ac.currentTime+.03;let t=t0;for(const q of L){if(!q){t+=.22;continue}const s=ac.createBufferSource(),g=ac.createGain(),du=q.f-q.o,v=1.5;s.buffer=q.b;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(v,t+.008);g.gain.setValueAtTime(v,t+du-.012);g.gain.linearRampToValueAtTime(0,t+du);s.connect(g).connect(ac.sal);s.start(t,q.o,du);VOZ.n.push(s);t+=du+.03}return t-t0}
@@ -24,4 +26,4 @@ const vPiezas=t0=>{const S1=t=>[...suena(t)].map(c=>c===S.k?me().r:RD[c]||c).joi
   const H=t0.split('、').filter(Boolean).map((h,i,a)=>{const T=h.split(SEP).map(S1).filter(Boolean);return vUne(T.length>1||a.length>1?T.map(w=>w==='は'?'わ':w==='へ'?'え':w):T,i===a.length-1)});if(H.length&&H.every(Boolean))return H.flatMap((h,i)=>i?['、',...h]:h)}
   return VOZ.k.has('L:'+todo)?['L:'+todo]:null};
 // k: una línea leída que tiene su propia grabación, con la voz de quien habla («V:cuento.parte.línea»)
-const speak=(t,k)=>{if(S.off.voz||!suena(t))return;vCalla();const id=VOZ.id;return VOZ.ya.then(()=>{if(id!==VOZ.id)return 0;vElige();const P=sBus()&&(k&&VOZ.k.has(k)?[k]:vPiezas(t));if(!P)return speakTel(t);return vToca(P,id).catch(()=>id===VOZ.id?speakTel(t):0)})};
+const speak=(t,k)=>{if(S.off.voz||!suena(t))return;vCalla();const id=VOZ.id;return VOZ.ya.then(()=>{if(id!==VOZ.id)return 0;vElige();const P=sBus()&&(k&&VOZ.k.has(k)?[k]:vPiezas(t)||vTodo(()=>vPiezas(t)));if(!P)return speakTel(t);return vToca(P,id).catch(()=>id===VOZ.id?speakTel(t):0)})};

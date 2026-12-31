@@ -89,7 +89,7 @@ const tocaUnir=()=>{if(PRU)return null;if(PEND){const m=PEND;PEND=null;return m}
 // La frase escrita que toca: el tema menos practicado, con palabras que ya tiene
 const palN=m=>(m.une||[m]).flatMap(usaPal);
 function nueva(T){const hechas=T.reduce((q,t)=>(q[t]=NUEVAS.filter(m=>m.t===t&&S.ph[key(m)]).length,q),{}),orden=vistos().filter(h=>prog(h)||h===S.h),cerca=t=>orden.slice(-3).some(h=>armo(t,h));
-  const L=NUEVAS.filter(m=>T.includes(m.t)&&(m.fr||1)<=S.fr&&(!m.te||S.te)&&/* solo formas que el menú de este cuento ofrece */(m.une||[m]).every(x=>(x.f||0)>9||filaOn((x.f||0)>>1,x.nb||x.v))&&palN(m).every(w=>S.w.includes(w))).map(m=>[Math.random()*3+hechas[m.t]*1.1-(cerca(m.t)?1.5:0)+(S.ph[key(m)]?9:0)+(ULT===m.t?3:0),m]).sort((a,b)=>a[0]-b[0])[0];if(!L)return null;ULT=L[1].t;return{...L[1],...(S.ph[key(L[1])]?{re:1}:{})}}
+  const L=NUEVAS.filter(m=>T.includes(m.t)&&(m.fr||1)<=S.fr&&(!m.te||S.te)&&/* solo formas que el menú de este cuento ofrece */(m.une||[m]).every(x=>x.f>9||enMenu(x.f,x.nb||x.v))&&palN(m).every(w=>S.w.includes(w))).map(m=>[Math.random()*3+hechas[m.t]*1.1-(cerca(m.t)?1.5:0)+(S.ph[key(m)]?9:0)+(ULT===m.t?3:0),m]).sort((a,b)=>a[0]-b[0])[0];if(!L)return null;ULT=L[1].t;return{...L[1],...(S.ph[key(L[1])]?{re:1}:{})}}
 let ULT='';
 const cuentaUn=m=>{if(m.une||m.t)ritmo=saltos=0;else if(ritmo>=0)ritmo++};
 // Quien nunca unió nada empieza con una mitad puesta. Quien saltó una, también
