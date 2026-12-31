@@ -18,6 +18,9 @@ test('guardar sube la versión; una copia vieja y menor no pisa', async () => {
   r = await llama('progreso', 'PUT', { progreso: P(1, { hs: { arbol: { mx: 6 } } }), version: 1 }, B.token); assert.equal(r.d.gana, 'dispositivo');
   r = await llama('progreso', 'PUT', { progreso: P(1, { hs: { arbol: { mx: 6 } } }), version: r.d.version }, B.token); assert.equal(r.st, 200);
   assert.equal((await llama('progreso', 'GET', undefined, A.token)).d.progreso.hs.arbol.mx, 6); });
+test('quien llega con sesión y versión 0 (la computadora) no pisa un avance mayor', async () => {
+  let r = await llama('progreso', 'PUT', { progreso: P(1), version: 0 }, A.token); assert.equal(r.st, 409); assert.equal(r.d.gana, 'cuenta');
+  r = await llama('progreso', 'PUT', { progreso: P(50), version: 0 }, A.token); assert.equal(r.d.gana, 'dispositivo'); });
 test('empezar de nuevo vacía la copia', async () => { const r = await llama('progreso', 'PUT', { progreso: {}, version: 0, fuerza: 1 }, A.token); assert.equal(r.st, 200); assert.deepEqual((await llama('progreso', 'GET', undefined, B.token)).d.progreso, {}); });
 test('tokens falsos, vencidos o de otra app no entran', async () => {
   for (const t of ['x', await idt('u1', 'otra'), await idt('u1', 'web-g', 'https://malo'), await idt('u1', 'web-g', undefined, '-1m')]) assert.equal((await llama('cuenta', 'POST', { proveedor: 'google', idToken: t, progreso: {} })).st, 401);
@@ -26,8 +29,8 @@ test('Apple es una cuenta aparte', async () => { const r = await llama('cuenta',
 test('la app de iPhone entra con Apple sin configurar nada', async () => { const r = await llama('cuenta', 'POST', { proveedor: 'apple', idToken: await idt('u2', 'com.nicolaschacal.kanju', 'https://appleid.apple.com'), progreso: P(2) }); assert.equal(r.st, 200);
   assert.equal((await llama('cuenta', 'POST', { proveedor: 'google', idToken: await idt('u2', 'com.nicolaschacal.kanju'), progreso: {} })).st, 401);
   assert.equal((await llama('cuenta', 'DELETE', { appleCode: 'x' }, r.d.token)).st, 200); assert.equal((await llama('progreso', 'GET', undefined, r.d.token)).st, 401); });
-test('solo la web y las dos apps pueden llamar', async () => {
-  for (const o of ['capacitor://localhost', 'https://localhost']) { assert.equal((await llama('config', 'GET', undefined, undefined, o)).cab['Access-Control-Allow-Origin'], o); assert.equal((await llama('cuenta', 'OPTIONS', undefined, undefined, o)).st, 204); }
+test('solo la web y las apps pueden llamar', async () => {
+  for (const o of ['capacitor://localhost', 'https://localhost', 'app://kanju']) { assert.equal((await llama('config', 'GET', undefined, undefined, o)).cab['Access-Control-Allow-Origin'], o); assert.equal((await llama('cuenta', 'OPTIONS', undefined, undefined, o)).st, 204); }
   for (const o of [undefined, 'https://otra.com']) { assert.equal((await llama('config', 'GET', undefined, undefined, o)).cab['Access-Control-Allow-Origin'], undefined); assert.equal((await llama('cuenta', 'OPTIONS', undefined, undefined, o)).st, 405); } });
 test('cerrar sesión solo afecta a ese dispositivo; eliminar borra todo', async () => {
   await llama('sesion', 'DELETE', undefined, B.token); assert.equal((await llama('progreso', 'GET', undefined, B.token)).st, 401); assert.equal((await llama('progreso', 'GET', undefined, A.token)).st, 200);

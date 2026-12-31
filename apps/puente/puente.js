@@ -71,7 +71,14 @@
   // ---- En la computadora, el avance también va a un archivo, el que Steam lleva de una computadora a otra ----
   // El archivo manda si cambió desde la última vez que este programa lo tocó (Steam trajo otro): por eso cada copia lleva
   // un sello y aquí se recuerda el último visto. Todo es inmediato, antes de que el juego lea nada.
+  function lejos(t) {
+    let p; try { p = JSON.parse(t) || {} } catch (e) { return 0 }
+    const n = x => Math.min(99, Math.max(0, Number(x) || 0)), largo = x => Array.isArray(x) ? x.length : x && typeof x === 'object' ? Object.keys(x).length : 0;
+    return (n(p.mx) + Object.values(p.hs && typeof p.hs === 'object' ? p.hs : {}).reduce((s, h) => s + n(h?.mx), 0)) * 1e6 + Math.min(999, largo(p.aw)) * 1e3 + Math.min(999, largo(p.ph));
+  }
   function computadora(PC) {
+    // Se entra con las mismas cuentas de la web, en el navegador
+    window.KanjuApp = { web: 'https://kanju.chaccal.com', navegador: true, entradas: d => ({ google: !!(d.app && d.google), apple: !!(d.app && d.apple) }), entra: p => PC.entra(p), antesDeBorrar: async () => {}, sale: async () => {} };
     const LLAVE = 'kanjuu-cuento', VISTO = 'kanju-archivo', L = localStorage;
     let ultima;
     const guarda = () => {
@@ -82,6 +89,12 @@
     };
     try {
       const f = PC.lee();
+      // Con cuenta, vale la regla de la cuenta: si el de Steam y el de aquí difieren, queda el que llegó más lejos (avance() de api/_lib/comun.js)
+      const cuenta = JSON.parse(L.getItem('kanjuu-cuenta') || 'null');
+      if (f && f.sello !== L.getItem(VISTO) && cuenta?.token && f.avance !== L.getItem(LLAVE)) {
+        if (lejos(f.avance) > lejos(L.getItem(LLAVE))) { cuenta.sucio = (cuenta.sucio | 0) + 1; L.setItem('kanjuu-cuenta', JSON.stringify(cuenta)) }
+        else L.setItem(VISTO, f.sello); // gana lo de aquí: abajo se vuelve a escribir el archivo
+      }
       if (f && f.sello !== L.getItem(VISTO)) { f.avance === null ? L.removeItem(LLAVE) : L.setItem(LLAVE, f.avance); L.setItem(VISTO, f.sello); ultima = f.avance }
       else if (f && f.avance === L.getItem(LLAVE)) ultima = f.avance;
       else if (f || L.getItem(LLAVE)) guarda(); else ultima = null;

@@ -28,6 +28,6 @@ if (tipo === 'android') {
 }
 if (tipo === 'computadora') { await w(2500); ve('hay copia del avance en un archivo, para Steam', await c.js(`KanjuPC.lee()?.avance===localStorage.getItem('kanjuu-cuento')`)) }
 for (const a of [...new Set(c.avisos)]) console.log('  ' + a);
-ve('no sale a internet', !c.avisos.some(a => a.startsWith('SALE')));
+ve('no sale a internet, salvo para la cuenta', !c.avisos.some(a => a.startsWith('SALE')));
 ve('sin errores', !c.avisos.some(a => a.startsWith('ERROR')));
 c.cierra(); console.log(mal ? `${mal} cosa(s) mal` : 'Todo bien'); process.exit(mal ? 1 : 0);

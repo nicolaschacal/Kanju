@@ -26,8 +26,8 @@ async function leerCuerpo(req) {
   return o && typeof o === 'object' && !Array.isArray(o) ? o : {};
 }
 
-// Las apps de iPhone y Android llaman desde estas direcciones, no desde la de la web
-const APPS = new Set(['capacitor://localhost', 'https://localhost']);
+// Las apps de iPhone y Android y el programa de computadora llaman desde estas direcciones, no desde la de la web
+const APPS = new Set(['capacitor://localhost', 'https://localhost', 'app://kanju']);
 
 // metodos: { GET: async (req, cuerpo) => datos | { status, datos } }
 export const endpoint = metodos => async (req, res) => {

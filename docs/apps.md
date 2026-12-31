@@ -7,7 +7,7 @@ Las tres apps y la web son el mismo juego. Todo sale de `src/`; en `apps/` solo 
 | `apps/ios`, `apps/android` | Proyectos de Capacitor 7, como HUMAIA y Paper Voyager |
 | `apps/escritorio` | El programa para Windows y Linux (Electron), el que va a Steam |
 | `apps/herramientas/arma.mjs` | Toma la web ya armada (`public/`), le mete las letras adentro y la deja en `apps/www` |
-| `apps/puente/puente.js` | Lo que solo hace falta en un teléfono: copia del avance, pantalla de arranque, botón «atrás» de Android, entrada con Google y Apple. En la computadora, el archivo del avance |
+| `apps/puente/puente.js` | Lo que solo hace falta en un teléfono: copia del avance, pantalla de arranque, botón «atrás» de Android, entrada con Google y Apple. En la computadora, el archivo del avance y la entrada por el navegador |
 | `apps/cuentas.json` | Los identificadores de Google de las apps (públicos). Vacío, no aparece el botón de Google |
 | `apps/arte` | Ícono y pantalla de arranque, hechos con los tres ojos de la portada (`npm run iconos` los rehace) |
 
@@ -44,7 +44,7 @@ Son los mismos nombres que en HUMAIA, pero cada repo tiene los suyos: hay que ca
 - **Android:** `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD` (alias `upload`). Puede ser la misma clave de HUMAIA. `PLAY_SERVICE_ACCOUNT_JSON`, solo para que suba solo.
 
 ## Guardar el avance con Google y Apple
-En iPhone salen los dos botones, en Android el de Google y en la computadora ninguno (ahí guarda Steam). La cuenta es la misma que la de la web: el avance pasa de un teléfono a otro. **Hace falta que esta rama esté en `main`:** el servidor que está publicado todavía no acepta a las apps, y hasta entonces los botones no aparecen.
+En iPhone y en Steam salen los dos botones; en Android, el de Google. Es la misma cuenta que la de la web, así que quien empezó en Steam sigue en el teléfono y al revés. Solo pasa el avance: la compra es de cada tienda. **Hace falta que esta rama esté en `main`:** el servidor que está publicado todavía no acepta a las apps, y hasta entonces los botones no aparecen.
 
 Cada botón aparece solo cuando está lo suyo. Nada de esto es secreto, salvo la clave de Apple del último paso.
 
@@ -66,6 +66,12 @@ Cada botón aparece solo cuando está lo suyo. Nada de esto es secreto, salvo la
    La huella de Android está en Play Console → Kanju → Integridad de la app → Firma de apps. Hay dos, la de Google y la de subida: se crea un cliente de Android para cada una. Sin la de Google, el botón falla en lo que se baja de la tienda.
 3. En `apps/cuentas.json`: `googleWeb` lleva el id del cliente web y `googleIos` el de iOS. El de Android no se pone en ningún lado, alcanza con que exista.
 4. En Vercel, `GOOGLE_CLIENT_ID`: el id web, una coma y el id de iOS, en ese orden. Después, Redeploy. Esto prende el botón de Google también en la web.
+
+### Apple en Steam (y en la web)
+En la computadora se entra desde el navegador, en `https://kanju.chaccal.com/entrar.html`, y la sesión vuelve sola al programa: Google no deja entrar dentro de una ventana del juego. Google usa ahí el cliente web de arriba, sin crear nada más. Para Apple hace falta un identificador más:
+1. developer.apple.com → Identifiers → **+** → Services IDs: descripción «Kanju», identificador `com.nicolaschacal.kanju.web`.
+2. Marcar Sign in with Apple → Configure: Primary App ID, la de Kanju; dominio `kanju.chaccal.com`; Return URL `https://kanju.chaccal.com/`.
+3. En Vercel, `APPLE_CLIENT_ID` = `com.nicolaschacal.kanju.web`. Después, Redeploy. Prende el botón de Apple también en la web.
 
 ## iPhone, la primera vez
 1. App Store Connect → Apps → **+** → app nueva: iOS, «Kanju», `com.nicolaschacal.kanju`, SKU `kanju-ios`. Si el identificador no sale en la lista, se crea antes en developer.apple.com → Identifiers.
@@ -91,19 +97,19 @@ Datos de la página de Valve, vistos el 30 de diciembre de 2026.
 El programa de arranque es `Kanju.exe` en Windows y `kanju` en Linux. En la encuesta de contenido hay que declarar lo hecho con IA que se ve o se oye en el juego (las voces, por ejemplo).
 
 ### El avance en Steam
-No hay cuentas: el juego guarda en un archivo y Steam Cloud lo lleva de una computadora a otra. En Steamworks → Kanju → Application → **Steam Cloud**:
+Sin cuenta, el juego guarda en un archivo y Steam Cloud lo lleva de una computadora a otra. Con cuenta, además sigue en el teléfono; si los dos avances difieren, queda el que llegó más lejos. En Steamworks → Kanju → Application → **Steam Cloud**:
 - Byte quota per user: `1000000`. Number of files allowed per user: `10`.
 - Auto-Cloud, una ruta: Root `WinAppDataRoaming`, Subdirectory `Kanju/avance`, Pattern `kanju.json`, OS `[All OSes]`, sin Recursive.
 - Root Overrides, para Linux y Steam Deck: Original Root `WinAppDataRoaming`, OS `Linux`, New Root `LinuxHome`, Add/Replace Path `.config`.
 - Guardar y **Publish** los cambios.
 
-Ese avance no pasa al teléfono. Para eso haría falta la cuenta de Google o Apple también en la computadora, que se abre en el navegador; se puede sumar después sin perder nada.
+Falta probar en una Steam Deck si el navegador se abre desde el modo de juego. Si no se abre, ahí queda Steam Cloud.
 
 El mando no está hecho: en Steam Deck se juega tocando la pantalla. Si la versión de Linux no abre desde Steam, se le agrega `--no-sandbox` en las opciones de arranque, o se publica solo la de Windows, que el Deck también abre.
 
 ## Antes de mandar a revisión
 - [ ] **El cobro.** Hoy las apps traen todos los cuentos abiertos y gratis. En iPhone y Android, el muro de pago tiene que cobrar con el sistema de cada tienda (compra única dentro de la app); Paddle es solo para la web. En Steam no hace falta muro: el precio se pone en la tienda.
-- [ ] **La cuenta.** Unir esta rama a `main` y cargar lo de «Guardar el avance con Google y Apple». En iPhone, Google nunca va sin Apple: lo pide la App Store. Probar entrar, cambiar de teléfono y eliminar la cuenta en aparatos de verdad.
+- [ ] **La cuenta.** Unir esta rama a `main` y cargar lo de «Guardar el avance con Google y Apple». En iPhone, Google nunca va sin Apple: lo pide la App Store. La página de privacidad no nombra Steam Cloud: decidir si se agrega. Probar entrar, cambiar de teléfono y eliminar la cuenta en aparatos de verdad.
 - [ ] **Privacidad a la vista.** Apple pide un enlace a la privacidad dentro de la app. Hoy solo se ve al guardar con cuenta: falta decidir dónde ponerlo.
 - [ ] Probar en un iPhone y un Android de verdad: sonido, girar la pantalla, escribir el nombre, cerrar y volver.
 - [ ] Un cuento sin voces grabadas no habla en Android: ahí la app no puede usar la voz del teléfono. Grabarlas antes de sacar la versión.

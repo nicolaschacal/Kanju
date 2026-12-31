@@ -6,7 +6,7 @@ import { fileURLToPath } from 'node:url';
 const aqui = fileURLToPath(new URL('..', import.meta.url)), web = aqui + '../public/', sal = aqui + 'www/';
 if (!existsSync(web + 'index.html')) throw new Error('Falta public/: corre antes «node tools/build.mjs»');
 rmSync(sal, { recursive: true, force: true }); mkdirSync(sal + 'letras', { recursive: true });
-cpSync(web, sal, { recursive: true });
+cpSync(web, sal, { recursive: true }); rmSync(sal + 'entrar.html', { force: true }); // esa página vive solo en la web
 
 // ---- Las letras, adentro. Son las mismas de Google Fonts (paquetes @fontsource, licencia OFL) ----
 const LETRAS = [['potta-one', [400]], ['zen-maru-gothic', [500, 700, 900]]];
