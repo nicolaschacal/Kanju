@@ -26,7 +26,7 @@ Quien ya tiene la app conserva su avance al actualizar.
 - La clave de subida de Android (`.jks`): guardarla fuera del repo.
 
 ## Compilar
-En GitHub, sin Mac ni programas instalados. Los botones aparecen en **Actions** cuando esta rama está en `main`.
+En GitHub, sin Mac ni programas instalados. Los botones están en la pestaña **Actions**.
 
 | Flujo | Qué hace |
 |---|---|
@@ -44,7 +44,7 @@ Son los mismos nombres que en HUMAIA, pero cada repo tiene los suyos: hay que ca
 - **Android:** `ANDROID_KEYSTORE_BASE64`, `ANDROID_KEYSTORE_PASSWORD` (alias `upload`). Puede ser la misma clave de HUMAIA. `PLAY_SERVICE_ACCOUNT_JSON`, solo para que suba solo.
 
 ## Guardar el avance con Google y Apple
-En iPhone y en Steam salen los dos botones; en Android, el de Google. Es la misma cuenta que la de la web, así que quien empezó en Steam sigue en el teléfono y al revés. Solo pasa el avance: la compra es de cada tienda. **Hace falta que esta rama esté en `main`:** el servidor que está publicado todavía no acepta a las apps, y hasta entonces los botones no aparecen.
+En iPhone y en Steam salen los dos botones; en Android, el de Google. Es la misma cuenta que la de la web, así que quien empezó en Steam sigue en el teléfono y al revés. Solo pasa el avance: la compra es de cada tienda.
 
 Cada botón aparece solo cuando está lo suyo. Nada de esto es secreto, salvo la clave de Apple del último paso.
 
@@ -109,7 +109,7 @@ El mando no está hecho: en Steam Deck se juega tocando la pantalla. Si la versi
 
 ## Antes de mandar a revisión
 - [ ] **El cobro.** Hoy las apps traen todos los cuentos abiertos y gratis. En iPhone y Android, el muro de pago tiene que cobrar con el sistema de cada tienda (compra única dentro de la app); Paddle es solo para la web. En Steam no hace falta muro: el precio se pone en la tienda.
-- [ ] **La cuenta.** Unir esta rama a `main` y cargar lo de «Guardar el avance con Google y Apple». En iPhone, Google nunca va sin Apple: lo pide la App Store. La página de privacidad no nombra Steam Cloud: decidir si se agrega. Probar entrar, cambiar de teléfono y eliminar la cuenta en aparatos de verdad.
+- [ ] **La cuenta.** Cargar lo de «Guardar el avance con Google y Apple». En iPhone, Google nunca va sin Apple: lo pide la App Store. La página de privacidad no nombra Steam Cloud: decidir si se agrega. Probar entrar, cambiar de teléfono y eliminar la cuenta en aparatos de verdad.
 - [ ] **Privacidad a la vista.** Apple pide un enlace a la privacidad dentro de la app. Hoy solo se ve al guardar con cuenta: falta decidir dónde ponerlo.
 - [ ] Probar en un iPhone y un Android de verdad: sonido, girar la pantalla, escribir el nombre, cerrar y volver.
 - [ ] Un cuento sin voces grabadas no habla en Android: ahí la app no puede usar la voz del teléfono. Grabarlas antes de sacar la versión.
