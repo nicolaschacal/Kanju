@@ -1,0 +1,9 @@
+{
+  "name": "kanju",
+  "productName": "Kanju",
+  "version": "1.0.0",
+  "description": "Kanju",
+  "author": "Chaccal Games",
+  "private": true,
+  "main": "principal.cjs"
+}

@@ -1,0 +1,40 @@
+{
+  "appId": "com.nicolaschacal.kanju",
+  "appName": "Kanju",
+  "webDir": "www",
+  "backgroundColor": "#17130F",
+  "android": {
+    "backgroundColor": "#17130F",
+    "allowMixedContent": false,
+    "adjustMarginsForEdgeToEdge": "disable",
+    "minWebViewVersion": 111
+  },
+  "ios": {
+    "backgroundColor": "#17130F",
+    "contentInset": "never",
+    "allowsLinkPreview": false,
+    "preferredContentMode": "mobile"
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": true,
+      "launchShowDuration": 5000,
+      "launchFadeOutDuration": 250,
+      "backgroundColor": "#17130F",
+      "showSpinner": false,
+      "androidScaleType": "CENTER_INSIDE",
+      "androidSplashResourceName": "arranque"
+    },
+    "SocialLogin": {
+      "providers": {
+        "google": true,
+        "apple": true,
+        "facebook": false,
+        "twitter": false
+      }
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

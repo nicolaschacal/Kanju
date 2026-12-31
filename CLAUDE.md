@@ -12,6 +12,7 @@
 - Al servidor no se manda correo ni nombre de la cuenta. Si cambia lo que se guarda, actualizar `src/paginas/privacidad.html`.
 - `https://kanju.chaccal.com/?todo` abre una partida con todo desbloqueado, para mirar. No toca el avance guardado.
 - Antes de subir: `npm run build && npm test`.
+- Las apps de iPhone, Android y Steam (`apps/`) usan este mismo `src/`: nada del juego se copia ni se cambia ahí. Lo que solo hace falta en una app va en `apps/puente/puente.js` o lo hace `apps/herramientas/arma.mjs`, que se corta si no encuentra lo que busca en la página. Cómo se compilan y publican, en `docs/apps.md`.
 - Público: ya lee hiragana y katakana, pero no kanji, ni estructura, ni gramática. Enseñar el kana sería un módulo aparte.
 - Nada se lee sin haberlo armado antes en el muro, en esa parte o en una anterior (regla del dueño). Hecho en los 17 cuentos; las excepciones las aprueba el dueño. Hoy hay una: «はじめまして».
 - Cada parte: tres frases de repaso (`re`), los pedidos (`b`), el párrafo (`pr`) y dos o tres preguntas (`qs`). Al final, el cuento entero y cinco preguntas (`fin`): responderlas abre el siguiente. Una parte cuenta como hecha al contestar sus preguntas (mientras falten, `P<parte>` en `vi`; al volver se abre su lectura). No hay límite de intentos ni castigo: con dos falladas o más, Sensei aconseja repetir la parte, y se puede seguir igual. Primero llega el sobre y después se explica su palabra.

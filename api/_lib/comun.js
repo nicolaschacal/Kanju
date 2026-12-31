@@ -26,9 +26,17 @@ async function leerCuerpo(req) {
   return o && typeof o === 'object' && !Array.isArray(o) ? o : {};
 }
 
+// Las apps de iPhone y Android y el programa de computadora llaman desde estas direcciones, no desde la de la web
+const APPS = new Set(['capacitor://localhost', 'https://localhost', 'app://kanju']);
+
 // metodos: { GET: async (req, cuerpo) => datos | { status, datos } }
 export const endpoint = metodos => async (req, res) => {
   const responder = (status, datos) => { res.statusCode = status; res.setHeader('Content-Type', 'application/json; charset=utf-8'); res.setHeader('Cache-Control', 'no-store'); res.end(JSON.stringify(datos ?? {})); };
+  if (APPS.has(req.headers.origin)) {
+    res.setHeader('Access-Control-Allow-Origin', req.headers.origin); res.setHeader('Vary', 'Origin');
+    res.setHeader('Access-Control-Allow-Headers', 'Authorization, Content-Type'); res.setHeader('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE'); res.setHeader('Access-Control-Max-Age', '86400');
+    if (req.method === 'OPTIONS') return responder(204);
+  }
   if (!Object.hasOwn(metodos, req.method)) return responder(405, { error: 'metodo-no-permitido' });
   try {
     const r = await metodos[req.method](req, await leerCuerpo(req));

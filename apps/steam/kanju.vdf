@@ -1,0 +1,15 @@
+// Para subir una versión con steamcmd. Cambia los tres números por los que da Steamworks al crear la app:
+//   1000000 = App ID    1000001 = depósito de Windows    1000002 = depósito de Linux
+//   steamcmd +login TU_USUARIO +run_app_build RUTA/apps/steam/kanju.vdf +quit
+"AppBuild"
+{
+	"AppID" "1000000"
+	"Desc" "Kanju"
+	"ContentRoot" "../dist/"
+	"BuildOutput" "../dist/steam-registro/"
+	"Depots"
+	{
+		"1000001" { "FileMapping" { "LocalPath" "windows/*" "DepotPath" "." "recursive" "1" } }
+		"1000002" { "FileMapping" { "LocalPath" "linux/*" "DepotPath" "." "recursive" "1" } }
+	}
+}
