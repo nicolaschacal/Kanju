@@ -98,7 +98,7 @@ LIVIANO=()=>['arbol','fuego','agua','nieve','perro','foto','tienda','plato','rop
 // En los datos: {une:[mitad con f:20, mitad], pegada:1|2 si una ya viene puesta}. Solo una unión por frase.
 // V1 es la forma de la primera mitad; VF sigue siendo la de lo que cierra la frase
 const sabeTa=()=>sabe('ta')||(MI?.une||[MI]).some(m=>m?.f===2||m?.f>35&&m?.f<42);
-const sabeTai=()=>sabe('tai')||(MI?.une||[MI]).some(m=>m?.f===26||m?.f===27),fDe=i=>CORTO()&&i===2?26:i*2,/* ¿el menú de este cuento ofrece esa terminación? Con «た» solo sale el «sí»; el deseo y «きれい», solo formales */enMenu=(f,v)=>!f?!SOLODESU(v):(f===TE||f===NAI?filaOn(5,v):(i=>filaOn(i,v)&&f-fDe(i)<(CORTO()&&i===1?1:2)&&f>=fDe(i))(f===26||f===27?2:f>>1));
+const sabeTai=()=>sabe('tai')||(MI?.une||[MI]).some(m=>m?.f===26||m?.f===27),fDe=i=>CORTO()&&i===2?26:i*2,/* ¿el menú de este cuento ofrece esa terminación? Con «た» solo sale el «sí»; el deseo, «きれい» y «es», solo formales */enMenu=(f,v)=>!f?filaOn(0,v):(f===TE||f===NAI?filaOn(5,v):(i=>filaOn(i,v)&&f-fDe(i)<(CORTO()&&i===1?1:2)&&f>=fDe(i))(f===26||f===27?2:f>>1));
 const COMA='、';let V1=0,SOLA=0;
 // Lo que se une con «が» (pero) va igual que con la coma, pero la primera mitad queda en su forma de siempre
 // «が» entre dos ideas con sujetos distintos (cuento 8) lleva `dos:1` y se revisa igual que «から».
